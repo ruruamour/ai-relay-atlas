@@ -1,6 +1,6 @@
 # grok-imagine-image
 
-> 476 站提供 · 正常价 375 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.09323**/次（269 站公开充值价） · 推算，未对账
+> 479 站提供 · 正常价 376 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.09736**/次（271 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,107 +17,107 @@
 | 5 | `api.lyjxka.top` | ¥0.01 | $0.01 | 1 | vip | grok-imagine-image |
 | 6 | `llmai.freebird2913.tech` | ¥0.0135 | $0.045 | 0.3 | Grok | grok-imagine-image |
 | 7 | `ainzy.net` | ¥0.015 | $0.015 | 1 | image | grok-imagine-image |
-| 8 | `primerouter.ai` | ¥0.01932 | $0.00264705 | 7.3 | grok | grok-imagine-image |
-| 9 | `3hdmx.com` | ¥0.02 | $0.02 | 1 | Grok 尝鲜 | grok-imagine-image |
-| 10 | `ai.gpt666claude.top` | ¥0.02 | $0.02 | 1 | gork高价 | grok-imagine-image |
-| 11 | `api.muxllm.com` | ¥0.02 | $0.02 | 1 | Grok订阅 | grok-imagine-image |
-| 12 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | grok-imagine-image |
-| 13 | `api.xi-ai.cn` | ¥0.02 | $0.02 | 1 | image_video | grok-imagine-image |
-| 14 | `api.xkj666.top` | ¥0.02 | $0.02 | 1 | GorkHeavy | grok-imagine-image |
-| 15 | `api.zygtoken.com` | ¥0.02 | $0.02 | 1 | nano | grok-imagine-image |
-| 16 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | grok生图 | grok-imagine-image |
-| 17 | `wochirou.com` | ¥0.02 | $0.02 | 1 | default | grok-imagine-image |
-| 18 | `www.mrouter.com` | ¥0.02 | $0.02 | 1 | image-z | grok-imagine-image |
-| 19 | `easymax.ai` | ¥0.022 | $0.022 | 1 | grok | grok-imagine-image |
-| 20 | `hk-api.shqbb.com` | ¥0.022 | $0.022 | 1 | grok | grok-imagine-image |
-| 21 | `yetoken.vip` | ¥0.025 | $0.025 | 1 | G-Grok 1K/2K生图 | grok-imagine-image |
-| 22 | `api.astroflowing.com` | ¥0.028 | $0.028 | 1 | Grok | grok-imagine-image |
-| 23 | `open.xiaojingai.com` | ¥0.028 | $0.028 | 1 | GrokReverse | grok-imagine-image |
-| 24 | `ai.iyuyu.top` | ¥0.0292 | $0.004 | 7.3 | grok | grok-imagine-image |
-| 25 | `api.ccmin.ai` | ¥0.03 | $0.03 | 1 | GROK-官转 | grok-imagine-image |
-| 26 | `api.ciyuanshen.top` | ¥0.03 | $0.03 | 1 | 生图 | grok-imagine-image |
-| 27 | `api.wukong.support` | ¥0.03 | $0.03 | 1 | gork | grok-imagine-image |
-| 28 | `api9.bjhuiqu.net` | ¥0.03 | $0.03 | 1 | 1-图片+视频 | grok-imagine-image |
-| 29 | `dmapi.ai` | ¥0.03 | $0.03 | 1 | master key | grok-imagine-image |
-| 30 | `fanrenapi.com` | ¥0.03 | $0.03 | 1 | 生图 | grok-imagine-image |
-| 31 | `wolfai.top` | ¥0.03 | $0.015 | 2 | Mini | grok-imagine-image |
-| 32 | `tokenpro.shop` | ¥0.0317 | $0.004343 | 7.3 | default | 启航-grok-imagine-image |
-| 33 | `api.camel-hub.com` | ¥0.032 | $0.04 | 0.8 | default | grok-imagine-image |
-| 34 | `beehears.com` | ¥0.033 | $0.033 | 1 | ✖️ Grok - 官转 | grok-imagine-image |
-| 35 | `ucenter.beehears.com` | ¥0.033 | $0.033 | 1 | ✖️ Grok - 官转 | grok-imagine-image |
-| 36 | `www.omniroute.cc` | ¥0.036 | $0.036 | 1 | SuperGrok 【Ultra】 | grok-imagine-image |
-| 37 | `botcf.com` | ¥0.0375 | $0.0375 | 1 | 🎨grok-image-botcf01 | grok-imagine-image |
-| 38 | `xn--15q04w3tg4kio0a.com` | ¥0.0375 | $0.0375 | 1 | 🎨grok-image-botcf01 | grok-imagine-image |
-| 39 | `ai.cangyuansuanli.cn` | ¥0.039 | $0.039 | 1 | IMAGE | grok-imagine-image |
-| 40 | `8s.hk` | ¥0.04 | $0.04 | 1 | 全模型自动 | grok-imagine-image |
-| 41 | `ahhilai.top` | ¥0.04 | $0.04 | 1 | 各种生图模型混合分组 | grok-imagine-image |
-| 42 | `aiapi.shiwuyan.cn` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
-| 43 | `newapi.aiopus.org` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
-| 44 | `newapi.aisonnet.org` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
-| 45 | `hboom.ai` | ¥0.0408 | $0.006 | 6.8 | Grok-Mid | grok-imagine-image |
-| 46 | `hk.hbapis.com` | ¥0.0408 | $0.006 | 6.8 | Grok-Mid | grok-imagine-image |
-| 47 | `api.wxiai.com` | ¥0.044 | $0.044 | 1 | grok-official | grok-imagine-image |
-| 48 | `api.manxiaobai.online` | ¥0.045 | $0.045 | 1 | grok生图分组 | grok-imagine-image |
-| 49 | `yuanqiaoyun.com` | ¥0.045 | $0.045 | 1 | grok | grok-imagine-image |
-| 50 | `ai.f3000.com` | ¥0.05 | $0.05 | 1 | Grok Super | grok-imagine-image |
+| 8 | `3hdmx.com` | ¥0.02 | $0.02 | 1 | Grok 尝鲜 | grok-imagine-image |
+| 9 | `ai.gpt666claude.top` | ¥0.02 | $0.02 | 1 | gork高价 | grok-imagine-image |
+| 10 | `api.muxllm.com` | ¥0.02 | $0.02 | 1 | Grok订阅 | grok-imagine-image |
+| 11 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | grok-imagine-image |
+| 12 | `api.xi-ai.cn` | ¥0.02 | $0.02 | 1 | image_video | grok-imagine-image |
+| 13 | `api.xkj666.top` | ¥0.02 | $0.02 | 1 | GorkHeavy | grok-imagine-image |
+| 14 | `api.zygtoken.com` | ¥0.02 | $0.02 | 1 | nano | grok-imagine-image |
+| 15 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | grok生图 | grok-imagine-image |
+| 16 | `wochirou.com` | ¥0.02 | $0.02 | 1 | default | grok-imagine-image |
+| 17 | `www.mrouter.com` | ¥0.02 | $0.02 | 1 | image-z | grok-imagine-image |
+| 18 | `easymax.ai` | ¥0.022 | $0.022 | 1 | grok | grok-imagine-image |
+| 19 | `hk-api.shqbb.com` | ¥0.022 | $0.022 | 1 | grok | grok-imagine-image |
+| 20 | `yetoken.vip` | ¥0.025 | $0.025 | 1 | G-Grok 1K/2K生图 | grok-imagine-image |
+| 21 | `api.astroflowing.com` | ¥0.028 | $0.028 | 1 | Grok | grok-imagine-image |
+| 22 | `open.xiaojingai.com` | ¥0.028 | $0.028 | 1 | GrokReverse | grok-imagine-image |
+| 23 | `ai.iyuyu.top` | ¥0.0292 | $0.004 | 7.3 | grok | grok-imagine-image |
+| 24 | `api.ccmin.ai` | ¥0.03 | $0.03 | 1 | GROK-官转 | grok-imagine-image |
+| 25 | `api.ciyuanshen.top` | ¥0.03 | $0.03 | 1 | 生图 | grok-imagine-image |
+| 26 | `api.wukong.support` | ¥0.03 | $0.03 | 1 | gork | grok-imagine-image |
+| 27 | `api9.bjhuiqu.net` | ¥0.03 | $0.03 | 1 | 1-图片+视频 | grok-imagine-image |
+| 28 | `dmapi.ai` | ¥0.03 | $0.03 | 1 | master key | grok-imagine-image |
+| 29 | `fanrenapi.com` | ¥0.03 | $0.03 | 1 | 生图 | grok-imagine-image |
+| 30 | `wolfai.top` | ¥0.03 | $0.015 | 2 | Mini | grok-imagine-image |
+| 31 | `tokenpro.shop` | ¥0.0317 | $0.004343 | 7.3 | default | 启航-grok-imagine-image |
+| 32 | `api.camel-hub.com` | ¥0.032 | $0.04 | 0.8 | default | grok-imagine-image |
+| 33 | `beehears.com` | ¥0.033 | $0.033 | 1 | ✖️ Grok - 官转 | grok-imagine-image |
+| 34 | `ucenter.beehears.com` | ¥0.033 | $0.033 | 1 | ✖️ Grok - 官转 | grok-imagine-image |
+| 35 | `www.omniroute.cc` | ¥0.036 | $0.036 | 1 | SuperGrok 【Ultra】 | grok-imagine-image |
+| 36 | `botcf.com` | ¥0.0375 | $0.0375 | 1 | 🎨grok-image-botcf01 | grok-imagine-image |
+| 37 | `xn--15q04w3tg4kio0a.com` | ¥0.0375 | $0.0375 | 1 | 🎨grok-image-botcf01 | grok-imagine-image |
+| 38 | `ai.cangyuansuanli.cn` | ¥0.039 | $0.039 | 1 | IMAGE | grok-imagine-image |
+| 39 | `8s.hk` | ¥0.04 | $0.04 | 1 | 全模型自动 | grok-imagine-image |
+| 40 | `ahhilai.top` | ¥0.04 | $0.04 | 1 | 各种生图模型混合分组 | grok-imagine-image |
+| 41 | `aiapi.shiwuyan.cn` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
+| 42 | `newapi.aiopus.org` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
+| 43 | `newapi.aisonnet.org` | ¥0.04 | $0.04 | 1 | default | grok-imagine-image |
+| 44 | `hboom.ai` | ¥0.0408 | $0.006 | 6.8 | Grok-Mid | grok-imagine-image |
+| 45 | `hk.hbapis.com` | ¥0.0408 | $0.006 | 6.8 | Grok-Mid | grok-imagine-image |
+| 46 | `api.wxiai.com` | ¥0.044 | $0.044 | 1 | grok-official | grok-imagine-image |
+| 47 | `api.manxiaobai.online` | ¥0.045 | $0.045 | 1 | grok生图分组 | grok-imagine-image |
+| 48 | `yuanqiaoyun.com` | ¥0.045 | $0.045 | 1 | grok | grok-imagine-image |
+| 49 | `ai.f3000.com` | ¥0.05 | $0.05 | 1 | Grok Super | grok-imagine-image |
+| 50 | `api.aixoras.com` | ¥0.05 | $0.05 | 1 | Grok视频 | grok-imagine-image |
 
-> 另有 219 站未列出。
+> 另有 221 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
 | # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `sub.hotapi.top` | $0.0028 | grok heavy | 0.14 | grok-imagine-image |
-| 2 | `api.aicatstudios.com` | $0.004 | Grok Heavy 分组 | 0.2 | grok-imagine-image |
-| 3 | `api.apiz.vn` | $0.00576923 | Image | 0.062 | grok-imagine-image |
-| 4 | `api.aabao.ai` | $0.006 | Grok官逆 | 0.4 | grok-imagine-image |
-| 5 | `new.984275579.xyz` | $0.006 | grok heavy | 0.15 | grok-imagine-image |
-| 6 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image |
-| 7 | `api.123uq.com` | $0.009 | grok  heavy | 0.18 | grok-imagine-image |
-| 8 | `api.apikl.ai` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image |
-| 9 | `apiai.fun` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image |
-| 10 | `api.1route.dev` | $0.01 | GPT Image 🎨 | 1 | grok-imagine-image-2026-03-02 |
-| 11 | `ltgpt.xyz` | $0.012 | Grok Heavy | 0.15 | grok-imagine-image |
-| 12 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | grok-imagine-image |
-| 13 | `you.loveme.space` | $0.0128 | grok-ultra | 0.16 | grok-imagine-image |
-| 14 | `nuoapi.net` | $0.0132 | Grok | 0.22 | grok-imagine-image |
-| 15 | `heilovehei.com` | $0.016 | Grok Heavy | 0.2 | grok-imagine-image |
-| 16 | `pureai.ink` | $0.016 | A-Grok-Heavy | 0.2 | grok-imagine-image |
-| 17 | `momoai.asia` | $0.017 | SuperGrok余额分组 | 0.85 | grok-imagine-image |
-| 18 | `api.jiguang.me` | $0.02 | grok-image-video | 1 | grok-imagine-image |
-| 19 | `api.okinto.com` | $0.02 | default | 1 | grok-imagine-image |
-| 20 | `mfttai.com` | $0.0225 | Grok | 0.25 | grok-imagine-image |
-| 21 | `riyuexy.cc` | $0.025 | Grok Ultra 破甲 | 0.25 | grok-imagine-image |
-| 22 | `meta-api.vip` | $0.033 | 生图和视频 | 0.05 | grok-imagine-image |
-| 23 | `api.api2cn.com` | $0.0375 | Grok-Heavy号池组 | 0.15 | grok-imagine-image |
-| 24 | `api.tyasai.com` | $0.05 | Grok生图 | 1 | grok-imagine-image |
-| 25 | `ican-gpt.com` | $0.05 | 【生图】Super Grok Heavy  | 1 | grok-imagine-image |
-| 26 | `sub.vcnovb.cn` | $0.05 | Grok生图 | 1 | grok-imagine-image |
-| 27 | `axis.yoga` | $0.0585 | 生图专业版 | 1 | grok-imagine-image |
-| 28 | `99ai.club` | $0.06 | 图像与视频 | 1 | grok-imagine-image |
-| 29 | `api.bestai.chat` | $0.06 | Grok | 0.6 | grok-imagine-image |
-| 30 | `create.99ai.club` | $0.06 | 图像与视频 | 1 | grok-imagine-image |
-| 31 | `emooo.cc` | $0.06 | 【图片模型】Grok Imagine | 1 | grok-imagine-image |
-| 32 | `vip.zen-ai.top` | $0.066 | grok-build | 3 | grok-imagine-image |
-| 33 | `api.ylai.xyz` | $0.08 | 图片模型 | 1 | grok-imagine-image |
-| 34 | `www.kk-vibe.top` | $0.08 | 无限画布 -- grok生图 | 1 | grok-imagine-image |
-| 35 | `api.hualong.online` | $0.081 | Grok-heavy分组 | 0.18 | grok-imagine-image |
-| 36 | `api.20020723.xyz` | $0.09 | Grok分组 | 0.15 | grok-imagine-image |
-| 37 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image |
-| 38 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image |
-| 39 | `aichronos.xyz` | $0.2 | grok | 0.2 | grok-imagine-image |
-| 40 | `api.baosiai.com` | $0.2 | grok | 10 | grok-imagine-image |
-| 41 | `baosiapi.com` | $0.2 | grok | 10 | grok-imagine-image |
-| 42 | `aiapihub.cloud` | $0.208 | default | 1 | grok-imagine-image |
-| 43 | `aiyiwei.vip` | $0.208 | default | 1 | grok-imagine-image |
-| 44 | `anyaigc.com` | $0.208 | default | 1 | grok-imagine-image |
-| 45 | `api-hub.vip` | $0.208 | default | 1 | grok-imagine-image |
-| 46 | `api.aibh.site` | $0.208 | default | 1 | grok-imagine-image |
-| 47 | `api.aicso.top` | $0.208 | default | 1 | grok-imagine-image |
-| 48 | `api.antmoo.com` | $0.208 | default | 1 | grok-imagine-image |
-| 49 | `api.apiplus.org` | $0.208 | default | 1 | grok-imagine-image |
-| 50 | `api.bitidea.cn` | $0.208 | default | 1 | grok-imagine-image |
+| 1 | `api.aicatstudios.com` | $0.004 | Grok Heavy 分组 | 0.2 | grok-imagine-image |
+| 2 | `api.apiz.vn` | $0.00576923 | Image | 0.062 | grok-imagine-image |
+| 3 | `api.aabao.ai` | $0.006 | Grok官逆 | 0.4 | grok-imagine-image |
+| 4 | `new.984275579.xyz` | $0.006 | grok heavy | 0.15 | grok-imagine-image |
+| 5 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image |
+| 6 | `api.123uq.com` | $0.009 | grok  heavy | 0.18 | grok-imagine-image |
+| 7 | `api.apikl.ai` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image |
+| 8 | `apiai.fun` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image |
+| 9 | `api.1route.dev` | $0.01 | GPT Image 🎨 | 1 | grok-imagine-image-2026-03-02 |
+| 10 | `ltgpt.xyz` | $0.012 | Grok Heavy | 0.15 | grok-imagine-image |
+| 11 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | grok-imagine-image |
+| 12 | `you.loveme.space` | $0.0128 | grok-ultra | 0.16 | grok-imagine-image |
+| 13 | `nuoapi.net` | $0.0132 | Grok | 0.22 | grok-imagine-image |
+| 14 | `heilovehei.com` | $0.016 | Grok Heavy | 0.2 | grok-imagine-image |
+| 15 | `pureai.ink` | $0.016 | A-Grok-Heavy | 0.2 | grok-imagine-image |
+| 16 | `momoai.asia` | $0.017 | SuperGrok余额分组 | 0.85 | grok-imagine-image |
+| 17 | `api.jiguang.me` | $0.02 | grok-image-video | 1 | grok-imagine-image |
+| 18 | `api.okinto.com` | $0.02 | default | 1 | grok-imagine-image |
+| 19 | `mfttai.com` | $0.0225 | Grok | 0.25 | grok-imagine-image |
+| 20 | `riyuexy.cc` | $0.025 | Grok Ultra 破甲 | 0.25 | grok-imagine-image |
+| 21 | `meta-api.vip` | $0.033 | 生图和视频 | 0.05 | grok-imagine-image |
+| 22 | `api.api2cn.com` | $0.0375 | Grok-Heavy号池组 | 0.15 | grok-imagine-image |
+| 23 | `api.tyasai.com` | $0.05 | Grok生图 | 1 | grok-imagine-image |
+| 24 | `ican-gpt.com` | $0.05 | 【生图】Super Grok Heavy  | 1 | grok-imagine-image |
+| 25 | `sub.vcnovb.cn` | $0.05 | Grok生图 | 1 | grok-imagine-image |
+| 26 | `axis.yoga` | $0.0585 | 生图专业版 | 1 | grok-imagine-image |
+| 27 | `99ai.club` | $0.06 | 图像与视频 | 1 | grok-imagine-image |
+| 28 | `api.bestai.chat` | $0.06 | Grok | 0.6 | grok-imagine-image |
+| 29 | `create.99ai.club` | $0.06 | 图像与视频 | 1 | grok-imagine-image |
+| 30 | `emooo.cc` | $0.06 | 【图片模型】Grok Imagine | 1 | grok-imagine-image |
+| 31 | `vip.zen-ai.top` | $0.066 | grok-build | 3 | grok-imagine-image |
+| 32 | `api.ylai.xyz` | $0.08 | 图片模型 | 1 | grok-imagine-image |
+| 33 | `www.kk-vibe.top` | $0.08 | 无限画布 -- grok生图 | 1 | grok-imagine-image |
+| 34 | `api.hualong.online` | $0.081 | Grok-heavy分组 | 0.18 | grok-imagine-image |
+| 35 | `api.20020723.xyz` | $0.09 | Grok分组 | 0.15 | grok-imagine-image |
+| 36 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image |
+| 37 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image |
+| 38 | `aichronos.xyz` | $0.2 | grok | 0.2 | grok-imagine-image |
+| 39 | `api.baosiai.com` | $0.2 | grok | 10 | grok-imagine-image |
+| 40 | `baosiapi.com` | $0.2 | grok | 10 | grok-imagine-image |
+| 41 | `aiapihub.cloud` | $0.208 | default | 1 | grok-imagine-image |
+| 42 | `aiyiwei.vip` | $0.208 | default | 1 | grok-imagine-image |
+| 43 | `anyaigc.com` | $0.208 | default | 1 | grok-imagine-image |
+| 44 | `api-hub.vip` | $0.208 | default | 1 | grok-imagine-image |
+| 45 | `api.aibh.site` | $0.208 | default | 1 | grok-imagine-image |
+| 46 | `api.aicso.top` | $0.208 | default | 1 | grok-imagine-image |
+| 47 | `api.antmoo.com` | $0.208 | default | 1 | grok-imagine-image |
+| 48 | `api.apiplus.org` | $0.208 | default | 1 | grok-imagine-image |
+| 49 | `api.bitidea.cn` | $0.208 | default | 1 | grok-imagine-image |
+| 50 | `api.clai.click` | $0.208 | default | 1 | grok-imagine-image |
 
-> 另有 56 站未列出。
+> 另有 55 站未列出。
 
-> 101 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 103 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

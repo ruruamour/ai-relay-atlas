@@ -1,6 +1,6 @@
 # glm-5.3-prime
 
-> 61 站提供 · 正常价 35 站 · 名义中位价 **$2.39163**/1M 输入 · 实付中位价 **¥6.4**/1M 输入（20 站公开充值价） · 推算，未对账
+> 63 站提供 · 正常价 36 站 · 名义中位价 **$2.39581**/1M 输入 · 实付中位价 **¥6.4**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,6 +49,7 @@
 | 12 | `kimera.cc` | $4.8 / $16.8 | 国模官Key系列 | 0.3 | glm-5.3-prime |
 | 13 | `790053500.com` | $5.6 / $19.6 | GLM【官Key】 | 0.35 | glm-5.3-prime |
 | 14 | `api.api2cn.com` | $5.6 / $19.6 | GLM官key | 0.35 | glm-5.3-prime |
-| 15 | `api.chuangxiangai.asia` | $60.8 / $212.8 | GLM官key 0.38x | 3.8 | glm-5.3-prime |
+| 15 | `znbcode.com` | $8 / $28 | znb-glm-官key | 0.5 | glm-5.3-prime |
+| 16 | `api.chuangxiangai.asia` | $60.8 / $212.8 | GLM官key 0.38x | 3.8 | glm-5.3-prime |
 
-> 26 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 27 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

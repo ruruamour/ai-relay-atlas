@@ -1,6 +1,6 @@
 # gemini-3.5-flash
 
-> 1017 站提供 · 正常价 781 站 · 名义中位价 **$1.44**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（608 站公开充值价） · 推算，未对账
+> 1020 站提供 · 正常价 783 站 · 名义中位价 **$1.425**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（610 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `api.liangrekui.com` | ¥0.375 | $0.375 / $2.25 | 1 | C gemeni-antigravity（反重力） | gemini-3.5-flash |
 | 23 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-low |
 | 24 | `dragtokens.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash |
-| 25 | `moeapi.cloud` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
-| 26 | `www.mttie.com` | ¥0.375 | $0.375 / $2.25 | 1 | Antigravity_Gemini | gemini-3.5-flash |
-| 27 | `xiaok.lol` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
-| 28 | `aizzz.vip` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
-| 29 | `kuaipao.ai` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
-| 30 | `linapi.net` | ¥0.4 | $0.4 / $1.8 | 1 | default | gemini-3.5-flash |
-| 31 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-3.5-flash |
-| 32 | `llmhub.me` | ¥0.42 | $0.42 / $2.52 | 1 | Claude-Trial | gemini-3.5-flash |
-| 33 | `www.lingxiapi.com` | ¥0.42 | $0.42 / $2.52 | 1 | Gemini | gemini-3.5-flash |
-| 34 | `yunshuapi.wiki` | ¥0.4457 | $0.44568 / $2.67408 | 1 | vt Gemini | gemini-3.5-flash |
-| 35 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
-| 36 | `api.muxllm.com` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini对话模型 | gemini-3.5-flash |
-| 37 | `api.novaris.com.cn` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini cli | gemini-3.5-flash-low |
-| 38 | `api.openai-labs.com` | ¥0.45 | $0.45 / $2.7 | 1 | geminicli | gemini-3.5-flash-high |
-| 39 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.7 | 1 | JC geminni | gemini-3.5-flash |
-| 40 | `api.yelu.ai` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-反重力 | gemini-3.5-flash |
-| 41 | `b.kr777.top` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini | gemini-3.5-flash |
-| 42 | `bboluo.com` | ¥0.45 | $0.45 / $2.7 | 1 | default | (反重力量)gemini-3.5-flash |
-| 43 | `botcf.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity | gemini-3.5-flash |
-| 44 | `console.lqapi.xyz` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-pro | gemini-3.5-flash |
-| 45 | `deepkey.top` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
-| 46 | `topapi.link` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash |
-| 47 | `xn--15q04w3tg4kio0a.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity | gemini-3.5-flash |
-| 48 | `fluxa.camila.qzz.io` | ¥0.4635 | $0.45 / $0.045 | 1.03 | 【按量】gemini ultra | gemini-3.5-flash-low |
-| 49 | `www.daleai.shop` | ¥0.48 | $0.48 / $2.88 | 1 | default | gemini-3.5-flash-low |
-| 50 | `ai-one.vip` | ¥0.5 | $1 / $9 | 0.5 | gemini | gemini-3.5-flash |
+| 25 | `jiujiuapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
+| 26 | `moeapi.cloud` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
+| 27 | `www.mttie.com` | ¥0.375 | $0.375 / $2.25 | 1 | Antigravity_Gemini | gemini-3.5-flash |
+| 28 | `xiaok.lol` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
+| 29 | `aizzz.vip` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
+| 30 | `kuaipao.ai` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
+| 31 | `linapi.net` | ¥0.4 | $0.4 / $1.8 | 1 | default | gemini-3.5-flash |
+| 32 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-3.5-flash |
+| 33 | `llmhub.me` | ¥0.42 | $0.42 / $2.52 | 1 | Claude-Trial | gemini-3.5-flash |
+| 34 | `www.lingxiapi.com` | ¥0.42 | $0.42 / $2.52 | 1 | Gemini | gemini-3.5-flash |
+| 35 | `yunshuapi.wiki` | ¥0.4457 | $0.44568 / $2.67408 | 1 | vt Gemini | gemini-3.5-flash |
+| 36 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
+| 37 | `api.muxllm.com` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini对话模型 | gemini-3.5-flash |
+| 38 | `api.novaris.com.cn` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini cli | gemini-3.5-flash-low |
+| 39 | `api.openai-labs.com` | ¥0.45 | $0.45 / $2.7 | 1 | geminicli | gemini-3.5-flash-high |
+| 40 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.7 | 1 | JC geminni | gemini-3.5-flash |
+| 41 | `api.yelu.ai` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-反重力 | gemini-3.5-flash |
+| 42 | `b.kr777.top` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini | gemini-3.5-flash |
+| 43 | `bboluo.com` | ¥0.45 | $0.45 / $2.7 | 1 | default | (反重力量)gemini-3.5-flash |
+| 44 | `botcf.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity | gemini-3.5-flash |
+| 45 | `console.lqapi.xyz` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-pro | gemini-3.5-flash |
+| 46 | `deepkey.top` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
+| 47 | `topapi.link` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash |
+| 48 | `xn--15q04w3tg4kio0a.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity | gemini-3.5-flash |
+| 49 | `fluxa.camila.qzz.io` | ¥0.4635 | $0.45 / $0.045 | 1.03 | 【按量】gemini ultra | gemini-3.5-flash-low |
+| 50 | `www.daleai.shop` | ¥0.48 | $0.48 / $2.88 | 1 | default | gemini-3.5-flash-low |
 
-> 另有 558 站未列出。
+> 另有 560 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 123 站未列出。
 
-> 236 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 237 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

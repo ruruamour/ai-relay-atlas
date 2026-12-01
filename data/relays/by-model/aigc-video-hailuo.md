@@ -1,6 +1,6 @@
 # aigc-video-hailuo
 
-> 60 站提供 · 正常价 60 站 · 名义中位价 **$0.01179**/次 · 实付中位价 **¥0.07824**/次（60 站公开充值价） · 推算，未对账
+> 61 站提供 · 正常价 61 站 · 名义中位价 **$0.01188**/次 · 实付中位价 **¥0.07824**/次（61 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,12 +54,12 @@
 | 42 | `api.videocaptioner.cn` | ¥0.0963 | $0.0144 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
 | 43 | `wodapis.com` | ¥0.09931 | $0.01485 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
 | 44 | `api.nixapi.com` | ¥0.1017 | $0.01521 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 45 | `aiwuje.com` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 46 | `api.cursorai.art` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 47 | `api.echoflowai.cc` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 48 | `api.n1n.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 49 | `api.quickrouter.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 50 | `llm-api.net` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 45 | `api.levogat.com` | ¥0.1203 | $0.018 | 6.68274 | Aigc-Video-1 | aigc-video-hailuo |
+| 46 | `aiwuje.com` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 47 | `api.cursorai.art` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 48 | `api.echoflowai.cc` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 49 | `api.n1n.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 50 | `api.quickrouter.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
 
-> 另有 10 站未列出。
+> 另有 11 站未列出。
 

@@ -1,6 +1,6 @@
 # doubao-seed-2.1-pro
 
-> 32 站提供 · 正常价 15 站 · 名义中位价 **$0.9**/1M 输入 · 实付中位价 **¥5.087**/1M 输入（12 站公开充值价） · 推算，未对账
+> 33 站提供 · 正常价 16 站 · 名义中位价 **$0.9**/1M 输入 · 实付中位价 **¥5.169**/1M 输入（13 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,8 +20,9 @@
 | 8 | `code4ai.top` | ¥5.256 | $0.72 / $3.6 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | doubao-seed-2.1-pro |
 | 9 | `api.banyane.top` | ¥6 | $6 / $30 | 1 | default | doubao-seed-2.1-pro |
 | 10 | `www.tokens1688.com` | ¥6 | $0.888889 / $4.44444 | 6.75 | default | doubao-seed-2.1-pro |
-| 11 | `agent.tokensea.ai` | ¥6.348 | $0.869565 / $0.869565 | 7.3 | default | Doubao-Seed-2.1-pro |
-| 12 | `vip.yinli.one` | ¥43.8 | $6 / $30 | 7.3 | 豆包 | doubao-seed-2.1-pro |
+| 11 | `www.token8341.com` | ¥6.001 | $0.895213 / $4.47607 | 6.70298 | default | doubao-seed-2.1-pro |
+| 12 | `agent.tokensea.ai` | ¥6.348 | $0.869565 / $0.869565 | 7.3 | default | Doubao-Seed-2.1-pro |
+| 13 | `vip.yinli.one` | ¥43.8 | $6 / $30 | 7.3 | 豆包 | doubao-seed-2.1-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

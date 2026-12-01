@@ -1,6 +1,6 @@
 # gpt-image-2.6-sunburst
 
-> 875 站提供 · 正常价 230 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（182 站公开充值价） · 推算，未对账
+> 883 站提供 · 正常价 233 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（185 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -16,52 +16,52 @@
 | 4 | `api.liangrekui.com` | ¥0.675 | $0.675 / $1.35 | 1 | Z 生图-gpt-web逆向-超分 | gpt-image-2.6-sunburst |
 | 5 | `ai-pixel.online` | ¥0.75 | $0.75 / $1.5 | 1 | room-1137 | gpt-image-2.6-sunburst |
 | 6 | `apijing.com` | ¥0.75 | $0.75 / $4.5 | 1 | gpt-plus | gpt-image-2.6-sunburst |
-| 7 | `uo.mentoe.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
-| 8 | `us.uocode.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
-| 9 | `www.aitoke.top` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
-| 10 | `api.relyx.cc` | ¥1 | $1 / $6 | 1 | Codex 混池 | gpt-image-2.6-sunburst |
-| 11 | `api.xiaoyaoxx.cn` | ¥1.125 | $1.125 / $2.25 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.6-sunburst |
-| 12 | `autorouter.top` | ¥1.25 | $1.25 / $0 | 1 | gpt-pro | gpt-image-2.6-sunburst |
-| 13 | `api.relaycat.top` | ¥1.5 | $1.5 / $3 | 1 | image2/2.5 web逆向 | gpt-image-2.6-sunburst |
-| 14 | `zen-ai.top` | ¥1.5 | $1.5 / $9 | 1 | codex | gpt-image-2.6-sunburst |
-| 15 | `xingjiabiapi.org` | ¥1.75 | $1.75 / $10.5 | 1 | codex | gpt-image-2.6-sunburst |
-| 16 | `api.tccxy.top` | ¥2.25 | $2.25 / $4.5 | 1 | GPT画图2K | gpt-image-2.6-sunburst |
-| 17 | `apibasis.com` | ¥2.25 | $2.25 / $4.5 | 1 | GPT image 全系 超分 | gpt-image-2.6-sunburst |
-| 18 | `api.supertoken.cc` | ¥2.5 | $5 / $30 | 0.5 | image-generation | gpt-image-2.6-sunburst |
-| 19 | `leetai.store` | ¥2.5 | $2.5 / $15 | 1 | Openai | gpt-image-2.6-sunburst |
-| 20 | `cdn.12ai.org` | ¥3 | $3 / $18 | 1 | Mini | gpt-image-2.6-sunburst |
-| 21 | `zhangyuapi.com` | ¥3 | $3 / $6 | 1 | default | gpt-image-2.6-sunburst |
-| 22 | `ai.zhongygod.com` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-sunburst |
-| 23 | `ai.zyyun.xyz` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-sunburst |
-| 24 | `allrouter.cc` | ¥3.975 | $3.975 / $7.95 | 1 | gpt | gpt-image-2.6-sunburst |
-| 25 | `api.nioflow.com` | ¥4.5 | $4.5 / $9 | 1 | 【⭐⭐】GPT Image2 原生！ 2K4K | gpt-image-2.6-sunburst |
-| 26 | `api.2slk.com` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-sunburst |
-| 27 | `api.cauai.fun` | ¥5 | $5 / $5 | 1 | vip | gpt-image-2.6-sunburst |
-| 28 | `api.openai-hub.net` | ¥5 | $5 / $30 | 1 | cheap | gpt-image-2.6-sunburst |
-| 29 | `apilio.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-sunburst |
-| 30 | `vip.brioi.com` | ¥5 | $5 / $30 | 1 | gpt生图分组 | gpt-image-2.6-sunburst |
-| 31 | `ent.yzcld.com` | ¥5.05 | $5 / $10 | 1.01 | ChatGPT-image-2（生图） | gpt-image-2.6-sunburst |
-| 32 | `ergouzi.life` | ¥5.475 | $0.75 / $1.5 | 7.3 | 生图专用 | gpt-image-2.6-sunburst |
-| 33 | `api.yuaiapi.com` | ¥5.625 | $5.625 / $11.25 | 1 | 下游新渠道gptpro | gpt-image-2.6-sunburst |
-| 34 | `ai.comfly.org` | ¥6 | $5 / $30 | 1.2 | gpt-image-2-official-mix | gpt-image-2.6-sunburst-4k |
-| 35 | `api.aoenan.com` | ¥6 | $6 / $12 | 1 | gpt-image-2生图专区 | gpt-image-2.6-sunburst |
-| 36 | `api.mcdesign.cn` | ¥6 | $6 / $12 | 1 | 生图专用(非高质量) | gpt-image-2.6-sunburst |
-| 37 | `ai.t8star.org` | ¥6.75 | $5 / $30 | 1.35 | gpt-image-2-official-mix | gpt-image-2.6-sunburst-4k |
-| 38 | `ai.apizn.com` | ¥7.5 | $7.5 / $15 | 1 | 【生图】GPT生图专用 | gpt-image-2.6-sunburst |
-| 39 | `aiapi.mjiutang.top` | ¥7.5 | $7.5 / $15 | 1 | 生图 | gpt-image-2.6-sunburst |
-| 40 | `api.0elog.com` | ¥7.5 | $7.5 / $15 | 1 | GPT生图 | gpt-image-2.6-sunburst |
-| 41 | `coderelay.cn` | ¥7.5 | $7.5 / $15 | 1 | Codex-image | gpt-image-2.6-sunburst |
-| 42 | `hiapi.top` | ¥7.5 | $7.5 / $15 | 1 | 生图专用 | gpt-image-2.6-sunburst |
-| 43 | `nikoapi.xyz` | ¥7.5 | $7.5 / $7.5 | 1 | 生图专用 | Adobe-gpt-image-2.6-sunburst |
-| 44 | `weason.cn` | ¥7.5 | $7.5 / $15 | 1 | image生图（2K/4K）- Adobe | gpt-image-2.6-sunburst |
-| 45 | `xingwan.store` | ¥7.5 | $7.5 / $15 | 1 | gpt生图专用-绘画 | gpt-image-2.6-sunburst |
-| 46 | `zl.yyapi.cloud` | ¥7.5 | $7.5 / $7.5 | 1 | default | [原生] gpt-image-2.6-sunburst |
-| 47 | `ce.aibridgea.com` | ¥8.498 | $8.25 / $16.5 | 1.03 | GPT-PRO混合PLUS | gpt-image-2.6-sunburst |
-| 48 | `ai.38yun.cn` | ¥9 | $9 / $18 | 1 | 低价 GPT PLUS 账号 | gpt-image-2.6-sunburst |
-| 49 | `api.zhehentiaohe.cn` | ¥9 | $9 / $18 | 1 | GPT | gpt-image-2.6-sunburst |
-| 50 | `www.shenlanqaq.com` | ¥9 | $9 / $18 | 1 | gpt | gpt-image-2.6-sunburst |
+| 7 | `token-x.com` | ¥0.75 | $0.75 / $1.5 | 1 | CodeX-Pro | gpt-image-2.6-sunburst |
+| 8 | `uo.mentoe.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
+| 9 | `us.uocode.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
+| 10 | `www.aitoke.top` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-sunburst |
+| 11 | `api.relyx.cc` | ¥1 | $1 / $6 | 1 | Codex 混池 | gpt-image-2.6-sunburst |
+| 12 | `api.xiaoyaoxx.cn` | ¥1.125 | $1.125 / $2.25 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.6-sunburst |
+| 13 | `autorouter.top` | ¥1.25 | $1.25 / $0 | 1 | gpt-pro | gpt-image-2.6-sunburst |
+| 14 | `api.relaycat.top` | ¥1.5 | $1.5 / $3 | 1 | image2/2.5 web逆向 | gpt-image-2.6-sunburst |
+| 15 | `zen-ai.top` | ¥1.5 | $1.5 / $9 | 1 | codex | gpt-image-2.6-sunburst |
+| 16 | `xingjiabiapi.org` | ¥1.75 | $1.75 / $10.5 | 1 | codex | gpt-image-2.6-sunburst |
+| 17 | `api.tccxy.top` | ¥2.25 | $2.25 / $4.5 | 1 | GPT画图2K | gpt-image-2.6-sunburst |
+| 18 | `apibasis.com` | ¥2.25 | $2.25 / $4.5 | 1 | GPT image 全系 超分 | gpt-image-2.6-sunburst |
+| 19 | `api.supertoken.cc` | ¥2.5 | $5 / $30 | 0.5 | image-generation | gpt-image-2.6-sunburst |
+| 20 | `leetai.store` | ¥2.5 | $2.5 / $15 | 1 | Openai | gpt-image-2.6-sunburst |
+| 21 | `cdn.12ai.org` | ¥3 | $3 / $18 | 1 | Mini | gpt-image-2.6-sunburst |
+| 22 | `zhangyuapi.com` | ¥3 | $3 / $6 | 1 | default | gpt-image-2.6-sunburst |
+| 23 | `ai.zhongygod.com` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-sunburst |
+| 24 | `ai.zyyun.xyz` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-sunburst |
+| 25 | `api.levogat.com` | ¥3.931 | $0.5883 / $3.5298 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-sunburst |
+| 26 | `allrouter.cc` | ¥3.975 | $3.975 / $7.95 | 1 | gpt | gpt-image-2.6-sunburst |
+| 27 | `api.nioflow.com` | ¥4.5 | $4.5 / $9 | 1 | 【⭐⭐】GPT Image2 原生！ 2K4K | gpt-image-2.6-sunburst |
+| 28 | `api.2slk.com` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-sunburst |
+| 29 | `api.cauai.fun` | ¥5 | $5 / $5 | 1 | vip | gpt-image-2.6-sunburst |
+| 30 | `api.openai-hub.net` | ¥5 | $5 / $30 | 1 | cheap | gpt-image-2.6-sunburst |
+| 31 | `apilio.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-sunburst |
+| 32 | `vip.brioi.com` | ¥5 | $5 / $30 | 1 | gpt生图分组 | gpt-image-2.6-sunburst |
+| 33 | `ent.yzcld.com` | ¥5.05 | $5 / $10 | 1.01 | ChatGPT-image-2（生图） | gpt-image-2.6-sunburst |
+| 34 | `ergouzi.life` | ¥5.475 | $0.75 / $1.5 | 7.3 | 生图专用 | gpt-image-2.6-sunburst |
+| 35 | `api.yuaiapi.com` | ¥5.625 | $5.625 / $11.25 | 1 | 下游新渠道gptpro | gpt-image-2.6-sunburst |
+| 36 | `ai.comfly.org` | ¥6 | $5 / $30 | 1.2 | gpt-image-2-official-mix | gpt-image-2.6-sunburst-4k |
+| 37 | `api.aoenan.com` | ¥6 | $6 / $12 | 1 | gpt-image-2生图专区 | gpt-image-2.6-sunburst |
+| 38 | `api.mcdesign.cn` | ¥6 | $6 / $12 | 1 | 生图专用(非高质量) | gpt-image-2.6-sunburst |
+| 39 | `ai.t8star.org` | ¥6.75 | $5 / $30 | 1.35 | gpt-image-2-official-mix | gpt-image-2.6-sunburst-4k |
+| 40 | `ai.apizn.com` | ¥7.5 | $7.5 / $15 | 1 | 【生图】GPT生图专用 | gpt-image-2.6-sunburst |
+| 41 | `aiapi.mjiutang.top` | ¥7.5 | $7.5 / $15 | 1 | 生图 | gpt-image-2.6-sunburst |
+| 42 | `api.0elog.com` | ¥7.5 | $7.5 / $15 | 1 | GPT生图 | gpt-image-2.6-sunburst |
+| 43 | `coderelay.cn` | ¥7.5 | $7.5 / $15 | 1 | Codex-image | gpt-image-2.6-sunburst |
+| 44 | `hiapi.top` | ¥7.5 | $7.5 / $15 | 1 | 生图专用 | gpt-image-2.6-sunburst |
+| 45 | `nikoapi.xyz` | ¥7.5 | $7.5 / $7.5 | 1 | 生图专用 | Adobe-gpt-image-2.6-sunburst |
+| 46 | `weason.cn` | ¥7.5 | $7.5 / $15 | 1 | image生图（2K/4K）- Adobe | gpt-image-2.6-sunburst |
+| 47 | `xingwan.store` | ¥7.5 | $7.5 / $15 | 1 | gpt生图专用-绘画 | gpt-image-2.6-sunburst |
+| 48 | `zl.yyapi.cloud` | ¥7.5 | $7.5 / $7.5 | 1 | default | [原生] gpt-image-2.6-sunburst |
+| 49 | `ce.aibridgea.com` | ¥8.498 | $8.25 / $16.5 | 1.03 | GPT-PRO混合PLUS | gpt-image-2.6-sunburst |
+| 50 | `ai.38yun.cn` | ¥9 | $9 / $18 | 1 | 低价 GPT PLUS 账号 | gpt-image-2.6-sunburst |
 
-> 另有 132 站未列出。
+> 另有 135 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -116,4 +116,4 @@
 | 47 | `wish.sillydream.top` | $1000 / $6000 | 绘图 | 1 | 「YS」gpt-image-2.6-sunburst-official |
 | 48 | `windhub.online` | $4000 / $24000 | Fenghe 桌面统一路由 | 1 | gpt-image-2.6-sunburst-official |
 
-> 645 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 650 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

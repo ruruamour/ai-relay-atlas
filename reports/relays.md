@@ -4,7 +4,7 @@
 
 > ⚠️ 这是公开信息目录，不是推荐榜或购买入口。站点状态、模型目录和价格会变化；价格为推算值，未对账。
 
-当前主表有 **5165** 个去重中转站（首页 HTTP 200：4574），4328 个别名/镜像，271412 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
+当前主表有 **5186** 个去重中转站（首页 HTTP 200：4596），4331 个别名/镜像，272492 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
 
 <a id="top-100-sites"></a>
 ## 综合名单 · 前 100 站
@@ -124,21 +124,21 @@
 
 | 家族 | 基础模型数 | 覆盖站点 | 覆盖最广的模型 |
 |---|---|---|---|
-| OpenAI | 1741 | 2613 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
-| Claude | 1054 | 2358 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
-| Gemini | 1618 | 1932 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
-| Grok | 343 | 1708 | [grok-4.5](../data/relays/by-model/grok-4.5.md) · [grok-4.6](../data/relays/by-model/grok-4.6.md) · [grok-4.7](../data/relays/by-model/grok-4.7.md) |
-| MiMo | 43 | 678 | [mimo-v2.5-pro](../data/relays/by-model/mimo-v2.5-pro.md) · [mimo-v2.5](../data/relays/by-model/mimo-v2.5.md) · [mimo-v2.6-pro](../data/relays/by-model/mimo-v2.6-pro.md) |
-| DeepSeek | 337 | 1927 | [deepseek-v4-pro](../data/relays/by-model/deepseek-v4-pro.md) · [deepseek-v4.1-flash](../data/relays/by-model/deepseek-v4.1-flash.md) · [deepseek-v4-flash](../data/relays/by-model/deepseek-v4-flash.md) |
-| Qwen | 712 | 1149 | [qwen3.8-max](../data/relays/by-model/qwen3.8-max.md) · [qwen3.7-max](../data/relays/by-model/qwen3.7-max.md) · [qwen3.8-flash](../data/relays/by-model/qwen3.8-flash.md) |
-| GLM | 247 | 1639 | [glm-5.3](../data/relays/by-model/glm-5.3.md) · [glm-5.3-flash](../data/relays/by-model/glm-5.3-flash.md) · [glm-5.2](../data/relays/by-model/glm-5.2.md) |
-| Kimi | 126 | 1556 | [kimi-k3](../data/relays/by-model/kimi-k3.md) · [kimi-k3.1-pro](../data/relays/by-model/kimi-k3.1-pro.md) · [kimi-k2.7-code](../data/relays/by-model/kimi-k2.7-code.md) |
-| 豆包 | 1061 | 769 | [doubao-seedance-2-0](../data/relays/by-model/doubao-seedance-2-0.md) · [doubao-seedream-5-0](../data/relays/by-model/doubao-seedream-5-0.md) · [doubao-seedance-2-0-fast](../data/relays/by-model/doubao-seedance-2-0-fast.md) |
-| MiniMax | 360 | 1143 | [minimax-m3](../data/relays/by-model/minimax-m3.md) · [minimax-m2.7](../data/relays/by-model/minimax-m2.7.md) · [minimax-m3.1-flash](../data/relays/by-model/minimax-m3.1-flash.md) |
-| 混元 | 66 | 498 | [hy4-preview](../data/relays/by-model/hy4-preview.md) · [hy3](../data/relays/by-model/hy3.md) · [hy4](../data/relays/by-model/hy4.md) |
-| Llama | 123 | 247 | [llama-3.2-90b-vision-instruct](../data/relays/by-model/llama-3.2-90b-vision-instruct.md) · [llama-3.2-11b-vision-instruct](../data/relays/by-model/llama-3.2-11b-vision-instruct.md) · [llama-3.2-3b-instruct](../data/relays/by-model/llama-3.2-3b-instruct.md) |
-| 图像/视频/音频 | 1138 | 488 | [z-image-turbo](../data/relays/by-model/z-image-turbo.md) · [happyhorse-1.1-t2v](../data/relays/by-model/happyhorse-1.1-t2v.md) · [happyhorse-1.1-r2v](../data/relays/by-model/happyhorse-1.1-r2v.md) |
-| 其他 | 5284 | 1203 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
+| OpenAI | 1742 | 2624 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
+| Claude | 1056 | 2368 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
+| Gemini | 1618 | 1939 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
+| Grok | 347 | 1716 | [grok-4.5](../data/relays/by-model/grok-4.5.md) · [grok-4.6](../data/relays/by-model/grok-4.6.md) · [grok-4.7](../data/relays/by-model/grok-4.7.md) |
+| MiMo | 43 | 683 | [mimo-v2.5-pro](../data/relays/by-model/mimo-v2.5-pro.md) · [mimo-v2.5](../data/relays/by-model/mimo-v2.5.md) · [mimo-v2.6-pro](../data/relays/by-model/mimo-v2.6-pro.md) |
+| DeepSeek | 337 | 1939 | [deepseek-v4-pro](../data/relays/by-model/deepseek-v4-pro.md) · [deepseek-v4.1-flash](../data/relays/by-model/deepseek-v4.1-flash.md) · [deepseek-v4-flash](../data/relays/by-model/deepseek-v4-flash.md) |
+| Qwen | 712 | 1156 | [qwen3.8-max](../data/relays/by-model/qwen3.8-max.md) · [qwen3.7-max](../data/relays/by-model/qwen3.7-max.md) · [qwen3.8-flash](../data/relays/by-model/qwen3.8-flash.md) |
+| GLM | 248 | 1651 | [glm-5.3](../data/relays/by-model/glm-5.3.md) · [glm-5.3-flash](../data/relays/by-model/glm-5.3-flash.md) · [glm-5.2](../data/relays/by-model/glm-5.2.md) |
+| Kimi | 126 | 1567 | [kimi-k3](../data/relays/by-model/kimi-k3.md) · [kimi-k3.1-pro](../data/relays/by-model/kimi-k3.1-pro.md) · [kimi-k2.7-code](../data/relays/by-model/kimi-k2.7-code.md) |
+| 豆包 | 1062 | 775 | [doubao-seedance-2-0](../data/relays/by-model/doubao-seedance-2-0.md) · [doubao-seedream-5-0](../data/relays/by-model/doubao-seedream-5-0.md) · [doubao-seedance-2-0-fast](../data/relays/by-model/doubao-seedance-2-0-fast.md) |
+| MiniMax | 361 | 1151 | [minimax-m3](../data/relays/by-model/minimax-m3.md) · [minimax-m2.7](../data/relays/by-model/minimax-m2.7.md) · [minimax-m3.1-flash](../data/relays/by-model/minimax-m3.1-flash.md) |
+| 混元 | 66 | 502 | [hy4-preview](../data/relays/by-model/hy4-preview.md) · [hy3](../data/relays/by-model/hy3.md) · [hy4](../data/relays/by-model/hy4.md) |
+| Llama | 123 | 248 | [llama-3.2-90b-vision-instruct](../data/relays/by-model/llama-3.2-90b-vision-instruct.md) · [llama-3.2-11b-vision-instruct](../data/relays/by-model/llama-3.2-11b-vision-instruct.md) · [llama-3.2-3b-instruct](../data/relays/by-model/llama-3.2-3b-instruct.md) |
+| 图像/视频/音频 | 1139 | 491 | [z-image-turbo](../data/relays/by-model/z-image-turbo.md) · [happyhorse-1.1-t2v](../data/relays/by-model/happyhorse-1.1-t2v.md) · [happyhorse-1.1-r2v](../data/relays/by-model/happyhorse-1.1-r2v.md) |
+| 其他 | 5289 | 1209 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
 
 全部 955 个榜单的入口是 [data/relays/by-model/index.md](../data/relays/by-model/index.md)。榜单中的中位价只用于比较，不代表结算价。
 

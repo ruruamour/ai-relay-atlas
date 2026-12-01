@@ -1,6 +1,6 @@
 # gpt-6.2-astra
 
-> 1088 站提供 · 正常价 473 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.274**/1M 输入（332 站公开充值价） · 推算，未对账
+> 1098 站提供 · 正常价 480 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.313**/1M 输入（338 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,20 +48,20 @@
 | 36 | `codeworksta.com` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
 | 37 | `codex101.cf-cdn.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
 | 38 | `cortexlane.cloud` | ¥0.8 | $0.8 / $4 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.2-astra |
-| 39 | `model101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 40 | `moeapi.cloud` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
-| 41 | `new-cdn.dg8.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 42 | `token101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 43 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
-| 44 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
-| 45 | `tbtk.asia` | ¥0.96 | $0.96 / $4.8 | 1 | GPT-plus | gpt-6.2-astra |
-| 46 | `www.onetopai.com` | ¥0.96 | $0.96 / $4.8 | 1 | default | gpt-6.2-astra |
-| 47 | `c.937ai.chat` | ¥1 | $1 / $6 | 1 | GPT Pro | gpt-6.2-astra |
-| 48 | `openkun.xyz` | ¥1 | $1 / $5 | 1 | Codex 官key | gpt-6.2-astra |
-| 49 | `ai.qunq.de` | ¥1.04 | $1.04 / $5.2 | 1 | GPT-Plus | gpt-6.2-astra |
-| 50 | `mzhcloud.com` | ¥1.04 | $1.04 / $5.2 | 1 | codex-pro | gpt-6.2-astra |
+| 39 | `jiujiuapi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
+| 40 | `model101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 41 | `moeapi.cloud` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
+| 42 | `new-cdn.dg8.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 43 | `token101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 44 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
+| 45 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
+| 46 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
+| 47 | `tbtk.asia` | ¥0.96 | $0.96 / $4.8 | 1 | GPT-plus | gpt-6.2-astra |
+| 48 | `www.onetopai.com` | ¥0.96 | $0.96 / $4.8 | 1 | default | gpt-6.2-astra |
+| 49 | `c.937ai.chat` | ¥1 | $1 / $6 | 1 | GPT Pro | gpt-6.2-astra |
+| 50 | `openkun.xyz` | ¥1 | $1 / $5 | 1 | Codex 官key | gpt-6.2-astra |
 
-> 另有 282 站未列出。
+> 另有 288 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `zhiyuanapis.top` | $0.8 / $4 | Gpt-不降智 | 0.1 | gpt-6.2-astra |
 | 50 | `sub.hotapi.top` | $0.88 / $4.4 | gpt | 0.11 | gpt-6.2-astra |
 
-> 另有 91 站未列出。
+> 另有 92 站未列出。
 
-> 615 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 618 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

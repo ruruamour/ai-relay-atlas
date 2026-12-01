@@ -1,6 +1,6 @@
 # gemini-2.5-pro
 
-> 665 站提供 · 正常价 505 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.625**/1M 输入（369 站公开充值价） · 推算，未对账
+> 667 站提供 · 正常价 506 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.587**/1M 输入（370 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `api.unorouter.com` | ¥0.3 | $0.3 / $2.4 | 1 | gemini-fish-gemini-2.5-pro | gemini-2.5-pro |
 | 8 | `api.guaiyun.cc` | ¥0.3125 | $0.3125 / $2.5 | 1 | gemini-cli-反重力 | gemini-2.5-pro |
 | 9 | `api.yuaiapi.com` | ¥0.3125 | $0.3125 / $2.5 | 1 | Gemini | gemini-2.5-pro |
-| 10 | `moeapi.cloud` | ¥0.3125 | $0.3125 / $2.5 | 1 | Gemini自营号池 | gemini-2.5-pro |
-| 11 | `yunwu.live` | ¥0.3375 | $0.3375 / $2.7 | 1 | gemini-only-schema | gemini-2.5-pro |
-| 12 | `llmhub.me` | ¥0.35 | $0.35 / $2.8 | 1 | Claude-Trial | gemini-2.5-pro |
-| 13 | `api.muxllm.com` | ¥0.375 | $0.375 / $3 | 1 | Gemini对话模型 | gemini-2.5-pro |
-| 14 | `api.rua.chat` | ¥0.375 | $0.375 / $3 | 1 | Gemini-按量 | gemini-2.5-pro |
-| 15 | `b.kr777.top` | ¥0.375 | $0.375 / $3 | 1 | Gemini | gemini-2.5-pro |
-| 16 | `botcf.com` | ¥0.375 | $0.375 / $3 | 1 | 🪐gemini-antigravity | gemini-2.5-pro |
-| 17 | `chrisapivip.com` | ¥0.375 | $0.375 / $3 | 1 | gemini-nx | gemini-2.5-pro |
-| 18 | `mv88.cn` | ¥0.375 | $0.375 / $3 | 1 | Gemini-Ultra | gemini-2.5-pro |
-| 19 | `nikoapi.xyz` | ¥0.375 | $0.375 / $3 | 1 | Gemini | gemini-2.5-pro |
-| 20 | `topapi.link` | ¥0.375 | $0.375 / $3 | 1 | gemini | gemini-2.5-pro |
-| 21 | `xn--15q04w3tg4kio0a.com` | ¥0.375 | $0.375 / $3 | 1 | 🪐gemini-antigravity | gemini-2.5-pro |
-| 22 | `yinziapi.top` | ¥0.375 | $0.375 / $3 | 1 | gemini-ultea | gemini-2.5-pro |
-| 23 | `newapi.prorisehub.com` | ¥0.4375 | $0.4375 / $3.5 | 1 | Ant-Gemini | gemini-2.5-pro |
-| 24 | `nexa.buycodekey.com` | ¥0.45 | $0.45 / $3.6 | 1 | gemini | gemini-2.5-pro |
-| 25 | `ai.kdysite.cloud` | ¥0.475 | $0.475 / $3.8 | 1 | Gemini-2 | gemini-2.5-pro |
-| 26 | `www.kamiapi.top` | ¥0.4813 | $0.48125 / $3.85 | 1 | Gemini Ultra 渠道 | gemini-2.5-pro |
-| 27 | `2api.morecode.top` | ¥0.5 | $0.5 / $3.9 | 1 | default | gemini-2.5-pro |
-| 28 | `aifast.site` | ¥0.5 | $0.5 / $4 | 1 | default | gemini-2.5-pro |
-| 29 | `api.hopeplay.online` | ¥0.5 | $0.5 / $4 | 1 | Gemini | gemini-2.5-pro |
-| 30 | `api.routeeasy.ai` | ¥0.5 | $0.5 / $4 | 1 | gemini_cli_enterprise_040 | gemini-2.5-pro-maxthinking |
-| 31 | `www.aiide.com` | ¥0.5 | $0.5 / $4 | 1 | gemini | gemini-2.5-pro |
-| 32 | `api.ethancode.xyz` | ¥0.525 | $0.525 / $4.2 | 1 | gemini-反重力- Ultra | gemini-2.5-pro |
-| 33 | `cf.rule91.wtf` | ¥0.525 | $0.525 / $4.2 | 1 | Gemini-Ultra渠道 | gemini-2.5-pro |
-| 34 | `tk.8t.chat` | ¥0.525 | $0.525 / $4.2 | 1 | gemeni | gemini-2.5-pro |
-| 35 | `yunshuapi.org` | ¥0.5375 | $0.5375 / $4.3 | 1 | Gemini-稳定 | gemini-2.5-pro |
-| 36 | `api.ccode.vip` | ¥0.56 | $0.56 / $4.64 | 1 | Gemini Fix | gemini-2.5-pro |
-| 37 | `api.luoqianyi.qzz.io` | ¥0.5625 | $1.125 / $9 | 0.5 | default | gemini-2.5-pro |
-| 38 | `pro.auroai.icu` | ¥0.5625 | $0.5625 / $4.5 | 1 | enterprise量 | gemini-2.5-pro |
-| 39 | `bboluo.com` | ¥0.6 | $0.6 / $3.6 | 1 | vip16 | (反重力量)gemini-2.5-pro |
-| 40 | `go.sbgpt.site` | ¥0.6 | $0.6 / $4.8 | 1 | 无审核az-0.4倍率 | gemini-2.5-pro |
-| 41 | `ai2api.cn` | ¥0.625 | $0.625 / $5 | 1 | Gemini | gemini-2.5-pro |
-| 42 | `api.wukong.support` | ¥0.625 | $0.625 / $5 | 1 | gemini优质 | gemini-2.5-pro |
-| 43 | `api.zyai.online` | ¥0.625 | $0.625 / $5 | 1 | mini | gemini-2.5-pro |
-| 44 | `big.sbgpt.site` | ¥0.625 | $0.625 / $5 | 1 | gemini | gemini-2.5-pro |
-| 45 | `cn.jbbt.cc` | ¥0.625 | $0.625 / $5 | 1 | 专用gemini | gemini-2.5-pro |
-| 46 | `cybertruckai.top` | ¥0.625 | $0.625 / $5 | 1 | 💠【Gemini】-【稳定】-【0.5 倍率】 | gemini-2.5-pro |
-| 47 | `i-sh.v1api.cc` | ¥0.625 | $0.625 / $5 | 1 | codex | gemini-2.5-pro |
-| 48 | `i.v1api.cc` | ¥0.625 | $0.625 / $5 | 1 | codex | gemini-2.5-pro |
-| 49 | `jbbtoken.cn` | ¥0.625 | $0.625 / $5 | 1 | 专用gemini | gemini-2.5-pro |
-| 50 | `layso.ai` | ¥0.625 | $0.625 / $5 | 1 | Anti-Gemini-1 | gemini-2.5-pro |
+| 10 | `jiujiuapi.com` | ¥0.3125 | $0.3125 / $2.5 | 1 | Gemini自营号池 | gemini-2.5-pro |
+| 11 | `moeapi.cloud` | ¥0.3125 | $0.3125 / $2.5 | 1 | Gemini自营号池 | gemini-2.5-pro |
+| 12 | `yunwu.live` | ¥0.3375 | $0.3375 / $2.7 | 1 | gemini-only-schema | gemini-2.5-pro |
+| 13 | `llmhub.me` | ¥0.35 | $0.35 / $2.8 | 1 | Claude-Trial | gemini-2.5-pro |
+| 14 | `api.muxllm.com` | ¥0.375 | $0.375 / $3 | 1 | Gemini对话模型 | gemini-2.5-pro |
+| 15 | `api.rua.chat` | ¥0.375 | $0.375 / $3 | 1 | Gemini-按量 | gemini-2.5-pro |
+| 16 | `b.kr777.top` | ¥0.375 | $0.375 / $3 | 1 | Gemini | gemini-2.5-pro |
+| 17 | `botcf.com` | ¥0.375 | $0.375 / $3 | 1 | 🪐gemini-antigravity | gemini-2.5-pro |
+| 18 | `chrisapivip.com` | ¥0.375 | $0.375 / $3 | 1 | gemini-nx | gemini-2.5-pro |
+| 19 | `mv88.cn` | ¥0.375 | $0.375 / $3 | 1 | Gemini-Ultra | gemini-2.5-pro |
+| 20 | `nikoapi.xyz` | ¥0.375 | $0.375 / $3 | 1 | Gemini | gemini-2.5-pro |
+| 21 | `topapi.link` | ¥0.375 | $0.375 / $3 | 1 | gemini | gemini-2.5-pro |
+| 22 | `xn--15q04w3tg4kio0a.com` | ¥0.375 | $0.375 / $3 | 1 | 🪐gemini-antigravity | gemini-2.5-pro |
+| 23 | `yinziapi.top` | ¥0.375 | $0.375 / $3 | 1 | gemini-ultea | gemini-2.5-pro |
+| 24 | `newapi.prorisehub.com` | ¥0.4375 | $0.4375 / $3.5 | 1 | Ant-Gemini | gemini-2.5-pro |
+| 25 | `nexa.buycodekey.com` | ¥0.45 | $0.45 / $3.6 | 1 | gemini | gemini-2.5-pro |
+| 26 | `ai.kdysite.cloud` | ¥0.475 | $0.475 / $3.8 | 1 | Gemini-2 | gemini-2.5-pro |
+| 27 | `www.kamiapi.top` | ¥0.4813 | $0.48125 / $3.85 | 1 | Gemini Ultra 渠道 | gemini-2.5-pro |
+| 28 | `2api.morecode.top` | ¥0.5 | $0.5 / $3.9 | 1 | default | gemini-2.5-pro |
+| 29 | `aifast.site` | ¥0.5 | $0.5 / $4 | 1 | default | gemini-2.5-pro |
+| 30 | `api.hopeplay.online` | ¥0.5 | $0.5 / $4 | 1 | Gemini | gemini-2.5-pro |
+| 31 | `api.routeeasy.ai` | ¥0.5 | $0.5 / $4 | 1 | gemini_cli_enterprise_040 | gemini-2.5-pro-maxthinking |
+| 32 | `www.aiide.com` | ¥0.5 | $0.5 / $4 | 1 | gemini | gemini-2.5-pro |
+| 33 | `api.ethancode.xyz` | ¥0.525 | $0.525 / $4.2 | 1 | gemini-反重力- Ultra | gemini-2.5-pro |
+| 34 | `cf.rule91.wtf` | ¥0.525 | $0.525 / $4.2 | 1 | Gemini-Ultra渠道 | gemini-2.5-pro |
+| 35 | `tk.8t.chat` | ¥0.525 | $0.525 / $4.2 | 1 | gemeni | gemini-2.5-pro |
+| 36 | `yunshuapi.org` | ¥0.5375 | $0.5375 / $4.3 | 1 | Gemini-稳定 | gemini-2.5-pro |
+| 37 | `api.ccode.vip` | ¥0.56 | $0.56 / $4.64 | 1 | Gemini Fix | gemini-2.5-pro |
+| 38 | `api.luoqianyi.qzz.io` | ¥0.5625 | $1.125 / $9 | 0.5 | default | gemini-2.5-pro |
+| 39 | `pro.auroai.icu` | ¥0.5625 | $0.5625 / $4.5 | 1 | enterprise量 | gemini-2.5-pro |
+| 40 | `bboluo.com` | ¥0.6 | $0.6 / $3.6 | 1 | vip16 | (反重力量)gemini-2.5-pro |
+| 41 | `go.sbgpt.site` | ¥0.6 | $0.6 / $4.8 | 1 | 无审核az-0.4倍率 | gemini-2.5-pro |
+| 42 | `ai2api.cn` | ¥0.625 | $0.625 / $5 | 1 | Gemini | gemini-2.5-pro |
+| 43 | `api.wukong.support` | ¥0.625 | $0.625 / $5 | 1 | gemini优质 | gemini-2.5-pro |
+| 44 | `api.zyai.online` | ¥0.625 | $0.625 / $5 | 1 | mini | gemini-2.5-pro |
+| 45 | `big.sbgpt.site` | ¥0.625 | $0.625 / $5 | 1 | gemini | gemini-2.5-pro |
+| 46 | `cn.jbbt.cc` | ¥0.625 | $0.625 / $5 | 1 | 专用gemini | gemini-2.5-pro |
+| 47 | `cybertruckai.top` | ¥0.625 | $0.625 / $5 | 1 | 💠【Gemini】-【稳定】-【0.5 倍率】 | gemini-2.5-pro |
+| 48 | `i-sh.v1api.cc` | ¥0.625 | $0.625 / $5 | 1 | codex | gemini-2.5-pro |
+| 49 | `i.v1api.cc` | ¥0.625 | $0.625 / $5 | 1 | codex | gemini-2.5-pro |
+| 50 | `jbbtoken.cn` | ¥0.625 | $0.625 / $5 | 1 | 专用gemini | gemini-2.5-pro |
 
-> 另有 319 站未列出。
+> 另有 320 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 86 站未列出。
 
-> 160 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 161 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

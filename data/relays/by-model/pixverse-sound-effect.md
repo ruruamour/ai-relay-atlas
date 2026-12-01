@@ -1,6 +1,6 @@
 # pixverse-sound-effect
 
-> 114 站提供 · 正常价 113 站 · 名义中位价 **$0.00226534**/次 · 实付中位价 **¥0.009092**/次（61 站公开充值价） · 推算，未对账
+> 115 站提供 · 正常价 114 站 · 名义中位价 **$0.00226534**/次 · 实付中位价 **¥0.009194**/次（62 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01102 | $0.00164752 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
 | 42 | `wodapis.com` | ¥0.01136 | $0.00169901 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
 | 43 | `api.nixapi.com` | ¥0.01164 | $0.00174019 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 44 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 45 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 46 | `api.echoflowai.cc` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 47 | `api.n1n.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 48 | `api.quickrouter.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 49 | `llm-api.net` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
-| 50 | `wellapi.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 44 | `api.levogat.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-sound-effect |
+| 45 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 46 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 47 | `api.echoflowai.cc` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 48 | `api.n1n.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 49 | `api.quickrouter.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
+| 50 | `llm-api.net` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-sound-effect |
 
-> 另有 11 站未列出。
+> 另有 12 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

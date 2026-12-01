@@ -1,6 +1,6 @@
 # gemini-nano-banana-2.1
 
-> 536 站提供 · 正常价 272 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.12**/次（226 站公开充值价） · 推算，未对账
+> 541 站提供 · 正常价 277 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.12**/次（230 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-nano-banana-2.1 |
 | 50 | `ciyuan.today` | ¥0.07943 | $0.0118779 | 6.68752 | Discounted-Banana-1 | gemini-nano-banana-2.1 |
 
-> 另有 176 站未列出。
+> 另有 180 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -87,31 +87,32 @@
 | 18 | `api.zayuapi.com` | $0.08 | 图片生成-默认分组 | 1 | gemini-nano-banana-2.1 |
 | 19 | `www.qianweikeji.fun` | $0.08 | 香蕉生图 | 1 | gemini-nano-banana-2.1 |
 | 20 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-nano-banana-2.1 |
-| 21 | `ai.beimo.cc` | $0.084 | 【按量】【支持生图】Gemini | 0.3 | gemini-nano-banana-2.1 |
-| 22 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-nano-banana-2.1 |
-| 23 | `qa.dashun9527.com` | $0.09 | Gemini生图 | 1 | gemini-nano-banana-2.1 |
-| 24 | `sub.skypoem.top` | $0.1 | 谷歌生图 | 1 | gemini-nano-banana-2.1 |
-| 25 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-nano-banana-2.1 |
-| 26 | `tokenshengsheng.com` | $0.11 | Nanobanana画图独享 | 1 | gemini-nano-banana-2.1 |
-| 27 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-nano-banana-2.1 |
-| 28 | `emooo.cc` | $0.132 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-nano-banana-2.1 |
-| 29 | `ai.dyc.im` | $0.135 | Banana 生图 | 1.5 | gemini-nano-banana-2.1 |
-| 30 | `ai.websee.top` | $0.135 | Banana 生图 | 1.5 | gemini-nano-banana-2.1 |
-| 31 | `www.yzcld.com` | $0.14 | 【按量】【支持生图】Gemini | 0.5 | gemini-nano-banana-2.1 |
-| 32 | `ai.yusflow.com` | $0.15 | 生图专用分组 | 1 | gemini-nano-banana-2.1 |
-| 33 | `mollycloud.cn` | $0.15 | gemini 生图组 | 1 | gemini-nano-banana-2.1 |
-| 34 | `relaybases.com` | $0.15 | media | 1 | gemini-nano-banana-2.1 |
-| 35 | `hapiopen.cc` | $0.18 | banana生图 | 1 | gemini-nano-banana-2.1 |
-| 36 | `⚠️www.hejuapi.com` | $0.1875 | Gemini | 0.25 | gemini-nano-banana-2.1 |
-| 37 | `code.aicodeme.cn` | $0.2 | 生图分组-香蕉生图 | 1 | gemini-nano-banana-2.1 |
-| 38 | `kittyapi.xyz` | $0.26 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-nano-banana-2.1 |
-| 39 | `uuapi.io` | $0.3 | Nano Banana香蕉生图 | 1 | gemini-nano-banana-2.1 |
-| 40 | `aiapi.market` | $0.8 | image-2 | 10 | cy-gemini-nano-banana-2.1 |
-| 41 | `api.chuangxiangai.asia` | $1.17647 | 生图 | 1 | gemini-nano-banana-2.1 |
-| 42 | `api.bblabu.ai` | $1.7 | 生图专用分组 | 1 | gemini-nano-banana-2.1 |
-| 43 | `118api.cn` | $4 | pro付费全模型 | 2 | gemini-nano-banana-2.1 |
-| 44 | `cdn.juaiapi.com` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
-| 45 | `www.juapi.net` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
-| 46 | `www.tokenrouter.tech` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
+| 21 | `znbcode.com` | $0.08 | znb-nano-banana | 1 | gemini-nano-banana-2.1 |
+| 22 | `ai.beimo.cc` | $0.084 | 【按量】【支持生图】Gemini | 0.3 | gemini-nano-banana-2.1 |
+| 23 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-nano-banana-2.1 |
+| 24 | `qa.dashun9527.com` | $0.09 | Gemini生图 | 1 | gemini-nano-banana-2.1 |
+| 25 | `sub.skypoem.top` | $0.1 | 谷歌生图 | 1 | gemini-nano-banana-2.1 |
+| 26 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-nano-banana-2.1 |
+| 27 | `tokenshengsheng.com` | $0.11 | Nanobanana画图独享 | 1 | gemini-nano-banana-2.1 |
+| 28 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-nano-banana-2.1 |
+| 29 | `emooo.cc` | $0.132 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-nano-banana-2.1 |
+| 30 | `ai.dyc.im` | $0.135 | Banana 生图 | 1.5 | gemini-nano-banana-2.1 |
+| 31 | `ai.websee.top` | $0.135 | Banana 生图 | 1.5 | gemini-nano-banana-2.1 |
+| 32 | `www.yzcld.com` | $0.14 | 【按量】【支持生图】Gemini | 0.5 | gemini-nano-banana-2.1 |
+| 33 | `ai.yusflow.com` | $0.15 | 生图专用分组 | 1 | gemini-nano-banana-2.1 |
+| 34 | `mollycloud.cn` | $0.15 | gemini 生图组 | 1 | gemini-nano-banana-2.1 |
+| 35 | `relaybases.com` | $0.15 | media | 1 | gemini-nano-banana-2.1 |
+| 36 | `hapiopen.cc` | $0.18 | banana生图 | 1 | gemini-nano-banana-2.1 |
+| 37 | `⚠️www.hejuapi.com` | $0.1875 | Gemini | 0.25 | gemini-nano-banana-2.1 |
+| 38 | `code.aicodeme.cn` | $0.2 | 生图分组-香蕉生图 | 1 | gemini-nano-banana-2.1 |
+| 39 | `kittyapi.xyz` | $0.26 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-nano-banana-2.1 |
+| 40 | `uuapi.io` | $0.3 | Nano Banana香蕉生图 | 1 | gemini-nano-banana-2.1 |
+| 41 | `aiapi.market` | $0.8 | image-2 | 10 | cy-gemini-nano-banana-2.1 |
+| 42 | `api.chuangxiangai.asia` | $1.17647 | 生图 | 1 | gemini-nano-banana-2.1 |
+| 43 | `api.bblabu.ai` | $1.7 | 生图专用分组 | 1 | gemini-nano-banana-2.1 |
+| 44 | `118api.cn` | $4 | pro付费全模型 | 2 | gemini-nano-banana-2.1 |
+| 45 | `cdn.juaiapi.com` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
+| 46 | `www.juapi.net` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
+| 47 | `www.tokenrouter.tech` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
 
 > 264 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

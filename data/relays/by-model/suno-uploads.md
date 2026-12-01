@@ -1,6 +1,6 @@
 # suno-uploads
 
-> 123 站提供 · 正常价 120 站 · 名义中位价 **$0.01**/次 · 实付中位价 **¥0.006885**/次（68 站公开充值价） · 推算，未对账
+> 124 站提供 · 正常价 121 站 · 名义中位价 **$0.01**/次 · 实付中位价 **¥0.006886**/次（69 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.videocaptioner.cn` | ¥0.007868 | $0.00117648 | 6.68752 | Suno-1 | suno_uploads |
 | 42 | `wodapis.com` | ¥0.008114 | $0.00121324 | 6.68752 | Suno-1 | suno_uploads |
 | 43 | `api.nixapi.com` | ¥0.00831 | $0.00124266 | 6.68752 | Suno-1 | suno_uploads |
-| 44 | `aiwuje.com` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 45 | `api.cursorai.art` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 46 | `api.echoflowai.cc` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 47 | `api.n1n.ai` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 48 | `api.quickrouter.ai` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 49 | `llm-api.net` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 50 | `wellapi.ai` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 44 | `api.levogat.com` | ¥0.009828 | $0.0014706 | 6.68274 | Suno-1 | suno_uploads |
+| 45 | `aiwuje.com` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 46 | `api.cursorai.art` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 47 | `api.echoflowai.cc` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 48 | `api.n1n.ai` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 49 | `api.quickrouter.ai` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 50 | `llm-api.net` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
 
-> 另有 18 站未列出。
+> 另有 19 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

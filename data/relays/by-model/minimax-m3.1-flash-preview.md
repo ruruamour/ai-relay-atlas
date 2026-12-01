@@ -1,6 +1,6 @@
 # minimax-m3.1-flash-preview
 
-> 21 站提供 · 正常价 10 站 · 名义中位价 **$1.17**/1M 输入 · 实付中位价 **¥1.241**/1M 输入（8 站公开充值价） · 推算，未对账
+> 22 站提供 · 正常价 10 站 · 名义中位价 **$1.17**/1M 输入 · 实付中位价 **¥1.241**/1M 输入（8 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -26,4 +26,4 @@
 | 1 | `api.chuangxiangai.asia` | $1.5 / $6 | 国模官key 0.25x | 2.5 | MiniMax-M3.1-Flash-Preview |
 | 2 | `openai.sharkmagic.top` | $141.75 / $567 | tier_3 | 0.9 | [hm]u\|minimax-m3.1-flash-preview |
 
-> 11 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

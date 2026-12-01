@@ -1,6 +1,6 @@
 # kimi-k2.8-preview
 
-> 106 站提供 · 正常价 50 站 · 名义中位价 **$0.86**/1M 输入 · 实付中位价 **¥1.04**/1M 输入（27 站公开充值价） · 推算，未对账
+> 108 站提供 · 正常价 51 站 · 名义中位价 **$0.875**/1M 输入 · 实付中位价 **¥1.105**/1M 输入（28 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,10 +33,11 @@
 | 21 | `ai.dorimi.cn` | ¥6.388 | $0.875 / $1.75 | 7.3 | default | Dorimi:kimi-k2.8-preview |
 | 22 | `crazyrouter.com` | ¥6.594 | $0.942029 / $3.91304 | 7 | default | kimi-k2.8-preview |
 | 23 | `apimaster.ai` | ¥7.35 | $1.05 / $4.2 | 7 | default | kimi-k2.8-preview |
-| 24 | `moeapi.cloud` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
-| 25 | `wrduai.com` | ¥47.45 | $6.5 / $27 | 7.3 | 官转正价 | kimi-k2.8-preview |
-| 26 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 | kimi-k2.8-preview |
-| 27 | `callxyq.xyz` | ¥220.1 | $30.15 / $121.5 | 7.3 | tokenroter | kimi-k2.8-preview |
+| 24 | `jiujiuapi.com` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
+| 25 | `moeapi.cloud` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
+| 26 | `wrduai.com` | ¥47.45 | $6.5 / $27 | 7.3 | 官转正价 | kimi-k2.8-preview |
+| 27 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 | kimi-k2.8-preview |
+| 28 | `callxyq.xyz` | ¥220.1 | $30.15 / $121.5 | 7.3 | tokenroter | kimi-k2.8-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -66,4 +67,4 @@
 | 22 | `ai.xem8k5.top` | $4.9 / $18.9 | 国模 | 0.7 | kimi-k2.8-preview |
 | 23 | `api.xiebc.cc` | $12 / $60 | 国模【全家桶】 | 0.6 | kimi-k2.8-preview |
 
-> 56 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 57 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

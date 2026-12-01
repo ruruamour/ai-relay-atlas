@@ -1,6 +1,6 @@
 # qwen-image
 
-> 41 站提供 · 正常价 24 站 · 名义中位价 **$0.07**/次 · 实付中位价 **¥0.2298**/次（24 站公开充值价） · 推算，未对账
+> 42 站提供 · 正常价 25 站 · 名义中位价 **$0.075**/次 · 实付中位价 **¥0.2322**/次（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,6 +33,7 @@
 | 21 | `api.mountainsea.ai` | ¥0.5025 | $0.075 | 6.7 | default | qwen-image-2512 |
 | 22 | `www.hohoapi.com` | ¥0.585 | $0.195 | 3 | default | qwen-image |
 | 23 | `hy88.my` | ¥1.095 | $0.15 | 7.3 | qwen | qwen-image |
-| 24 | `max.openai365.top` | ¥51.1 | $7 | 7.3 | default | Qwen/Qwen-Image |
+| 24 | `www.token8341.com` | ¥1.659 | $0.2475 | 6.70298 | default | qwen-image |
+| 25 | `max.openai365.top` | ¥51.1 | $7 | 7.3 | default | Qwen/Qwen-Image |
 
 > 17 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

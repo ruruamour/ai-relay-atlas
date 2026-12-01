@@ -1,6 +1,6 @@
 # kling-audio
 
-> 66 站提供 · 正常价 66 站 · 名义中位价 **$0.00171876**/次 · 实付中位价 **¥0.01149**/次（66 站公开充值价） · 推算，未对账
+> 67 站提供 · 正常价 67 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.0117**/次（67 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,10 +56,10 @@
 | 44 | `api.camel-hub.cn` | ¥0.016 | $0.02 | 0.8 | default | kling-audio |
 | 45 | `api.camel-hub.com` | ¥0.016 | $0.02 | 0.8 | default | kling-audio |
 | 46 | `api.kr777.top` | ¥0.016 | $0.02 | 0.8 | default | kling-audio |
-| 47 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
-| 48 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
-| 49 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
-| 50 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
+| 47 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-audio |
+| 48 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
+| 49 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
+| 50 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-audio |
 
-> 另有 16 站未列出。
+> 另有 17 站未列出。
 

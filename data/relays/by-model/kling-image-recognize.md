@@ -1,6 +1,6 @@
 # kling-image-recognize
 
-> 73 站提供 · 正常价 67 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.01087**/次（67 站公开充值价） · 推算，未对账
+> 74 站提供 · 正常价 68 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.01095**/次（68 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,11 +56,11 @@
 | 44 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-image-recognize |
 | 45 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-image-recognize |
 | 46 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-image-recognize |
-| 47 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
-| 48 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
-| 49 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
-| 50 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
+| 47 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-image-recognize |
+| 48 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
+| 49 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
+| 50 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-image-recognize |
 
-> 另有 17 站未列出。
+> 另有 18 站未列出。
 
 > 6 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

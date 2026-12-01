@@ -1,6 +1,6 @@
 # gpt-5.6-sol
 
-> 2314 站提供 · 正常价 1470 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（1084 站公开充值价） · 推算，未对账
+> 2323 站提供 · 正常价 1476 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（1089 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.linktoagi.com` | ¥0.3 | $0.3 / $2.4 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
 | 42 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
 | 43 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
-| 44 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
-| 45 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
-| 46 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
-| 47 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
-| 48 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
-| 49 | `xl.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
-| 50 | `xlapis.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-补偿 | gpt-5.6-sol |
+| 44 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
+| 45 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
+| 46 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
+| 47 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
+| 48 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
+| 49 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
+| 50 | `xl.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
 
-> 另有 1034 站未列出。
+> 另有 1039 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `change2pro.com` | $0.34 / $2.04 | Codex-真香组 | 0.068 | gpt-5.6-sol |
 | 50 | `ai.bayunzi.shop` | $0.35 / $2.1 | ChatGPT-Plus | 0.07 | gpt-5.6-sol |
 
-> 另有 336 站未列出。
+> 另有 337 站未列出。
 
-> 844 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 847 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

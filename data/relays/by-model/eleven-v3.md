@@ -1,6 +1,6 @@
 # eleven-v3
 
-> 68 站提供 · 正常价 63 站 · 名义中位价 **$63.36**/1M 输入 · 实付中位价 **¥417.3**/1M 输入（62 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 64 站 · 名义中位价 **$64.08**/1M 输入 · 实付中位价 **¥417.3**/1M 输入（63 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `wodapis.com` | ¥529.7 | $79.2 / $79.2 | 6.68752 | Eleven-1 | eleven_v3 |
 | 46 | `import.deepwl.net` | ¥536 | $536 / $536 | 1 | elevenlabs-tts | eleven_v3 |
 | 47 | `api.nixapi.com` | ¥542.5 | $81.12 / $81.12 | 6.68752 | Eleven-1 | eleven_v3 |
-| 48 | `aiwuje.com` | ¥642 | $96 / $96 | 6.68752 | Eleven-1 | eleven_v3 |
-| 49 | `api.cursorai.art` | ¥642 | $96 / $96 | 6.68752 | Eleven-1 | eleven_v3 |
-| 50 | `api.echoflowai.cc` | ¥642 | $96 / $96 | 6.68752 | Eleven-1 | eleven_v3 |
+| 48 | `api.levogat.com` | ¥641.5 | $96 / $96 | 6.68274 | Eleven-1 | eleven_v3 |
+| 49 | `aiwuje.com` | ¥642 | $96 / $96 | 6.68752 | Eleven-1 | eleven_v3 |
+| 50 | `api.cursorai.art` | ¥642 | $96 / $96 | 6.68752 | Eleven-1 | eleven_v3 |
 
-> 另有 12 站未列出。
+> 另有 13 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

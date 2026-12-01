@@ -1,6 +1,6 @@
 # mj-upload
 
-> 70 站提供 · 正常价 66 站 · 名义中位价 **$0.000882**/次 · 实付中位价 **¥0.004866**/次（65 站公开充值价） · 推算，未对账
+> 71 站提供 · 正常价 67 站 · 名义中位价 **$0.000882**/次 · 实付中位价 **¥0.004925**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `api.videocaptioner.cn` | ¥0.004719 | $0.0007056 | 6.68752 | MJ-3 | mj_upload |
 | 33 | `wodapis.com` | ¥0.004866 | $0.00072765 | 6.68752 | MJ-3 | mj_upload |
 | 34 | `api.nixapi.com` | ¥0.004984 | $0.00074529 | 6.68752 | MJ-3 | mj_upload |
-| 35 | `aiwuje.com` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 36 | `api.cursorai.art` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 37 | `api.echoflowai.cc` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 38 | `api.quickrouter.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 39 | `llm-api.net` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 40 | `wellapi.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 41 | `thousandengine.com` | ¥0.006002 | $0.000897435 | 6.68752 | MJ-3 | mj_upload |
-| 42 | `jeniya.cn` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
-| 43 | `quanzil.com` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
-| 44 | `apipro.maynor1024.live` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 45 | `linoapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 46 | `linoroute.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 47 | `tryallapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 48 | `api.wukong.support` | ¥0.009 | $0.009 | 1 | gemini官渠 | mj_upload |
-| 49 | `nbapi.net` | ¥0.0219 | $0.003 | 7.3 | default | mj_upload |
-| 50 | `tian-shu.org` | ¥0.025 | $0.025 | 1 | midjourney | mj_upload |
+| 35 | `api.levogat.com` | ¥0.005894 | $0.000882 | 6.68274 | MJ-3 | mj_upload |
+| 36 | `aiwuje.com` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 37 | `api.cursorai.art` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 38 | `api.echoflowai.cc` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 39 | `api.quickrouter.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 40 | `llm-api.net` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 41 | `wellapi.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 42 | `thousandengine.com` | ¥0.006002 | $0.000897435 | 6.68752 | MJ-3 | mj_upload |
+| 43 | `jeniya.cn` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
+| 44 | `quanzil.com` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
+| 45 | `apipro.maynor1024.live` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 46 | `linoapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 47 | `linoroute.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 48 | `tryallapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 49 | `api.wukong.support` | ¥0.009 | $0.009 | 1 | gemini官渠 | mj_upload |
+| 50 | `nbapi.net` | ¥0.0219 | $0.003 | 7.3 | default | mj_upload |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

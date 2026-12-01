@@ -1,6 +1,6 @@
 # kling-multi-elements
 
-> 66 站提供 · 正常价 65 站 · 名义中位价 **$0.00168751**/次 · 实付中位价 **¥0.01129**/次（65 站公开充值价） · 推算，未对账
+> 67 站提供 · 正常价 66 站 · 名义中位价 **$0.00171876**/次 · 实付中位价 **¥0.01149**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,14 +53,14 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-multi-elements |
 | 42 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-multi-elements |
 | 43 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-multi-elements |
-| 44 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 45 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 46 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 47 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 48 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 49 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
-| 50 | `wellapi.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 44 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-multi-elements |
+| 45 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 46 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 48 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
+| 50 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-multi-elements |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 > 1 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # vidu-image-q2
 
-> 63 站提供 · 正常价 60 站 · 名义中位价 **$0.001664**/次 · 实付中位价 **¥0.01113**/次（60 站公开充值价） · 推算，未对账
+> 64 站提供 · 正常价 61 站 · 名义中位价 **$0.001664**/次 · 实付中位价 **¥0.01113**/次（61 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,12 +55,12 @@
 | 43 | `api.nixapi.com` | ¥0.01447 | $0.0021632 | 6.68752 | Vidu-2 | vidu-image-q2 |
 | 44 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Vidu-2 | vidu-image-q2 |
 | 45 | `token173.net` | ¥0.01574 | $0.00235296 | 6.68934 | Vidu-2 | vidu-image-q2 |
-| 46 | `aiwuje.com` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 47 | `api.cursorai.art` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 48 | `api.echoflowai.cc` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 49 | `api.quickrouter.ai` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 50 | `llm-api.net` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 46 | `api.levogat.com` | ¥0.01711 | $0.00256 | 6.68274 | Vidu-2 | vidu-image-q2 |
+| 47 | `aiwuje.com` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 48 | `api.cursorai.art` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 49 | `api.echoflowai.cc` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 50 | `api.quickrouter.ai` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
 
-> 另有 10 站未列出。
+> 另有 11 站未列出。
 
 > 3 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

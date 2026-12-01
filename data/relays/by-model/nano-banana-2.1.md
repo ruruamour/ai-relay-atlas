@@ -1,6 +1,6 @@
 # nano-banana-2.1
 
-> 105 站提供 · 正常价 74 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.15**/次（55 站公开充值价） · 推算，未对账
+> 107 站提供 · 正常价 75 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.14**/次（56 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,39 +29,39 @@
 | 17 | `apibasis.com` | ¥0.08 | $0.08 | 1 | gemini生图 | nano-banana-2.1 |
 | 18 | `dragon3api.com` | ¥0.08 | $0.08 | 1 | image | nano-banana-2.1-1k |
 | 19 | `moyuu.cc` | ¥0.08 | $0.08 | 1 | image | nano-banana-2.1 |
-| 20 | `api.hohai.eu.org` | ¥0.1 | $0.1 | 1 | default | nano-banana-2.1 |
-| 21 | `api3.kscsnkli.site` | ¥0.1 | $0.1 | 1 | 生图 | nano-banana-2.1 |
-| 22 | `code.ciyuanapi.xyz` | ¥0.1 | $0.1 | 1 | 谷歌生图视频 | as/nano-banana-2.1 |
-| 23 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | nano-banana-2.1 |
-| 24 | `www.onetopai.com` | ¥0.1 | $0.1 | 1 | 生图-image2 | nano-banana-2.1 |
-| 25 | `ai.daoyivip.com` | ¥0.12 | $0.12 | 1 | 生图分组 | nano-banana-2.1 |
-| 26 | `tzcode.top` | ¥0.1212 | $0.12 | 1.01 | Image&Video | nano-banana-2.1 |
-| 27 | `api.xctokens.com` | ¥0.13 | $0.13 | 1 | 生图/视频渠道1 | nano-banana-2.1 |
-| 28 | `ai-api.pro` | ¥0.15 | $0.15 | 1 | 生图分组 | nano-banana-2.1 |
-| 29 | `ccdox.0755.click` | ¥0.15 | $0.15 | 1 | 画图 | nano-banana-2.1 |
-| 30 | `gravityrouter.com` | ¥0.16 | $0.16 | 1 | Nano-Banana | nano-banana-2.1 |
-| 31 | `nanshusuanli.com` | ¥0.162 | $0.162 | 1 | default | nano-banana-2.1 |
-| 32 | `pianyitoken.gay` | ¥0.176 | $0.0241096 | 7.3 | 生图分组 | [i2p图]Nano-banana-2.1 |
-| 33 | `code28.ccwu.cc` | ¥0.18 | $0.18 | 1 | 生图分组-nanobanana | nano-banana-2.1 |
-| 34 | `apicdn.xyc.ai` | ¥0.19 | $0.0275362 | 6.9 | gemini-eco | nano-banana-2.1 |
-| 35 | `apicdn.xycai.us` | ¥0.19 | $0.0275362 | 6.9 | gemini-eco | nano-banana-2.1 |
-| 36 | `api.duya88.top` | ¥0.2 | $0.2 | 1 | gemini分组 | nano-banana-2.1 |
-| 37 | `nodexapi.it.com` | ¥0.2 | $0.2 | 1 | 生图 | nano-banana-2.1 |
-| 38 | `yunshuapi.wiki` | ¥0.2 | $0.2 | 1 | 图片、视频 | nano-banana-2.1 |
-| 39 | `api000.com` | ¥0.204 | $0.03 | 6.8 | default | nano-banana-2.1 |
-| 40 | `36niu.com` | ¥0.2114 | $0.0302 | 7 | banana【图】 | nano-banana-2.1 |
-| 41 | `cgapi.top` | ¥0.22 | $0.22 | 1 | Gemini 反重力 | nano-banana-2.1 |
-| 42 | `vip.brioi.com` | ¥0.22 | $0.22 | 1 | default | nano-banana-2.1 |
-| 43 | `www.yunzhouapi.com` | ¥0.24 | $0.24 | 1 | 生图分组 | nano-banana-2.1 |
-| 44 | `crazyrouter.com` | ¥0.245 | $0.035 | 7 | default | nano-banana-2.1 |
-| 45 | `shushutoken.com` | ¥0.252 | $0.252 | 1 | 剑桥生图 | nano-banana-2.1 |
-| 46 | `www.fastapi.ltd` | ¥0.3 | $0.3 | 1 | 5-gemini | nano-banana-2.1 |
-| 47 | `chat.cloudapi.vip` | ¥0.4 | $0.2 | 2 | svip | nano-banana-2.1 |
-| 48 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | nano-banana-2.1 |
-| 49 | `aispot.swj0227.icu` | ¥0.584 | $0.08 | 7.3 | 生图分组 | nano-banana-2.1 |
-| 50 | `deepseektavern.com` | ¥0.6 | $0.6 | 1 | default | nano-banana-2.1 |
+| 20 | `newapi.xingqiaoapi.cn` | ¥0.092 | $0.092 | 1 | 图片 稳定组pro · 按次 | nano-banana-2.1-1k |
+| 21 | `api.hohai.eu.org` | ¥0.1 | $0.1 | 1 | default | nano-banana-2.1 |
+| 22 | `api3.kscsnkli.site` | ¥0.1 | $0.1 | 1 | 生图 | nano-banana-2.1 |
+| 23 | `code.ciyuanapi.xyz` | ¥0.1 | $0.1 | 1 | 谷歌生图视频 | as/nano-banana-2.1 |
+| 24 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | nano-banana-2.1 |
+| 25 | `www.onetopai.com` | ¥0.1 | $0.1 | 1 | 生图-image2 | nano-banana-2.1 |
+| 26 | `ai.daoyivip.com` | ¥0.12 | $0.12 | 1 | 生图分组 | nano-banana-2.1 |
+| 27 | `tzcode.top` | ¥0.1212 | $0.12 | 1.01 | Image&Video | nano-banana-2.1 |
+| 28 | `api.xctokens.com` | ¥0.13 | $0.13 | 1 | 生图/视频渠道1 | nano-banana-2.1 |
+| 29 | `ai-api.pro` | ¥0.15 | $0.15 | 1 | 生图分组 | nano-banana-2.1 |
+| 30 | `ccdox.0755.click` | ¥0.15 | $0.15 | 1 | 画图 | nano-banana-2.1 |
+| 31 | `gravityrouter.com` | ¥0.16 | $0.16 | 1 | Nano-Banana | nano-banana-2.1 |
+| 32 | `nanshusuanli.com` | ¥0.162 | $0.162 | 1 | default | nano-banana-2.1 |
+| 33 | `pianyitoken.gay` | ¥0.176 | $0.0241096 | 7.3 | 生图分组 | [i2p图]Nano-banana-2.1 |
+| 34 | `code28.ccwu.cc` | ¥0.18 | $0.18 | 1 | 生图分组-nanobanana | nano-banana-2.1 |
+| 35 | `apicdn.xyc.ai` | ¥0.19 | $0.0275362 | 6.9 | gemini-eco | nano-banana-2.1 |
+| 36 | `apicdn.xycai.us` | ¥0.19 | $0.0275362 | 6.9 | gemini-eco | nano-banana-2.1 |
+| 37 | `api.duya88.top` | ¥0.2 | $0.2 | 1 | gemini分组 | nano-banana-2.1 |
+| 38 | `nodexapi.it.com` | ¥0.2 | $0.2 | 1 | 生图 | nano-banana-2.1 |
+| 39 | `yunshuapi.wiki` | ¥0.2 | $0.2 | 1 | 图片、视频 | nano-banana-2.1 |
+| 40 | `api000.com` | ¥0.204 | $0.03 | 6.8 | default | nano-banana-2.1 |
+| 41 | `36niu.com` | ¥0.2114 | $0.0302 | 7 | banana【图】 | nano-banana-2.1 |
+| 42 | `cgapi.top` | ¥0.22 | $0.22 | 1 | Gemini 反重力 | nano-banana-2.1 |
+| 43 | `vip.brioi.com` | ¥0.22 | $0.22 | 1 | default | nano-banana-2.1 |
+| 44 | `www.yunzhouapi.com` | ¥0.24 | $0.24 | 1 | 生图分组 | nano-banana-2.1 |
+| 45 | `crazyrouter.com` | ¥0.245 | $0.035 | 7 | default | nano-banana-2.1 |
+| 46 | `shushutoken.com` | ¥0.252 | $0.252 | 1 | 剑桥生图 | nano-banana-2.1 |
+| 47 | `www.fastapi.ltd` | ¥0.3 | $0.3 | 1 | 5-gemini | nano-banana-2.1 |
+| 48 | `chat.cloudapi.vip` | ¥0.4 | $0.2 | 2 | svip | nano-banana-2.1 |
+| 49 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | nano-banana-2.1 |
+| 50 | `aispot.swj0227.icu` | ¥0.584 | $0.08 | 7.3 | 生图分组 | nano-banana-2.1 |
 
-> 另有 5 站未列出。
+> 另有 6 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -87,4 +87,4 @@
 | 18 | `api.kkone.vip` | $0.6 | default | 1 | Nano Banana 2.1 |
 | 19 | `api.okinto.com` | $0.6 | 图像 | 1 | nano-banana-2.1 |
 
-> 31 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 32 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

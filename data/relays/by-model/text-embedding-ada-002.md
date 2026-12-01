@@ -1,6 +1,6 @@
 # text-embedding-ada-002
 
-> 347 站提供 · 正常价 247 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.19**/1M 输入（237 站公开充值价） · 推算，未对账
+> 350 站提供 · 正常价 250 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.1925**/1M 输入（240 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `linkapi.ai` | ¥0.05 | $0.05 / $0 | 1 | azureopenai | text-embedding-ada-002 |
 | 40 | `newapi.prorisehub.com` | ¥0.05 | $0.05 / $0 | 1 | Embedding & Reranker | text-embedding-ada-002 |
 | 41 | `proaiapi.tech` | ¥0.052 | $0.052 / $0.052 | 1 | default | text-embedding-ada-002 |
-| 42 | `aiwuje.com` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 43 | `api.cursorai.art` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 44 | `api.echoflowai.cc` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 45 | `api.n1n.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 46 | `api.quickrouter.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 47 | `llm-api.net` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 48 | `wellapi.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 49 | `token173.net` | ¥0.05887 | $0.0088 / $0.0088 | 6.68934 | Azure-Gpt-1 | text-embedding-ada-002 |
-| 50 | `thousandengine.com` | ¥0.05988 | $0.008954 / $0.008954 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 42 | `api.levogat.com` | ¥0.05881 | $0.0088 / $0.0088 | 6.68274 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 43 | `aiwuje.com` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 44 | `api.cursorai.art` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 45 | `api.echoflowai.cc` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 46 | `api.n1n.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 47 | `api.quickrouter.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 48 | `llm-api.net` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 49 | `wellapi.ai` | ¥0.05885 | $0.0088 / $0.0088 | 6.68752 | Azure-Gpt-1 | text-embedding-ada-002 |
+| 50 | `token173.net` | ¥0.05887 | $0.0088 / $0.0088 | 6.68934 | Azure-Gpt-1 | text-embedding-ada-002 |
 
-> 另有 187 站未列出。
+> 另有 190 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

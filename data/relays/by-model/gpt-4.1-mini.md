@@ -1,6 +1,6 @@
 # gpt-4.1-mini
 
-> 462 站提供 · 正常价 346 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（307 站公开充值价） · 推算，未对账
+> 464 站提供 · 正常价 348 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（309 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `linkapi.ai` | ¥0.2 | $0.2 / $0.8 | 1 | azureopenai | gpt-4.1-mini |
 | 41 | `n.lconai.com` | ¥0.2 | $0.2 / $0.8 | 1 | A1 | gpt-4.1-mini |
 | 42 | `newapi.link` | ¥0.2 | $0.2 / $0.8 | 1 | default | gpt-4.1-mini |
-| 43 | `aiwuje.com` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 44 | `api.cursorai.art` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 45 | `api.echoflowai.cc` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 46 | `api.n1n.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 47 | `api.quickrouter.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 48 | `llm-api.net` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 49 | `wellapi.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
-| 50 | `token173.net` | ¥0.2355 | $0.0352 / $0.1408 | 6.68934 | Azure-Gpt-1 | gpt-4.1-mini |
+| 43 | `api.levogat.com` | ¥0.2352 | $0.0352 / $0.1408 | 6.68274 | Azure-Gpt-1 | gpt-4.1-mini |
+| 44 | `aiwuje.com` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 45 | `api.cursorai.art` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 46 | `api.echoflowai.cc` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 47 | `api.n1n.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 48 | `api.quickrouter.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 49 | `llm-api.net` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
+| 50 | `wellapi.ai` | ¥0.2354 | $0.0352 / $0.1408 | 6.68752 | Azure-Gpt-1 | gpt-4.1-mini |
 
-> 另有 257 站未列出。
+> 另有 259 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # hy4-flash
 
-> 67 站提供 · 正常价 56 站 · 名义中位价 **$0.08645**/1M 输入 · 实付中位价 **¥0.547**/1M 输入（56 站公开充值价） · 推算，未对账
+> 68 站提供 · 正常价 57 站 · 名义中位价 **$0.08645**/1M 输入 · 实付中位价 **¥0.5559**/1M 输入（57 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,27 +40,27 @@
 | 28 | `newapi.xueai.me` | ¥0.5381 | $0.080465 / $0.32301 | 6.68752 | hunyuan-1 | hy4-flash |
 | 29 | `ciyuan.today` | ¥0.5559 | $0.083125 / $0.333688 | 6.68752 | hunyuan-1 | hy4-flash |
 | 30 | `moliapi.com` | ¥0.5603 | $0.08379 / $0.336357 | 6.68752 | hunyuan-1 | hy4-flash |
-| 31 | `ai-api.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
-| 32 | `infai.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
-| 33 | `sucloud.vip` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
-| 34 | `anyaigc.ai` | ¥0.6004 | $0.089775 / $0.360383 | 6.68752 | hunyuan-1 | hy4-flash |
-| 35 | `sheepaiplus.top` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
-| 36 | `xiguapi.icu` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
-| 37 | `api.88api.chat` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 38 | `lanbuff.app` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 39 | `open.clai.click` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 40 | `api.videocaptioner.cn` | ¥0.7116 | $0.1064 / $0.42712 | 6.68752 | hunyuan-1 | hy4-flash |
-| 41 | `wodapis.com` | ¥0.7338 | $0.109725 / $0.440468 | 6.68752 | hunyuan-1 | hy4-flash |
-| 42 | `api.nixapi.com` | ¥0.7516 | $0.112385 / $0.451146 | 6.68752 | hunyuan-1 | hy4-flash |
-| 43 | `aiwuje.com` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 44 | `api.cursorai.art` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 45 | `api.echoflowai.cc` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 46 | `api.quickrouter.ai` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 47 | `llm-api.net` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 48 | `wellapi.ai` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
-| 49 | `thousandengine.com` | ¥0.905 | $0.135328 / $0.543243 | 6.68752 | hunyuan-1 | hy4-flash |
-| 50 | `jeniya.cn` | ¥0.9339 | $0.13965 / $0.560595 | 6.68752 | hunyuan-1 | hy4-flash |
+| 31 | `api.levogat.com` | ¥0.5614 | $0.084 / $0.3372 | 6.68274 | hunyuan-1 | hy4-flash |
+| 32 | `ai-api.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
+| 33 | `infai.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
+| 34 | `sucloud.vip` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
+| 35 | `anyaigc.ai` | ¥0.6004 | $0.089775 / $0.360383 | 6.68752 | hunyuan-1 | hy4-flash |
+| 36 | `sheepaiplus.top` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
+| 37 | `xiguapi.icu` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
+| 38 | `api.88api.chat` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 39 | `lanbuff.app` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 40 | `open.clai.click` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 41 | `api.videocaptioner.cn` | ¥0.7116 | $0.1064 / $0.42712 | 6.68752 | hunyuan-1 | hy4-flash |
+| 42 | `wodapis.com` | ¥0.7338 | $0.109725 / $0.440468 | 6.68752 | hunyuan-1 | hy4-flash |
+| 43 | `api.nixapi.com` | ¥0.7516 | $0.112385 / $0.451146 | 6.68752 | hunyuan-1 | hy4-flash |
+| 44 | `aiwuje.com` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 45 | `api.cursorai.art` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 46 | `api.echoflowai.cc` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 47 | `api.quickrouter.ai` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 48 | `llm-api.net` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 49 | `wellapi.ai` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 50 | `thousandengine.com` | ¥0.905 | $0.135328 / $0.543243 | 6.68752 | hunyuan-1 | hy4-flash |
 
-> 另有 6 站未列出。
+> 另有 7 站未列出。
 
 > 11 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

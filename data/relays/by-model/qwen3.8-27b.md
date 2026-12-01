@@ -1,6 +1,6 @@
 # qwen3.8-27b
 
-> 208 站提供 · 正常价 144 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥3**/1M 输入（131 站公开充值价） · 推算，未对账
+> 211 站提供 · 正常价 146 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥3**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,20 +48,20 @@
 | 36 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | CN | qwen3.8-27b |
 | 37 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
 | 38 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
-| 39 | `api.orcarouter.ai` | ¥2.409 | $0.33 / $2.4 | 7.3 | vip | qwen/qwen3.8-27b |
-| 40 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $5 | 0.5 | default | qwen/qwen3.8-27b |
-| 41 | `api.openlux.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 42 | `api.relayrouter.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 43 | `openlux.zhongzhuan.chat` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 44 | `ai-one.vip` | ¥2.7 | $5.4 / $21.6 | 0.5 | China | qwen3.8-27b |
-| 45 | `4zapi.com` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 46 | `aiopus.top` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 47 | `aipipe.site` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 48 | `api.anthropicricardo.club` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 49 | `api.modelyard.cc` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 50 | `api.tidewhisper-ai.xyz` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 39 | `www.token8341.com` | ¥2.4 | $0.35805 / $1.4322 | 6.70298 | default | qwen3.8-27b |
+| 40 | `api.orcarouter.ai` | ¥2.409 | $0.33 / $2.4 | 7.3 | vip | qwen/qwen3.8-27b |
+| 41 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $5 | 0.5 | default | qwen/qwen3.8-27b |
+| 42 | `api.openlux.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 43 | `api.relayrouter.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 44 | `openlux.zhongzhuan.chat` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 45 | `ai-one.vip` | ¥2.7 | $5.4 / $21.6 | 0.5 | China | qwen3.8-27b |
+| 46 | `4zapi.com` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 47 | `aiopus.top` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 48 | `aipipe.site` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 49 | `api.anthropicricardo.club` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 50 | `api.modelyard.cc` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
 
-> 另有 81 站未列出。
+> 另有 83 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -81,4 +81,4 @@
 | 12 | `ccmaxshop.de5.net` | $9 / $36 | OpenAI-国模 | 3 | qwen3.8-27b |
 | 13 | `openai.sharkmagic.top` | $108 / $364.5 | tier_3 | 0.9 | [hm]u\|qwen3.8-27b |
 
-> 64 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 65 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

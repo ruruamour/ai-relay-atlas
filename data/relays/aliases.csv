@@ -355,6 +355,7 @@ panel.sumnece.com,aicat.api.sumnece.com,mirror,scan
 ai2.heigh.vip,aicf.heigh.vip,mirror,scan
 www.aichin.top,aichin.top,same-host,scan
 www.aichronos.xyz,aichronos.xyz,same-host,scan
+aicodewith.ai,aicodewith.com,mirror,directory
 www.aicyy.xyz,aicyy.xyz,same-host,scan
 www.aidianwo.com,aidianwo.com,same-host,github-list
 www.aifastgo.cn,aifastgo.cn,same-host,scan
@@ -871,6 +872,7 @@ huohuaapi.com,api.huohuaapi.com,same-host,scan
 www.huohuaapi.com,api.huohuaapi.com,same-host,scan
 api2.hy88.my,api.hy88.my,same-host,scan
 hzapi.vip,api.hzapi.vip,same-host,scan
+hziai.cc,api.hzapi.vip,merged,directory
 www.hzapi.vip,api.hzapi.vip,same-host,scan
 cn.iew.cc,api.iew.cc,same-host,scan
 vip.iew.cc,api.iew.cc,same-host,scan
@@ -2715,6 +2717,7 @@ chat.mhapi.net,mhapi.net,mirror,scan
 api.miaomio.net,miaomio.net,same-host,scan
 tt.miaomio.net,miaomio.net,mirror,scan
 www.micu.icu,micu.icu,same-host,urlscan
+agent.midalo.ai,midalo.ai,mirror,directory
 mie233.cc,mie233.life,mirror,scan
 sub2api.mie233.cc,mie233.life,mirror,scan
 sub2api.mie233.life,mie233.life,same-host,scan

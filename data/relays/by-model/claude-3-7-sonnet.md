@@ -1,6 +1,6 @@
 # claude-3-7-sonnet
 
-> 226 站提供 · 正常价 194 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（133 站公开充值价） · 推算，未对账
+> 228 站提供 · 正常价 196 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（135 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `tokengo.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
 | 46 | `www.ggwk1.online` | ¥3 | $3 / $15 | 1 | a全模型综合组-1倍率 | claude-3-7-sonnet-20250219 |
 | 47 | `xiaoma.best` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
-| 48 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
-| 49 | `xh.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
-| 50 | `baimo.wspapis.com` | ¥3.285 | $0.45 / $2.25 | 7.3 | Claude(kiro-95 高缓) | claude-3-7-sonnet-20250219 |
+| 48 | `newapi.xingqiaoapi.cn` | ¥3.036 | $3.036 / $15.18 | 1 | CC MAX | claude-3-7-sonnet-20250219 |
+| 49 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
+| 50 | `xh.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
 
-> 另有 83 站未列出。
+> 另有 85 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

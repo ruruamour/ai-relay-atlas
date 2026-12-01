@@ -1,6 +1,6 @@
 # gemini-3.1-flash-lite
 
-> 817 站提供 · 正常价 609 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.2582**/1M 输入（457 站公开充值价） · 推算，未对账
+> 820 站提供 · 正常价 611 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.2582**/1M 输入（459 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,35 +33,35 @@
 | 21 | `api.guaiyun.cc` | ¥0.0625 | $0.0625 / $0.375 | 1 | gemini-cli-反重力 | gemini-3.1-flash-lite |
 | 22 | `api.yuaiapi.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini | gemini-3.1-flash-lite |
 | 23 | `dragtokens.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini | gemini-3.1-flash-lite |
-| 24 | `moeapi.cloud` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite |
-| 25 | `pdhlzy.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | gemini | gemini-3.1-flash-lite |
-| 26 | `www.mttie.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Antigravity_Gemini | gemini-3.1-flash-lite |
-| 27 | `api.lingxiaihub.com` | ¥0.07 | $0.07 / $0.42 | 1 | Gemini Antigravity | gemini-3.1-flash-lite |
-| 28 | `meinianda.top` | ¥0.07 | $0.07 / $0.42 | 1 | Gemini | gemini-3.1-flash-lite |
-| 29 | `api.celestiai.dev` | ¥0.07155 | $0.0675 / $0.405 | 1.06 | gemini | gemini-3.1-flash-lite |
-| 30 | `api.muxllm.com` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini对话模型 | gemini-3.1-flash-lite |
-| 31 | `api.qiqiai.top` | ¥0.075 | $0.0375 / $0.225 | 2 | 低价渠道 | gemini-3.1-flash-lite |
-| 32 | `api.rua.chat` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini-按量 | gemini-3.1-flash-lite |
-| 33 | `api.xiaoyaoxx.cn` | ¥0.075 | $0.075 / $0.45 | 1 | JC geminni | gemini-3.1-flash-lite |
-| 34 | `api16z.com` | ¥0.075 | $0.075 / $0.45 | 1 | default | [0.3x][Gemini-AG1] gemini-3.1-flash-lite |
-| 35 | `b.kr777.top` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite |
-| 36 | `botcf.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite |
-| 37 | `codeworksta.com` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 38 | `codex101.cf-cdn.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 39 | `codexcn.ccwu.cc` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite |
-| 40 | `deepkey.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini | gemini-3.1-flash-lite |
-| 41 | `grok101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 42 | `kapibala.asia` | ¥0.075 | $0.25 / $1.5 | 0.3 | codex | gemini-3.1-flash-lite |
-| 43 | `llm-all.pro` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 44 | `model101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 45 | `new-cdn.dg8.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 46 | `o-ai.me` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 47 | `token101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 48 | `u-ai.me` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
-| 49 | `xhaoo.com` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-ant | gemini-3.1-flash-lite |
-| 50 | `xn--15q04w3tg4kio0a.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite |
+| 24 | `jiujiuapi.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite |
+| 25 | `moeapi.cloud` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite |
+| 26 | `pdhlzy.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | gemini | gemini-3.1-flash-lite |
+| 27 | `www.mttie.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Antigravity_Gemini | gemini-3.1-flash-lite |
+| 28 | `api.lingxiaihub.com` | ¥0.07 | $0.07 / $0.42 | 1 | Gemini Antigravity | gemini-3.1-flash-lite |
+| 29 | `meinianda.top` | ¥0.07 | $0.07 / $0.42 | 1 | Gemini | gemini-3.1-flash-lite |
+| 30 | `api.celestiai.dev` | ¥0.07155 | $0.0675 / $0.405 | 1.06 | gemini | gemini-3.1-flash-lite |
+| 31 | `api.muxllm.com` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini对话模型 | gemini-3.1-flash-lite |
+| 32 | `api.qiqiai.top` | ¥0.075 | $0.0375 / $0.225 | 2 | 低价渠道 | gemini-3.1-flash-lite |
+| 33 | `api.rua.chat` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini-按量 | gemini-3.1-flash-lite |
+| 34 | `api.xiaoyaoxx.cn` | ¥0.075 | $0.075 / $0.45 | 1 | JC geminni | gemini-3.1-flash-lite |
+| 35 | `api16z.com` | ¥0.075 | $0.075 / $0.45 | 1 | default | [0.3x][Gemini-AG1] gemini-3.1-flash-lite |
+| 36 | `b.kr777.top` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite |
+| 37 | `botcf.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite |
+| 38 | `codeworksta.com` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 39 | `codex101.cf-cdn.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 40 | `codexcn.ccwu.cc` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite |
+| 41 | `deepkey.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini | gemini-3.1-flash-lite |
+| 42 | `grok101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 43 | `kapibala.asia` | ¥0.075 | $0.25 / $1.5 | 0.3 | codex | gemini-3.1-flash-lite |
+| 44 | `llm-all.pro` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 45 | `model101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 46 | `new-cdn.dg8.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 47 | `o-ai.me` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 48 | `token101.site` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 49 | `u-ai.me` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-额度计费 | gemini-3.1-flash-lite |
+| 50 | `xhaoo.com` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-ant | gemini-3.1-flash-lite |
 
-> 另有 407 站未列出。
+> 另有 409 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 102 站未列出。
 
-> 208 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 209 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

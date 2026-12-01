@@ -1,6 +1,6 @@
 # qwen3.7-flash
 
-> 127 站提供 · 正常价 57 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（43 站公开充值价） · 推算，未对账
+> 128 站提供 · 正常价 58 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（44 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,10 +49,11 @@
 | 37 | `huoxingapi.com` | ¥0.96 | $0.96 / $3.84 | 1 | 国产模型 | qwen3.7-flash |
 | 38 | `api.apiyi.com` | ¥1.064 | $0.152 / $0.608 | 7 | ClaudeCode | qwen3.7-flash |
 | 39 | `ai-one.vip` | ¥1.08 | $2.16 / $12.96 | 0.5 | China | qwen3.7-flash |
-| 40 | `us.pomoai.xyz` | ¥3.066 | $0.42 / $1.68 | 7.3 | qwen-阿里云-7折 | qwen3.7-flash |
-| 41 | `codeyy.top` | ¥4.38 | $0.6 / $2.4 | 7.3 | qwen | qwen3.7-flash |
-| 42 | `admin.cygnenoir.space` | ¥7.3 | $1 / $2 | 7.3 | default | qwen3.7-flash |
-| 43 | `otoken.pro` | ¥30 | $30 / $120 | 1 | default | qwen3.7-flash |
+| 40 | `www.token8341.com` | ¥1.5 | $0.223803 / $0.149258 | 6.70298 | default | qwen3.7-flash |
+| 41 | `us.pomoai.xyz` | ¥3.066 | $0.42 / $1.68 | 7.3 | qwen-阿里云-7折 | qwen3.7-flash |
+| 42 | `codeyy.top` | ¥4.38 | $0.6 / $2.4 | 7.3 | qwen | qwen3.7-flash |
+| 43 | `admin.cygnenoir.space` | ¥7.3 | $1 / $2 | 7.3 | default | qwen3.7-flash |
+| 44 | `otoken.pro` | ¥30 | $30 / $120 | 1 | default | qwen3.7-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

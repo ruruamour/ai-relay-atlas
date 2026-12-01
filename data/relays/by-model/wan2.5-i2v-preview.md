@@ -1,6 +1,6 @@
 # wan2.5-i2v-preview
 
-> 133 站提供 · 正常价 118 站 · 名义中位价 **$0.157688**/次 · 实付中位价 **¥0.628**/次（66 站公开充值价） · 推算，未对账
+> 134 站提供 · 正常价 119 站 · 名义中位价 **$0.157688**/次 · 实付中位价 **¥0.6329**/次（67 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `api.videocaptioner.cn` | ¥0.7669 | $0.114682 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 | 46 | `wodapis.com` | ¥0.7909 | $0.118266 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 | 47 | `api.nixapi.com` | ¥0.8101 | $0.121133 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 48 | `aiwuje.com` | ¥0.9587 | $0.143353 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 49 | `api.cursorai.art` | ¥0.9587 | $0.143353 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 50 | `api.echoflowai.cc` | ¥0.9587 | $0.143353 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 48 | `api.levogat.com` | ¥0.958 | $0.143353 | 6.68274 | Alibaba-1 | wan2.5-i2v-preview |
+| 49 | `aiwuje.com` | ¥0.9587 | $0.143353 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 50 | `api.cursorai.art` | ¥0.9587 | $0.143353 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 
-> 另有 16 站未列出。
+> 另有 17 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

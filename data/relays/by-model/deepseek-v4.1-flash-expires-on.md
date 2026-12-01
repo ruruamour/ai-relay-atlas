@@ -1,6 +1,6 @@
 # deepseek-v4.1-flash-expires-on
 
-> 86 站提供 · 正常价 52 站 · 名义中位价 **$0.24**/1M 输入 · 实付中位价 **¥0.7112**/1M 输入（20 站公开充值价） · 推算，未对账
+> 87 站提供 · 正常价 52 站 · 名义中位价 **$0.24**/1M 输入 · 实付中位价 **¥0.7112**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,4 +68,4 @@
 | 31 | `ent.mmkg.cloud` | $1 / $4 | DeepSeek | 1 | deepseek-v4.1-flash-expires-on-0910 |
 | 32 | `ccmaxshop.de5.net` | $6 / $24 | OpenAI-国模 | 3 | deepseek-v4.1-flash-expires-on-0910 |
 
-> 34 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 35 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # kling-motion-control
 
-> 68 站提供 · 正常价 65 站 · 名义中位价 **$0.00168797**/次 · 实付中位价 **¥0.01129**/次（65 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 66 站 · 名义中位价 **$0.00171923**/次 · 实付中位价 **¥0.0115**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,14 +53,14 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200056 | 6.68752 | Kling-2 | kling-motion-control |
 | 42 | `wodapis.com` | ¥0.0138 | $0.00206308 | 6.68752 | Kling-2 | kling-motion-control |
 | 43 | `api.nixapi.com` | ¥0.01413 | $0.00211309 | 6.68752 | Kling-2 | kling-motion-control |
-| 44 | `aiwuje.com` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 45 | `api.cursorai.art` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 46 | `api.echoflowai.cc` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 47 | `api.n1n.ai` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 48 | `api.quickrouter.ai` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 49 | `llm-api.net` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
-| 50 | `wellapi.ai` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 44 | `api.levogat.com` | ¥0.01671 | $0.0025007 | 6.68274 | Kling-2 | kling-motion-control |
+| 45 | `aiwuje.com` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 46 | `api.cursorai.art` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 48 | `api.n1n.ai` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
+| 50 | `llm-api.net` | ¥0.01672 | $0.0025007 | 6.68752 | Kling-2 | kling-motion-control |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 > 3 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

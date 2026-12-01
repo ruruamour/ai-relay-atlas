@@ -1,6 +1,6 @@
 # aigc-image-kling
 
-> 63 站提供 · 正常价 59 站 · 名义中位价 **$0.00162501**/次 · 实付中位价 **¥0.01087**/次（59 站公开充值价） · 推算，未对账
+> 64 站提供 · 正常价 60 站 · 名义中位价 **$0.00162501**/次 · 实付中位价 **¥0.01087**/次（60 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,14 +53,14 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | aigc-image-kling |
 | 42 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | aigc-image-kling |
 | 43 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | aigc-image-kling |
-| 44 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 45 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 46 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 47 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 48 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 49 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
-| 50 | `wellapi.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 44 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | aigc-image-kling |
+| 45 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 46 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 48 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
+| 50 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | aigc-image-kling |
 
-> 另有 9 站未列出。
+> 另有 10 站未列出。
 
 > 4 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

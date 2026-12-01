@@ -1,6 +1,6 @@
 # gemini-4-argon
 
-> 1206 站提供 · 正常价 779 站 · 名义中位价 **$1.08**/1M 输入 · 实付中位价 **¥2**/1M 输入（576 站公开充值价） · 推算，未对账
+> 1212 站提供 · 正常价 784 站 · 名义中位价 **$1.1**/1M 输入 · 实付中位价 **¥2**/1M 输入（581 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `api9.bjhuiqu.net` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini | gemini-4-argon |
 | 45 | `fast.unmcode.cc` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini满血不降智 | gemini-4-argon |
 | 46 | `huablog.org` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini | gemini-4-argon-high |
-| 47 | `moeapi.cloud` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-argon |
-| 48 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $3.5 | 1 | Ant-Gemini | gemini-4-argon |
-| 49 | `pay.magic666.top` | ¥0.7 | $0.7 / $3.5 | 1 | gemini-nx | gemini-4-argon |
-| 50 | `sudobug.top` | ¥0.7 | $0.7 / $3.5 | 1 | Gmini Ultra | gemini-4-argon |
+| 47 | `jiujiuapi.com` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-argon |
+| 48 | `moeapi.cloud` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-argon |
+| 49 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $3.5 | 1 | Ant-Gemini | gemini-4-argon |
+| 50 | `pay.magic666.top` | ¥0.7 | $0.7 / $3.5 | 1 | gemini-nx | gemini-4-argon |
 
-> 另有 526 站未列出。
+> 另有 531 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 153 站未列出。
 
-> 427 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 428 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gemini-3.1-flash-image-preview
 
-> 814 站提供 · 正常价 459 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.167**/次（391 站公开充值价） · 推算，未对账
+> 817 站提供 · 正常价 462 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.1663**/次（394 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `api.anthropicricardo.club` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
 | 50 | `api.modelyard.cc` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
 
-> 另有 341 站未列出。
+> 另有 344 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

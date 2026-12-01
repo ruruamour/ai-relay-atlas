@@ -1,6 +1,6 @@
 # grok-imagine-image-2.0
 
-> 402 站提供 · 正常价 292 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（238 站公开充值价） · 推算，未对账
+> 405 站提供 · 正常价 295 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（240 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `moliapi.com` | ¥0.02788 | $0.00416915 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
 | 50 | `ai-api.cc` | ¥0.02877 | $0.0043015 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
 
-> 另有 188 站未列出。
+> 另有 190 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -103,21 +103,21 @@
 | 34 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image-2.0 |
 | 35 | `choohub.net` | $0.1 | 生图 | 1 | grok-imagine-image-2.0 |
 | 36 | `meta-api.vip` | $0.1 | 生图和视频 | 0.05 | grok-imagine-image-2.0 |
-| 37 | `relaybases.com` | $0.12 | media | 1 | grok-imagine-image-2.0 |
-| 38 | `ai.xem8k5.top` | $0.125 | grok-image | 12.5 | grok-imagine-image-2.0 |
-| 39 | `sub.vcnovb.cn` | $0.14 | Grok生图 | 1 | grok-imagine-image-2.0 |
-| 40 | `api.bestai.chat` | $0.144 | Grok | 0.6 | grok-imagine-image-2.0 |
-| 41 | `create.99ai.club` | $0.16 | 图像与视频 | 1 | grok-imagine-image-2.0 |
-| 42 | `emooo.cc` | $0.16 | 【图片模型】Grok Imagine | 1 | grok-imagine-image-2.0 |
-| 43 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image-2.0 |
-| 44 | `aiapi.market` | $0.192 | grok-media | 3.2 | grok-imagine-image-2.0 |
-| 45 | `aichronos.xyz` | $0.4 | grok | 0.2 | grok-imagine-image-2.0 |
-| 46 | `api.chuangxiangai.asia` | $0.423529 | grok-Heavy 0.12x | 1.2 | grok-imagine-image-2.0 |
-| 47 | `api.kunkunout.cn` | $1 | grok | 1 | grok-imagine-image-2.0 |
-| 48 | `api.kunkunout.qzz.io` | $1 | grok | 1 | grok-imagine-image-2.0 |
-| 49 | `wish.sillydream.top` | $1 | 推荐 | 1 | 「XQ」grok-imagine-image-2.0 |
-| 50 | `fanapi.cbbmax.com` | $2.4 | grok 生图 | 2.4 | grok-imagine-image-2.0 |
+| 37 | `znbcode.com` | $0.103125 | znb-grok-studio | 0.15 | grok-imagine-image-2.0 |
+| 38 | `relaybases.com` | $0.12 | media | 1 | grok-imagine-image-2.0 |
+| 39 | `ai.xem8k5.top` | $0.125 | grok-image | 12.5 | grok-imagine-image-2.0 |
+| 40 | `sub.vcnovb.cn` | $0.14 | Grok生图 | 1 | grok-imagine-image-2.0 |
+| 41 | `api.bestai.chat` | $0.144 | Grok | 0.6 | grok-imagine-image-2.0 |
+| 42 | `create.99ai.club` | $0.16 | 图像与视频 | 1 | grok-imagine-image-2.0 |
+| 43 | `emooo.cc` | $0.16 | 【图片模型】Grok Imagine | 1 | grok-imagine-image-2.0 |
+| 44 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image-2.0 |
+| 45 | `aiapi.market` | $0.192 | grok-media | 3.2 | grok-imagine-image-2.0 |
+| 46 | `aichronos.xyz` | $0.4 | grok | 0.2 | grok-imagine-image-2.0 |
+| 47 | `api.chuangxiangai.asia` | $0.423529 | grok-Heavy 0.12x | 1.2 | grok-imagine-image-2.0 |
+| 48 | `api.kunkunout.cn` | $1 | grok | 1 | grok-imagine-image-2.0 |
+| 49 | `api.kunkunout.qzz.io` | $1 | grok | 1 | grok-imagine-image-2.0 |
+| 50 | `wish.sillydream.top` | $1 | 推荐 | 1 | 「XQ」grok-imagine-image-2.0 |
 
-> 另有 4 站未列出。
+> 另有 5 站未列出。
 
 > 110 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # nano-banana-pro
 
-> 258 站提供 · 正常价 188 站 · 名义中位价 **$0.15**/次 · 实付中位价 **¥0.2**/次（155 站公开充值价） · 推算，未对账
+> 260 站提供 · 正常价 189 站 · 名义中位价 **$0.15**/次 · 实付中位价 **¥0.2**/次（156 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `api.muxllm.com` | ¥0.13 | $0.13 | 1 | Gemini图片/视频模型 | nano-banana-pro |
 | 41 | `api1.link-ai.cc` | ¥0.13 | $0.13 | 1 | default | nano-banana-pro |
 | 42 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/nano-banana-pro |
-| 43 | `tzcode.top` | ¥0.1313 | $0.13 | 1.01 | Image&Video | nano-banana-pro |
-| 44 | `goapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 45 | `gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 46 | `oneapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 47 | `ai-api.pro` | ¥0.15 | $0.15 | 1 | 生图分组 | nano-banana-pro |
-| 48 | `api.xctokens.com` | ¥0.15 | $0.15 | 1 | 生图/视频渠道1 | nano-banana-pro |
-| 49 | `code.ciyuanapi.xyz` | ¥0.15 | $0.15 | 1 | 谷歌生图视频 | as/nano-banana-pro |
-| 50 | `origin.novai.su` | ¥0.15 | $0.15 | 1 | Auto | nano-banana-pro |
+| 43 | `mirgo.top` | ¥0.13 | $0.13 | 1 | image生图 | nano-banana-pro-1k |
+| 44 | `tzcode.top` | ¥0.1313 | $0.13 | 1.01 | Image&Video | nano-banana-pro |
+| 45 | `goapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 46 | `gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 47 | `oneapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 48 | `ai-api.pro` | ¥0.15 | $0.15 | 1 | 生图分组 | nano-banana-pro |
+| 49 | `api.xctokens.com` | ¥0.15 | $0.15 | 1 | 生图/视频渠道1 | nano-banana-pro |
+| 50 | `code.ciyuanapi.xyz` | ¥0.15 | $0.15 | 1 | 谷歌生图视频 | as/nano-banana-pro |
 
-> 另有 105 站未列出。
+> 另有 106 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -101,4 +101,4 @@
 | 32 | `api.nionio2026.xyz` | $6 | default | 1 | [绘图R]nano-banana-pro |
 | 33 | `windhub.online` | $71 | Fenghe 桌面统一路由 | 1 | nano_banana_pro |
 
-> 70 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 71 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

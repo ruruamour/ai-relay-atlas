@@ -1,6 +1,6 @@
 # veo-3-1-components
 
-> 68 站提供 · 正常价 67 站 · 名义中位价 **$0.154409**/次 · 实付中位价 **¥0.9589**/次（67 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 68 站 · 名义中位价 **$0.154409**/次 · 实付中位价 **¥0.9664**/次（68 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -59,8 +59,8 @@
 | 47 | `api.nixapi.com` | ¥1.247 | $0.186394 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
 | 48 | `api.gptzzz.xyz` | ¥1.3 | $1.3 | 1 | videos | veo_3_1-components |
 | 49 | `www.fastapi.ltd` | ¥1.3 | $1.3 | 1 | 5-gemini | veo_3_1-components |
-| 50 | `aiwuje.com` | ¥1.475 | $0.220585 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 50 | `api.levogat.com` | ¥1.474 | $0.220585 | 6.68274 | Discounted-Gemini-2 | veo_3_1-components |
 
-> 另有 17 站未列出。
+> 另有 18 站未列出。
 
 > 1 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

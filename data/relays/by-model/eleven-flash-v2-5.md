@@ -1,6 +1,6 @@
 # eleven-flash-v2-5
 
-> 68 站提供 · 正常价 63 站 · 名义中位价 **$31.68**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（62 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 64 站 · 名义中位价 **$32.04**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（63 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `wodapis.com` | ¥264.8 | $39.6 / $39.6 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
 | 46 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_flash_v2_5 |
 | 47 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
-| 48 | `aiwuje.com` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
-| 49 | `api.cursorai.art` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
-| 50 | `api.echoflowai.cc` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
+| 48 | `api.levogat.com` | ¥320.8 | $48 / $48 | 6.68274 | Eleven-1 | eleven_flash_v2_5 |
+| 49 | `aiwuje.com` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
+| 50 | `api.cursorai.art` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2_5 |
 
-> 另有 12 站未列出。
+> 另有 13 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

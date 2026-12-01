@@ -1,6 +1,6 @@
 # gpt-4o-mini
 
-> 502 站提供 · 正常价 374 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（332 站公开充值价） · 推算，未对账
+> 506 站提供 · 正常价 377 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（335 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `newapi.link` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini |
 | 46 | `xiaoma.best` | ¥0.075 | $0.075 / $0.3 | 1 | gpt | gpt-4o-mini |
 | 47 | `proaiapi.tech` | ¥0.078 | $0.078 / $0.312 | 1 | default | gpt-4o-mini |
-| 48 | `aiwuje.com` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 | gpt-4o-mini |
-| 49 | `api.cursorai.art` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 | gpt-4o-mini |
-| 50 | `api.echoflowai.cc` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 | gpt-4o-mini |
+| 48 | `api.levogat.com` | ¥0.08821 | $0.0132 / $0.0528 | 6.68274 | Azure-Gpt-1 | gpt-4o-mini |
+| 49 | `aiwuje.com` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 | gpt-4o-mini |
+| 50 | `api.cursorai.art` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 | gpt-4o-mini |
 
-> 另有 282 站未列出。
+> 另有 285 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -110,4 +110,4 @@
 | 41 | `www.juapi.net` | $31.5 / $126 | GPT官方转发 | 210 | gpt-4o-mini |
 | 42 | `www.tokenrouter.tech` | $31.5 / $126 | GPT官方转发 | 210 | gpt-4o-mini |
 
-> 128 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 129 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

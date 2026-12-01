@@ -1,6 +1,6 @@
 # deepseek-flash
 
-> 405 站提供 · 正常价 218 站 · 名义中位价 **$0.445**/1M 输入 · 实付中位价 **¥1.001**/1M 输入（125 站公开充值价） · 推算，未对账
+> 409 站提供 · 正常价 220 站 · 名义中位价 **$0.445**/1M 输入 · 实付中位价 **¥1.001**/1M 输入（125 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -116,8 +116,8 @@
 | 47 | `api.chuangxiangai.asia` | $0.375 / $1.5 | 国模官key 0.25x | 2.5 | deepseek-flash |
 | 48 | `ai.bayunzi.shop` | $0.4 / $1.6 | DeepSeek【官Key】 | 0.4 | deepseek-flash |
 | 49 | `ai.mggoo.com` | $0.4 / $1.6 | deepseek-共享官key | 0.4 | deepseek-flash |
-| 50 | `api.tokenfree.chat` | $0.4 / $1.6 | DeepSeek | 0.4 | deepseek-flash |
+| 50 | `api.hzapi.vip` | $0.4 / $1.6 | DeepSeek 官Key 旗舰｜直连峰谷｜0.40x | 0.4 | deepseek-flash |
 
-> 另有 43 站未列出。
+> 另有 45 站未列出。
 
-> 187 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 189 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

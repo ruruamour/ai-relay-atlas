@@ -1,6 +1,6 @@
 # doubao-seed-2.1-turbo
 
-> 31 站提供 · 正常价 18 站 · 名义中位价 **$0.84**/1M 输入 · 实付中位价 **¥2.452**/1M 输入（16 站公开充值价） · 推算，未对账
+> 32 站提供 · 正常价 19 站 · 名义中位价 **$0.78**/1M 输入 · 实付中位价 **¥2.503**/1M 输入（17 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,10 +22,11 @@
 | 10 | `mytok.vip` | ¥2.587 | $0.35445 / $1.77055 | 7.3 | Models-CN | doubao-seed-2.1-turbo |
 | 11 | `api.ifopen.ai` | ¥2.73 | $0.78 / $3.9 | 3.5 | 通用大模型 | doubao-seed-2.1-turbo |
 | 12 | `api2.aigcbest.top` | ¥2.73 | $0.78 / $3.9 | 3.5 | 通用大模型 | doubao-seed-2.1-turbo |
-| 13 | `agent.tokensea.ai` | ¥3.174 | $0.434783 / $2.17391 | 7.3 | default | Doubao-Seed-2.1-turbo |
-| 14 | `api.wapq.cn` | ¥18.25 | $2.5 / $2.5 | 7.3 | default | doubao-seed-2.1-turbo |
-| 15 | `api.llm-token.cn` | ¥43.8 | $6 / $30 | 7.3 | default | doubao-seed-2.1-turbo |
-| 16 | `gpt-agent.cc` | ¥43.8 | $6 / $30 | 7.3 | default | doubao-seed-2.1-turbo |
+| 13 | `www.token8341.com` | ¥3 | $0.447607 / $2.23803 | 6.70298 | default | doubao-seed-2.1-turbo |
+| 14 | `agent.tokensea.ai` | ¥3.174 | $0.434783 / $2.17391 | 7.3 | default | Doubao-Seed-2.1-turbo |
+| 15 | `api.wapq.cn` | ¥18.25 | $2.5 / $2.5 | 7.3 | default | doubao-seed-2.1-turbo |
+| 16 | `api.llm-token.cn` | ¥43.8 | $6 / $30 | 7.3 | default | doubao-seed-2.1-turbo |
+| 17 | `gpt-agent.cc` | ¥43.8 | $6 / $30 | 7.3 | default | doubao-seed-2.1-turbo |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

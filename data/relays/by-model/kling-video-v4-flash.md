@@ -1,6 +1,6 @@
 # kling-video-v4-flash
 
-> 59 站提供 · 正常价 59 站 · 名义中位价 **$0.01235**/次 · 实付中位价 **¥0.08259**/次（59 站公开充值价） · 推算，未对账
+> 60 站提供 · 正常价 60 站 · 名义中位价 **$0.01235**/次 · 实付中位价 **¥0.08259**/次（60 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,13 +53,13 @@
 | 41 | `api.videocaptioner.cn` | ¥0.1017 | $0.0152 | 6.68752 | Kling-3 | kling-video-v4-flash |
 | 42 | `wodapis.com` | ¥0.1048 | $0.015675 | 6.68752 | Kling-3 | kling-video-v4-flash |
 | 43 | `api.nixapi.com` | ¥0.1074 | $0.016055 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 44 | `aiwuje.com` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 45 | `api.cursorai.art` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 46 | `api.echoflowai.cc` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 47 | `api.n1n.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 48 | `api.quickrouter.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 49 | `llm-api.net` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 50 | `wellapi.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 44 | `api.levogat.com` | ¥0.1136 | $0.017 | 6.68274 | Kling-2 | kling-video-v4-flash |
+| 45 | `aiwuje.com` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 46 | `api.cursorai.art` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 47 | `api.echoflowai.cc` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 48 | `api.n1n.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 49 | `api.quickrouter.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 50 | `llm-api.net` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
 
-> 另有 9 站未列出。
+> 另有 10 站未列出。
 

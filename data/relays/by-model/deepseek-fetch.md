@@ -1,6 +1,6 @@
 # deepseek-fetch
 
-> 51 站提供 · 正常价 7 站 · 名义中位价 **$0.12**/1M 输入 · 推算，未对账
+> 52 站提供 · 正常价 7 站 · 名义中位价 **$0.12**/1M 输入 · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -16,4 +16,4 @@
 | 6 | `sub.sixoner.com` | $0.132 / $0.396 | Deepseek 官key | 0.3 | deepseek-fetch |
 | 7 | `ciyuan.fast` | $1.08 / $4.32 | Deepseek专线 | 3.6 | deepseek-fetch |
 
-> 44 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 45 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

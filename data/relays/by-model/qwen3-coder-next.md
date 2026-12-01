@@ -1,6 +1,6 @@
 # qwen3-coder-next
 
-> 49 站提供 · 正常价 22 站 · 名义中位价 **$0.191308**/1M 输入 · 实付中位价 **¥0.803**/1M 输入（19 站公开充值价） · 推算，未对账
+> 50 站提供 · 正常价 23 站 · 名义中位价 **$0.198**/1M 输入 · 实付中位价 **¥0.8215**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,10 +25,11 @@
 | 13 | `ai.mowen.vip` | ¥0.9955 | $0.148915 / $0.595659 | 6.68494 | default | Qwen3-Coder-Next |
 | 14 | `api.tacklekey.com` | ¥1.348 | $0.184615 / $1.23077 | 7.3 | default | qwen/qwen3-coder-next |
 | 15 | `ai2.qiqiai.top` | ¥1.445 | $0.198 / $1.44 | 7.3 | 官方合作渠道 | qwen/qwen3-coder-next |
-| 16 | `tokenfree.cc` | ¥2.19 | $0.3 / $1.2 | 7.3 | default | kr/qwen3-coder-next |
-| 17 | `api.qinzhiai.com` | ¥3.066 | $0.42 / $2.8 | 7.3 | openrouter | qwen/qwen3-coder-next |
-| 18 | `codeyy.top` | ¥7.3 | $1 / $4 | 7.3 | default | qwen3-coder-next |
-| 19 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-coder-next |
+| 16 | `www.token8341.com` | ¥1.875 | $0.279754 / $0.439606 | 6.70298 | default | qwen3-coder-next |
+| 17 | `tokenfree.cc` | ¥2.19 | $0.3 / $1.2 | 7.3 | default | kr/qwen3-coder-next |
+| 18 | `api.qinzhiai.com` | ¥3.066 | $0.42 / $2.8 | 7.3 | openrouter | qwen/qwen3-coder-next |
+| 19 | `codeyy.top` | ¥7.3 | $1 / $4 | 7.3 | default | qwen3-coder-next |
+| 20 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-coder-next |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

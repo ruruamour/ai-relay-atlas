@@ -1,6 +1,6 @@
 # o3-mini
 
-> 342 站提供 · 正常价 242 站 · 名义中位价 **$1.1**/1M 输入 · 实付中位价 **¥1.704**/1M 输入（218 站公开充值价） · 推算，未对账
+> 343 站提供 · 正常价 243 站 · 名义中位价 **$1.1**/1M 输入 · 实付中位价 **¥1.65**/1M 输入（219 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -46,22 +46,22 @@
 | 34 | `n.lconai.com` | ¥0.55 | $0.55 / $2.2 | 1 | A1 | o3-mini |
 | 35 | `newapi.link` | ¥0.55 | $0.55 / $2.2 | 1 | default | o3-mini |
 | 36 | `proaiapi.tech` | ¥0.572 | $0.572 / $2.288 | 1 | default | o3-mini |
-| 37 | `aiwuje.com` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 38 | `api.cursorai.art` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 39 | `api.echoflowai.cc` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 40 | `api.n1n.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 41 | `api.quickrouter.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 42 | `llm-api.net` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 43 | `wellapi.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 44 | `token173.net` | ¥0.6475 | $0.0968 / $0.3872 | 6.68934 | Azure-Gpt-1 | o3-mini |
-| 45 | `thousandengine.com` | ¥0.6587 | $0.098494 / $0.393976 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 46 | `jeniya.cn` | ¥0.6797 | $0.10164 / $0.40656 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 47 | `quanzil.com` | ¥0.6797 | $0.10164 / $0.40656 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 48 | `apipro.maynor1024.live` | ¥0.7121 | $0.10648 / $0.42592 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 49 | `linoapi.com` | ¥0.7121 | $0.10648 / $0.42592 | 6.68752 | Azure-Gpt-1 | o3-mini |
-| 50 | `linoroute.com` | ¥0.7121 | $0.10648 / $0.42592 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 37 | `api.levogat.com` | ¥0.6469 | $0.0968 / $0.3872 | 6.68274 | Azure-Gpt-1 | o3-mini |
+| 38 | `aiwuje.com` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 39 | `api.cursorai.art` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 40 | `api.echoflowai.cc` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 41 | `api.n1n.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 42 | `api.quickrouter.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 43 | `llm-api.net` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 44 | `wellapi.ai` | ¥0.6474 | $0.0968 / $0.3872 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 45 | `token173.net` | ¥0.6475 | $0.0968 / $0.3872 | 6.68934 | Azure-Gpt-1 | o3-mini |
+| 46 | `thousandengine.com` | ¥0.6587 | $0.098494 / $0.393976 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 47 | `jeniya.cn` | ¥0.6797 | $0.10164 / $0.40656 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 48 | `quanzil.com` | ¥0.6797 | $0.10164 / $0.40656 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 49 | `apipro.maynor1024.live` | ¥0.7121 | $0.10648 / $0.42592 | 6.68752 | Azure-Gpt-1 | o3-mini |
+| 50 | `linoapi.com` | ¥0.7121 | $0.10648 / $0.42592 | 6.68752 | Azure-Gpt-1 | o3-mini |
 
-> 另有 168 站未列出。
+> 另有 169 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

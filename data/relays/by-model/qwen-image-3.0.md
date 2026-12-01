@@ -1,6 +1,6 @@
 # qwen-image-3.0
 
-> 110 站提供 · 正常价 85 站 · 名义中位价 **$0.00198825**/次 · 实付中位价 **¥0.01259**/次（83 站公开充值价） · 推算，未对账
+> 111 站提供 · 正常价 86 站 · 名义中位价 **$0.00196472**/次 · 实付中位价 **¥0.0122**/次（84 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,25 +43,25 @@
 | 31 | `nodapi.com` | ¥0.01039 | $0.00155295 | 6.68934 | Alibaba-image-2 | qwen-image-3.0 |
 | 32 | `layso.ai` | ¥0.01051 | $0.0105148 | 1 | Alibaba-image-2 | qwen-image-3.0 |
 | 33 | `anyaigc.ai` | ¥0.01062 | $0.00158825 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 34 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 35 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 36 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Alibaba-image-2 | qwen-image-3.0 |
-| 37 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 38 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 39 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 40 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 41 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Alibaba-image-2 | qwen-image-3.0 |
-| 42 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 43 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 44 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 45 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 46 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 47 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 48 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 49 | `api.quickrouter.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
-| 50 | `llm-api.net` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 34 | `api.levogat.com` | ¥0.01069 | $0.0016 | 6.68274 | Alibaba-image-2 | qwen-image-3.0 |
+| 35 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 36 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 37 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Alibaba-image-2 | qwen-image-3.0 |
+| 38 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 39 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 40 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 41 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 42 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Alibaba-image-2 | qwen-image-3.0 |
+| 43 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 44 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 45 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 46 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 47 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 48 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 49 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
+| 50 | `api.quickrouter.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Alibaba-image-2 | qwen-image-3.0 |
 
-> 另有 33 站未列出。
+> 另有 34 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

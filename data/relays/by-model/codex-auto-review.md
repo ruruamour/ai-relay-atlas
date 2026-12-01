@@ -1,6 +1,6 @@
 # codex-auto-review
 
-> 1175 站提供 · 正常价 676 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（525 站公开充值价） · 推算，未对账
+> 1181 站提供 · 正常价 680 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（528 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,58 +10,58 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `ai.furry.vg` | ¥0.03 | $0.03 / $0.18 | 1 | CodexPro | codex-auto-review |
-| 2 | `nikoapi.xyz` | ¥0.03 | $0.03 / $0.18 | 1 | codex-混池 | codex-auto-review |
-| 3 | `zl.wonderful.edu.kg` | ¥0.032 | $0.032 / $0.192 | 1 | 速度专线 | codex-auto-review |
-| 4 | `cf.a-piko.top` | ¥0.034 | $0.034 / $2.55 | 1 | Codex-pro-企业 | codex-auto-review |
-| 5 | `jojocode.com` | ¥0.034 | $0.034 / $0.204 | 1 | CodexPlus | codex-auto-review |
-| 6 | `dragon3api.com` | ¥0.036 | $0.036 / $0.216 | 1 | gpt-pro | codex-auto-review |
-| 7 | `8yes.cc` | ¥0.04 | $0.04 / $0.24 | 1 | gpt-pro号池 | codex-auto-review |
-| 8 | `api.lukyface.com` | ¥0.04 | $0.04 / $0.24 | 1 | pro号池 | codex-auto-review |
-| 9 | `api.relyx.cc` | ¥0.04 | $0.04 / $0.24 | 1 | Codex 混池 | codex-auto-review |
-| 10 | `longjinapi.com` | ¥0.04 | $0.04 / $0.24 | 1 | codex | codex-auto-review |
-| 11 | `unassigned.top` | ¥0.04 | $0.04 / $0.24 | 1 | gpt不降智 | codex-auto-review |
-| 12 | `www.hotapi.top` | ¥0.04 | $0.04 / $0.24 | 1 | gpt 3 | codex-auto-review |
-| 13 | `api.yjs.im` | ¥0.045 | $0.045 / $0.27 | 1 | Gpt-Undegraded | codex-auto-review |
-| 14 | `api.zhehentiaohe.cn` | ¥0.048 | $0.048 / $0.288 | 1 | default | codex-auto-review |
-| 15 | `api.ccmin.ai` | ¥0.05 | $0.05 / $0.3 | 1 | GPT | codex-auto-review |
-| 16 | `autorouter.top` | ¥0.05 | $0.05 / $0.3 | 1 | gpt-pro | codex-auto-review |
-| 17 | `gravityrouter.com` | ¥0.06 | $0.06 / $0.36 | 1 | GPT-优惠分组-01 | codex-auto-review |
-| 18 | `oai.sb` | ¥0.06 | $0.06 / $0.36 | 1 | 【GPT】plus/team炸弹车混合分组 | codex-auto-review |
-| 19 | `b.kr777.top` | ¥0.06563 | $0.065625 / $0.525 | 1 | gpt-plus | codex-auto-review |
-| 20 | `newapi-jp.qianye.host` | ¥0.0675 | $0.0375 / $0.225 | 1.8 | 促销-GPT分组 | codex-auto-review |
-| 21 | `newapi.qianqianye.com` | ¥0.0675 | $0.0375 / $0.225 | 1.8 | 促销-GPT分组 | codex-auto-review |
-| 22 | `api3.kscsnkli.site` | ¥0.07 | $0.07 / $0.42 | 1 | GPT 1-4 | codex-auto-review |
-| 23 | `ccapi.us` | ¥0.07 | $0.07 / $0.56 | 1 | GPT | codex-auto-review |
-| 24 | `hiapi.top` | ¥0.07 | $0.07 / $0.42 | 1 | GPT低价 | codex-auto-review |
-| 25 | `www.dayueai.fun` | ¥0.07 | $0.07 / $0.07 | 1 | GPT 企业充值50w 超额满载 pro | codex-auto-review |
-| 26 | `c.937ai.chat` | ¥0.08 | $0.08 / $0.48 | 1 | GPT Pro | codex-auto-review |
-| 27 | `first-api.com` | ¥0.08 | $0.08 / $0.08 | 1 | GPT Pro《稳定》 | codex-auto-review |
-| 28 | `api.suanniao.shop` | ¥0.0825 | $0.0825 / $0.33 | 1 | Codex Plus 号池 | codex-auto-review |
-| 29 | `api.zdzui.xyz` | ¥0.0896 | $0.0896 / $0.0896 | 1 | GPT官key(稳定不降智） | codex-auto-review |
-| 30 | `api.shuaiapi.com` | ¥0.09 | $0.09 / $0.54 | 1 | 【GPT】plus分组 | codex-auto-review |
-| 31 | `cdn.hlool.top` | ¥0.09 | $0.09 / $0.54 | 1 | 【GPT】plus分组 | codex-auto-review |
-| 32 | `4router.net` | ¥0.1 | $0.1 / $0.6 | 1 | GptHyper | codex-auto-review |
-| 33 | `api.feng.cx` | ¥0.1 | $0.1 / $0.1 | 1 | codex | codex-auto-review |
-| 34 | `beehears.com` | ¥0.1 | $0.1 / $0.4 | 1 | 🆙 GPT - Codex | codex-auto-review |
-| 35 | `cc.anyroute.io` | ¥0.1 | $0.1 / $0.6 | 1 | GPT - Pro | codex-auto-review |
-| 36 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.4 | 1 | 🆙 GPT - Codex | codex-auto-review |
-| 37 | `zl.yyapi.cloud` | ¥0.1 | $0.1 / $1.2 | 1 | codex-plus | codex-auto-review |
-| 38 | `code.aigcpro.org` | ¥0.1125 | $0.1125 / $0.675 | 1 | gpt混池 | codex-auto-review |
-| 39 | `orange-ai.online` | ¥0.12 | $0.12 / $0.72 | 1 | 🍊-GPT-Sale (0.06-0.1) | codex-auto-review |
-| 40 | `ai.711ev.com` | ¥0.1275 | $0.1275 / $0.765 | 1 | 【GPT】Plus号池-稳定 | codex-auto-review |
-| 41 | `apibasis.com` | ¥0.1313 | $0.13125 / $1.05 | 1 | GPT 优惠 | codex-auto-review |
-| 42 | `freegiand.com` | ¥0.14 | $0.14 / $1.12 | 1 | GPTPlus | codex-auto-review |
-| 43 | `api.staryears.net` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro[不允许破限] | codex-auto-review |
-| 44 | `www.ggwk1.online` | ¥0.15 | $0.15 / $1.2 | 1 | codex分组 | codex-auto-review |
-| 45 | `zen-ai.top` | ¥0.15 | $0.15 / $0.9 | 1 | codex | codex-auto-review |
-| 46 | `api.tokenbits.net` | ¥0.16 | $0.16 / $2.4 | 1 | codex-plus | codex-auto-review |
-| 47 | `moyuu.cc` | ¥0.1625 | $0.1625 / $0.975 | 1 | codex_1111 | codex-auto-review |
-| 48 | `yetoken.vip` | ¥0.175 | $0.175 / $1.05 | 1 | E2-标准组 | codex-auto-review |
-| 49 | `api.muzeai.top` | ¥0.18 | $0.18 / $1.08 | 1 | codex_pro | codex-auto-review |
-| 50 | `api.xwsz.top` | ¥0.1875 | $0.1875 / $1.125 | 1 | codex1 | codex-auto-review |
+| 1 | `mirgo.top` | ¥0.026 | $0.026 / $1.95 | 1 | Codex-plus | codex-auto-review |
+| 2 | `ai.furry.vg` | ¥0.03 | $0.03 / $0.18 | 1 | CodexPro | codex-auto-review |
+| 3 | `nikoapi.xyz` | ¥0.03 | $0.03 / $0.18 | 1 | codex-混池 | codex-auto-review |
+| 4 | `zl.wonderful.edu.kg` | ¥0.032 | $0.032 / $0.192 | 1 | 速度专线 | codex-auto-review |
+| 5 | `cf.a-piko.top` | ¥0.034 | $0.034 / $2.55 | 1 | Codex-pro-企业 | codex-auto-review |
+| 6 | `jojocode.com` | ¥0.034 | $0.034 / $0.204 | 1 | CodexPlus | codex-auto-review |
+| 7 | `dragon3api.com` | ¥0.036 | $0.036 / $0.216 | 1 | gpt-pro | codex-auto-review |
+| 8 | `8yes.cc` | ¥0.04 | $0.04 / $0.24 | 1 | gpt-pro号池 | codex-auto-review |
+| 9 | `api.lukyface.com` | ¥0.04 | $0.04 / $0.24 | 1 | pro号池 | codex-auto-review |
+| 10 | `api.relyx.cc` | ¥0.04 | $0.04 / $0.24 | 1 | Codex 混池 | codex-auto-review |
+| 11 | `longjinapi.com` | ¥0.04 | $0.04 / $0.24 | 1 | codex | codex-auto-review |
+| 12 | `unassigned.top` | ¥0.04 | $0.04 / $0.24 | 1 | gpt不降智 | codex-auto-review |
+| 13 | `www.hotapi.top` | ¥0.04 | $0.04 / $0.24 | 1 | gpt 3 | codex-auto-review |
+| 14 | `api.yjs.im` | ¥0.045 | $0.045 / $0.27 | 1 | Gpt-Undegraded | codex-auto-review |
+| 15 | `api.zhehentiaohe.cn` | ¥0.048 | $0.048 / $0.288 | 1 | default | codex-auto-review |
+| 16 | `api.ccmin.ai` | ¥0.05 | $0.05 / $0.3 | 1 | GPT | codex-auto-review |
+| 17 | `autorouter.top` | ¥0.05 | $0.05 / $0.3 | 1 | gpt-pro | codex-auto-review |
+| 18 | `gravityrouter.com` | ¥0.06 | $0.06 / $0.36 | 1 | GPT-优惠分组-01 | codex-auto-review |
+| 19 | `oai.sb` | ¥0.06 | $0.06 / $0.36 | 1 | 【GPT】plus/team炸弹车混合分组 | codex-auto-review |
+| 20 | `b.kr777.top` | ¥0.06563 | $0.065625 / $0.525 | 1 | gpt-plus | codex-auto-review |
+| 21 | `newapi-jp.qianye.host` | ¥0.0675 | $0.0375 / $0.225 | 1.8 | 促销-GPT分组 | codex-auto-review |
+| 22 | `newapi.qianqianye.com` | ¥0.0675 | $0.0375 / $0.225 | 1.8 | 促销-GPT分组 | codex-auto-review |
+| 23 | `api3.kscsnkli.site` | ¥0.07 | $0.07 / $0.42 | 1 | GPT 1-4 | codex-auto-review |
+| 24 | `ccapi.us` | ¥0.07 | $0.07 / $0.56 | 1 | GPT | codex-auto-review |
+| 25 | `hiapi.top` | ¥0.07 | $0.07 / $0.42 | 1 | GPT低价 | codex-auto-review |
+| 26 | `www.dayueai.fun` | ¥0.07 | $0.07 / $0.07 | 1 | GPT 企业充值50w 超额满载 pro | codex-auto-review |
+| 27 | `c.937ai.chat` | ¥0.08 | $0.08 / $0.48 | 1 | GPT Pro | codex-auto-review |
+| 28 | `first-api.com` | ¥0.08 | $0.08 / $0.08 | 1 | GPT Pro《稳定》 | codex-auto-review |
+| 29 | `api.suanniao.shop` | ¥0.0825 | $0.0825 / $0.33 | 1 | Codex Plus 号池 | codex-auto-review |
+| 30 | `api.zdzui.xyz` | ¥0.0896 | $0.0896 / $0.0896 | 1 | GPT官key(稳定不降智） | codex-auto-review |
+| 31 | `api.shuaiapi.com` | ¥0.09 | $0.09 / $0.54 | 1 | 【GPT】plus分组 | codex-auto-review |
+| 32 | `cdn.hlool.top` | ¥0.09 | $0.09 / $0.54 | 1 | 【GPT】plus分组 | codex-auto-review |
+| 33 | `4router.net` | ¥0.1 | $0.1 / $0.6 | 1 | GptHyper | codex-auto-review |
+| 34 | `api.feng.cx` | ¥0.1 | $0.1 / $0.1 | 1 | codex | codex-auto-review |
+| 35 | `beehears.com` | ¥0.1 | $0.1 / $0.4 | 1 | 🆙 GPT - Codex | codex-auto-review |
+| 36 | `cc.anyroute.io` | ¥0.1 | $0.1 / $0.6 | 1 | GPT - Pro | codex-auto-review |
+| 37 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.4 | 1 | 🆙 GPT - Codex | codex-auto-review |
+| 38 | `zl.yyapi.cloud` | ¥0.1 | $0.1 / $1.2 | 1 | codex-plus | codex-auto-review |
+| 39 | `code.aigcpro.org` | ¥0.1125 | $0.1125 / $0.675 | 1 | gpt混池 | codex-auto-review |
+| 40 | `orange-ai.online` | ¥0.12 | $0.12 / $0.72 | 1 | 🍊-GPT-Sale (0.06-0.1) | codex-auto-review |
+| 41 | `ai.711ev.com` | ¥0.1275 | $0.1275 / $0.765 | 1 | 【GPT】Plus号池-稳定 | codex-auto-review |
+| 42 | `apibasis.com` | ¥0.1313 | $0.13125 / $1.05 | 1 | GPT 优惠 | codex-auto-review |
+| 43 | `freegiand.com` | ¥0.14 | $0.14 / $1.12 | 1 | GPTPlus | codex-auto-review |
+| 44 | `api.staryears.net` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro[不允许破限] | codex-auto-review |
+| 45 | `www.ggwk1.online` | ¥0.15 | $0.15 / $1.2 | 1 | codex分组 | codex-auto-review |
+| 46 | `zen-ai.top` | ¥0.15 | $0.15 / $0.9 | 1 | codex | codex-auto-review |
+| 47 | `api.tokenbits.net` | ¥0.16 | $0.16 / $2.4 | 1 | codex-plus | codex-auto-review |
+| 48 | `moyuu.cc` | ¥0.1625 | $0.1625 / $0.975 | 1 | codex_1111 | codex-auto-review |
+| 49 | `yetoken.vip` | ¥0.175 | $0.175 / $1.05 | 1 | E2-标准组 | codex-auto-review |
+| 50 | `api.muzeai.top` | ¥0.18 | $0.18 / $1.08 | 1 | codex_pro | codex-auto-review |
 
-> 另有 475 站未列出。
+> 另有 478 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `chain888.vip` | $0.08 / $0.48 | Pro 官方充值 【最稳、最快、最强】推荐！ | 0.2 | codex-auto-review |
 | 50 | `kukuai.ai` | $0.087852 / $0.439248 | 线路22 | 1 | codex-auto-review |
 
-> 另有 101 站未列出。
+> 另有 102 站未列出。
 
-> 499 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 501 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

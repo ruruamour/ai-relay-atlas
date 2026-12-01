@@ -1,6 +1,6 @@
 # claude-3-5-haiku
 
-> 202 站提供 · 正常价 173 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（131 站公开充值价） · 推算，未对账
+> 204 站提供 · 正常价 175 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `dev.novaapi.ai` | ¥1 | $1 / $5 | 1 | default | claude-3-5-haiku-20241022 |
 | 43 | `newapi.link` | ¥1 | $1 / $5 | 1 | default | claude-3-5-haiku-20241022 |
 | 44 | `newapi.zone` | ¥1 | $1 / $1 | 1 | default | claude-3-5-haiku-20241022 |
-| 45 | `botcf.com` | ¥1.024 | $1.024 / $5.12 | 1 | 💻claude-max-claudecode | claude-3-5-haiku-20241022 |
-| 46 | `xn--15q04w3tg4kio0a.com` | ¥1.024 | $1.024 / $5.12 | 1 | 💻claude-max-claudecode | claude-3-5-haiku-20241022 |
-| 47 | `api.aitokensflux.com` | ¥1.2 | $1.2 / $6 | 1 | claude | claude-3-5-haiku-20241022 |
-| 48 | `api.ocoolai.com` | ¥1.2 | $1.2 / $6 | 1 | default | claude-3-5-haiku-20241022 |
-| 49 | `cc.anyroute.io` | ¥1.2 | $1.2 / $6 | 1 | CC - Antigravity/Cursor | claude-3-5-haiku-20241022 |
-| 50 | `monking.ai` | ¥1.2 | $1.2 / $6 | 1 | Claudecode-求稳分组 | claude-3-5-haiku-20241022 |
+| 45 | `newapi.xingqiaoapi.cn` | ¥1.012 | $1.012 / $5.06 | 1 | CC MAX | claude-3-5-haiku-20241022 |
+| 46 | `botcf.com` | ¥1.024 | $1.024 / $5.12 | 1 | 💻claude-max-claudecode | claude-3-5-haiku-20241022 |
+| 47 | `xn--15q04w3tg4kio0a.com` | ¥1.024 | $1.024 / $5.12 | 1 | 💻claude-max-claudecode | claude-3-5-haiku-20241022 |
+| 48 | `api.aitokensflux.com` | ¥1.2 | $1.2 / $6 | 1 | claude | claude-3-5-haiku-20241022 |
+| 49 | `api.ocoolai.com` | ¥1.2 | $1.2 / $6 | 1 | default | claude-3-5-haiku-20241022 |
+| 50 | `cc.anyroute.io` | ¥1.2 | $1.2 / $6 | 1 | CC - Antigravity/Cursor | claude-3-5-haiku-20241022 |
 
-> 另有 81 站未列出。
+> 另有 83 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

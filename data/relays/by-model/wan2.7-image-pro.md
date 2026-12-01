@@ -1,6 +1,6 @@
 # wan2.7-image-pro
 
-> 136 站提供 · 正常价 108 站 · 名义中位价 **$0.65**/次 · 实付中位价 **¥0.455**/次（53 站公开充值价） · 推算，未对账
+> 137 站提供 · 正常价 109 站 · 名义中位价 **$0.65**/次 · 实付中位价 **¥0.455**/次（54 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -35,33 +35,33 @@
 | 23 | `layso.ai` | ¥0.4301 | $0.43015 | 1 | Alibaba-image-1 | wan2.7-image-pro |
 | 24 | `fluxapi.top` | ¥0.4476 | $0.0669123 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
 | 25 | `ai-one.vip` | ¥0.45 | $0.9 | 0.5 | China | wan2.7-image-pro |
-| 26 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | wan2.7-image-pro |
-| 27 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | wan2.7-image-pro |
-| 28 | `synthapi.asia` | ¥0.4567 | $0.06256 | 7.3 | 视频模型聚合 | wan2.7-image-pro |
-| 29 | `open.cherryin.ai` | ¥0.4644 | $0.0684932 | 6.78 | default | wan/wan2.7-image-pro |
-| 30 | `new.aigc2d.com` | ¥0.4794 | $0.0716917 | 6.68752 | Alibaba-image-1 | wan2.7-image-pro |
-| 31 | `oyy-ai.xyz` | ¥0.4796 | $0.0716917 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
-| 32 | `express-ent-admin.cherryin.net` | ¥0.4932 | $0.0684932 | 7.2 | default | wan/wan2.7-image-pro |
-| 33 | `api.wanapis.com` | ¥0.495 | $0.495 | 1 | default | wan2.7-image-pro |
-| 34 | `aiapihub.net` | ¥0.5 | $0.5 | 1 | default | Wan2.7-Image-Pro |
-| 35 | `ainb.space` | ¥0.5 | $0.5 | 1 | China | wan2.7-image-pro |
-| 36 | `tokencross.cn` | ¥0.5 | $0.5 | 1 | default | wan2.7-image-pro |
-| 37 | `ai-model.chinaz.net` | ¥0.5 | $0.0684932 | 7.3 | default | wan2.7-image-pro |
-| 38 | `supertoken.pro` | ¥0.5 | $0.0685 | 7.3 | 万象 | wan2.7-image-pro |
-| 39 | `ai.zan.top` | ¥0.502 | $0.068761 | 7.3 | default | wan2.7-image-pro |
-| 40 | `cn.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
-| 41 | `flynn.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
-| 42 | `mario.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
-| 43 | `sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
-| 44 | `linksapi.cn` | ¥0.6154 | $0.7692 | 0.8 | 国产生图 | wan2.7-image-pro |
-| 45 | `api.n1n.ai` | ¥0.6393 | $0.095589 | 6.68752 | Alibaba-image-1 | wan2.7-image-pro |
-| 46 | `token173.net` | ¥0.6394 | $0.095589 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
-| 47 | `new.foxi-api.cn` | ¥0.65 | $0.65 | 1 | default | wan2.7-image-pro |
-| 48 | `tokenworldapi.com` | ¥0.75 | $0.75 | 1 | default | wan2.7-image-pro |
-| 49 | `www.yibuapi.cn` | ¥0.75 | $0.5 | 1.5 | claude-code | wan2.7-image-pro |
-| 50 | `api.34ku.com` | ¥0.845 | $0.845 | 1 | default | wan2.7-image-pro |
+| 26 | `ai.wisech.com` | ¥0.45 | $0.45 | 1 | default | wan2.7-image-pro |
+| 27 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | wan2.7-image-pro |
+| 28 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | wan2.7-image-pro |
+| 29 | `synthapi.asia` | ¥0.4567 | $0.06256 | 7.3 | 视频模型聚合 | wan2.7-image-pro |
+| 30 | `open.cherryin.ai` | ¥0.4644 | $0.0684932 | 6.78 | default | wan/wan2.7-image-pro |
+| 31 | `new.aigc2d.com` | ¥0.4794 | $0.0716917 | 6.68752 | Alibaba-image-1 | wan2.7-image-pro |
+| 32 | `oyy-ai.xyz` | ¥0.4796 | $0.0716917 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
+| 33 | `express-ent-admin.cherryin.net` | ¥0.4932 | $0.0684932 | 7.2 | default | wan/wan2.7-image-pro |
+| 34 | `api.wanapis.com` | ¥0.495 | $0.495 | 1 | default | wan2.7-image-pro |
+| 35 | `aiapihub.net` | ¥0.5 | $0.5 | 1 | default | Wan2.7-Image-Pro |
+| 36 | `ainb.space` | ¥0.5 | $0.5 | 1 | China | wan2.7-image-pro |
+| 37 | `tokencross.cn` | ¥0.5 | $0.5 | 1 | default | wan2.7-image-pro |
+| 38 | `ai-model.chinaz.net` | ¥0.5 | $0.0684932 | 7.3 | default | wan2.7-image-pro |
+| 39 | `supertoken.pro` | ¥0.5 | $0.0685 | 7.3 | 万象 | wan2.7-image-pro |
+| 40 | `ai.zan.top` | ¥0.502 | $0.068761 | 7.3 | default | wan2.7-image-pro |
+| 41 | `cn.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
+| 42 | `flynn.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
+| 43 | `mario.sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
+| 44 | `sandbox.dogrouter.ai` | ¥0.5475 | $0.075 | 7.3 | default | wan2.7-image-pro |
+| 45 | `linksapi.cn` | ¥0.6154 | $0.7692 | 0.8 | 国产生图 | wan2.7-image-pro |
+| 46 | `api.n1n.ai` | ¥0.6393 | $0.095589 | 6.68752 | Alibaba-image-1 | wan2.7-image-pro |
+| 47 | `token173.net` | ¥0.6394 | $0.095589 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
+| 48 | `new.foxi-api.cn` | ¥0.65 | $0.65 | 1 | default | wan2.7-image-pro |
+| 49 | `tokenworldapi.com` | ¥0.75 | $0.75 | 1 | default | wan2.7-image-pro |
+| 50 | `www.yibuapi.cn` | ¥0.75 | $0.5 | 1.5 | claude-code | wan2.7-image-pro |
 
-> 另有 3 站未列出。
+> 另有 4 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

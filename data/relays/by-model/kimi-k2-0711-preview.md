@@ -1,6 +1,6 @@
 # kimi-k2-0711-preview
 
-> 156 站提供 · 正常价 83 站 · 名义中位价 **$0.297**/1M 输入 · 实付中位价 **¥1.806**/1M 输入（80 站公开充值价） · 推算，未对账
+> 157 站提供 · 正常价 84 站 · 名义中位价 **$0.3006**/1M 输入 · 实付中位价 **¥1.806**/1M 输入（81 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `api.videocaptioner.cn` | ¥1.926 | $0.288 / $1.152 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
 | 44 | `wodapis.com` | ¥1.986 | $0.297 / $1.188 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
 | 45 | `api.nixapi.com` | ¥2.034 | $0.3042 / $1.2168 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
-| 46 | `aiwuje.com` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
-| 47 | `api.cursorai.art` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
-| 48 | `api.echoflowai.cc` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
-| 49 | `api.n1n.ai` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
-| 50 | `api.quickrouter.ai` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
+| 46 | `api.levogat.com` | ¥2.406 | $0.36 / $1.44 | 6.68274 | Self-Deployed-1 | kimi-k2-0711-preview |
+| 47 | `aiwuje.com` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
+| 48 | `api.cursorai.art` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
+| 49 | `api.echoflowai.cc` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
+| 50 | `api.n1n.ai` | ¥2.408 | $0.36 / $1.44 | 6.68752 | Self-Deployed-1 | kimi-k2-0711-preview |
 
-> 另有 30 站未列出。
+> 另有 31 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

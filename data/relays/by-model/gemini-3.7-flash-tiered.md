@@ -1,6 +1,6 @@
 # gemini-3.7-flash-tiered
 
-> 77 站提供 · 正常价 48 站 · 名义中位价 **$0.2925**/1M 输入 · 实付中位价 **¥0.2625**/1M 输入（26 站公开充值价） · 推算，未对账
+> 79 站提供 · 正常价 49 站 · 名义中位价 **$0.285**/1M 输入 · 实付中位价 **¥0.2625**/1M 输入（27 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,25 +17,26 @@
 | 5 | `momoapi.xin` | ¥0.165 | $0.165 / $0.825 | 1 | gemini02 | gemini-3.7-flash-tiered |
 | 6 | `api.liangrekui.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | C gemeni-antigravity（反重力） | gemini-3.7-flash-tiered |
 | 7 | `api.yuaiapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini | gemini-3.7-flash-tiered |
-| 8 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash-tiered |
-| 9 | `ai.bytonsec.com` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash-tiered |
-| 10 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.7-flash-tiered |
-| 11 | `botcf.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.7-flash-tiered |
-| 12 | `xn--15q04w3tg4kio0a.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.7-flash-tiered |
-| 13 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.7-flash-tiered |
-| 14 | `www.youzi11.com` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini | gemini-3.7-flash-tiered |
-| 15 | `api.cloudpass.space` | ¥0.2678 | $0.2625 / $1.3125 | 1.02 | Gemini | gemini-3.7-flash-tiered |
-| 16 | `api.yjs.im` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-Ultra | gemini-3.7-flash-tiered |
-| 17 | `deepkey.top` | ¥0.3 | $0.3 / $1.5 | 1 | gemini-ultra | gemini-3.7-flash-tiered |
-| 18 | `liangxinapi.top` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-cli | gemini-3.7-flash-tiered |
-| 19 | `yilian.space` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini | gemini-3.7-flash-tiered |
-| 20 | `api.1024token.xyz` | ¥0.3375 | $0.3375 / $1.6875 | 1 | Gemini | gemini-3.7-flash-tiered |
-| 21 | `www.dayueai.fun` | ¥0.36 | $0.36 / $0.9 | 1 | Gemini 4  企业充值50w  超额满载 deep | gemini-3.7-flash-tiered |
-| 22 | `api.ycapi.xyz` | ¥0.5 | $0.5 / $2.5 | 1 | gemini | gemini-3.7-flash-tiered |
-| 23 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.7-flash-tiered |
-| 24 | `code4ai.top` | ¥3.504 | $0.48 / $2.4 | 7.3 | 01a19d3d-e821-7125-8903-8544fbaa2652 | gemini-3.7-flash-tiered |
-| 25 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.7-flash-tiered |
-| 26 | `4k.128api.cn` | ¥73 | $10 / $160 | 7.3 | pro付费全模型 | gemini-3.7-flash-tiered |
+| 8 | `jiujiuapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash-tiered |
+| 9 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash-tiered |
+| 10 | `ai.bytonsec.com` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash-tiered |
+| 11 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.7-flash-tiered |
+| 12 | `botcf.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.7-flash-tiered |
+| 13 | `xn--15q04w3tg4kio0a.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.7-flash-tiered |
+| 14 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.7-flash-tiered |
+| 15 | `www.youzi11.com` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini | gemini-3.7-flash-tiered |
+| 16 | `api.cloudpass.space` | ¥0.2678 | $0.2625 / $1.3125 | 1.02 | Gemini | gemini-3.7-flash-tiered |
+| 17 | `api.yjs.im` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-Ultra | gemini-3.7-flash-tiered |
+| 18 | `deepkey.top` | ¥0.3 | $0.3 / $1.5 | 1 | gemini-ultra | gemini-3.7-flash-tiered |
+| 19 | `liangxinapi.top` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-cli | gemini-3.7-flash-tiered |
+| 20 | `yilian.space` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini | gemini-3.7-flash-tiered |
+| 21 | `api.1024token.xyz` | ¥0.3375 | $0.3375 / $1.6875 | 1 | Gemini | gemini-3.7-flash-tiered |
+| 22 | `www.dayueai.fun` | ¥0.36 | $0.36 / $0.9 | 1 | Gemini 4  企业充值50w  超额满载 deep | gemini-3.7-flash-tiered |
+| 23 | `api.ycapi.xyz` | ¥0.5 | $0.5 / $2.5 | 1 | gemini | gemini-3.7-flash-tiered |
+| 24 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.7-flash-tiered |
+| 25 | `code4ai.top` | ¥3.504 | $0.48 / $2.4 | 7.3 | 01a19d3d-e821-7125-8903-8544fbaa2652 | gemini-3.7-flash-tiered |
+| 26 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.7-flash-tiered |
+| 27 | `4k.128api.cn` | ¥73 | $10 / $160 | 7.3 | pro付费全模型 | gemini-3.7-flash-tiered |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -64,4 +65,4 @@
 | 21 | `fanapi.cbbmax.com` | $2.475 / $12.375 | C gemeni-antigravity（反重力） | 3.3 | gemini-3.7-flash-tiered |
 | 22 | `128api.cn` | $10 / $160 | pro付费全模型 | 2 | gemini-3.7-flash-tiered |
 
-> 29 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 30 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

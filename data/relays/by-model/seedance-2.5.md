@@ -1,6 +1,6 @@
 # seedance-2.5
 
-> 79 站提供 · 正常价 34 站 · 名义中位价 **$0.76**/次 · 实付中位价 **¥1.162**/次（26 站公开充值价） · 推算，未对账
+> 81 站提供 · 正常价 35 站 · 名义中位价 **$0.8**/次 · 实付中位价 **¥1.208**/次（27 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,10 +32,11 @@
 | 20 | `tokhubs.com` | ¥8.76 | $1.2 | 7.3 | auto | seedance-2.5 |
 | 21 | `api.opwan.ai` | ¥9.059 | $1.241 | 7.3 | 官方渠道 | seedance-2.5 |
 | 22 | `routerapi.net` | ¥9.99 | $9.99 | 1 | seedance | seedance-2.5 |
-| 23 | `tokendash.pro` | ¥56.94 | $7.8 | 7.3 | seedance | seedance-2.5 |
-| 24 | `na.wanxiaot.com` | ¥75 | $75 | 1 | default | seedance-2.5 |
-| 25 | `naapi.cc` | ¥75 | $75 | 1 | default | seedance-2.5 |
-| 26 | `yunwuapi.cc` | ¥80.3 | $11 | 7.3 | 视频模型分组seedance(按条计费) | seedance-2.5 |
+| 23 | `mirgo.top` | ¥36.3 | $36.3 | 1 | Seedance视频 | Seedance-2.5 |
+| 24 | `tokendash.pro` | ¥56.94 | $7.8 | 7.3 | seedance | seedance-2.5 |
+| 25 | `na.wanxiaot.com` | ¥75 | $75 | 1 | default | seedance-2.5 |
+| 26 | `naapi.cc` | ¥75 | $75 | 1 | default | seedance-2.5 |
+| 27 | `yunwuapi.cc` | ¥80.3 | $11 | 7.3 | 视频模型分组seedance(按条计费) | seedance-2.5 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -50,4 +51,4 @@
 | 7 | `foxbeeai.com` | $12 | seedance视频 | 1 | seedance-2.5 |
 | 8 | `goforai.top` | $12 | Seedance 2.5 按条计费（720p） | 1 | Seedance-2.5 |
 
-> 45 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 46 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

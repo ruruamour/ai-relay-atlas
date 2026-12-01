@@ -1,6 +1,6 @@
 # nano-banana2
 
-> 30 站提供 · 正常价 23 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.09**/次（13 站公开充值价） · 推算，未对账
+> 32 站提供 · 正常价 25 站 · 名义中位价 **$0.09**/次 · 实付中位价 **¥0.0975**/次（15 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -18,11 +18,13 @@
 | 6 | `api-sub.ip233.com` | ¥0.078 | $0.078 | 1 | default | nano-banana2-1k |
 | 7 | `fast.aifast.top` | ¥0.09 | $0.09 | 1 | Gemini画图 | nano-banana2 |
 | 8 | `sub.linkrun.org` | ¥0.0975 | $0.0975 | 1 | default | nano-banana2-1k |
-| 9 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.15 | $0.15 | 1 | default | nano-banana2 |
-| 10 | `code.aifast.top` | ¥0.1971 | $0.027 | 7.3 | Gpt画图 | nano-banana2 |
-| 11 | `zzone.cc.cd` | ¥0.8176 | $0.112 | 7.3 | 生图模型 | nano-banana2 |
-| 12 | `www.openmindapi.com` | ¥1.4 | $0.2 | 7 | default | nano-banana2 |
-| 13 | `api.3365api.cn` | ¥6.57 | $0.9 | 7.3 | 图片视频模型综合分组 | nano-banana2 |
+| 9 | `mirgo.top` | ¥0.12 | $0.12 | 1 | image生图 | nano-banana2-1k |
+| 10 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.15 | $0.15 | 1 | default | nano-banana2 |
+| 11 | `code.aifast.top` | ¥0.1971 | $0.027 | 7.3 | Gpt画图 | nano-banana2 |
+| 12 | `newapi.xingqiaoapi.cn` | ¥0.7475 | $0.7475 | 1 | 图片 稳定组pro · 按次 | nano-banana2-2k |
+| 13 | `zzone.cc.cd` | ¥0.8176 | $0.112 | 7.3 | 生图模型 | nano-banana2 |
+| 14 | `www.openmindapi.com` | ¥1.4 | $0.2 | 7 | default | nano-banana2 |
+| 15 | `api.3365api.cn` | ¥6.57 | $0.9 | 7.3 | 图片视频模型综合分组 | nano-banana2 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # muse-image
 
-> 83 站提供 · 正常价 76 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04131**/次（74 站公开充值价） · 推算，未对账
+> 84 站提供 · 正常价 77 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04132**/次（75 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `api.videocaptioner.cn` | ¥0.04721 | $0.0070592 | 6.68752 | Special-Muse-1 | muse-image |
 | 45 | `wodapis.com` | ¥0.04868 | $0.0072798 | 6.68752 | Special-Muse-1 | muse-image |
 | 46 | `api.nixapi.com` | ¥0.04986 | $0.00745628 | 6.68752 | Special-Muse-1 | muse-image |
-| 47 | `aiwuje.com` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
-| 48 | `api.cursorai.art` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
-| 49 | `api.echoflowai.cc` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
-| 50 | `api.n1n.ai` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
+| 47 | `api.levogat.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
+| 48 | `aiwuje.com` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
+| 49 | `api.cursorai.art` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
+| 50 | `api.echoflowai.cc` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
 
-> 另有 24 站未列出。
+> 另有 25 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

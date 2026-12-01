@@ -1,6 +1,6 @@
 # eleven-flash-v2
 
-> 64 站提供 · 正常价 63 站 · 名义中位价 **$32.4**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（63 站公开充值价） · 推算，未对账
+> 65 站提供 · 正常价 64 站 · 名义中位价 **$33**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -58,9 +58,9 @@
 | 46 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_flash_v2 |
 | 47 | `zx1.deepwl.net` | ¥268 | $268 / $268 | 1 | default | eleven_flash_v2 |
 | 48 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 49 | `aiwuje.com` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 50 | `api.cursorai.art` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 49 | `api.levogat.com` | ¥320.8 | $48 / $48 | 6.68274 | Eleven-1 | eleven_flash_v2 |
+| 50 | `aiwuje.com` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2 |
 
-> 另有 13 站未列出。
+> 另有 14 站未列出。
 
 > 1 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-image-2.6-flare-c
 
-> 79 站提供 · 正常价 71 站 · 名义中位价 **$0.0220608**/次 · 实付中位价 **¥0.1377**/次（71 站公开充值价） · 推算，未对账
+> 80 站提供 · 正常价 72 站 · 名义中位价 **$0.0220608**/次 · 实付中位价 **¥0.1377**/次（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,10 +57,10 @@
 | 45 | `4sapi.com` | ¥0.16 | $0.16 | 1 | default | gpt-image-2.6-flare-c |
 | 46 | `wodapis.com` | ¥0.1623 | $0.0242669 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
 | 47 | `api.nixapi.com` | ¥0.1662 | $0.0248552 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
-| 48 | `aiwuje.com` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
-| 49 | `api.cursorai.art` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
-| 50 | `api.echoflowai.cc` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
+| 48 | `api.levogat.com` | ¥0.1966 | $0.0294144 | 6.68274 | Gpt-Image-2 | gpt-image-2.6-flare-c |
+| 49 | `aiwuje.com` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
+| 50 | `api.cursorai.art` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-flare-c |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 8 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

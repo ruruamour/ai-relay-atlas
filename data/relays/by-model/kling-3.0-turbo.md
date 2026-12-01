@@ -1,6 +1,6 @@
 # kling-3.0-turbo
 
-> 146 站提供 · 正常价 125 站 · 名义中位价 **$0.017**/次 · 实付中位价 **¥0.01171**/次（71 站公开充值价） · 推算，未对账
+> 147 站提供 · 正常价 126 站 · 名义中位价 **$0.017**/次 · 实付中位价 **¥0.01212**/次（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-3.0-turbo |
 | 42 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-3.0-turbo |
 | 43 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 44 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 45 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 46 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 47 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 48 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 49 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
-| 50 | `wellapi.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 44 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-3.0-turbo |
+| 45 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 46 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 48 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
+| 50 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-3.0-turbo |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

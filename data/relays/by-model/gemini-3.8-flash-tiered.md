@@ -1,6 +1,6 @@
 # gemini-3.8-flash-tiered
 
-> 165 站提供 · 正常价 95 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.2678**/1M 输入（55 站公开充值价） · 推算，未对账
+> 167 站提供 · 正常价 96 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.2651**/1M 输入（56 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `api.yuaiapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini | gemini-3.8-flash-tiered |
 | 11 | `bajie-api.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | gemini | gemini-3.8-flash-tiered |
 | 12 | `cortexlane.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | grp_8d6ab255-6684-4f07-b7f8-b66d356706d9 | gemini-3.8-flash-tiered |
-| 13 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.8-flash-tiered |
-| 14 | `api.qfgapi.com` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-Anti | gemini-3.8-flash-tiered |
-| 15 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.8-flash-tiered |
-| 16 | `botcf.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.8-flash-tiered |
-| 17 | `deepkey.top` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.8-flash-tiered |
-| 18 | `grok101.site` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 19 | `llm-all.pro` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 20 | `synapse-ai.uk` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini Cli | gemini-3.8-flash-tiered |
-| 21 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.225 | $0.225 / $1.125 | 1 | 反重力 | gemini-3.8-flash-tiered |
-| 22 | `u-ai.me` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 23 | `www.191u.cn` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini[哈基米]反重力号[原生接口] | gemini-3.8-flash-tiered |
-| 24 | `xn--15q04w3tg4kio0a.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.8-flash-tiered |
-| 25 | `api.baorongxs.top` | ¥0.24 | $0.24 / $1.2 | 1 | E丨Gemini-1 | gemini-3.8-flash-tiered |
-| 26 | `aiapi.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 反重力 | gemini-3.8-flash-tiered |
-| 27 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.8-flash-tiered |
-| 28 | `api.cloudpass.space` | ¥0.2678 | $0.2625 / $1.3125 | 1.02 | Gemini | gemini-3.8-flash-tiered |
-| 29 | `1yapi.com` | ¥0.3 | $0.3 / $1.5 | 1 | gemini | gemini-3.8-flash-tiered |
-| 30 | `api.996444.cn` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-Anti | gemini-3.8-flash-tiered |
-| 31 | `yilian.space` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini | gemini-3.8-flash-tiered |
-| 32 | `api.1024token.xyz` | ¥0.3375 | $0.3375 / $1.6875 | 1 | Gemini | gemini-3.8-flash-tiered |
-| 33 | `api.aoenan.com` | ¥0.3375 | $0.3375 / $1.6875 | 1 | 反重力-gemini-Ultra | gemini-3.8-flash-tiered |
-| 34 | `www.dayueai.fun` | ¥0.36 | $0.36 / $0.9 | 1 | Gemini 4  企业充值50w  超额满载 deep | gemini-3.8-flash-tiered |
-| 35 | `codeworksta.com` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 36 | `codex101.cf-cdn.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 37 | `model101.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 38 | `new-cdn.dg8.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 39 | `o-ai.me` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 40 | `token101.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
-| 41 | `www.aiapikey.net` | ¥0.4725 | $0.0675 / $0.3375 | 7 | antigravity | gemini-3.8-flash-tiered |
-| 42 | `api.ycapi.xyz` | ¥0.5 | $0.5 / $2.5 | 1 | gemini | gemini-3.8-flash-tiered |
-| 43 | `ahei.asia` | ¥0.75 | $0.75 / $3.75 | 1 | Gemini | gemini-3.8-flash-tiered |
-| 44 | `api.lingzhouai.com` | ¥0.7875 | $0.1125 / $0.5625 | 7 | gemini专用分组 | gemini-3.8-flash-tiered |
-| 45 | `liangxinapi.top` | ¥0.9 | $0.9 / $4.5 | 1 | Gemini官key | gemini-3.8-flash-tiered |
-| 46 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.9375 | 7.3 | gemini（反重力逆向 ） | gemini-3.8-flash-tiered |
-| 47 | `love-long.com` | ¥1.575 | $0.225 / $1.125 | 7 | gemini-axis | gemini-3.8-flash-tiered |
-| 48 | `monetwl.com` | ¥1.643 | $0.225 / $1.125 | 7.3 | gemini | gemini-3.8-flash-tiered |
-| 49 | `code4ai.top` | ¥1.752 | $0.24 / $1.2 | 7.3 | 01a19d3d-e821-7125-8903-8544fbaa2652 | gemini-3.8-flash-tiered |
-| 50 | `us.pomoai.xyz` | ¥2.19 | $0.3 / $1.5 | 7.3 | gemini-normal | gemini-3.8-flash-tiered |
+| 13 | `jiujiuapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.8-flash-tiered |
+| 14 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.8-flash-tiered |
+| 15 | `api.qfgapi.com` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-Anti | gemini-3.8-flash-tiered |
+| 16 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.8-flash-tiered |
+| 17 | `botcf.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.8-flash-tiered |
+| 18 | `deepkey.top` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.8-flash-tiered |
+| 19 | `grok101.site` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 20 | `llm-all.pro` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 21 | `synapse-ai.uk` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini Cli | gemini-3.8-flash-tiered |
+| 22 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.225 | $0.225 / $1.125 | 1 | 反重力 | gemini-3.8-flash-tiered |
+| 23 | `u-ai.me` | ¥0.225 | $0.225 / $0.421875 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 24 | `www.191u.cn` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini[哈基米]反重力号[原生接口] | gemini-3.8-flash-tiered |
+| 25 | `xn--15q04w3tg4kio0a.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity | gemini-3.8-flash-tiered |
+| 26 | `api.baorongxs.top` | ¥0.24 | $0.24 / $1.2 | 1 | E丨Gemini-1 | gemini-3.8-flash-tiered |
+| 27 | `aiapi.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 反重力 | gemini-3.8-flash-tiered |
+| 28 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.8-flash-tiered |
+| 29 | `api.cloudpass.space` | ¥0.2678 | $0.2625 / $1.3125 | 1.02 | Gemini | gemini-3.8-flash-tiered |
+| 30 | `1yapi.com` | ¥0.3 | $0.3 / $1.5 | 1 | gemini | gemini-3.8-flash-tiered |
+| 31 | `api.996444.cn` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini-Anti | gemini-3.8-flash-tiered |
+| 32 | `yilian.space` | ¥0.3 | $0.3 / $1.5 | 1 | Gemini | gemini-3.8-flash-tiered |
+| 33 | `api.1024token.xyz` | ¥0.3375 | $0.3375 / $1.6875 | 1 | Gemini | gemini-3.8-flash-tiered |
+| 34 | `api.aoenan.com` | ¥0.3375 | $0.3375 / $1.6875 | 1 | 反重力-gemini-Ultra | gemini-3.8-flash-tiered |
+| 35 | `www.dayueai.fun` | ¥0.36 | $0.36 / $0.9 | 1 | Gemini 4  企业充值50w  超额满载 deep | gemini-3.8-flash-tiered |
+| 36 | `codeworksta.com` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 37 | `codex101.cf-cdn.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 38 | `model101.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 39 | `new-cdn.dg8.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 40 | `o-ai.me` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 41 | `token101.site` | ¥0.45 | $0.45 / $2.25 | 1 | gemini-额度计费 | gemini-3.8-flash-tiered |
+| 42 | `www.aiapikey.net` | ¥0.4725 | $0.0675 / $0.3375 | 7 | antigravity | gemini-3.8-flash-tiered |
+| 43 | `api.ycapi.xyz` | ¥0.5 | $0.5 / $2.5 | 1 | gemini | gemini-3.8-flash-tiered |
+| 44 | `ahei.asia` | ¥0.75 | $0.75 / $3.75 | 1 | Gemini | gemini-3.8-flash-tiered |
+| 45 | `api.lingzhouai.com` | ¥0.7875 | $0.1125 / $0.5625 | 7 | gemini专用分组 | gemini-3.8-flash-tiered |
+| 46 | `liangxinapi.top` | ¥0.9 | $0.9 / $4.5 | 1 | Gemini官key | gemini-3.8-flash-tiered |
+| 47 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.9375 | 7.3 | gemini（反重力逆向 ） | gemini-3.8-flash-tiered |
+| 48 | `love-long.com` | ¥1.575 | $0.225 / $1.125 | 7 | gemini-axis | gemini-3.8-flash-tiered |
+| 49 | `monetwl.com` | ¥1.643 | $0.225 / $1.125 | 7.3 | gemini | gemini-3.8-flash-tiered |
+| 50 | `code4ai.top` | ¥1.752 | $0.24 / $1.2 | 7.3 | 01a19d3d-e821-7125-8903-8544fbaa2652 | gemini-3.8-flash-tiered |
 
-> 另有 5 站未列出。
+> 另有 6 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -108,4 +108,4 @@
 | 39 | `ccmaxshop.de5.net` | $3.75 / $18.75 | gemini反重力 | 5 | gemini-3.8-flash-tiered |
 | 40 | `rurout.online` | $4 / $20 | RuRout | 1 | gemini-3.8-flash-tiered |
 
-> 70 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 71 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

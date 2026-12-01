@@ -1,6 +1,6 @@
 # gemini-3.1-flash-lite-preview
 
-> 508 站提供 · 正常价 413 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.4656**/1M 输入（354 站公开充值价） · 推算，未对账
+> 510 站提供 · 正常价 415 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.4656**/1M 输入（356 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,54 +14,54 @@
 | 2 | `byteclaude.io` | ¥0.05 | $0.05 / $0.3 | 1 | gemeni | gemini-3.1-flash-lite-preview |
 | 3 | `api.liangrekui.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | C gemeni-antigravity（反重力） | gemini-3.1-flash-lite-preview |
 | 4 | `dragtokens.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 5 | `moeapi.cloud` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite-preview |
-| 6 | `api.muxllm.com` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini对话模型 | gemini-3.1-flash-lite-preview |
-| 7 | `api.rua.chat` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini-按量 | gemini-3.1-flash-lite-preview |
-| 8 | `api.xiaoyaoxx.cn` | ¥0.075 | $0.075 / $0.45 | 1 | JC geminni | gemini-3.1-flash-lite-preview |
-| 9 | `b.kr777.top` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 10 | `botcf.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite-preview |
-| 11 | `deepkey.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini | gemini-3.1-flash-lite-preview |
-| 12 | `xn--15q04w3tg4kio0a.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite-preview |
-| 13 | `yinziapi.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-ultea | gemini-3.1-flash-lite-preview |
-| 14 | `api.ethancode.xyz` | ¥0.0875 | $0.0875 / $0.525 | 1 | gemini | gemini-3.1-flash-lite-preview |
-| 15 | `fast.unmcode.cc` | ¥0.0875 | $0.0875 / $0.525 | 1 | Gemini满血不降智 | gemini-3.1-flash-lite-preview |
-| 16 | `www.mttie.com` | ¥0.0875 | $0.0875 / $0.525 | 1 | 反重力稳定4a模型 | gemini-3.1-flash-lite-preview |
-| 17 | `www.tokenbuy.shop` | ¥0.0875 | $0.0875 / $0.525 | 1 | Gemini哈基米 | gemini-3.1-flash-lite-preview |
-| 18 | `api.cloudpass.space` | ¥0.08925 | $0.0875 / $0.525 | 1.02 | Gemini | gemini-3.1-flash-lite-preview |
-| 19 | `api.novaris.com.cn` | ¥0.09 | $0.09 / $0.9 | 1 | Gemini cli | gemini-3.1-flash-lite-preview |
-| 20 | `kfcv50.link` | ¥0.095 | $0.095 / $0.57 | 1 | gemini_cli_0401_038 | gemini-3.1-flash-lite-preview |
-| 21 | `aifast.site` | ¥0.1 | $0.1 / $0.6 | 1 | default | gemini-3.1-flash-lite-preview |
-| 22 | `otterl.com` | ¥0.1 | $0.1 / $0.6 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 23 | `yilian.space` | ¥0.1 | $0.1 / $0.6 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 24 | `api.ccode.vip` | ¥0.108 | $0.108 / $0.675 | 1 | Gemini 反重力 | gemini-3.1-flash-lite-preview |
-| 25 | `api.1024token.xyz` | ¥0.1125 | $0.1125 / $0.675 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 26 | `api.openlux.ai` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 27 | `api.relayrouter.ai` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 28 | `openlux.zhongzhuan.chat` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 29 | `ahei.asia` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini | gemini-3.1-flash-lite-preview |
-| 30 | `api.wukong.support` | ¥0.125 | $0.125 / $0.75 | 1 | gemini优质 | gemini-3.1-flash-lite-preview |
-| 31 | `api.zyai.online` | ¥0.125 | $0.125 / $0.375 | 1 | mini | gemini-3.1-flash-lite-preview |
-| 32 | `cn.jbbt.cc` | ¥0.125 | $0.125 / $0.75 | 1 | 专用gemini | gemini-3.1-flash-lite-preview |
-| 33 | `layso.ai` | ¥0.125 | $0.125 / $0.75 | 1 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 34 | `magic666.top` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-cli | gemini-3.1-flash-lite-preview |
-| 35 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 / $0.75 | 1 | 专用gemini | gemini-3.1-flash-lite-preview |
-| 36 | `origin.novai.su` | ¥0.125 | $0.125 / $0.75 | 1 | gemini ant | gemini-3.1-flash-lite-preview |
-| 37 | `ucenter.beehears.com` | ¥0.125 | $0.125 / $0.75 | 1 | 🪐 Gemini - Plus - P5 | gemini-3.1-flash-lite-preview |
-| 38 | `zl.wonderful.edu.kg` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini专线 | gemini-3.1-flash-lite-preview |
-| 39 | `zx1.deepwl.net` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-anti | gemini-3.1-flash-lite-preview |
-| 40 | `4zapi.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 41 | `aiopus.top` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 42 | `aipipe.site` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 43 | `api.anthropicricardo.club` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 44 | `api.modelyard.cc` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 45 | `api.tidewhisper-ai.xyz` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 46 | `apistudio.vip` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 47 | `dawnnode.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 48 | `tiantoken.cn` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 49 | `token.kkdmx.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
-| 50 | `www.vectronode.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 5 | `jiujiuapi.com` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite-preview |
+| 6 | `moeapi.cloud` | ¥0.0625 | $0.0625 / $0.375 | 1 | Gemini自营号池 | gemini-3.1-flash-lite-preview |
+| 7 | `api.muxllm.com` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini对话模型 | gemini-3.1-flash-lite-preview |
+| 8 | `api.rua.chat` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini-按量 | gemini-3.1-flash-lite-preview |
+| 9 | `api.xiaoyaoxx.cn` | ¥0.075 | $0.075 / $0.45 | 1 | JC geminni | gemini-3.1-flash-lite-preview |
+| 10 | `b.kr777.top` | ¥0.075 | $0.075 / $0.45 | 1 | Gemini | gemini-3.1-flash-lite-preview |
+| 11 | `botcf.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite-preview |
+| 12 | `deepkey.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini | gemini-3.1-flash-lite-preview |
+| 13 | `xn--15q04w3tg4kio0a.com` | ¥0.075 | $0.075 / $0.45 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-lite-preview |
+| 14 | `yinziapi.top` | ¥0.075 | $0.075 / $0.45 | 1 | gemini-ultea | gemini-3.1-flash-lite-preview |
+| 15 | `api.ethancode.xyz` | ¥0.0875 | $0.0875 / $0.525 | 1 | gemini | gemini-3.1-flash-lite-preview |
+| 16 | `fast.unmcode.cc` | ¥0.0875 | $0.0875 / $0.525 | 1 | Gemini满血不降智 | gemini-3.1-flash-lite-preview |
+| 17 | `www.mttie.com` | ¥0.0875 | $0.0875 / $0.525 | 1 | 反重力稳定4a模型 | gemini-3.1-flash-lite-preview |
+| 18 | `www.tokenbuy.shop` | ¥0.0875 | $0.0875 / $0.525 | 1 | Gemini哈基米 | gemini-3.1-flash-lite-preview |
+| 19 | `api.cloudpass.space` | ¥0.08925 | $0.0875 / $0.525 | 1.02 | Gemini | gemini-3.1-flash-lite-preview |
+| 20 | `api.novaris.com.cn` | ¥0.09 | $0.09 / $0.9 | 1 | Gemini cli | gemini-3.1-flash-lite-preview |
+| 21 | `kfcv50.link` | ¥0.095 | $0.095 / $0.57 | 1 | gemini_cli_0401_038 | gemini-3.1-flash-lite-preview |
+| 22 | `aifast.site` | ¥0.1 | $0.1 / $0.6 | 1 | default | gemini-3.1-flash-lite-preview |
+| 23 | `otterl.com` | ¥0.1 | $0.1 / $0.6 | 1 | Gemini | gemini-3.1-flash-lite-preview |
+| 24 | `yilian.space` | ¥0.1 | $0.1 / $0.6 | 1 | Gemini | gemini-3.1-flash-lite-preview |
+| 25 | `api.ccode.vip` | ¥0.108 | $0.108 / $0.675 | 1 | Gemini 反重力 | gemini-3.1-flash-lite-preview |
+| 26 | `api.1024token.xyz` | ¥0.1125 | $0.1125 / $0.675 | 1 | Gemini | gemini-3.1-flash-lite-preview |
+| 27 | `api.openlux.ai` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 28 | `api.relayrouter.ai` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 29 | `openlux.zhongzhuan.chat` | ¥0.1229 | $0.0183825 / $0.110295 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 30 | `ahei.asia` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini | gemini-3.1-flash-lite-preview |
+| 31 | `api.wukong.support` | ¥0.125 | $0.125 / $0.75 | 1 | gemini优质 | gemini-3.1-flash-lite-preview |
+| 32 | `api.zyai.online` | ¥0.125 | $0.125 / $0.375 | 1 | mini | gemini-3.1-flash-lite-preview |
+| 33 | `cn.jbbt.cc` | ¥0.125 | $0.125 / $0.75 | 1 | 专用gemini | gemini-3.1-flash-lite-preview |
+| 34 | `layso.ai` | ¥0.125 | $0.125 / $0.75 | 1 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 35 | `magic666.top` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-cli | gemini-3.1-flash-lite-preview |
+| 36 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 / $0.75 | 1 | 专用gemini | gemini-3.1-flash-lite-preview |
+| 37 | `origin.novai.su` | ¥0.125 | $0.125 / $0.75 | 1 | gemini ant | gemini-3.1-flash-lite-preview |
+| 38 | `ucenter.beehears.com` | ¥0.125 | $0.125 / $0.75 | 1 | 🪐 Gemini - Plus - P5 | gemini-3.1-flash-lite-preview |
+| 39 | `zl.wonderful.edu.kg` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini专线 | gemini-3.1-flash-lite-preview |
+| 40 | `zx1.deepwl.net` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-anti | gemini-3.1-flash-lite-preview |
+| 41 | `4zapi.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 42 | `aiopus.top` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 43 | `aipipe.site` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 44 | `api.anthropicricardo.club` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 45 | `api.modelyard.cc` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 46 | `api.tidewhisper-ai.xyz` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 47 | `apistudio.vip` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 48 | `dawnnode.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 49 | `tiantoken.cn` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
+| 50 | `token.kkdmx.com` | ¥0.1352 | $0.0202208 / $0.121325 | 6.68752 | Anti-Gemini-1 | gemini-3.1-flash-lite-preview |
 
-> 另有 304 站未列出。
+> 另有 306 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

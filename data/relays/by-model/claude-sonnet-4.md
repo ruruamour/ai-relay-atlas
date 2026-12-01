@@ -1,6 +1,6 @@
 # claude-sonnet-4
 
-> 483 站提供 · 正常价 400 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.44**/1M 输入（274 站公开充值价） · 推算，未对账
+> 485 站提供 · 正常价 402 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.44**/1M 输入（276 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `go.sbgpt.site` | ¥1.44 | $1.44 / $7.2 | 1 | az-3 | claude-sonnet-4-20250514 |
 | 50 | `relay.nccnxta.cn` | ¥1.485 | $1.485 / $7.425 | 1 | G.claude cusor | claude-sonnet-4-20250514 |
 
-> 另有 224 站未列出。
+> 另有 226 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -94,7 +94,7 @@
 | 25 | `api.gohok.top` | $0.75 / $3.75 | claude-aws | 0.25 | claude-sonnet-4-20250514 |
 | 26 | `api.zayuapi.com` | $0.75 / $3.75 | Claude-Kiro正价② | 0.25 | claude-sonnet-4-20250514 |
 | 27 | `api.247kan.com` | $0.9 / $4.5 | Claude AWS / Kiro 企业 | 0.3 | claude-sonnet-4 |
-| 28 | `api.hzapi.vip` | $0.9 / $4.5 | Claude Kiro【企业号池】｜0.3x | 0.3 | claude-sonnet-4 |
+| 28 | `api.hzapi.vip` | $0.9 / $4.5 | Claude Kiro 企业｜独立全模｜0.30x | 0.3 | claude-sonnet-4 |
 | 29 | `api.xudiansuanli.com` | $0.9 / $4.5 | Claude kiro 号池 | 0.3 | claude-sonnet-4-20250514 |
 | 30 | `newapi.relayport17.asia` | $0.9 / $4.5 | claude | 0.3 | claude-sonnet-4-20250514 |
 | 31 | `www.ccgpai.com` | $0.9 / $4.5 | CC-逆向-自营 | 0.3 | claude-sonnet-4-20250514 |

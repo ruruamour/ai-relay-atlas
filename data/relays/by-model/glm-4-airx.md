@@ -1,6 +1,6 @@
 # glm-4-airx
 
-> 152 站提供 · 正常价 96 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（93 站公开充值价） · 推算，未对账
+> 153 站提供 · 正常价 97 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2063**/1M 输入（94 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-airx |
 | 46 | `api.xgapi.top` | ¥0.2 | $0.2 / $0.6 | 1 | default | glm-4-airx |
 | 47 | `proaiapi.tech` | ¥0.2 | $0.2 / $1.2 | 1 | default | glm-4-airx |
-| 48 | `aiwuje.com` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 49 | `api.cursorai.art` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 50 | `api.echoflowai.cc` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 48 | `api.levogat.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
+| 49 | `aiwuje.com` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 50 | `api.cursorai.art` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
 
-> 另有 43 站未列出。
+> 另有 44 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

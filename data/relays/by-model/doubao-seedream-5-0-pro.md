@@ -1,6 +1,6 @@
 # doubao-seedream-5-0-pro
 
-> 198 站提供 · 正常价 161 站 · 名义中位价 **$0.0186**/次 · 实付中位价 **¥0.01529**/次（110 站公开充值价） · 推算，未对账
+> 200 站提供 · 正常价 163 站 · 名义中位价 **$0.0186**/次 · 实付中位价 **¥0.01529**/次（112 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `api.nixapi.com` | ¥0.0123 | $0.00183963 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
 | 44 | `hboom.ai` | ¥0.01396 | $0.0020531 | 6.8 | Doubao-Top-B | doubao-seedream-5-0-pro-260628 |
 | 45 | `hk.hbapis.com` | ¥0.01396 | $0.0020531 | 6.8 | Doubao-Top-B | doubao-seedream-5-0-pro-260628 |
-| 46 | `aiwuje.com` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
-| 47 | `api.cursorai.art` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
-| 48 | `api.echoflowai.cc` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
-| 49 | `api.n1n.ai` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
-| 50 | `api.quickrouter.ai` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
+| 46 | `api.levogat.com` | ¥0.01455 | $0.00217708 | 6.68274 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
+| 47 | `aiwuje.com` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
+| 48 | `api.cursorai.art` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
+| 49 | `api.echoflowai.cc` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
+| 50 | `api.n1n.ai` | ¥0.01456 | $0.00217708 | 6.68752 | doubao-image-1 | doubao-seedream-5-0-pro-260628 |
 
-> 另有 60 站未列出。
+> 另有 62 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

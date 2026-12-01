@@ -1,6 +1,6 @@
 # speech-02-hd
 
-> 150 站提供 · 正常价 126 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.0118**/次（74 站公开充值价） · 推算，未对账
+> 151 站提供 · 正常价 127 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.0118**/次（75 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | speech-02-hd |
 | 42 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | speech-02-hd |
 | 43 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 44 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 45 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 46 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 47 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 48 | `api.quickrouter.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 49 | `llm-api.net` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
-| 50 | `wellapi.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 44 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-02-hd |
+| 45 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 46 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 47 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 48 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 49 | `api.quickrouter.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
+| 50 | `llm-api.net` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-hd |
 
-> 另有 24 站未列出。
+> 另有 25 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

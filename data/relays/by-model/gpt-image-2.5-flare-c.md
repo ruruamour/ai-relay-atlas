@@ -1,6 +1,6 @@
 # gpt-image-2.5-flare-c
 
-> 92 站提供 · 正常价 81 站 · 名义中位价 **$0.0188237**/次 · 实付中位价 **¥0.118**/次（79 站公开充值价） · 推算，未对账
+> 93 站提供 · 正常价 82 站 · 名义中位价 **$0.0191178**/次 · 实付中位价 **¥0.118**/次（80 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `api.nixapi.com` | ¥0.133 | $0.0198825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 | 46 | `layso.ai` | ¥0.1456 | $0.1456 | 1 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 | 47 | `top.qingyuntop.top` | ¥0.15 | $0.15 | 1 | 按次计费 | gpt-image-2.5-flare-c |
-| 48 | `aiwuje.com` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 49 | `api.cursorai.art` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 50 | `api.echoflowai.cc` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 48 | `api.levogat.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 49 | `aiwuje.com` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 50 | `api.cursorai.art` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 
-> 另有 29 站未列出。
+> 另有 30 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

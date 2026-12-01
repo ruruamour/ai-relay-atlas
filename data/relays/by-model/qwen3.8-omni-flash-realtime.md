@@ -1,6 +1,6 @@
 # qwen3.8-omni-flash-realtime
 
-> 70 站提供 · 正常价 58 站 · 名义中位价 **$0.3289**/次 · 实付中位价 **¥2.2**/次（58 站公开充值价） · 推算，未对账
+> 71 站提供 · 正常价 59 站 · 名义中位价 **$0.3289**/次 · 实付中位价 **¥2.2**/次（59 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,14 +53,14 @@
 | 41 | `api.videocaptioner.cn` | ¥2.707 | $0.4048 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 42 | `wodapis.com` | ¥2.792 | $0.41745 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 43 | `api.nixapi.com` | ¥2.859 | $0.42757 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 44 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 45 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 46 | `api.echoflowai.cc` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 47 | `api.n1n.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 48 | `api.quickrouter.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 49 | `llm-api.net` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 50 | `wellapi.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 44 | `api.levogat.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 45 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 46 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 47 | `api.echoflowai.cc` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 48 | `api.n1n.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 49 | `api.quickrouter.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 50 | `llm-api.net` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 
-> 另有 8 站未列出。
+> 另有 9 站未列出。
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-image-2.6-sunburst-c
 
-> 80 站提供 · 正常价 72 站 · 名义中位价 **$0.0220608**/次 · 实付中位价 **¥0.1377**/次（72 站公开充值价） · 推算，未对账
+> 81 站提供 · 正常价 73 站 · 名义中位价 **$0.0220608**/次 · 实付中位价 **¥0.1377**/次（73 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,10 +57,10 @@
 | 45 | `api.videocaptioner.cn` | ¥0.1574 | $0.0235315 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
 | 46 | `wodapis.com` | ¥0.1623 | $0.0242669 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
 | 47 | `api.nixapi.com` | ¥0.1662 | $0.0248552 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
-| 48 | `aiwuje.com` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
-| 49 | `api.cursorai.art` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
-| 50 | `api.echoflowai.cc` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
+| 48 | `api.levogat.com` | ¥0.1966 | $0.0294144 | 6.68274 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
+| 49 | `aiwuje.com` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
+| 50 | `api.cursorai.art` | ¥0.1967 | $0.0294144 | 6.68752 | Gpt-Image-2 | gpt-image-2.6-sunburst-c |
 
-> 另有 22 站未列出。
+> 另有 23 站未列出。
 
 > 8 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

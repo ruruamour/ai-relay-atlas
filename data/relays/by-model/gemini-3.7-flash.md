@@ -1,6 +1,6 @@
 # gemini-3.7-flash
 
-> 955 站提供 · 正常价 705 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.204**/1M 输入（569 站公开充值价） · 推算，未对账
+> 958 站提供 · 正常价 707 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.204**/1M 输入（571 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `api.liangrekui.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | C gemeni-antigravity（反重力） | gemini-3.7-flash |
 | 33 | `api.yuaiapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini | gemini-3.7-flash-low |
 | 34 | `dragtokens.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini | gemini-3.7-flash |
-| 35 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash |
-| 36 | `torchai.ai` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini-anti | gemini-3.7-flash-high |
-| 37 | `www.mttie.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Antigravity_Gemini | gemini-3.7-flash |
-| 38 | `xiaok.lol` | ¥0.1875 | $0.1875 / $0.9375 | 1 | gemini | gemini-3.7-flash |
-| 39 | `api.unorouter.com` | ¥0.21 | $0.21 / $1.05 | 1 | pol-2-gemini-3.7-flash | gemini-3.7-flash |
-| 40 | `www.lingxiapi.com` | ¥0.21 | $0.21 / $1.05 | 1 | Gemini | gemini-3.7-flash |
-| 41 | `ai.bytonsec.com` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash-high |
-| 42 | `api.novaris.com.cn` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini cli | gemini-3.7-flash |
-| 43 | `api.openai-labs.com` | ¥0.225 | $0.225 / $1.125 | 1 | geminicli | gemini-3.7-flash |
-| 44 | `api.rua.chat` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-按量 | gemini-3.7-flash |
-| 45 | `api.sqface.sbs` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash |
-| 46 | `api.squarefaceicon.org` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash |
-| 47 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.7-flash |
-| 48 | `api.yelu.ai` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-反重力 | gemini-3.7-flash |
-| 49 | `b.kr777.top` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini | gemini-3.7-flash |
-| 50 | `bboluo.com` | ¥0.225 | $0.225 / $1.125 | 1 | default | (反重力量)gemini-3.7-flash |
+| 35 | `jiujiuapi.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash |
+| 36 | `moeapi.cloud` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini自营号池 | gemini-3.7-flash |
+| 37 | `torchai.ai` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Gemini-anti | gemini-3.7-flash-high |
+| 38 | `www.mttie.com` | ¥0.1875 | $0.1875 / $0.9375 | 1 | Antigravity_Gemini | gemini-3.7-flash |
+| 39 | `xiaok.lol` | ¥0.1875 | $0.1875 / $0.9375 | 1 | gemini | gemini-3.7-flash |
+| 40 | `api.unorouter.com` | ¥0.21 | $0.21 / $1.05 | 1 | pol-2-gemini-3.7-flash | gemini-3.7-flash |
+| 41 | `www.lingxiapi.com` | ¥0.21 | $0.21 / $1.05 | 1 | Gemini | gemini-3.7-flash |
+| 42 | `ai.bytonsec.com` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash-high |
+| 43 | `api.novaris.com.cn` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini cli | gemini-3.7-flash |
+| 44 | `api.openai-labs.com` | ¥0.225 | $0.225 / $1.125 | 1 | geminicli | gemini-3.7-flash |
+| 45 | `api.rua.chat` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-按量 | gemini-3.7-flash |
+| 46 | `api.sqface.sbs` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash |
+| 47 | `api.squarefaceicon.org` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.7-flash |
+| 48 | `api.xiaoyaoxx.cn` | ¥0.225 | $0.225 / $1.125 | 1 | JC geminni | gemini-3.7-flash |
+| 49 | `api.yelu.ai` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-反重力 | gemini-3.7-flash |
+| 50 | `b.kr777.top` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini | gemini-3.7-flash |
 
-> 另有 519 站未列出。
+> 另有 521 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 86 站未列出。
 
-> 250 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 251 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

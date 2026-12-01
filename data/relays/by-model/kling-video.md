@@ -1,6 +1,6 @@
 # kling-video
 
-> 84 站提供 · 正常价 71 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.01171**/次（71 站公开充值价） · 推算，未对账
+> 85 站提供 · 正常价 72 站 · 名义中位价 **$0.00181252**/次 · 实付中位价 **¥0.01212**/次（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,14 +53,14 @@
 | 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-video |
 | 42 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-video |
 | 43 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-video |
-| 44 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 45 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 46 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 47 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 48 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 49 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
-| 50 | `wellapi.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 44 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-video |
+| 45 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 46 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 48 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
+| 50 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-video |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 13 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

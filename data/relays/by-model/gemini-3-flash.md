@@ -1,6 +1,6 @@
 # gemini-3-flash
 
-> 535 站提供 · 正常价 393 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.35**/1M 输入（301 站公开充值价） · 推算，未对账
+> 537 站提供 · 正常价 394 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.35**/1M 输入（302 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `api.yuaiapi.com` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini | gemini-3-flash |
 | 33 | `dragtokens.com` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini | gemini-3-flash |
 | 34 | `gwlink.cc` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-ant | gemini-3-flash |
-| 35 | `moeapi.cloud` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini自营号池 | gemini-3-flash |
-| 36 | `pdhlzy.com` | ¥0.125 | $0.125 / $0.75 | 1 | gemini | gemini-3-flash |
-| 37 | `www.mttie.com` | ¥0.125 | $0.125 / $0.75 | 1 | Antigravity_Gemini | gemini-3-flash |
-| 38 | `meinianda.top` | ¥0.14 | $0.14 / $0.84 | 1 | Gemini | gemini-3-flash |
-| 39 | `api.ciyuanapis.xyz` | ¥0.1425 | $0.1425 / $0.855 | 1 | Gemini | gemini-3-flash |
-| 40 | `api.celestiai.dev` | ¥0.1431 | $0.135 / $0.81 | 1.06 | gemini | gemini-3-flash |
-| 41 | `ai.luminai.cc` | ¥0.15 | $0.15 / $0.9 | 1 | E-Antigravity | gemini-3-flash |
-| 42 | `api.beibeiai.top` | ¥0.15 | $0.15 / $0.9 | 1 | gemini分组 | gemini-3-flash |
-| 43 | `api.muxllm.com` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini对话模型 | gemini-3-flash |
-| 44 | `api.rua.chat` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini-按量 | gemini-3-flash |
-| 45 | `api.xiaoyaoxx.cn` | ¥0.15 | $0.15 / $0.9 | 1 | JC geminni | gemini-3-flash-thinking-128 |
-| 46 | `api16z.com` | ¥0.15 | $0.15 / $0.9 | 1 | default | [0.3x][Gemini-AG1] gemini-3-flash |
-| 47 | `api3.kscsnkli.site` | ¥0.15 | $0.15 / $0.9 | 1 | 谷歌 1-1 | gemini-3-flash |
-| 48 | `b.kr777.top` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini | gemini-3-flash |
-| 49 | `botcf.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity | gemini-3-flash |
-| 50 | `codeworksta.com` | ¥0.15 | $0.15 / $0.9 | 1 | gemini-额度计费 | gemini-3-flash |
+| 35 | `jiujiuapi.com` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini自营号池 | gemini-3-flash |
+| 36 | `moeapi.cloud` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini自营号池 | gemini-3-flash |
+| 37 | `pdhlzy.com` | ¥0.125 | $0.125 / $0.75 | 1 | gemini | gemini-3-flash |
+| 38 | `www.mttie.com` | ¥0.125 | $0.125 / $0.75 | 1 | Antigravity_Gemini | gemini-3-flash |
+| 39 | `meinianda.top` | ¥0.14 | $0.14 / $0.84 | 1 | Gemini | gemini-3-flash |
+| 40 | `api.ciyuanapis.xyz` | ¥0.1425 | $0.1425 / $0.855 | 1 | Gemini | gemini-3-flash |
+| 41 | `api.celestiai.dev` | ¥0.1431 | $0.135 / $0.81 | 1.06 | gemini | gemini-3-flash |
+| 42 | `ai.luminai.cc` | ¥0.15 | $0.15 / $0.9 | 1 | E-Antigravity | gemini-3-flash |
+| 43 | `api.beibeiai.top` | ¥0.15 | $0.15 / $0.9 | 1 | gemini分组 | gemini-3-flash |
+| 44 | `api.muxllm.com` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini对话模型 | gemini-3-flash |
+| 45 | `api.rua.chat` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini-按量 | gemini-3-flash |
+| 46 | `api.xiaoyaoxx.cn` | ¥0.15 | $0.15 / $0.9 | 1 | JC geminni | gemini-3-flash-thinking-128 |
+| 47 | `api16z.com` | ¥0.15 | $0.15 / $0.9 | 1 | default | [0.3x][Gemini-AG1] gemini-3-flash |
+| 48 | `api3.kscsnkli.site` | ¥0.15 | $0.15 / $0.9 | 1 | 谷歌 1-1 | gemini-3-flash |
+| 49 | `b.kr777.top` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini | gemini-3-flash |
+| 50 | `botcf.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity | gemini-3-flash |
 
-> 另有 251 站未列出。
+> 另有 252 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 42 站未列出。
 
-> 142 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 143 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-5.5
 
-> 1553 站提供 · 正常价 1047 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（822 站公开充值价） · 推算，未对账
+> 1560 站提供 · 正常价 1051 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4.581**/1M 输入（826 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `codex.api4model.com` | ¥0.5 | $0.5 / $3 | 1 | Codex-Plus | gpt-5.5 |
 | 41 | `comput.chat` | ¥0.5 | $0.5 / $3 | 1 | default | gpt-5.5 |
 | 42 | `gpt.api456.me` | ¥0.5 | $0.5 / $3 | 1 | default | gpt-5.5 |
-| 43 | `luyishiliu.com` | ¥0.5 | $0.5 / $3 | 1 | plus | gpt-5.5 |
-| 44 | `moeapi.cloud` | ¥0.5 | $0.5 / $3 | 1 | Codex专用分组-自营Plus号池 | gpt-5.5 |
-| 45 | `mv88.cn` | ¥0.5 | $0.5 / $3 | 1 | Codex-Plus | gpt-5.5 |
-| 46 | `nihao.dog` | ¥0.5 | $0.5 / $3 | 1 | gpt混池 | gpt-5.5 |
-| 47 | `rambai.online` | ¥0.5 | $0.5 / $3 | 1 | me | gpt-5.5 |
-| 48 | `sudobug.top` | ¥0.5 | $0.5 / $3 | 1 | GPT plus号池稳定档 原生 满血 | gpt-5.5 |
-| 49 | `synapse-ai.uk` | ¥0.5 | $0.5 / $3 | 1 | Codex-GPT Pro | gpt-5.5 |
-| 50 | `us.lgdfort.com` | ¥0.5 | $0.5 / $3 | 1 | ChatGPT-Lite | gpt-5.5 |
+| 43 | `jiujiuapi.com` | ¥0.5 | $0.5 / $3 | 1 | Codex专用分组-自营Plus号池 | gpt-5.5 |
+| 44 | `luyishiliu.com` | ¥0.5 | $0.5 / $3 | 1 | plus | gpt-5.5 |
+| 45 | `moeapi.cloud` | ¥0.5 | $0.5 / $3 | 1 | Codex专用分组-自营Plus号池 | gpt-5.5 |
+| 46 | `mv88.cn` | ¥0.5 | $0.5 / $3 | 1 | Codex-Plus | gpt-5.5 |
+| 47 | `nihao.dog` | ¥0.5 | $0.5 / $3 | 1 | gpt混池 | gpt-5.5 |
+| 48 | `rambai.online` | ¥0.5 | $0.5 / $3 | 1 | me | gpt-5.5 |
+| 49 | `sudobug.top` | ¥0.5 | $0.5 / $3 | 1 | GPT plus号池稳定档 原生 满血 | gpt-5.5 |
+| 50 | `synapse-ai.uk` | ¥0.5 | $0.5 / $3 | 1 | Codex-GPT Pro | gpt-5.5 |
 
-> 另有 772 站未列出。
+> 另有 776 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 175 站未列出。
 
-> 506 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 509 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

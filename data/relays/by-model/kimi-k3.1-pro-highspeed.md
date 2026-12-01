@@ -1,6 +1,6 @@
 # kimi-k3.1-pro-highspeed
 
-> 216 站提供 · 正常价 130 站 · 名义中位价 **$13**/1M 输入 · 实付中位价 **¥22.5**/1M 输入（109 站公开充值价） · 推算，未对账
+> 219 站提供 · 正常价 133 站 · 名义中位价 **$13**/1M 输入 · 实付中位价 **¥22.5**/1M 输入（111 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `ai.sandboxai.top` | ¥15.6 | $15.6 / $81.6 | 1 | k31 | kimi-k3.1-pro-highspeed |
 | 31 | `botcf.com` | ¥15.6 | $15.6 / $81.6 | 1 | 🌘moonshot-mix | kimi-k3.1-pro-highspeed |
 | 32 | `duoyuanx.com` | ¥15.6 | $15.6 / $81.6 | 1 | gc-chat | kimi-k3.1-pro-highspeed |
-| 33 | `minuapi.duoyuanx.net` | ¥15.6 | $15.6 / $81.6 | 1 | gc-chat | kimi-k3.1-pro-highspeed |
-| 34 | `moeapi.cloud` | ¥15.6 | $15.6 / $81.6 | 1 | Kimi | kimi-k3.1-pro-highspeed |
-| 35 | `xn--15q04w3tg4kio0a.com` | ¥15.6 | $15.6 / $81.6 | 1 | 🌘moonshot-mix | kimi-k3.1-pro-highspeed |
-| 36 | `zz.ai-wx.cn` | ¥15.6 | $15.6 / $81.6 | 1 | gc-chat | kimi-k3.1-pro-highspeed |
-| 37 | `api.ycapi.xyz` | ¥15.92 | $15.9184 / $83.2653 | 1 | Kimi | kimi-k3.1-pro-highspeed |
-| 38 | `zhongkey.com` | ¥16.9 | $16.9 / $88.4 | 1 | K3.1pro | kimi-k3.1-pro-highspeed |
-| 39 | `aokapi.com` | ¥18.2 | $18.2 / $95.2 | 1 | CN-model-API | kimi-k3.1-pro-highspeed |
-| 40 | `tikbit.ai` | ¥18.2 | $18.2 / $95.2 | 1 | default | kimi-k3.1-pro-highspeed |
-| 41 | `toapis.com` | ¥19.01 | $2.71642 / $14.209 | 7 | default | kimi-k3.1-pro-highspeed |
-| 42 | `api.zyai.online` | ¥19.76 | $19.76 / $103.36 | 1 | kimi官转 | kimi-k3.1-pro-highspeed |
-| 43 | `beeroute.ai` | ¥20.54 | $20.54 / $107.44 | 1 | CN-Model-Special​ | kimi-k3.1-pro-highspeed |
-| 44 | `xa.infra.apigw-prod-hmirz2dd.lingyaai.cn` | ¥20.54 | $20.54 / $107.44 | 1 | CN-Model-Special​ | kimi-k3.1-pro-highspeed |
-| 45 | `token.haxicloud.com` | ¥20.8 | $3.05882 / $16 | 6.8 | 国产模型 | kimi-k3.1-pro-highspeed |
-| 46 | `4sapi.com` | ¥20.8 | $20.8 / $108.8 | 1 | 国产全模型 | kimi-k3.1-pro-highspeed |
-| 47 | `api.camel-hub.cn` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
-| 48 | `api.camel-hub.com` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
-| 49 | `api.kr777.top` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
-| 50 | `cc.anyroute.io` | ¥20.8 | $20.8 / $108.8 | 1 | Kimi 月之暗面 | kimi-k3.1-pro-highspeed |
+| 33 | `jiujiuapi.com` | ¥15.6 | $15.6 / $81.6 | 1 | Kimi | kimi-k3.1-pro-highspeed |
+| 34 | `minuapi.duoyuanx.net` | ¥15.6 | $15.6 / $81.6 | 1 | gc-chat | kimi-k3.1-pro-highspeed |
+| 35 | `moeapi.cloud` | ¥15.6 | $15.6 / $81.6 | 1 | Kimi | kimi-k3.1-pro-highspeed |
+| 36 | `xn--15q04w3tg4kio0a.com` | ¥15.6 | $15.6 / $81.6 | 1 | 🌘moonshot-mix | kimi-k3.1-pro-highspeed |
+| 37 | `zz.ai-wx.cn` | ¥15.6 | $15.6 / $81.6 | 1 | gc-chat | kimi-k3.1-pro-highspeed |
+| 38 | `api.ycapi.xyz` | ¥15.92 | $15.9184 / $83.2653 | 1 | Kimi | kimi-k3.1-pro-highspeed |
+| 39 | `zhongkey.com` | ¥16.9 | $16.9 / $88.4 | 1 | K3.1pro | kimi-k3.1-pro-highspeed |
+| 40 | `aokapi.com` | ¥18.2 | $18.2 / $95.2 | 1 | CN-model-API | kimi-k3.1-pro-highspeed |
+| 41 | `tikbit.ai` | ¥18.2 | $18.2 / $95.2 | 1 | default | kimi-k3.1-pro-highspeed |
+| 42 | `toapis.com` | ¥19.01 | $2.71642 / $14.209 | 7 | default | kimi-k3.1-pro-highspeed |
+| 43 | `api.zyai.online` | ¥19.76 | $19.76 / $103.36 | 1 | kimi官转 | kimi-k3.1-pro-highspeed |
+| 44 | `beeroute.ai` | ¥20.54 | $20.54 / $107.44 | 1 | CN-Model-Special​ | kimi-k3.1-pro-highspeed |
+| 45 | `xa.infra.apigw-prod-hmirz2dd.lingyaai.cn` | ¥20.54 | $20.54 / $107.44 | 1 | CN-Model-Special​ | kimi-k3.1-pro-highspeed |
+| 46 | `token.haxicloud.com` | ¥20.8 | $3.05882 / $16 | 6.8 | 国产模型 | kimi-k3.1-pro-highspeed |
+| 47 | `4sapi.com` | ¥20.8 | $20.8 / $108.8 | 1 | 国产全模型 | kimi-k3.1-pro-highspeed |
+| 48 | `api.camel-hub.cn` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
+| 49 | `api.camel-hub.com` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
+| 50 | `api.kr777.top` | ¥20.8 | $26 / $136 | 0.8 | default | kimi-k3.1-pro-highspeed |
 
-> 另有 59 站未列出。
+> 另有 61 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -83,10 +83,11 @@
 | 14 | `kimera.cc` | $7.8 / $40.8 | 国模官Key系列 | 0.3 | kimi-k3.1-pro-highspeed |
 | 15 | `worldcodes.online` | $10.4 / $54.4 | Kimi 官Key | 0.4 | kimi-k3.1-pro-highspeed |
 | 16 | `sub.vcnovb.cn` | $11.7 / $61.2 | 国模官key分组 | 0.45 | kimi-k3.1-pro-highspeed |
-| 17 | `api.sanbailab.com` | $15.6 / $81.6 | Kimi Official 分组 | 0.6 | kimi-k3.1-pro-highspeed |
-| 18 | `ciyuan.fast` | $16 / $80 | Kimi专线 | 4 | kimi-k3.1-pro-highspeed |
-| 19 | `tokenshengsheng.com` | $20.8 / $108.8 | kimi-k3 | 0.8 | kimi-k3.1-pro-highspeed |
-| 20 | `levelup.mom` | $24.7 / $129.2 | Kimi 满血官转 | 0.95 | kimi-k3.1-pro-highspeed |
-| 21 | `api.chuangxiangai.asia` | $98.8 / $516.8 | kimi 官key 0.38x | 3.8 | kimi-k3.1-pro-highspeed |
+| 17 | `znbcode.com` | $13 / $68 | znb-kimi-官key | 0.5 | kimi-k3.1-pro-highspeed |
+| 18 | `api.sanbailab.com` | $15.6 / $81.6 | Kimi Official 分组 | 0.6 | kimi-k3.1-pro-highspeed |
+| 19 | `ciyuan.fast` | $16 / $80 | Kimi专线 | 4 | kimi-k3.1-pro-highspeed |
+| 20 | `tokenshengsheng.com` | $20.8 / $108.8 | kimi-k3 | 0.8 | kimi-k3.1-pro-highspeed |
+| 21 | `levelup.mom` | $24.7 / $129.2 | Kimi 满血官转 | 0.95 | kimi-k3.1-pro-highspeed |
+| 22 | `api.chuangxiangai.asia` | $98.8 / $516.8 | kimi 官key 0.38x | 3.8 | kimi-k3.1-pro-highspeed |
 
 > 86 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # glm-4.7-flash
 
-> 72 站提供 · 正常价 29 站 · 名义中位价 **$0.16**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（29 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 30 站 · 名义中位价 **$0.185875**/1M 输入 · 实付中位价 **¥0.606**/1M 输入（30 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -36,8 +36,9 @@
 | 24 | `philia093.qzz.io` | ¥2.92 | $0.4 / $1.75 | 7.3 | default | glm-4.7-flash |
 | 25 | `kaopuapi.com` | ¥3.65 | $0.5 / $3 | 7.3 | mr_sale | GLM-4.7-Flash |
 | 26 | `mrouter.cn` | ¥3.65 | $0.5 / $3 | 7.3 | mr_sale | GLM-4.7-Flash |
-| 27 | `fastapi.top` | ¥14.6 | $2 / $6 | 7.3 | default | glm-4.7-flash |
-| 28 | `api.wapq.cn` | ¥18.25 | $2.5 / $2.5 | 7.3 | default | glm-4.7-flash |
-| 29 | `api2.kscsnkli.site` | ¥36.5 | $5 / $5 | 7.3 | zerot | glm-4.7-flash |
+| 27 | `www.token8341.com` | ¥6.309 | $0.941265 / $3.76506 | 6.70298 | default | glm-4.7-flash |
+| 28 | `fastapi.top` | ¥14.6 | $2 / $6 | 7.3 | default | glm-4.7-flash |
+| 29 | `api.wapq.cn` | ¥18.25 | $2.5 / $2.5 | 7.3 | default | glm-4.7-flash |
+| 30 | `api2.kscsnkli.site` | ¥36.5 | $5 / $5 | 7.3 | zerot | glm-4.7-flash |
 
 > 43 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

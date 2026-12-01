@@ -1,6 +1,6 @@
 # gemini-4-carbon
 
-> 822 站提供 · 正常价 485 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（351 站公开充值价） · 推算，未对账
+> 827 站提供 · 正常价 489 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥3.3**/1M 输入（354 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -35,33 +35,33 @@
 | 23 | `ai.qunq.de` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini-Antigravity | gemini-4-carbon |
 | 24 | `api9.bjhuiqu.net` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini | gemini-4-carbon |
 | 25 | `huablog.org` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini | gemini-4-carbon-high |
-| 26 | `moeapi.cloud` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-carbon |
-| 27 | `sudobug.top` | ¥0.7 | $0.7 / $3.5 | 1 | Gmini Ultra | gemini-4-carbon-high |
-| 28 | `www.mttie.com` | ¥0.7 | $0.7 / $3.5 | 1 | 反重力稳定4a模型 | gemini-4-carbon |
-| 29 | `yunmian.tech` | ¥0.7 | $0.7 / $3.5 | 1 | gemini-平价 | gemini-4-carbon |
-| 30 | `1.cnmz.de` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 31 | `1yapi.com` | ¥0.8 | $0.8 / $4 | 1 | gemini | gemini-4-carbon-high |
-| 32 | `ai.ikvv.cn` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 33 | `ai.lgdfort.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini-Main | gemini-4-carbon |
-| 34 | `api.slomerex.xyz` | ¥0.8 | $0.8 / $4 | 1 | Gemini_Ultra | gemini-4-carbon |
-| 35 | `api.yanai.it.com` | ¥0.8 | $0.8 / $4 | 1 | gemini-anti-ultra | gemini-4-carbon |
-| 36 | `cdn.yorhamc.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 37 | `deepkey.top` | ¥0.8 | $0.8 / $4 | 1 | gemini-ultra | gemini-4-carbon |
-| 38 | `liliapi.siphot.com` | ¥0.8 | $0.8 / $4 | 1 | gemini ultra | gemini-4-carbon |
-| 39 | `mzhcloud.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon-high |
-| 40 | `oai.sb` | ¥0.8 | $0.8 / $4 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-carbon |
-| 41 | `relay.nccnxta.cn` | ¥0.8 | $0.8 / $4 | 1 | K.gemini-Ultra | gemini-4-carbon |
-| 42 | `tbtk.asia` | ¥0.8 | $0.8 / $4 | 1 | Gemini-Anti | gemini-4-carbon |
-| 43 | `wkapi.pro` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 44 | `www.daleai.shop` | ¥0.8 | $0.8 / $4 | 1 | default | gemini-4-carbon |
-| 45 | `www.storeapi.one` | ¥0.8 | $0.8 / $4 | 1 | Gemini4-反重力 | gemini-4-carbon-high |
-| 46 | `www.yysc.top` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon-high |
-| 47 | `xbenefitapi.xyz` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 48 | `yilian.space` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
-| 49 | `allrouter.cc` | ¥0.9 | $0.9 / $4.5 | 1 | gemini | gemini-4-carbon |
-| 50 | `api.1024token.xyz` | ¥0.9 | $0.9 / $4.5 | 1 | Gemini | gemini-4-carbon |
+| 26 | `jiujiuapi.com` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-carbon |
+| 27 | `moeapi.cloud` | ¥0.7 | $0.7 / $3.5 | 1 | Gemini argon | gemini-4-carbon |
+| 28 | `sudobug.top` | ¥0.7 | $0.7 / $3.5 | 1 | Gmini Ultra | gemini-4-carbon-high |
+| 29 | `www.mttie.com` | ¥0.7 | $0.7 / $3.5 | 1 | 反重力稳定4a模型 | gemini-4-carbon |
+| 30 | `yunmian.tech` | ¥0.7 | $0.7 / $3.5 | 1 | gemini-平价 | gemini-4-carbon |
+| 31 | `1.cnmz.de` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 32 | `1yapi.com` | ¥0.8 | $0.8 / $4 | 1 | gemini | gemini-4-carbon-high |
+| 33 | `ai.ikvv.cn` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 34 | `ai.lgdfort.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini-Main | gemini-4-carbon |
+| 35 | `api.slomerex.xyz` | ¥0.8 | $0.8 / $4 | 1 | Gemini_Ultra | gemini-4-carbon |
+| 36 | `api.yanai.it.com` | ¥0.8 | $0.8 / $4 | 1 | gemini-anti-ultra | gemini-4-carbon |
+| 37 | `cdn.yorhamc.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 38 | `deepkey.top` | ¥0.8 | $0.8 / $4 | 1 | gemini-ultra | gemini-4-carbon |
+| 39 | `liliapi.siphot.com` | ¥0.8 | $0.8 / $4 | 1 | gemini ultra | gemini-4-carbon |
+| 40 | `mzhcloud.com` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon-high |
+| 41 | `oai.sb` | ¥0.8 | $0.8 / $4 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-carbon |
+| 42 | `relay.nccnxta.cn` | ¥0.8 | $0.8 / $4 | 1 | K.gemini-Ultra | gemini-4-carbon |
+| 43 | `tbtk.asia` | ¥0.8 | $0.8 / $4 | 1 | Gemini-Anti | gemini-4-carbon |
+| 44 | `wkapi.pro` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 45 | `www.daleai.shop` | ¥0.8 | $0.8 / $4 | 1 | default | gemini-4-carbon |
+| 46 | `www.storeapi.one` | ¥0.8 | $0.8 / $4 | 1 | Gemini4-反重力 | gemini-4-carbon-high |
+| 47 | `www.yysc.top` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon-high |
+| 48 | `xbenefitapi.xyz` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 49 | `yilian.space` | ¥0.8 | $0.8 / $4 | 1 | Gemini | gemini-4-carbon |
+| 50 | `allrouter.cc` | ¥0.9 | $0.9 / $4.5 | 1 | gemini | gemini-4-carbon |
 
-> 另有 301 站未列出。
+> 另有 304 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `api.sanbailab.com` | $0.7 / $3.5 | Gemini Ultra 分组 | 0.35 | gemini-4-carbon |
 | 50 | `api.vibe-subsapi.com` | $0.7 / $3.5 | 反重力Gemini  | 0.35 | gemini-4-carbon |
 
-> 另有 84 站未列出。
+> 另有 85 站未列出。
 
-> 337 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 338 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

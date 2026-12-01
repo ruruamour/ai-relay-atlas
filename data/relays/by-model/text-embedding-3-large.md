@@ -1,6 +1,6 @@
 # text-embedding-3-large
 
-> 385 站提供 · 正常价 284 站 · 名义中位价 **$0.13**/1M 输入 · 实付中位价 **¥0.26**/1M 输入（272 站公开充值价） · 推算，未对账
+> 388 站提供 · 正常价 287 站 · 名义中位价 **$0.13**/1M 输入 · 实付中位价 **¥0.26**/1M 输入（275 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `linkapi.ai` | ¥0.065 | $0.065 / $0 | 1 | azureopenai | text-embedding-3-large |
 | 45 | `newapi.prorisehub.com` | ¥0.065 | $0.065 / $0 | 1 | Embedding & Reranker | text-embedding-3-large |
 | 46 | `proaiapi.tech` | ¥0.0676 | $0.0676 / $0.0676 | 1 | default | text-embedding-3-large |
-| 47 | `aiwuje.com` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
-| 48 | `api.cursorai.art` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
-| 49 | `api.echoflowai.cc` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
-| 50 | `api.n1n.ai` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
+| 47 | `api.levogat.com` | ¥0.07645 | $0.01144 / $0.01144 | 6.68274 | Azure-Gpt-1 | text-embedding-3-large |
+| 48 | `aiwuje.com` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
+| 49 | `api.cursorai.art` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
+| 50 | `api.echoflowai.cc` | ¥0.07651 | $0.01144 / $0.01144 | 6.68752 | Azure-Gpt-1 | text-embedding-3-large |
 
-> 另有 222 站未列出。
+> 另有 225 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
