@@ -30,16 +30,20 @@ jobs:
           "$RUNNER_TEMP/ci-venv/bin/python3" -m pip install --only-binary=:all: tldextract==5.3.1 beautifulsoup4==4.14.3
 
       - name: Run unit tests
-        run: "$RUNNER_TEMP/ci-venv/bin/python3" -m unittest discover -s tests -v
+        run: |
+          "$RUNNER_TEMP/ci-venv/bin/python3" -m unittest discover -s tests -v
 
       - name: Validate CSV/JSONL schema, references, and privacy rules
-        run: "$RUNNER_TEMP/ci-venv/bin/python3" tools/validate_data.py
+        run: |
+          "$RUNNER_TEMP/ci-venv/bin/python3" tools/validate_data.py
 
       - name: Check local Markdown links
-        run: "$RUNNER_TEMP/ci-venv/bin/python3" tools/check_links.py
+        run: |
+          "$RUNNER_TEMP/ci-venv/bin/python3" tools/check_links.py
 
       - name: Scan for suspected secrets
         run: bash tools/check_secrets.sh
 
       - name: Check whitespace and conflict markers
-        run: git diff --check origin/master...HEAD 2>/dev/null || git diff --check HEAD~1 HEAD 2>/dev/null || true
+        run: |
+          git diff --check origin/master...HEAD 2>/dev/null || git diff --check HEAD~1 HEAD 2>/dev/null || true
