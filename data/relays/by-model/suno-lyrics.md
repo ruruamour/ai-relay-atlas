@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.astrumflow.com` | ¥0.01 | $0.01 | 1 | Suno | suno_lyrics |
 | 2 | `api.bltcy.ai` | ¥0.01 | $0.01 | 1 | default | suno_lyrics |
@@ -28,8 +28,8 @@
 | 16 | `ccapi.ai` | ¥0.0552 | $0.008 | 6.9 | suno-A | suno_lyrics |
 | 17 | `poloai.top` | ¥0.06 | $0.06 | 1 | suno | suno_lyrics |
 | 18 | `poloapi.top` | ¥0.06 | $0.06 | 1 | suno | suno_lyrics |
-| 19 | `cn.gptapi.asia` | ¥0.07 | $0.07 | 1 | enterprise | suno_lyrics |
-| 20 | `yutoapi.com` | ¥0.07 | $0.07 | 1 | enterprise | suno_lyrics |
+| 19 | `cn.gptapi.asia` | ¥0.07 | $0.07 | 1 | enterprise (官转) | suno_lyrics |
+| 20 | `yutoapi.com` | ¥0.07 | $0.07 | 1 | enterprise (官转) | suno_lyrics |
 | 21 | `n.lconai.com` | ¥0.08 | $0.08 | 1 | B1 | suno_lyrics |
 | 22 | `api.annyun.cn` | ¥0.1 | $0.1 | 1 | default | suno_lyrics |
 | 23 | `cnapi.kksj.org` | ¥0.135 | $0.135 | 1 | default | suno_lyrics |
@@ -40,7 +40,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $0.0400005 | 纯AZ | 1.5 | suno_lyrics |
 | 2 | `api.token173.net` | $0.0400005 | 纯AZ | 1.5 | suno_lyrics |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.dogrouter.ai` | ¥7 | $7 / $7 | 1 | default | dreamina-seedance-2-0-260128 |
 | 2 | `art.taluna.ai` | ¥7.315 | $7.315 / $0 | 1 | seedance | dreamina-seedance-2-0-260128 |
@@ -20,19 +20,19 @@
 | 8 | `cn.sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
 | 9 | `flynn.sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
 | 10 | `sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
-| 11 | `ccoo.ai` | ¥52.36 | $7.7 / $7.7 | 6.8 | Byteplus 官方 | dreamina-seedance-2-0-260128 |
+| 11 | `ccoo.ai` | ¥52.36 | $7.7 / $7.7 | 6.8 | Byteplus 官方 (官转) | dreamina-seedance-2-0-260128 |
 | 12 | `ai.centos.hk` | ¥55 | $55 / $55 | 1 | 海外-dreamina-seedance2 | dreamina-seedance-2-0-260128 |
 | 13 | `beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
 | 14 | `ucenter.beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
 | 15 | `xapi-token.xyz` | ¥335.1 | $45.9 / $45.9 | 7.3 | seedance | dreamina-seedance-2-0-260128 |
 | 16 | `maisi-ai.com` | ¥357.7 | $49 / $49 | 7.3 | 视频分组 | dreamina-seedance-2-0-260128 |
 | 17 | `m78.newapi.botcf.com` | ¥607.1 | $83.16 / $83.16 | 7.3 | 🎥SeedDance-Pro-视频-BOTCF02(国外满血渠道可NSFW) | dreamina-seedance-2-0-260128 |
-| 18 | `api.weytoken.com` | ¥788.4 | $108 / $108 | 7.3 | 企业视频分组 | dreamina-seedance-2-0-260128 |
+| 18 | `api.weytoken.com` | ¥788.4 | $108 / $108 | 7.3 | 企业视频分组 (官转) | dreamina-seedance-2-0-260128 |
 | 19 | `inferhub.net` | ¥3493 | $498.96 / $498.96 | 7 | default | dreamina-seedance-2-0-260128 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.hy88.my` | $7 / $7 | seedance | 0.95 | dreamina-seedance-2-0-260128 |
 

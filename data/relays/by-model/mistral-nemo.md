@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.02 | $0.02 / $0.03 | 1 | default | mistralai/mistral-nemo |
-| 2 | `xiaoqie.xyz` | ¥0.029 | $0.029 / $0.03 | 1 | OpenRouter官方线路 | mistralai/mistral-nemo |
+| 2 | `xiaoqie.xyz` | ¥0.029 | $0.029 / $0.03 | 1 | OpenRouter官方线路 (官转) | mistralai/mistral-nemo |
 | 3 | `or.mux.la` | ¥0.1387 | $0.019 / $0.03 | 7.3 | default | mistralai/mistral-nemo |
-| 4 | `ai2.qiqiai.top` | ¥0.2628 | $0.036 / $0.072 | 7.3 | 官方合作渠道 | mistralai/mistral-nemo |
+| 4 | `ai2.qiqiai.top` | ¥0.2628 | $0.036 / $0.072 | 7.3 | 官方合作渠道 (官转) | mistralai/mistral-nemo |
 | 5 | `api.qinzhiai.com` | ¥0.7409 | $0.1015 / $0.105 | 7.3 | openrouter | mistralai/mistral-nemo |
 | 6 | `apicdn.xyc.ai` | ¥1.035 | $0.15 / $0.15 | 6.9 | mistral-flow | open-mistral-nemo |
 | 7 | `apicdn.xycai.us` | ¥1.035 | $0.15 / $0.15 | 6.9 | mistral-flow | open-mistral-nemo |

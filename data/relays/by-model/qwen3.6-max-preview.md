@@ -1,6 +1,6 @@
 # qwen3.6-max-preview
 
-> 113 站提供 · 正常价 86 站 · 名义中位价 **$9**/1M 输入 · 实付中位价 **¥9**/1M 输入（33 站公开充值价） · 推算，未对账
+> 114 站提供 · 正常价 86 站 · 名义中位价 **$9**/1M 输入 · 实付中位价 **¥9**/1M 输入（33 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `rockapi.ai` | ¥0.889 | $0.889 / $5.327 | 1 | 0.7x | qwen3.6-max-preview |
 | 2 | `wzw.pp.ua` | ¥1.3 | $1.3 / $7.8 | 1 | default | qwen3.6-max-preview |
 | 3 | `last-api.ai` | ¥1.32 | $1.32 / $7.9 | 1 | ALIYUN | qwen3.6-max-preview |
-| 4 | `zhouyang168.top` | ¥1.32 | $1.32 / $7.9 | 1 | 官方原价 | qwen3.6-max-preview |
+| 4 | `zhouyang168.top` | ¥1.32 | $1.32 / $7.9 | 1 | 官方原价 (官转) | qwen3.6-max-preview |
 | 5 | `api.yuaiapi.com` | ¥2.7 | $2.7 / $16.2 | 1 | 中国模型稳定 | qwen3.6-max-preview |
 | 6 | `api.zyai.online` | ¥4.5 | $4.5 / $27 | 1 | mini | qwen3.6-max-preview |
 | 7 | `slb-v1.api.fan` | ¥4.5 | $4.5 / $27 | 1 | bailian | qwen3.6-max-preview |
@@ -29,7 +29,7 @@
 | 17 | `hk.hbapis.com` | ¥9 | $1.32353 / $7.94118 | 6.8 | default | qwen3.6-max-preview |
 | 18 | `www.tokenage.ai` | ¥9.43 | $1.2918 / $1.2918 | 7.3 | vip | qwen3.6-max-preview |
 | 19 | `ai.kelly.cloud` | ¥9.49 | $1.3 / $7.8 | 7.3 | 国内模型组 | qwen3.6-max-preview |
-| 20 | `ai2.qiqiai.top` | ¥13.67 | $1.872 / $11.232 | 7.3 | 官方合作渠道 | qwen/qwen3.6-max-preview |
+| 20 | `ai2.qiqiai.top` | ¥13.67 | $1.872 / $11.232 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3.6-max-preview |
 | 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3.6-max-preview |
 | 22 | `kfcv50.link` | ¥15 | $15 / $90 | 1 | Domestic | qwen3.6-max-preview |
 | 23 | `poloai.top` | ¥15 | $15 / $90 | 1 | qwen-new-cc | qwen3.6-max-preview |
@@ -41,12 +41,12 @@
 | 29 | `api.ai-gaochao.cn` | ¥32.85 | $4.5 / $27 | 7.3 | guo_chan | qwen3.6-max-preview |
 | 30 | `apius.shubiaobiao.cn` | ¥32.85 | $4.5 / $27 | 7.3 | guo_chan | qwen3.6-max-preview |
 | 31 | `www.hohoapi.com` | ¥35.1 | $11.7 / $70.2 | 3 | default | qwen3.6-max-preview |
-| 32 | `hightpm.aiearth.dev` | ¥54.75 | $7.5 / $45 | 7.3 | 官方直连-Azure-Claude-Gemini | qwen3.6-max-preview |
+| 32 | `hightpm.aiearth.dev` | ¥54.75 | $7.5 / $45 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | qwen3.6-max-preview |
 | 33 | `codeyy.top` | ¥65.7 | $9 / $54 | 7.3 | default | qwen3.6-max-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `pro.fan142.top` | $1.3 / $7.8 | coding api | 1 | Qwen/Qwen3.6-Max-Preview |
 | 2 | `aiapihub.cloud` | $9 / $54 | default | 1 | qwen3.6-max-preview |
@@ -101,4 +101,4 @@
 
 > 另有 3 站未列出。
 
-> 27 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 28 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

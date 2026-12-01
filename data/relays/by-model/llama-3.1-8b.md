@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.8 | $0.8 / $1.6 | 1 | default | aion-labs/aion-rp-llama-3.1-8b |
-| 2 | `xiaoqie.xyz` | ¥0.8 | $0.8 / $1.6 | 1 | OpenRouter官方线路 | aion-labs/aion-rp-llama-3.1-8b |
+| 2 | `xiaoqie.xyz` | ¥0.8 | $0.8 / $1.6 | 1 | OpenRouter官方线路 (官转) | aion-labs/aion-rp-llama-3.1-8b |
 | 3 | `new.gateway.icu` | ¥1 | $1 / $1 | 1 | default | llama-3.1-8b |
 | 4 | `yibuapi.com` | ¥1.2 | $0.8 / $0.8 | 1.5 | default | llama-3.1-8b |
 | 5 | `ai.soruxgpt.com` | ¥2 | $2 / $2 | 1 | default | llama-3.1-8b |
@@ -22,7 +22,7 @@
 | 10 | `proaiapi.tech` | ¥2 | $2 / $2 | 1 | default | llama-3.1-8b |
 | 11 | `xinsuanai.com` | ¥2 | $2 / $2 | 1 | default | llama-3.1-8b |
 | 12 | `api.34ku.com` | ¥2.6 | $2.6 / $2.6 | 1 | default | llama-3.1-8b |
-| 13 | `ai2.qiqiai.top` | ¥2.636 | $0.36108 / $0.36108 | 7.3 | 官方合作渠道 | aion-labs/aion-rp-llama-3.1-8b |
+| 13 | `ai2.qiqiai.top` | ¥2.636 | $0.36108 / $0.36108 | 7.3 | 官方合作渠道 (官转) | aion-labs/aion-rp-llama-3.1-8b |
 | 14 | `api.ifopen.ai` | ¥3.5 | $1 / $1.67 | 3.5 | default | llama-3.1-8b |
 | 15 | `api2.aigcbest.top` | ¥3.5 | $1 / $1.67 | 3.5 | default | llama-3.1-8b |
 | 16 | `or.mux.la` | ¥5.84 | $0.8 / $1.6 | 7.3 | default | aion-labs/aion-rp-llama-3.1-8b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $2 | default | 1 | llama-3.1-8b |
 | 2 | `aiyiwei.vip` | $2 / $2 | default | 1 | llama-3.1-8b |

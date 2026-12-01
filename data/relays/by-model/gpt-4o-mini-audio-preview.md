@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `big.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-0.4 | gpt-4o-mini-audio-preview |
+| 1 | `big.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-0.4 (AZ) | gpt-4o-mini-audio-preview |
 | 2 | `go.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | 无审核az-0.4倍率 | gpt-4o-mini-audio-preview |
 | 3 | `api.zyai.online` | ¥0.075 | $0.075 / $0.3 | 1 | mini | gpt-4o-mini-audio-preview |
 | 4 | `newapi.link` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini-audio-preview-2024-12-17 |
@@ -23,8 +23,8 @@
 | 11 | `novaapi.ai` | ¥0.15 | $0.15 / $0.6 | 1 | default | gpt-4o-mini-audio-preview |
 | 12 | `xinsuanai.com` | ¥0.15 | $0.15 / $0.6 | 1 | default | gpt-4o-mini-audio-preview |
 | 13 | `zen-ai.top` | ¥0.15 | $0.15 / $0.6 | 1 | default | gpt-4o-mini-audio-preview |
-| 14 | `api.routeeasy.ai` | ¥0.21 | $0.21 / $0.84 | 1 | az-gpt-1007-1.4 | gpt-4o-mini-audio-preview |
-| 15 | `gpt777.top` | ¥0.3 | $0.3 / $1.2 | 1 | Azure | gpt-4o-mini-audio-preview |
+| 14 | `api.routeeasy.ai` | ¥0.21 | $0.21 / $0.84 | 1 | az-gpt-1007-1.4 (AZ) | gpt-4o-mini-audio-preview |
+| 15 | `gpt777.top` | ¥0.3 | $0.3 / $1.2 | 1 | Azure (AZ) | gpt-4o-mini-audio-preview |
 | 16 | `aizzz.vip` | ¥0.3 | $0.75 / $3 | 0.4 | default | gpt-4o-mini-audio-preview |
 | 17 | `kuaipao.ai` | ¥0.3 | $0.75 / $3 | 0.4 | default | gpt-4o-mini-audio-preview |
 | 18 | `test-api.apiqik.online` | ¥0.315 | $0.045 / $0.18 | 7 | openai | gpt-4o-mini-audio-preview |
@@ -37,12 +37,12 @@
 | 25 | `api1.147ai.com` | ¥0.75 | $0.75 / $3 | 1 | openai | gpt-4o-mini-audio-preview-2024-12-17 |
 | 26 | `apicdn.xyc.ai` | ¥1.035 | $0.15 / $0.6 | 6.9 | gpt-flow | gpt-4o-mini-audio-preview |
 | 27 | `apicdn.xycai.us` | ¥1.035 | $0.15 / $0.6 | 6.9 | gpt-flow | gpt-4o-mini-audio-preview |
-| 28 | `cn.gptapi.asia` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise | gpt-4o-mini-audio-preview |
-| 29 | `yutoapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise | gpt-4o-mini-audio-preview |
+| 28 | `cn.gptapi.asia` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gpt-4o-mini-audio-preview |
+| 29 | `yutoapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gpt-4o-mini-audio-preview |
 | 30 | `api.ai-gaochao.cn` | ¥1.095 | $0.15 / $0.6 | 7.3 | temp | gpt-4o-mini-audio-preview |
 | 31 | `api.xistree.hk` | ¥1.095 | $0.15 / $0.6 | 7.3 | default | gpt-4o-mini-audio-preview |
 | 32 | `apius.shubiaobiao.cn` | ¥1.095 | $0.15 / $0.6 | 7.3 | temp | gpt-4o-mini-audio-preview |
-| 33 | `wochirou.com` | ¥1.2 | $1.2 / $4.8 | 1 | Official | gpt-4o-mini-audio-preview |
+| 33 | `wochirou.com` | ¥1.2 | $1.2 / $4.8 | 1 | Official (官转) | gpt-4o-mini-audio-preview |
 | 34 | `api.34ku.com` | ¥1.95 | $1.95 / $7.8 | 1 | default | gpt-4o-mini-audio-preview |
 | 35 | `api.bltcy.ai` | ¥2.25 | $2.25 / $9 | 1 | AZ-优质 | gpt-4o-mini-audio-preview |
 | 36 | `apilio.ai` | ¥2.25 | $2.25 / $9 | 1 | AZ-优质 | gpt-4o-mini-audio-preview |
@@ -51,14 +51,14 @@
 | 39 | `api.qinzhiai.com` | ¥2.737 | $0.375 / $1.5 | 7.3 | openai | gpt-4o-mini-audio-preview |
 | 40 | `ai.t8star.org` | ¥3.038 | $2.25 / $9 | 1.35 | AZ-优质 | gpt-4o-mini-audio-preview |
 | 41 | `api.ysaikeji.cn` | ¥3.285 | $0.45 / $1.8 | 7.3 | Gpt官转(3倍消耗) | gpt-4o-mini-audio-preview |
-| 42 | `yinli.pro` | ¥3.285 | $0.45 / $1.8 | 7.3 | GPT-Azure-低价-90%稳定性 | gpt-4o-mini-audio-preview |
+| 42 | `yinli.pro` | ¥3.285 | $0.45 / $1.8 | 7.3 | GPT-Azure-低价-90%稳定性 (AZ) | gpt-4o-mini-audio-preview |
 | 43 | `wrduai.com` | ¥3.833 | $0.525 / $2.1 | 7.3 | 官转 | gpt-4o-mini-audio-preview |
 | 44 | `getgoapi.com` | ¥8.64 | $1.2 / $4.8 | 7.2 | default | gpt-4o-mini-audio-preview |
 | 45 | `147ai.online` | ¥16 | $20 / $40 | 0.8 | default | gpt-4o-mini-audio-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `s169.bjhuiqu.net` | $0.009 / $0.036 | pro | 0.06 | gpt-4o-mini-audio-preview |
 | 2 | `api.clawhud.com` | $0.015 / $0.06 | Nvidia | 0.1 | gpt-4o-mini-audio-preview |
@@ -66,7 +66,7 @@
 | 4 | `test-sub2.sjapi.top` | $0.0225 / $0.09 | plus | 0.15 | gpt-4o-mini-audio-preview |
 | 5 | `aixhub.shop` | $0.0255 / $0.102 | Codex 混合池子 | 0.17 | gpt-4o-mini-audio-preview |
 | 6 | `saletoken.org` | $0.03 / $0.12 | CODEX-pro | 0.2 | gpt-4o-mini-audio-preview |
-| 7 | `sub2api.hyl2api.com` | $0.03 / $0.12 | GPT  | 0.2 | gpt-4o-mini-audio-preview |
+| 7 | `sub2api.hyl2api.com` | $0.03 / $0.12 | GPT | 0.2 | gpt-4o-mini-audio-preview |
 | 8 | `api.geniuscoder.net` | $0.0375 / $0.15 | gpt优惠 | 0.25 | gpt-4o-mini-audio-preview |
 | 9 | `supersubscribe689.com` | $0.075 / $0.3 | chatgpt美区版 | 0.5 | gpt-4o-mini-audio-preview |
 | 10 | `api.zhimigy.cn` | $0.105 / $0.42 | pro | 0.7 | gpt-4o-mini-audio-preview |

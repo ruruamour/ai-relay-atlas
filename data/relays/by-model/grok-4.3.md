@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.apiqd.com` | ¥0.05 | $0.05 / $0.1 | 1 | grok | grok-4.3 |
 | 2 | `api.0elog.com` | ¥0.0625 | $0.0625 / $0.125 | 1 | Grok | grok-4.3 |
@@ -16,8 +16,8 @@
 | 4 | `api.bjhuiqu.net` | ¥0.09 | $0.09 / $0.15 | 1 | 4.1-grok-Super | grok-4.3 |
 | 5 | `cpa057.meta-api.vip` | ¥0.09 | $0.09 / $0.15 | 1 | 4.1-grok-Super | grok-4.3 |
 | 6 | `api.vllmproxy.com` | ¥0.1 | $0.1 / $0.1 | 1 | grok | grok-4.3 |
-| 7 | `api.68886868.xyz` | ¥0.125 | $0.125 / $0.25 | 1 | aws | grok-4.3 |
-| 8 | `ckff.dev` | ¥0.125 | $0.125 / $0.25 | 1 | aws | grok-4.3 |
+| 7 | `api.68886868.xyz` | ¥0.125 | $0.125 / $0.25 | 1 | aws (AWS) | grok-4.3 |
+| 8 | `ckff.dev` | ¥0.125 | $0.125 / $0.25 | 1 | aws (AWS) | grok-4.3 |
 | 9 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 / $0.25 | 1 | 专用grok | grok-4.3 |
 | 10 | `yunshuapi.wiki` | ¥0.125 | $0.125 / $0.25 | 1 | 稳定分组 Grok | grok-4.3 |
 | 11 | `b.kr777.top` | ¥0.1375 | $0.1375 / $0.275 | 1 | grok | grok-4.3 |
@@ -56,22 +56,22 @@
 | 44 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.3 |
 | 45 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.3 |
 | 46 | `runapi.co` | ¥0.5906 | $0.0874999 / $0.175 | 6.75 | grok | grok-4.3 |
-| 47 | `api.openlux.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 | grok-4.3 |
-| 48 | `api.relayrouter.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 | grok-4.3 |
-| 49 | `openlux.zhongzhuan.chat` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 | grok-4.3 |
+| 47 | `api.openlux.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
+| 48 | `api.relayrouter.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
+| 49 | `openlux.zhongzhuan.chat` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
 | 50 | `api.yhlxj.ai` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.3 |
 
 > 另有 203 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `nodeai.cc` | $0.0375 / $0.075 | Grok | 0.03 | grok-4.3 |
 | 2 | `api.kcne.top` | $0.05 / $0.1 | Grok | 0.04 | grok-4.3 |
 | 3 | `bbapi.ainivox.cn` | $0.0625 / $0.125 | Grok分组0.05 | 0.05 | grok-4.3 |
 | 4 | `api.168box.xyz` | $0.1 / $0.2 | grok | 0.08 | grok-4.3 |
-| 5 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry]  | 0.08 | grok-4.3 |
+| 5 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry] | 0.08 | grok-4.3 |
 | 6 | `sub.vcnovb.cn` | $0.1 / $0.3 | Grokk(下午会慢，老马不行) | 0.05 | grok-4.3-high |
 | 7 | `api.wopally.cn` | $0.1125 / $0.225 | grok｜0.09x | 0.09 | grok-4.3 |
 | 8 | `newapi.relayport17.asia` | $0.1125 / $0.225 | 不降智分组 | 0.09 | grok-4.3 |
@@ -95,13 +95,13 @@
 | 26 | `nextpro.top` | $0.1875 / $0.375 | SuperGrok Heavy | 0.15 | grok-4.3 |
 | 27 | `jinglin.cc` | $0.2 / $0.4 | grok ultra | 0.16 | grok-4.3 |
 | 28 | `poolai.chat` | $0.2125 / $0.425 | grok heavy | 0.17 | grok-4.3 |
-| 29 | `ai.bayunzi.shop` | $0.225 / $0.45 | Grok-Ultra【企业】 | 0.18 | grok-4.3 |
+| 29 | `ai.bayunzi.shop` | $0.225 / $0.45 | Grok-Ultra【企业】 (官转) | 0.18 | grok-4.3 |
 | 30 | `api.apikl.ai` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.3 |
 | 31 | `apiai.fun` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.3 |
 | 32 | `gptcodex.top` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.3 |
 | 33 | `loveapi.top` | $0.2375 / $0.475 | Grok 0.19 super heavy | 0.19 | grok-4.3 |
 | 34 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-4.3 |
-| 35 | `88.scxai.top` | $0.25 / $0.5 | Grok-Heavy  | 0.2 | grok-4.3 |
+| 35 | `88.scxai.top` | $0.25 / $0.5 | Grok-Heavy | 0.2 | grok-4.3 |
 | 36 | `aichronos.xyz` | $0.25 / $0.5 | grok | 0.2 | grok-4.3 |
 | 37 | `api-ap.onemini.top` | $0.25 / $0.5 | Grok-Heavy[满血不降智] | 0.2 | grok-4.3 |
 | 38 | `api.1route.dev` | $0.25 / $0.5 | Grok 🚀 | 0.2 | grok-4.3 |

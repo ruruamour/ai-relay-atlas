@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen3.6-flash |
 | 2 | `fishxcode.com` | ¥0.12 | $0.12 / $0.12 | 1 | china | qwen3.6-flash |
 | 3 | `rockapi.ai` | ¥0.1313 | $0.13125 / $0.7875 | 1 | 0.7x | qwen3.6-flash |
 | 4 | `ai.hwdrama.com` | ¥0.17 | $0.17 / $1.01 | 1 | default | qwen3.6-flash |
-| 5 | `zhouyang168.top` | ¥0.17 | $0.17 / $1.01 | 1 | 官方原价 | qwen3.6-flash |
+| 5 | `zhouyang168.top` | ¥0.17 | $0.17 / $1.01 | 1 | 官方原价 (官转) | qwen3.6-flash |
 | 6 | `apijing.com` | ¥0.1875 | $0.1875 / $1.125 | 1 | default | qwen/qwen3.6-flash |
 | 7 | `last-api.ai` | ¥0.1875 | $0.1875 / $1.125 | 1 | ALIYUN | qwen3.6-flash |
-| 8 | `xiaoqie.xyz` | ¥0.1875 | $0.1875 / $1.125 | 1 | OpenRouter官方线路 | qwen/qwen3.6-flash |
+| 8 | `xiaoqie.xyz` | ¥0.1875 | $0.1875 / $1.125 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.6-flash |
 | 9 | `api.dawclaudecode.com` | ¥0.2109 | $0.210938 / $1.26562 | 1 | 国模-千问 | qwen3.6-flash |
 | 10 | `dawcode.com` | ¥0.2109 | $0.210938 / $1.26562 | 1 | 国模-千问 | qwen3.6-flash |
 | 11 | `dawvip.com` | ¥0.2109 | $0.210938 / $1.26562 | 1 | 国模-千问 | qwen3.6-flash |
@@ -35,16 +35,16 @@
 | 23 | `runapi.co` | ¥0.9257 | $0.137142 / $0.822852 | 6.75 | default | qwen3.6-flash |
 | 24 | `dreamrouter.ai` | ¥1.071 | $0.153 / $0.909 | 7 | qwen | qwen3.6-flash |
 | 25 | `ai-one.vip` | ¥1.08 | $2.16 / $12.96 | 0.5 | China | qwen3.6-flash |
-| 26 | `modelsell.com` | ¥1.149 | $0.169 / $1.014 | 6.8 | official | qwen3.6-flash |
+| 26 | `modelsell.com` | ¥1.149 | $0.169 / $1.014 | 6.8 | official (官转) | qwen3.6-flash |
 | 27 | `api.apiyi.com` | ¥1.19 | $0.17 / $1.02 | 7 | default | qwen3.6-flash |
 | 28 | `api.tokenrouter.com` | ¥1.197 | $0.171 / $1.029 | 7 | default | qwen3.6-flash |
 | 29 | `aigateway.geekerone.top` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
 | 30 | `aigateway.geekhoner.com` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
 | 31 | `ainb.space` | ¥1.2 | $1.2 / $7.2 | 1 | China | qwen3.6-flash |
 | 32 | `api.solov.cc` | ¥1.2 | $1.2 / $7.2 | 1 | Qwen-通义千问 | qwen3.6-flash |
-| 33 | `coneverse.com` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official | qwen3.6-flash |
+| 33 | `coneverse.com` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.6-flash |
 | 34 | `happyouai.com` | ¥1.2 | $1.2 / $7.2 | 1 | vip | qwen3.6-flash |
-| 35 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official | qwen3.6-flash |
+| 35 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.6-flash |
 | 36 | `tokenworldai.com` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
 | 37 | `api.laozhang.ai` | ¥1.2 | $0.171429 / $1.02857 | 7 | default | qwen3.6-flash |
 | 38 | `api.mountainsea.ai` | ¥1.206 | $0.18 / $1.06 | 6.7 | default | qwen3.6-flash |
@@ -53,8 +53,8 @@
 | 41 | `www.tokenage.ai` | ¥1.262 | $0.172942 / $1.03765 | 7.3 | vip | qwen3.6-flash |
 | 42 | `zgc.apihy.com` | ¥1.312 | $0.1797 / $1.0588 | 7.3 | default | qwen3.6-flash |
 | 43 | `or.mux.la` | ¥1.369 | $0.1875 / $1.125 | 7.3 | default | qwen/qwen3.6-flash |
-| 44 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise | qwen3.6-flash |
-| 45 | `yutoapi.com` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise | qwen3.6-flash |
+| 44 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
+| 45 | `yutoapi.com` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
 | 46 | `linksapi.cn` | ¥1.44 | $1.79996 / $10.7998 | 0.8 | 阿里云国产大模型（Qwen） | qwen3.6-flash |
 | 47 | `yibuapi.com` | ¥1.44 | $0.96 / $5.76 | 1.5 | claude-code | qwen3.6-flash |
 | 48 | `hk.moleapi.com` | ¥1.7 | $0.25 / $1.5 | 6.8 | default | qwen3.6-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `wahaapi.top` | $0.144 / $0.864 | 国模-自营 | 0.12 | qwen3.6-flash |
 | 2 | `sub.skypoem.top` | $0.216 / $1.296 | qwen-自部署 | 0.18 | qwen3.6-flash |

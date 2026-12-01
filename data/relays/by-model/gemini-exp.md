@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `xiaoma.best` | ¥0.3 | $0.3 / $2.5 | 1 | gemini | gemini-exp-1206 |
 | 2 | `api.ocoolai.com` | ¥1.89 | $1.89 / $7.56 | 1 | default | gemini-exp-1114 |
 | 3 | `ocool.cn` | ¥1.89 | $1.89 / $7.56 | 1 | default | gemini-exp-1114 |
 | 4 | `one.ooo.cool` | ¥1.89 | $1.89 / $7.56 | 1 | default | gemini-exp-1114 |
 | 5 | `api.eido.top` | ¥2 | $2 / $10 | 1 | default | gemini-exp-1206 |
-| 6 | `new.gateway.icu` | ¥2 | $2 / $8 | 1 | reverse | gemini-exp-1114 |
+| 6 | `new.gateway.icu` | ¥2 | $2 / $8 | 1 | reverse (逆向) | gemini-exp-1114 |
 | 7 | `big.sbgpt.site` | ¥2.4 | $2.4 / $9.6 | 1 | openai逆向 | gemini-exp-1114 |
 | 8 | `go.sbgpt.site` | ¥2.4 | $2.4 / $9.6 | 1 | gemini全模型 | gemini-exp-1114 |
 | 9 | `8s.hk` | ¥2.516 | $2.516 / $9.996 | 1 | 全模型自动 | gemini-exp-1206 |
@@ -29,7 +29,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapibank.com` | $0.105 / $0.875 | Gemini Ultra分组 | 0.35 | gemini-exp-1206 |
 | 2 | `new.984275579.xyz` | $0.12 / $1 | gemini （无缓存） | 0.4 | gemini-exp-1206 |

@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.025 | $0.025 / $0.125 | 1 | relay | nvidia/nemotron-3-super-120b-a12b |
 | 2 | `api.luoqianyi.qzz.io` | ¥0.05 | $0.1 / $0.5 | 0.5 | default | nvidia/nemotron-3-super-120b-a12b |
-| 3 | `xiaoqie.xyz` | ¥0.075 | $0.075 / $0.4 | 1 | OpenRouter官方线路 | nvidia/nemotron-3-super-120b-a12b |
+| 3 | `xiaoqie.xyz` | ¥0.075 | $0.075 / $0.4 | 1 | OpenRouter官方线路 (官转) | nvidia/nemotron-3-super-120b-a12b |
 | 4 | `apijing.com` | ¥0.08 | $0.08 / $0.45 | 1 | default | nvidia/nemotron-3-super-120b-a12b |
 | 5 | `api.kkdmx.com` | ¥0.18 | $0.18 / $0.9 | 1 | 默认分组(不能用GPT) | nvidia/nemotron-3-super-120b-a12b |
 | 6 | `botcf.com` | ¥0.3216 | $0.3216 / $1.809 | 1 | 🚄openweight-fast | nemotron-3-super-120b-a12b |
@@ -20,7 +20,7 @@
 | 8 | `newapi.gancmcs.top` | ¥0.365 | $0.05 / $0.25 | 7.3 | 默认全模型 | nvidia/nemotron-3-super-120b-a12b |
 | 9 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | nvidia/nemotron-3-super-120b-a12b |
 | 10 | `or.mux.la` | ¥0.6205 | $0.085 / $0.4 | 7.3 | default | nvidia/nemotron-3-super-120b-a12b |
-| 11 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.45 | 7.3 | 官方合作渠道 | nvidia/nemotron-3-super-120b-a12b |
+| 11 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.45 | 7.3 | 官方合作渠道 (官转) | nvidia/nemotron-3-super-120b-a12b |
 | 12 | `ai.mowen.vip` | ¥0.8891 | $0.133 / $0.3995 | 6.68494 | default | nemotron-3-super-120b-a12b |
 | 13 | `api.qinzhiai.com` | ¥1.916 | $0.2625 / $1.4 | 7.3 | openrouter | nvidia/nemotron-3-super-120b-a12b |
 | 14 | `api.tokenrouter.com` | ¥2.1 | $0.3 / $0.9 | 7 | default | nvidia/nemotron-3-super-120b-a12b |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $0.15 / $0.75 | 基础普及通道 | 0.15 | nvidia/nemotron-3-super-120b-a12b |
 

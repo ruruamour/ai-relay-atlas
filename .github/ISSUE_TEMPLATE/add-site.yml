@@ -1,0 +1,73 @@
+name: 收录新站或店铺
+description: 提交已核实的 AI API 中转站、别名映射或发卡店铺/商品线索
+title: "[收录] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请仅提交**公开页面及公开接口**的只读信息。**禁止**附响应正文、凭据、Cookie、个人联系方式（QQ/微信/邮箱）、推广或购买支付链接。详见 `CONTRIBUTING.md`。
+
+  - type: dropdown
+    id: entry_type
+    attributes:
+      label: 提交类型
+      options:
+        - 中转站（有公开报价接口）
+        - 中转站（已核实服务，无公开报价接口）
+        - 中转站别名 / 镜像域名
+        - 发卡店铺或商品
+    validations:
+      required: true
+
+  - type: input
+    id: domain
+    attributes:
+      label: 主域名或宿主域名
+      description: 仅填主机名（不含 https://、路径或查询参数），如 api.example.com
+      placeholder: api.example.com
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: 公开站名或店铺名
+      placeholder: Example API
+    validations:
+      required: true
+
+  - type: input
+    id: checked_date
+    attributes:
+      label: 核验日期（YYYY-MM-DD）
+      placeholder: "2026-12-01"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence_urls
+    attributes:
+      label: 公开来源与站方证明链接
+      description: 每行一个公开 URL（不含推广参数、注册跳转或支付链接），如目录页与官网/文档/定价页
+      placeholder: |
+        https://example.com/
+        https://example.com/pricing
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 可复核事实摘要
+      description: 说明支持哪些厂商/模型、调用主机（api_host）或别名关系；发卡店铺请说明品类、价格与在售状态
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: 合规确认
+      options:
+        - label: 确认不包含 API Key、账号凭据、个人联系方式或推广/支付链接
+          required: true

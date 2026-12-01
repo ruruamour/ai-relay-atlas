@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.hwdrama.com` | ¥0.385 | $0.385 | 1 | default | MiniMax-Hailuo-2.3-Fast |
 | 2 | `toapis.com` | ¥0.952 | $0.136 | 7 | default | MiniMax-Hailuo-2.3-Fast |
@@ -25,7 +25,7 @@
 | 13 | `api.ilaien.com` | ¥1.986 | $0.272 | 7.3 | default | MiniMax-Hailuo-2.3-Fast |
 | 14 | `api.ifopen.ai` | ¥2.102 | $0.6006 | 3.5 | 通用大模型 | MiniMax-Hailuo-2.3-Fast |
 | 15 | `api2.aigcbest.top` | ¥2.102 | $0.6006 | 3.5 | 通用大模型 | MiniMax-Hailuo-2.3-Fast |
-| 16 | `cn.gptapi.asia` | ¥2.59 | $2.59 | 1 | enterprise | MiniMax-Hailuo-2.3-Fast |
-| 17 | `yutoapi.com` | ¥2.59 | $2.59 | 1 | enterprise | MiniMax-Hailuo-2.3-Fast |
+| 16 | `cn.gptapi.asia` | ¥2.59 | $2.59 | 1 | enterprise (官转) | MiniMax-Hailuo-2.3-Fast |
+| 17 | `yutoapi.com` | ¥2.59 | $2.59 | 1 | enterprise (官转) | MiniMax-Hailuo-2.3-Fast |
 
 > 9 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `xiaomuai.cn` | ¥0.13 | $0.13 / $0.13 | 1 | default | MiniMax-M2 |
 | 2 | `newapi.prorisehub.com` | ¥0.15 | $0.15 / $0.6 | 1 | 海外国产编程模 | minimax-m2 |
@@ -31,16 +31,16 @@
 | 19 | `api.eido.top` | ¥2 | $2 / $8 | 1 | default | minimax-m2 |
 | 20 | `ai.mowen.vip` | ¥2.005 | $0.3 / $1.2 | 6.68494 | default | MiniMax-M2 |
 | 21 | `hk.moleapi.com` | ¥2.067 | $0.304 / $1.216 | 6.8 | default | MiniMax-M2 |
-| 22 | `api.aiskt.com` | ¥2.1 | $2.1 / $8.4 | 1 | azure1 | minimax-m2 |
+| 22 | `api.aiskt.com` | ¥2.1 | $2.1 / $8.4 | 1 | azure1 (AZ) | minimax-m2 |
 | 23 | `keypool.space` | ¥2.1 | $2.1 / $8.4 | 1 | vip | MiniMax-M2 |
 | 24 | `new.foxi-api.cn` | ¥2.1 | $2.1 / $8.4 | 1 | default | MiniMax-M2 |
 | 25 | `xinsuanai.com` | ¥2.1 | $2.1 / $8.4 | 1 | default | MiniMax-M2 |
 | 26 | `admin.cygnenoir.space` | ¥2.19 | $0.3 / $1.2 | 7.3 | default | MiniMax-M2 |
 | 27 | `hk.apitoken.ai` | ¥2.19 | $0.3 / $1.2 | 7.3 | bi | MiniMax-M2 |
-| 28 | `cn.gptapi.asia` | ¥2.8 | $2.8 / $11.284 | 1 | enterprise | minimax-m2 |
-| 29 | `yutoapi.com` | ¥2.8 | $2.8 / $11.284 | 1 | enterprise | minimax-m2 |
+| 28 | `cn.gptapi.asia` | ¥2.8 | $2.8 / $11.284 | 1 | enterprise (官转) | minimax-m2 |
+| 29 | `yutoapi.com` | ¥2.8 | $2.8 / $11.284 | 1 | enterprise (官转) | minimax-m2 |
 | 30 | `tokenworldapi.com` | ¥3.15 | $3.15 / $12.6 | 1 | minimax官key | MiniMax-M2 |
-| 31 | `ai2.qiqiai.top` | ¥3.351 | $0.459 / $1.8 | 7.3 | 官方合作渠道 | minimax/minimax-m2 |
+| 31 | `ai2.qiqiai.top` | ¥3.351 | $0.459 / $1.8 | 7.3 | 官方合作渠道 (官转) | minimax/minimax-m2 |
 | 32 | `api.qinzhiai.com` | ¥6.515 | $0.8925 / $3.5 | 7.3 | openrouter | minimax/minimax-m2 |
 | 33 | `api.ifopen.ai` | ¥7.35 | $2.1 / $8.4 | 3.5 | default | MiniMax-M2 |
 | 34 | `api2.aigcbest.top` | ¥7.35 | $2.1 / $8.4 | 3.5 | default | MiniMax-M2 |
@@ -53,7 +53,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2 |
 | 2 | `aiyiwei.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2 |

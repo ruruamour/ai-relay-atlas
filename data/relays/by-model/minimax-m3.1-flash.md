@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `liliapi.siphot.com` | ¥0.015 | $0.015 / $0.06 | 1 | GLM | minimax-m3.1-flash |
 | 2 | `ainzy.net` | ¥0.022 | $0.022 / $0.088 | 1 | chinese-model-niche | minimax-m3.1-flash |
@@ -25,13 +25,13 @@
 | 13 | `pro.auroai.icu` | ¥0.12 | $0.12 / $0.48 | 1 | 012 | minimax-m3.1-flash |
 | 14 | `yutoapi.com` | ¥0.12 | $0.12 / $0.48 | 1 | default | minimax-m3.1-flash |
 | 15 | `www.kamiapi.top` | ¥0.134 | $0.134 / $0.536 | 1 | 国模分组 | minimax-m3.1-flash |
-| 16 | `ai.yanproxy.link` | ¥0.146 | $0.02 / $0.08 | 7.3 | official | minimax-m3.1-flash |
+| 16 | `ai.yanproxy.link` | ¥0.146 | $0.02 / $0.08 | 7.3 | official (官转) | minimax-m3.1-flash |
 | 17 | `coneverse.com` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
 | 18 | `infistar.ai` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
 | 19 | `dragon3api.com` | ¥0.15 | $0.15 / $0.6 | 1 | 国模 | minimax-m3.1-flash |
 | 20 | `newapi.ailyyzdk.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | 国模0.15 | minimax-m3.1-flash |
 | 21 | `www.xpivot.top` | ¥0.15 | $0.15 / $0.6 | 1 | 国模二梯队 | minimax-m3.1-flash |
-| 22 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 | minimax/minimax-m3.1-flash |
+| 22 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3.1-flash |
 | 23 | `jiugx.com` | ¥0.165 | $0.165 / $0.66 | 1 | Minimax M3 | MiniMax-M3.1-Flash |
 | 24 | `token123.cfd` | ¥0.1825 | $0.025 / $0.125 | 7.3 | 国模分组 | minimax-m3.1-flash |
 | 25 | `ahei.asia` | ¥0.2 | $0.2 / $0.8 | 1 | 国产之光 | minimax-m3.1-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api-hub.asia` | $0.018 / $0.072 | 国模大杂烩稳定分组-高缓存 | 0.12 | minimax-m3.1-flash |
 | 2 | `wahaapi.top` | $0.018 / $0.072 | 国模-自营 | 0.12 | minimax-m3.1-flash |
@@ -77,7 +77,7 @@
 | 8 | `api.hyhawang.com` | $0.045 / $0.18 | 国模3折 | 0.3 | minimax-m3.1-flash |
 | 9 | `www.qianweikeji.fun` | $0.045 / $0.18 | 国模3折 | 0.3 | minimax-m3.1-flash |
 | 10 | `api.inktandwkx.top` | $0.05 / $0.1 | 国模 | 0.05 | minimax-m3.1-flash |
-| 11 | `dabai.one` | $0.05 / $0.2 | 国模-企业级稳定 | 0.05 | minimax-m3.1-flash |
+| 11 | `dabai.one` | $0.05 / $0.2 | 国模-企业级稳定 (官转) | 0.05 | minimax-m3.1-flash |
 | 12 | `qwer069.com` | $0.05 / $0.2 | plus | 0.05 | minimax-m3.1-flash |
 | 13 | `mzeapi.top` | $0.068 / $0.272 | 国模-【MINIMAX】 | 0.068 | minimax-m3.1-flash |
 | 14 | `api.www-cx-api.cn.mt` | $0.07 / $0.28 | 国模 0.07 | 0.07 | minimax-m3.1-flash |

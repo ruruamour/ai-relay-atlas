@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.yuboar.com` | ¥0.3 | $0.3 / $2.5 | 1 | Gemini | gemini-flash-latest-thinking-* |
 | 2 | `gptimgaz.aiearth.dev` | ¥0.3 | $0.3 / $2.5 | 1 | Gemini | gemini-flash-latest-thinking-* |
@@ -18,18 +18,18 @@
 | 6 | `api.xpluse.plus` | ¥0.87 | $0.87 / $7.25 | 1 | gemini-T3 | gemini-flash-latest-thinking-* |
 | 7 | `www.hohoapi.com` | ¥1.17 | $0.39 / $3.25 | 3 | default | gemini-flash-latest-thinking-* |
 | 8 | `www.micuapi.ai` | ¥1.5 | $1.5 / $9 | 1 | - | gemini-flash-latest-thinking-* |
-| 9 | `botcf.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official | gemini-flash-latest-thinking-* |
-| 10 | `xn--15q04w3tg4kio0a.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official | gemini-flash-latest-thinking-* |
+| 9 | `botcf.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official (官转) | gemini-flash-latest-thinking-* |
+| 10 | `xn--15q04w3tg4kio0a.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official (官转) | gemini-flash-latest-thinking-* |
 | 11 | `mgrouter.com` | ¥4.08 | $0.6 / $3.6 | 6.8 | Gemini-原厂标准版-4折 | gemini-flash-latest-thinking-* |
 | 12 | `api.4xapi.com` | ¥7.665 | $1.05 / $6.3 | 7.3 | gemini-官转 | gemini-flash-latest-thinking-* |
-| 13 | `console.qqqrouter.ai` | ¥10.5 | $1.5 / $9 | 7 | Gemini_Vertex直连 | gemini-flash-latest-thinking-* |
+| 13 | `console.qqqrouter.ai` | ¥10.5 | $1.5 / $9 | 7 | Gemini_Vertex直连 (GCP) | gemini-flash-latest-thinking-* |
 | 14 | `us.pomoai.xyz` | ¥10.95 | $1.5 / $7.5 | 7.3 | gemini-官转-stable | gemini-flash-latest-thinking-* |
-| 15 | `m78.newapi.botcf.com` | ¥23.85 | $3.267 / $19.602 | 7.3 | 😡Gemini-Vertex | gemini-flash-latest-thinking-* |
+| 15 | `m78.newapi.botcf.com` | ¥23.85 | $3.267 / $19.602 | 7.3 | 😡Gemini-Vertex (GCP) | gemini-flash-latest-thinking-* |
 | 16 | `api2.4xapi.com` | ¥43.8 | $6 / $36 | 7.3 | Gemini-官转 | gemini-flash-latest-thinking-* |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.vveai.com` | $0.45 / $3.75 | gemini | 1.5 | gemini-flash-latest-thinking-* |
 | 2 | `officesai.top` | $8.4 / $69.9972 | Image绘图 4K | 1 | gemini-flash-latest-thinking-* |

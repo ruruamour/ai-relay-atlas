@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `router.hctopup.com` | ¥0.025 | $0.025 / $0.1 | 1 | Default | qwen3.7-flash |
 | 2 | `wzw.pp.ua` | ¥0.02962 | $0.02962 / $0.1185 | 1 | default | qwen3.7-flash |
 | 3 | `coneverse.com` | ¥0.0298 | $0.0297977 / $0.119191 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.7-flash |
 | 4 | `infistar.ai` | ¥0.0298 | $0.0297977 / $0.119191 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.7-flash |
 | 5 | `routerra.ai` | ¥0.03 | $0.03 / $0.129999 | 1 | default | qwen3.7-flash |
-| 6 | `xiaoqie.xyz` | ¥0.03 | $0.03 / $0.13 | 1 | OpenRouter官方线路 | qwen/qwen3.7-flash |
+| 6 | `xiaoqie.xyz` | ¥0.03 | $0.03 / $0.13 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-flash |
 | 7 | `newapi.prorisehub.com` | ¥0.1 | $0.1 / $0.4 | 1 | 海外国产编程模 | qwen3.7-flash |
 | 8 | `slb-v1.api.fan` | ¥0.1 | $0.1 / $0.4 | 1 | bailian | qwen3.7-flash |
 | 9 | `www.packyapi.com` | ¥0.1 | $0.1 / $0.4 | 1 | bailian | qwen3.7-flash |
@@ -33,9 +33,9 @@
 | 21 | `api.kkdmx.com` | ¥0.2 | $0.2 / $0.2 | 1 | default | qwen3.7-flash |
 | 22 | `api.nbility.ai` | ¥0.2 | $0.2 / $0.4 | 1 | china | qwen3.7-flash |
 | 23 | `api.solov.cc` | ¥0.2 | $0.2 / $0.8 | 1 | Qwen-通义千问 | qwen3.7-flash |
-| 24 | `cn.gptapi.asia` | ¥0.2 | $0.2 / $0.8 | 1 | enterprise | qwen3.7-flash |
+| 24 | `cn.gptapi.asia` | ¥0.2 | $0.2 / $0.8 | 1 | enterprise (官转) | qwen3.7-flash |
 | 25 | `tokenworldai.com` | ¥0.2 | $0.2 / $0.8 | 1 | default | qwen3.7-flash |
-| 26 | `yutoapi.com` | ¥0.2 | $0.2 / $0.8 | 1 | enterprise | qwen3.7-flash |
+| 26 | `yutoapi.com` | ¥0.2 | $0.2 / $0.8 | 1 | enterprise (官转) | qwen3.7-flash |
 | 27 | `api.voltai.one` | ¥0.2 | $0.027398 / $0.109592 | 7.3 | grp-data | qwen3.7-flash |
 | 28 | `api.orcarouter.ai` | ¥0.219 | $0.03 / $0.13 | 7.3 | default | qwen/qwen3.7-flash |
 | 29 | `or.mux.la` | ¥0.219 | $0.03 / $0.13 | 7.3 | default | qwen/qwen3.7-flash |
@@ -57,7 +57,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `hongai.co` | $0.02 / $0.08 | 国模-缓存正常 | 0.1 | qwen3.7-flash |
 | 2 | `api.123uq.com` | $0.03 / $0.12 | 国产模型 | 0.15 | qwen3.7-flash |
@@ -65,7 +65,7 @@
 | 4 | `api.jucode.cn` | $0.05 / $0.2 | 国产模型 · 自部署 | 0.25 | qwen3.7-flash |
 | 5 | `goforai.top` | $0.08 / $0.32 | Kimi K3 | 0.4 | qwen3.7-flash |
 | 6 | `api.1route.dev` | $0.1 / $0.4 | 国模大乱炖 🥘（啥都有） | 0.5 | qwen3.7-flash |
-| 7 | `nodeai.cc` | $0.1 / $0.4 |  Qwen | 0.5 | Qwen3.7-Flash |
+| 7 | `nodeai.cc` | $0.1 / $0.4 | Qwen | 0.5 | Qwen3.7-Flash |
 | 8 | `api.bestai.chat` | $0.12 / $0.48 | 国产模型（Anthropic协议） | 0.6 | qwen3.7-flash |
 | 9 | `tuzkiapi.tuzki.online` | $0.12 / $0.48 | 国模兜底 | 0.1 | qwen3.7-flash |
 | 10 | `api.binzzz.xyz` | $0.204 / $0.816 | Qwen【满血】 | 0.17 | qwen3.7-flash |

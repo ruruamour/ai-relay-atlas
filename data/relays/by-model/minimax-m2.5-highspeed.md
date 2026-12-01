@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $1.2 | 1 | 海外国产编程模 | minimax-m2.5-highspeed |
 | 2 | `api.aliyunfuwu.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | MiniMax-M2.5-highspeed |
@@ -19,7 +19,7 @@
 | 7 | `feiniu-ai.xyz` | ¥0.6 | $0.6 / $2.4 | 1 | default | MiniMax-M2.5-highspeed |
 | 8 | `otoken.pro` | ¥0.6 | $0.6 / $2.4 | 1 | default | MiniMax-M2.5-highspeed |
 | 9 | `www.mrouter.com` | ¥0.6 | $0.6 / $2.4 | 1 | cn | MiniMax-M2.5-highspeed |
-| 10 | `ai.38yun.cn` | ¥0.63 | $0.63 / $2.52 | 1 | 官方全系稳定渠道 | minimax/minimax-m2.5-highspeed |
+| 10 | `ai.38yun.cn` | ¥0.63 | $0.63 / $2.52 | 1 | 官方全系稳定渠道 (官转) | minimax/minimax-m2.5-highspeed |
 | 11 | `jiugx.com` | ¥0.66 | $0.66 / $2.64 | 1 | MiniMax-M2.7 | MiniMax-M2.5-highspeed |
 | 12 | `api.chatfire.cn` | ¥1.05 | $1.05 / $4.2 | 1 | cn | minimax-m2.5-highspeed |
 | 13 | `hk.moleapi.com` | ¥1.24 | $0.1824 / $0.7296 | 6.8 | relay | MiniMax-M2.5-highspeed |
@@ -28,7 +28,7 @@
 | 16 | `fluxa.camila.qzz.io` | ¥1.73 | $1.68 / $6.72 | 1.03 | 国模 | MiniMax-M2.5-highspeed |
 | 17 | `token101.site` | ¥2.1 | $2.1 / $8.4 | 1 | minimax系列 | MiniMax-M2.5-highspeed |
 | 18 | `llm.kagu.one` | ¥2.19 | $0.3 / $1.2 | 7.3 | 大杂烩 | minimax-m2.5-highspeed |
-| 19 | `metarouters.org` | ¥2.52 | $2.52 / $10.08 | 1 | Minimax 官方 | MiniMax-M2.5-highspeed |
+| 19 | `metarouters.org` | ¥2.52 | $2.52 / $10.08 | 1 | Minimax 官方 (官转) | MiniMax-M2.5-highspeed |
 | 20 | `ai.centos.hk` | ¥3.15 | $3.15 / $12.6 | 1 | MiniMax | MiniMax-M2.5-highspeed |
 | 21 | `gpt777.top` | ¥3.36 | $3.36 / $13.44 | 1 | opensource | MiniMax-M2.5-highspeed |
 | 22 | `api.ifopen.ai` | ¥3.822 | $1.092 / $4.368 | 3.5 | 通用大模型 | MiniMax-M2.5-highspeed |
@@ -49,10 +49,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m2.5-highspeed |
-| 2 | `tken.lol` | $0.636 / $2.544 | 官方全系稳定渠道 | 1.06 | minimax/minimax-m2.5-highspeed |
+| 2 | `tken.lol` | $0.636 / $2.544 | 官方全系稳定渠道 (官转) | 1.06 | minimax/minimax-m2.5-highspeed |
 | 3 | `ent.mmkg.cloud` | $2.1 / $8.4 | MiniMax | 1 | MiniMax-M2.5-highspeed |
 | 4 | `api.lmuai.ai` | $3.15 / $12.6 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.5-highspeed |
 | 5 | `openclawroot.com` | $3.2 / $14.4 | default | 1 | MiniMax-M2.5-highspeed |

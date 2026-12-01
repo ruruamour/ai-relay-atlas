@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.tokenfreeperday.com` | ¥0.035 | $0.035 / $0.07 | 1 | ALL | muse-spark-1.3-contributor |
 | 2 | `147ai.com` | ¥0.1 | $0.1 / $0.2 | 1 | default | muse-spark-1.3-contributor |
 | 3 | `coneverse.com` | ¥0.1 | $0.1 / $0.2 | 1 | supply-c8b615a9916b720126c045d3 | muse-spark-1.3-contributor |
 | 4 | `infistar.ai` | ¥0.1 | $0.1 / $0.2 | 1 | supply-c8b615a9916b720126c045d3 | muse-spark-1.3-contributor |
-| 5 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.2 | 1 | OpenRouter官方线路 | meta/muse-spark-1.3-contributor |
+| 5 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.2 | 1 | OpenRouter官方线路 (官转) | meta/muse-spark-1.3-contributor |
 | 6 | `api.68886868.xyz` | ¥0.2 | $0.2 / $0.4 | 1 | 国模3 | muse-spark-1.3-contributor |
 | 7 | `api.unorouter.com` | ¥0.2 | $0.2 / $0.4 | 1 | open1-meta-muse-spark-1.3-contributor | muse-spark-1.3-contributor |
 | 8 | `ckff.dev` | ¥0.2 | $0.2 / $0.4 | 1 | 国模3 | muse-spark-1.3-contributor |
@@ -27,9 +27,9 @@
 | 15 | `modelsell.com` | ¥0.544 | $0.08 / $0.16 | 6.8 | Meta | muse-spark-1.3-contributor |
 | 16 | `ai.mowen.vip` | ¥0.6685 | $0.1 / $0.2 | 6.68494 | default | muse-spark-1.3-contributor |
 | 17 | `1yuanapi.com` | ¥0.7 | $0.7 / $1.4 | 1 | deepseek正式版 | muse-spark-1.3-contributor |
-| 18 | `api.duou.ai` | ¥0.7 | $0.7 / $1.4 | 1 | deepseek官渠 | muse-spark-1.3-contributor |
-| 19 | `cn.gptapi.asia` | ¥0.7 | $0.7 / $1.4 | 1 | enterprise | muse-spark-1.3-contributor |
-| 20 | `yutoapi.com` | ¥0.7 | $0.7 / $1.4 | 1 | enterprise | muse-spark-1.3-contributor |
+| 18 | `api.duou.ai` | ¥0.7 | $0.7 / $1.4 | 1 | deepseek官渠 (官转) | muse-spark-1.3-contributor |
+| 19 | `cn.gptapi.asia` | ¥0.7 | $0.7 / $1.4 | 1 | enterprise (官转) | muse-spark-1.3-contributor |
+| 20 | `yutoapi.com` | ¥0.7 | $0.7 / $1.4 | 1 | enterprise (官转) | muse-spark-1.3-contributor |
 | 21 | `apimaster.ai` | ¥0.735 | $0.105 / $0.21 | 7 | default | muse-spark-1.3-contributor |
 | 22 | `api.wapq.cn` | ¥3.65 | $0.5 / $0.5 | 7.3 | default | [暴富]muse-spark-1.3-contributor |
 | 23 | `us.pomoai.xyz` | ¥5.475 | $0.75 / $2.55 | 7.3 | muse | muse-spark-1.3-contributor |
@@ -37,7 +37,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `supercodes.vip` | $0.05 / $0.1 | opencode渠道 | 0.5 | muse-spark-1.3-contributor |
 | 2 | `pro.fan142.top` | $0.1 / $0.2 | coding api | 1 | meta/muse-spark-1.3-contributor |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | meta/llama-3.2-90b-vision-instruct |
 | 2 | `botcf.com` | ¥1.224 | $1.224 / $1.224 | 1 | 🦙meta-mix | llama-3.2-90b-vision-instruct |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2 / $8 | default | 1 | meta-llama/llama-3.2-90b-vision-instruct |
 | 2 | `aiapihub.cloud` | $6 / $18 | default | 1 | llama-3.2-90b-vision-instruct |

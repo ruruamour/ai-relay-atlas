@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.banyane.top` | ¥0.861 | $0.861 / $3.441 | 1 | default | qwen3-max |
 | 2 | `wzw.pp.ua` | ¥1.2 | $1.2 / $6 | 1 | default | qwen3-max |
@@ -39,7 +39,7 @@
 | 27 | `yibuapi.cn` | ¥3.75 | $2.5 / $10 | 1.5 | default | qwen3-max |
 | 28 | `deeptranx.apiqik.com` | ¥4.125 | $4.125 / $16.5 | 1 | default | qwen3-max |
 | 29 | `www.dayueai.fun` | ¥4.5 | $4.5 / $16.5 | 1 | vip | qwen3-max |
-| 30 | `ai2.qiqiai.top` | ¥4.717 | $0.6462 / $2.5812 | 7.3 | 官方合作渠道 | qwen/qwen3-max |
+| 30 | `ai2.qiqiai.top` | ¥4.717 | $0.6462 / $2.5812 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-max |
 | 31 | `toapis.com` | ¥4.9 | $0.7 / $2.8 | 7 | default | qwen3-max |
 | 32 | `www.hohoapi.com` | ¥4.992 | $1.664 / $6.656 | 3 | qwen | qwen3-max |
 | 33 | `layso.ai` | ¥5.07 | $5.07 / $25.35 | 1 | Alibaba-1 | qwen3-max-2026-01-23 |
@@ -47,7 +47,7 @@
 | 35 | `or.mux.la` | ¥5.694 | $0.78 / $3.9 | 7.3 | default | qwen/qwen3-max |
 | 36 | `api.easyart.cc` | ¥6 | $6 / $24 | 1 | default | qwen3-max |
 | 37 | `api.hubagi.ai` | ¥6 | $6 / $24 | 1 | 雪球专供 | qwen3-max |
-| 38 | `platform.anyrouter.ai` | ¥6 | $6 / $24 | 1 | official_cn | qwen3-max-2025-09-23 |
+| 38 | `platform.anyrouter.ai` | ¥6 | $6 / $24 | 1 | official_cn (官转) | qwen3-max-2025-09-23 |
 | 39 | `api.eido.top` | ¥6.4 | $6.4 / $6.4 | 1 | default | qwen3-max |
 | 40 | `kfcv50.link` | ¥7 | $7 / $28 | 1 | Domestic | qwen3-max-2026-01-23 |
 | 41 | `n.lconai.com` | ¥7 | $7 / $28 | 1 | A2 | qwen3-max |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.hy88.my` | $0.94 / $3.76 | qwen | 1 | qwen3-max |
 | 2 | `xmapi.me` | $1.4375 / $5.75 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | qwen3-max |

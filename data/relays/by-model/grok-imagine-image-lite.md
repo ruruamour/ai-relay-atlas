@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | grok-imagine-image-lite |
 | 2 | `api.zygtoken.com` | ¥0.02 | $0.02 | 1 | nano | grok-imagine-image-lite |
@@ -36,7 +36,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image-lite |
 | 2 | `chat-api4.087654.xyz` | $0.2 | default | 2 | grok-imagine-image-lite |

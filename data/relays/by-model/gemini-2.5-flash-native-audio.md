@@ -6,7 +6,7 @@
 
 ## 名义价（按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.075 / $0.3 | Gemini | 0.15 | gemini-2.5-flash-native-audio-latest |
 | 2 | `ai.qystart.top` | $0.1 / $0.4 | Gemini⛰️0.2 | 0.2 | gemini-2.5-flash-native-audio-latest |

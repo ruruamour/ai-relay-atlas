@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `yinziapi.top` | ¥0.18 | $0.18 / $0.9 | 1 | gemini-无缓存 | gemini-3.6-flash-tiered |
 | 2 | `ai.bytonsec.com` | ¥0.225 | $0.225 / $1.125 | 1 | gemini | gemini-3.6-flash-tiered |
@@ -33,7 +33,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.kunkun.chat` | $0.02 / $0.1 | gemini | 0.01 | gemini-3.6-flash-tiered |
 | 2 | `ai.saigou.work` | $0.02 / $0.1 | gemini | 0.01 | gemini-3.6-flash-tiered |
@@ -51,7 +51,7 @@
 | 14 | `api.aliuapi.top` | $0.3 / $1.5 | NL - Gemini - 反代无缓 | 0.4 | gemini-3.6-flash-tiered |
 | 15 | `sub.yancc.cloud` | $0.3 / $1.5 | Gemini | 0.4 | gemini-3.6-flash-tiered |
 | 16 | `www.largechestnut.com` | $0.3 / $1.5 | gemini | 0.2 | gemini-3.6-flash-tiered |
-| 17 | `www.tokensupply.net` | $0.3 / $1.5 | Antigravity Gemini | 0.2 | gemini-3.6-flash-tiered |
+| 17 | `www.tokensupply.net` | $0.3 / $1.5 | Antigravity Gemini (逆向) | 0.2 | gemini-3.6-flash-tiered |
 | 18 | `www.ohmycodex.cn` | $0.3225 / $1.6125 | Gemini - Ultra | 0.43 | gemini-3.6-flash-tiered |
 | 19 | `levelup.mom` | $0.375 / $1.875 | Gemini 满血号池 | 0.25 | gemini-3.6-flash-tiered |
 | 20 | `ai.12zx.net` | $1.5 / $7.5 | - | - | gemini-3.6-flash-tiered |

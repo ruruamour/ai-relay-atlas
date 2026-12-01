@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.15 | $0.15 / $0.6 | 1 | relay | gemini-1.5-pro |
 | 2 | `big.sbgpt.site` | ¥0.625 | $0.625 / $2.5 | 1 | gemini | gemini-1.5-pro |
@@ -27,7 +27,7 @@
 | 15 | `api.eido.top` | ¥3.5 | $3.5 / $14 | 1 | default | gemini-1.5-pro-latest |
 | 16 | `new.gateway.icu` | ¥3.5 | $3.5 / $14 | 1 | gemini-aistudio-o | gemini-1.5-pro |
 | 17 | `webapi.xjai.cc` | ¥3.75 | $1.25 / $5 | 3 | default | gemini-1.5-pro |
-| 18 | `hightpm.aiearth.dev` | ¥4.562 | $0.625 / $2.5 | 7.3 | 官方直连-Azure-Claude-Gemini | gemini-1.5-pro |
+| 18 | `hightpm.aiearth.dev` | ¥4.562 | $0.625 / $2.5 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | gemini-1.5-pro |
 | 19 | `8s.hk` | ¥5 | $5 / $20 | 1 | 全模型自动 | gemini-1.5-pro |
 | 20 | `ai.soruxgpt.com` | ¥7 | $7 / $28 | 1 | default | gemini-1.5-pro |
 | 21 | `api.hopeai.cc` | ¥7 | $7 / $28 | 1 | default | gemini-1.5-pro |
@@ -41,7 +41,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $0.65 / $2.6 | - | - | gemini-1.5-pro-latest |
 | 2 | `g.openai365.top` | $1.26 / $5.04 | default | 1 | gemini-1.5-pro |

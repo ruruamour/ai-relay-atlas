@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `nihao.dog` | ¥0.01 | $0.01 | 1 | 生图 | gpt-image-2-pro |
 | 2 | `api.bjhuiqu.net` | ¥0.03 | $0.03 | 1 | 0.无限画布专用 | gpt-image-2-pro |
@@ -40,7 +40,7 @@
 | 28 | `api1.uiuiapi.com` | ¥0.3707 | $0.11 | 3.37 | default | gpt-image-2-pro |
 | 29 | `gpt-api.cc` | ¥0.5 | $0.5 | 1 | default | gpt-image-2-pro-all |
 | 30 | `www.fmgo.top` | ¥0.73 | $0.1 | 7.3 | default | gpt-image-2-pro |
-| 31 | `pcore.ai` | ¥0.8064 | $0.12 | 6.72 | image2-企业 | gpt-image-2-pro |
+| 31 | `pcore.ai` | ¥0.8064 | $0.12 | 6.72 | image2-企业 (官转) | gpt-image-2-pro |
 | 32 | `api.apipro.ai` | ¥1.4 | $0.2 | 7 | default | gpt-image-2-pro |
 | 33 | `xyuapi.top` | ¥1.46 | $0.2 | 7.3 | vip0 | gpt-image-2-pro |
 | 34 | `wrduai.com` | ¥2.19 | $0.3 | 7.3 | 官转正价 | gpt-image-2-pro-all |
@@ -50,7 +50,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gemai.cc` | $25 | default | 1 | gpt-image-2-pro |
 | 2 | `api.gemapi.ai` | $25 | default | 1 | gpt-image-2-pro |

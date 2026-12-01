@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.camel-hub.com` | ¥0.048 | $0.06 | 0.8 | default | wan2.7-image-pro |
 | 2 | `cf.modelflare.dev` | ¥0.05298 | $0.0529815 | 1 | Media | wan2.7-image-pro |
@@ -19,7 +19,7 @@
 | 7 | `ai.mowen.vip` | ¥0.2289 | $0.0342466 | 6.68494 | default | wan2.7-image-pro |
 | 8 | `api.zyai.online` | ¥0.3 | $0.3 | 1 | AaLI | wan2.7-image-pro |
 | 9 | `kubernetes-apiqik-3006-api.apiqik.online` | ¥0.3 | $0.3 | 1 | aliyun | wan2.7-image-pro |
-| 10 | `test-api.apiqik.online` | ¥0.3131 | $0.04473 | 7 | aliyun/official | wan2.7-image-pro |
+| 10 | `test-api.apiqik.online` | ¥0.3131 | $0.04473 | 7 | aliyun/official (官转) | wan2.7-image-pro |
 | 11 | `dawnnode.com` | ¥0.3516 | $0.052574 | 6.68752 | Alibaba-image-1 | wan2.7-image-pro |
 | 12 | `ai.kalehui.cn` | ¥0.3517 | $0.052574 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
 | 13 | `gzxbykj.com` | ¥0.3517 | $0.052574 | 6.68934 | Alibaba-image-1 | wan2.7-image-pro |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aichronos.xyz` | $0.18 | 国模 | 0.6 | wan2.7-image-pro |
 | 2 | `choohub.net` | $0.3 | 生图 | 1 | wan2.7-image-pro |

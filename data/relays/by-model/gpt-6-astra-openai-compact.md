@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.8 | $0.8 / $4 | 1 | Codex-Plus-Pro 混池 | gpt-6-astra-openai-compact |
 | 2 | `api.duckcoding.ai` | ¥3 | $3 / $15 | 1 | CodeX-Sale | gpt-6-astra-openai-compact |

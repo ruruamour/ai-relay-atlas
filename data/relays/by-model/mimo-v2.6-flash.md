@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.unorouter.com` | ¥0.03599 | $0.035994 / $0.071988 | 1 | a7-supplier-id-1209-5637-mimo-v2.6-flash | mimo-v2.6-flash |
 | 2 | `api.tokenfreeperday.com` | ¥0.049 | $0.049 / $0.098 | 1 | ALL | mimo-v2.6-flash |
@@ -25,7 +25,7 @@
 | 13 | `crowllm.com` | ¥0.14 | $0.14 / $0.28 | 1 | pro | mimo-v2.6-flash |
 | 14 | `easyrouter.io` | ¥0.14 | $0.14 / $0.28 | 1 | default | mimo-v2.6-flash |
 | 15 | `tokens1688.cn` | ¥0.14 | $0.14 / $0.28 | 1 | default | mimo-v2.6-flash |
-| 16 | `xiaoqie.xyz` | ¥0.14 | $0.14 / $0.28 | 1 | OpenRouter官方线路 | xiaomi/mimo-v2.6-flash |
+| 16 | `xiaoqie.xyz` | ¥0.14 | $0.14 / $0.28 | 1 | OpenRouter官方线路 (官转) | xiaomi/mimo-v2.6-flash |
 | 17 | `dragon3api.com` | ¥0.15 | $0.15 / $0.3 | 1 | 国模 | mimo-v2.6-flash |
 | 18 | `mzhcloud.com` | ¥0.15 | $0.15 / $0.3 | 1 | 国产模型 | mimo-v2.6-flash |
 | 19 | `www.yysc.top` | ¥0.15 | $0.15 / $0.3 | 1 | 国产模型 | mimo-v2.6-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.014 / $0.028 | Nvidia | 0.1 | MiMo-V2.6-Flash |
 | 2 | `kukuai.ai` | $0.03342 / $0.066839 | 线路22 | 1 | mimo-v2.6-flash |

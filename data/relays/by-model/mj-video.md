@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `tian-shu.org` | ¥0.4 | $0.4 | 1 | midjourney | mj_video |
 | 2 | `api.camel-hub.com` | ¥0.64 | $0.8 | 0.8 | default | mj_video |
@@ -20,7 +20,7 @@
 | 8 | `api.nekoapi.com` | ¥1.6 | $0.8 | 2 | default | mj_video |
 | 9 | `api.34ku.com` | ¥1.95 | $1.95 | 1 | default | mj_video |
 | 10 | `api.annyun.cn` | ¥2 | $2 | 1 | default | mj_video |
-| 11 | `api.wukong.support` | ¥2.4 | $2.4 | 1 | gemini官渠 | mj_video |
+| 11 | `api.wukong.support` | ¥2.4 | $2.4 | 1 | gemini官渠 (官转) | mj_video |
 | 12 | `fastapi.top` | ¥2.92 | $0.4 | 7.3 | default | mj_video |
 | 13 | `api.apipro.ai` | ¥3.5 | $0.5 | 7 | default | mj_video |
 | 14 | `api.ifopen.ai` | ¥4.2 | $1.2 | 3.5 | default | mj_video |
@@ -35,7 +35,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.aabao.ai` | $2.5 | default | 1 | mj_video |
 

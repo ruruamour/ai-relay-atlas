@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `botcf.com` | ¥0.01 | $0.01 / $0.01 | 1 | 🔎reranker | BAAI/bge-reranker-v2-m3 |
 | 2 | `keypool.space` | ¥0.01 | $0.01 / $0.01 | 1 | vip | BAAI/bge-reranker-v2-m3 |
@@ -39,14 +39,14 @@
 | 27 | `api2.aigcbest.top` | ¥0.35 | $0.1 / $0.1 | 3.5 | default | Pro/BAAI/bge-reranker-v2-m3 |
 | 28 | `api.luoqianyi.qzz.io` | ¥0.5 | $1 / $1 | 0.5 | default | BAAI/bge-reranker-v2-m3 |
 | 29 | `api.34ku.com` | ¥0.65 | $0.65 / $1.3 | 1 | default | bge-reranker-v2-m3 |
-| 30 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $1.2 | 1 | cn_official | bge-reranker-v2-m3 |
-| 31 | `gptnb.ai` | ¥1.2 | $1.2 / $1.2 | 1 | cn_official | bge-reranker-v2-m3 |
+| 30 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $1.2 | 1 | cn_official (官转) | bge-reranker-v2-m3 |
+| 31 | `gptnb.ai` | ¥1.2 | $1.2 / $1.2 | 1 | cn_official (官转) | bge-reranker-v2-m3 |
 | 32 | `oneapi.gptnb.ai` | ¥1.2 | $1.2 / $1.2 | 1 | CN_discount | bge-reranker-v2-m3 |
 | 33 | `kfcv50.link` | ¥2 | $2 / $2 | 1 | Domestic | BAAI/bge-reranker-v2-m3 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.01 / $0.01 | default | 1 | BAAI/bge-reranker-v2-m3 |
 | 2 | `aiyiwei.vip` | $0.01 / $0.01 | default | 1 | BAAI/bge-reranker-v2-m3 |

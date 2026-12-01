@@ -8,15 +8,15 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.143 | $0.143 / $0.571 | 1 | 海外国产编程模 | glm-4.5 |
 | 2 | `api.xkj666.top` | ¥0.2345 | $0.2345 / $0.861 | 1 | 智谱模型 | glm-4.5 |
 | 3 | `www.ggwk1.online` | ¥0.3 | $0.3 / $1.101 | 1 | 国产模型组 | zai-org/glm-4.5 |
-| 4 | `api.muzeai.top` | ¥0.36 | $0.36 / $1.32 | 1 | glm-official | glm-4.5 |
+| 4 | `api.muzeai.top` | ¥0.36 | $0.36 / $1.32 | 1 | glm-official (官转) | glm-4.5 |
 | 5 | `apijing.com` | ¥0.6 | $0.6 / $2.2 | 1 | default | z-ai/glm-4.5 |
-| 6 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $2.2 | 1 | OpenRouter官方线路 | z-ai/glm-4.5 |
-| 7 | `ai.38yun.cn` | ¥0.63 | $0.63 / $2.31 | 1 | 官方全系稳定渠道 | glm-4.5 |
+| 6 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $2.2 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-4.5 |
+| 7 | `ai.38yun.cn` | ¥0.63 | $0.63 / $2.31 | 1 | 官方全系稳定渠道 (官转) | glm-4.5 |
 | 8 | `aifast.site` | ¥0.8 | $0.8 / $3.2 | 1 | default | glm-4.5 |
 | 9 | `chrisapivip.com` | ¥0.8 | $0.8 / $3.2 | 1 | default | glm-4.5 |
 | 10 | `api.camel-hub.cn` | ¥0.96 | $1.2 / $4.8 | 0.8 | default | glm-4.5 |
@@ -25,8 +25,8 @@
 | 13 | `i-sh.v1api.cc` | ¥0.96 | $0.96 / $3.84 | 1 | china | glm-4.5 |
 | 14 | `i.v1api.cc` | ¥0.96 | $0.96 / $3.84 | 1 | china | glm-4.5 |
 | 15 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | default | glm-4.5 |
-| 16 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official | glm-4.5 |
-| 17 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official | glm-4.5 |
+| 16 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | glm-4.5 |
+| 17 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | glm-4.5 |
 | 18 | `oneapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | CN_discount | glm-4.5 |
 | 19 | `airouter.dev` | ¥1.202 | $0.18 / $0.66 | 6.68 | default | z-ai/glm-4.5 |
 | 20 | `api.openlux.ai` | ¥1.204 | $0.18 / $0.72 | 6.68752 | Self-Deployed-1 | glm-4.5 |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `cc2.cx` | $0.42 / $1.54 | GLM5.3官方 | 0.7 | glm-4.5 |
-| 2 | `tken.lol` | $0.636 / $2.332 | 官方全系稳定渠道 | 1.06 | glm-4.5 |
+| 1 | `cc2.cx` | $0.42 / $1.54 | GLM5.3官方 (官转) | 0.7 | glm-4.5 |
+| 2 | `tken.lol` | $0.636 / $2.332 | 官方全系稳定渠道 (官转) | 1.06 | glm-4.5 |
 | 3 | `api.yescale.io` | $1.2 / $4.4004 | starter | 1 | glm-4.5 |
 | 4 | `api.zhiyikeji.cn` | $1.6 / $6.4 | default | 1 | glm-4.5 |
 | 5 | `happyapi.org` | $1.6 / $6.4 | default | 1 | zai-org/glm-4.5 |

@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.05 | $0.05 / $0.33 | 1 | default | meta-llama/llama-3.2-3b-instruct |
-| 2 | `xiaoqie.xyz` | ¥0.05 | $0.05 / $0.33 | 1 | OpenRouter官方线路 | meta-llama/llama-3.2-3b-instruct |
+| 2 | `xiaoqie.xyz` | ¥0.05 | $0.05 / $0.33 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-3.2-3b-instruct |
 | 3 | `api.bltcy.ai` | ¥0.1 | $0.1 / $0.1 | 1 | default | llama-3.2-3b-instruct |
 | 4 | `apilio.ai` | ¥0.1 | $0.1 / $0.1 | 1 | default | llama-3.2-3b-instruct |
 | 5 | `test-ssl.bltcy.ai` | ¥0.1 | $0.1 / $0.1 | 1 | default | llama-3.2-3b-instruct |
@@ -19,7 +19,7 @@
 | 7 | `api.34ku.com` | ¥0.13 | $0.13 / $0.13 | 1 | default | llama-3.2-3b-instruct |
 | 8 | `ai.t8star.org` | ¥0.135 | $0.1 / $0.1 | 1.35 | default | llama-3.2-3b-instruct |
 | 9 | `or.mux.la` | ¥0.365 | $0.05 / $0.33 | 7.3 | default | meta-llama/llama-3.2-3b-instruct |
-| 10 | `ai2.qiqiai.top` | ¥0.3942 | $0.054 / $0.09 | 7.3 | 官方合作渠道 | meta-llama/llama-3.2-3b-instruct |
+| 10 | `ai2.qiqiai.top` | ¥0.3942 | $0.054 / $0.09 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-3.2-3b-instruct |
 | 11 | `new.gateway.icu` | ¥0.5 | $0.5 / $0.5 | 1 | default | llama-3.2-3b-instruct |
 | 12 | `api.tacklekey.com` | ¥0.5716 | $0.0783077 / $0.515385 | 7.3 | default | meta-llama/llama-3.2-3b-instruct |
 | 13 | `ai.soruxgpt.com` | ¥1 | $1 / $1 | 1 | default | llama-3.2-3b-instruct |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1 / $0.5 | default | 1 | llama-3.2-3b-instruct |
 | 2 | `aiyiwei.vip` | $1 / $0.5 | default | 1 | llama-3.2-3b-instruct |

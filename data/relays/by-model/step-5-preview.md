@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ainzy.net` | ¥0.15 | $0.15 / $0.43 | 1 | chinese-model-niche | step-5-preview |
 | 2 | `www.aicentos.com` | ¥0.2 | $0.2 / $0.8 | 1 | workbuddy | step-5-preview |
@@ -25,7 +25,7 @@
 | 13 | `tok.sonetto.top` | ¥0.84 | $0.84 / $2.4 | 1 | 国模按量计费分组 | step-5-preview |
 | 14 | `easyrouter.io` | ¥1 | $1 / $2.7 | 1 | default | step-5-preview |
 | 15 | `newapi.prorisehub.com` | ¥1 | $1 / $2.7 | 1 | default | step-5-preview |
-| 16 | `xiaoqie.xyz` | ¥1 | $1 / $2.7 | 1 | OpenRouter官方线路 | stepfun/step-5-preview |
+| 16 | `xiaoqie.xyz` | ¥1 | $1 / $2.7 | 1 | OpenRouter官方线路 (官转) | stepfun/step-5-preview |
 | 17 | `coneverse.com` | ¥1.042 | $1.04175 / $2.97642 | 1 | supply-4af4bd86d09e8addc6d075ae | step-5-preview |
 | 18 | `infistar.ai` | ¥1.042 | $1.04175 / $2.97642 | 1 | supply-4af4bd86d09e8addc6d075ae | step-5-preview |
 | 19 | `ai.hebox.net` | ¥1.33 | $0.182192 / $0.520548 | 7.3 | 订阅_专属 | step-5-preview |
@@ -56,7 +56,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.mggoo.com` | $0.13 / $0.351 | 国模(聚合分组) | 0.13 | step-5-preview |
 | 2 | `mgoole.com` | $0.13 / $0.351 | 国模(聚合分组) | 0.13 | step-5-preview |

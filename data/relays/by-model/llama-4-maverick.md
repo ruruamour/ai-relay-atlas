@@ -8,18 +8,18 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.15 | $0.15 / $0.6 | 1 | default | meta-llama/llama-4-maverick |
 | 2 | `jiugx.com` | ¥0.2062 | $0.20625 / $0.71775 | 1 | vip | meta-llama/llama-4-maverick |
-| 3 | `xiaoqie.xyz` | ¥0.35 | $0.35 / $1 | 1 | OpenRouter官方线路 | meta-llama/llama-4-maverick |
+| 3 | `xiaoqie.xyz` | ¥0.35 | $0.35 / $1 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-4-maverick |
 | 4 | `botcf.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🦙meta-mix | llama-4-maverick |
 | 5 | `xn--15q04w3tg4kio0a.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🦙meta-mix | llama-4-maverick |
 | 6 | `api.openai-labs.com` | ¥0.75 | $0.75 / $3.75 | 1 | geminicli | llama-4-maverick |
 | 7 | `runapi.co` | ¥1.35 | $0.2 / $0.8 | 6.75 | default | meta-llama/llama-4-maverick |
 | 8 | `api.apipro.ai` | ¥1.4 | $0.2 / $0.8 | 7 | default | llama-4-maverick |
 | 9 | `or.mux.la` | ¥1.46 | $0.2 / $0.696 | 7.3 | default | meta-llama/llama-4-maverick |
-| 10 | `ai2.qiqiai.top` | ¥1.971 | $0.27 / $1.08 | 7.3 | 官方合作渠道 | meta-llama/llama-4-maverick |
+| 10 | `ai2.qiqiai.top` | ¥1.971 | $0.27 / $1.08 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-4-maverick |
 | 11 | `keypool.space` | ¥2.5 | $2.5 / $10 | 1 | default | meta-llama/llama-4-maverick |
 | 12 | `xinsuanai.com` | ¥2.5 | $2.5 / $10 | 1 | default | meta-llama/llama-4-maverick |
 | 13 | `api.tacklekey.com` | ¥3.931 | $0.538462 / $1.76923 | 7.3 | default | meta-llama/llama-4-maverick |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2.5 / $10 | default | 1 | llama-4-maverick |
 

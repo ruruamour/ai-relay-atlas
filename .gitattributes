@@ -1,0 +1,9 @@
+# 将自动生成的派生数据与单模型榜单折叠，改善 GitHub PR Review 体验。
+data/relays/by-model/** linguist-generated=true
+data/relays/relay-models.csv linguist-generated=true
+data/relays/medians.json linguist-generated=true
+data/relays/suspicious.csv linguist-generated=true
+data/raw/sources/candidate-index.jsonl linguist-generated=true
+data/shops/candidates.csv linguist-generated=true
+data/stats.md linguist-generated=true
+reports/*.md linguist-generated=true

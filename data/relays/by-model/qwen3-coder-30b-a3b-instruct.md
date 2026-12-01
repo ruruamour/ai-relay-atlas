@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 | qwen/qwen3-coder-30b-a3b-instruct |
+| 1 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-coder-30b-a3b-instruct |
 | 2 | `kelaiapi.cc` | ¥0.18 | $0.18 / $0.9 | 1 | vip_ch | qwen3-coder-30b-a3b-instruct |
 | 3 | `laysoai.com` | ¥0.315 | $0.315 / $1.575 | 1 | Alibaba-1 | qwen3-coder-30b-a3b-instruct |
 | 4 | `api.aliyunfuwu.top` | ¥0.36 | $0.36 / $1.08 | 1 | SiliconFlow | Qwen/Qwen3-Coder-30B-A3B-Instruct |
 | 5 | `gpt777.top` | ¥0.8 | $0.8 / $3.2 | 1 | opensource | Qwen/Qwen3-Coder-30B-A3B-Instruct |
 | 6 | `aifast.site` | ¥0.9 | $0.9 / $3.6 | 1 | 国产文本 | qwen3-coder-30b-a3b-instruct |
 | 7 | `ai.lgdfort.com` | ¥0.91 | $0.91 / $3.64 | 1 | default | Qwen/Qwen3-Coder-30B-A3B-Instruct |
-| 8 | `ai2.qiqiai.top` | ¥0.9198 | $0.126 / $0.486 | 7.3 | 官方合作渠道 | qwen/qwen3-coder-30b-a3b-instruct |
+| 8 | `ai2.qiqiai.top` | ¥0.9198 | $0.126 / $0.486 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-coder-30b-a3b-instruct |
 | 9 | `keypool.space` | ¥1.5 | $1.5 / $6 | 1 | default | qwen3-coder-30b-a3b-instruct |
 | 10 | `new.foxi-api.cn` | ¥1.5 | $1.5 / $6 | 1 | default | qwen3-coder-30b-a3b-instruct |
 | 11 | `xinsuanai.com` | ¥1.5 | $1.5 / $6 | 1 | default | qwen3-coder-30b-a3b-instruct |
@@ -26,12 +26,12 @@
 | 14 | `api.ifopen.ai` | ¥3.5 | $1 / $4 | 3.5 | default | Qwen/Qwen3-Coder-30B-A3B-Instruct |
 | 15 | `api2.aigcbest.top` | ¥3.5 | $1 / $4 | 3.5 | default | Qwen/Qwen3-Coder-30B-A3B-Instruct |
 | 16 | `api.qinzhiai.com` | ¥3.833 | $0.525 / $2.1 | 7.3 | openrouter | qwen/qwen3-coder-30b-a3b-instruct |
-| 17 | `cn.gptapi.asia` | ¥10.5 | $10.5 / $42 | 1 | enterprise | qwen3-coder-30b-a3b-instruct |
-| 18 | `yutoapi.com` | ¥10.5 | $10.5 / $42 | 1 | enterprise | qwen3-coder-30b-a3b-instruct |
+| 17 | `cn.gptapi.asia` | ¥10.5 | $10.5 / $42 | 1 | enterprise (官转) | qwen3-coder-30b-a3b-instruct |
+| 18 | `yutoapi.com` | ¥10.5 | $10.5 / $42 | 1 | enterprise (官转) | qwen3-coder-30b-a3b-instruct |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1.5 / $6 | default | 1 | qwen3-coder-30b-a3b-instruct |
 | 2 | `aiyiwei.vip` | $1.5 / $6 | default | 1 | qwen3-coder-30b-a3b-instruct |

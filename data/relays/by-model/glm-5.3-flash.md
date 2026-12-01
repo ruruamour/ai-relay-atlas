@@ -1,6 +1,6 @@
 # glm-5.3-flash
 
-> 1237 站提供 · 正常价 883 站 · 名义中位价 **$0.18**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（630 站公开充值价） · 推算，未对账
+> 1240 站提供 · 正常价 886 站 · 名义中位价 **$0.180909**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（632 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.banban.plus` | ¥0.01096 | $0.0109589 / $0.0383562 | 1 | F glm-反代 | glm-5.3-flash |
 | 2 | `api.jinkundong.store` | ¥0.01125 | $0.01125 / $0.0375 | 1 | glm-反代 | glm-5.3-flash |
@@ -27,7 +27,7 @@
 | 15 | `sub.aigege.one` | ¥0.03 | $0.03 / $0.1 | 1 | 国产模型 | glm-5.3-flash |
 | 16 | `fast.unmcode.cc` | ¥0.0315 | $0.0315 / $0.105 | 1 | GLM-满血 | glm-5.3-flash |
 | 17 | `ainzy.net` | ¥0.038 | $0.038 / $0.13 | 1 | chinese-model-flash | glm-5.3-flash |
-| 18 | `xiaoqie.xyz` | ¥0.0399 | $0.0399 / $0.0784 | 1 | OpenRouter官方线路 | z-ai/glm-5.3-flash |
+| 18 | `xiaoqie.xyz` | ¥0.0399 | $0.0399 / $0.0784 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5.3-flash |
 | 19 | `hk.chenmoai.cn` | ¥0.04 | $0.04 / $0.14 | 1 | default | [按量4]glm-5.3-flash |
 | 20 | `allrouter.cc` | ¥0.045 | $0.045 / $0.15 | 1 | glm | glm-5.3-flash |
 | 21 | `claudeaihub.cloud` | ¥0.048 | $0.048 / $0.168 | 1 | Deepseek | glm-5.3-flash |
@@ -61,16 +61,16 @@
 | 49 | `ikik.net` | ¥0.08 | $0.08 / $0.28 | 1 | 1折 | glm-5.3-flash |
 | 50 | `liliapi.siphot.com` | ¥0.08 | $0.08 / $0.28 | 1 | GLM | glm-5.3-flash |
 
-> 另有 580 站未列出。
+> 另有 582 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `staging-sub.geiliapi.com` | $0.009375 / $0.03125 | 国模 Flex | 0.25 | glm-5.3-flash |
 | 2 | `api.xuyizuo.top` | $0.01 / $0.01 | 多平台聚合 | 1 | glm-5.3-flash |
 | 3 | `kukuai.ai` | $0.012409 / $0.041362 | 线路8 | 1 | glm-5.3-flash |
-| 4 | `abinapi.com` | $0.0147 / $0.049 | claudekiro分组 | 0.098 | glm-5.3-flash |
+| 4 | `abinapi.com` | $0.0147 / $0.049 | claudekiro分组 (逆向) | 0.098 | glm-5.3-flash |
 | 5 | `api.999555999.com` | $0.015 / $0.05 | Glm-5.3-flash | 0.1 | glm-5.3-flash |
 | 6 | `halion.asia` | $0.015 / $0.05 | GLM-国模 | 0.1 | glm-5.3-flash |
 | 7 | `corealgos.com` | $0.0162 / $0.081 | Glm 计量分组（余额消费） | 0.2 | glm-5.3-flash |
@@ -88,7 +88,7 @@
 | 19 | `onemodelapi.com` | $0.0375 / $0.125 | Zhipu GLM | 0.5 | glm-5.3-flash |
 | 20 | `api.inktandwkx.top` | $0.04 / $0.14 | 国模 | 0.05 | glm-5.3-flash |
 | 21 | `api.zayuapi.com` | $0.04 / $0.14 | GLM-自营分组 | 0.05 | glm-5.3-flash |
-| 22 | `dabai.one` | $0.04 / $0.14 | 国模-企业级稳定 | 0.05 | glm-5.3-flash |
+| 22 | `dabai.one` | $0.04 / $0.14 | 国模-企业级稳定 (官转) | 0.05 | glm-5.3-flash |
 | 23 | `qwer069.com` | $0.04 / $0.14 | plus | 0.05 | glm-5.3-flash |
 | 24 | `tntapi.com` | $0.04 / $0.14 | GLM | 0.05 | glm-5.3-flash |
 | 25 | `api.apiz.vn` | $0.045 / $0.15 | China | 0.2 | glm-5.3-flash |
@@ -106,7 +106,7 @@
 | 37 | `sub.geiliapi.com` | $0.05 / $0.175 | 国模 Flex | 0.25 | glm-5.3-flash |
 | 38 | `sub2api.xybbz.xyz` | $0.052 / $0.182 | ds-4.1 | 0.065 | glm-5.3-flash |
 | 39 | `api.hyhawang.com` | $0.0525 / $0.175 | kimi 65%off | 0.35 | glm-5.3-flash |
-| 40 | `linfengx.xyz` | $0.0525 / $0.175 | zhipu  | 0.35 | glm-5.3-flash |
+| 40 | `linfengx.xyz` | $0.0525 / $0.175 | zhipu | 0.35 | glm-5.3-flash |
 | 41 | `www.qianweikeji.fun` | $0.0525 / $0.175 | kimi 65%off | 0.35 | glm-5.3-flash |
 | 42 | `mzeapi.top` | $0.0544 / $0.1904 | 国模-【GLM】 | 0.068 | glm-5.3-flash |
 | 43 | `api.linkcode.site` | $0.064 / $0.224 | 国模百亿补贴-高缓存 | 0.08 | glm-5.3-flash |
@@ -118,6 +118,6 @@
 | 49 | `api.www-cx-api.cn.mt` | $0.07 / $0.224 | 国模 0.07 | 0.07 | glm-5.3-flash |
 | 50 | `www.deponia.me` | $0.07 / $0.224 | 国模分组 | 0.07 | glm-5.3-flash |
 
-> 另有 203 站未列出。
+> 另有 204 站未列出。
 
 > 354 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

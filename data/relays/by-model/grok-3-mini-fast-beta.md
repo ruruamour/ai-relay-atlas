@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.eido.top` | ¥0.6 | $0.6 / $4.002 | 1 | default | grok-3-mini-fast-beta |
 | 2 | `8s.hk` | ¥1.2 | $1.2 / $8.004 | 1 | 全模型自动 | grok-3-mini-fast-beta |
@@ -18,13 +18,13 @@
 | 6 | `test-ssl.bltcy.ai` | ¥2.4 | $2.4 / $16.008 | 1 | openai官-优质 | grok-3-mini-fast-beta |
 | 7 | `ai.comfly.org` | ¥2.88 | $2.4 / $16.008 | 1.2 | openai官-优质 | grok-3-mini-fast-beta |
 | 8 | `ai.t8star.org` | ¥3.24 | $2.4 / $16.008 | 1.35 | openai官-优质 | grok-3-mini-fast-beta |
-| 9 | `api.ocoolai.com` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official | grok-3-mini-fast-beta |
-| 10 | `ocool.cn` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official | grok-3-mini-fast-beta |
-| 11 | `one.ooo.cool` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official | grok-3-mini-fast-beta |
+| 9 | `api.ocoolai.com` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official (官转) | grok-3-mini-fast-beta |
+| 10 | `ocool.cn` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official (官转) | grok-3-mini-fast-beta |
+| 11 | `one.ooo.cool` | ¥3.78 | $3.78 / $26.46 | 1 | claude_official (官转) | grok-3-mini-fast-beta |
 | 12 | `api.ai-gaochao.cn` | ¥4.38 | $0.6 / $3.996 | 7.3 | Evan | grok-3-mini-fast-beta |
 | 13 | `api.xistree.hk` | ¥4.38 | $0.6 / $4.002 | 7.3 | default | grok-3-mini-fast-beta |
 | 14 | `apius.shubiaobiao.cn` | ¥4.38 | $0.6 / $3.996 | 7.3 | Evan | grok-3-mini-fast-beta |
-| 15 | `hy88.my` | ¥4.38 | $0.6 / $4 | 7.3 | grok_official | grok-3-mini-fast-beta |
+| 15 | `hy88.my` | ¥4.38 | $0.6 / $4 | 7.3 | grok_official (官转) | grok-3-mini-fast-beta |
 | 16 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-mini-fast-beta |
 | 17 | `api.bianxieai.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-mini-fast-beta |
 | 18 | `api.ysaikeji.cn` | ¥13.14 | $1.8 / $12.186 | 7.3 | grok官转 | grok-3-mini-fast-beta |
@@ -32,7 +32,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $30 / $199.98 | grok | 25 | grok-3-mini-fast-beta |
 

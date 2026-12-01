@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `b.kr777.top` | ¥0.045 | $0.045 / $0.375 | 1 | Gemini | gemini-2.5-flash-thinking-* |
 | 2 | `api.camel-hub.com` | ¥0.12 | $0.15 / $1.25 | 0.8 | default | gemini-2.5-flash-thinking-* |
@@ -26,8 +26,8 @@
 | 14 | `gpt777.top` | ¥0.45 | $0.45 / $3.753 | 1 | Gemini-VIP | gemini-2.5-flash-thinking-* |
 | 15 | `new.yunai.link` | ¥0.45 | $0.45 / $3.74985 | 1 | gemini | gemini-2.5-flash-thinking-* |
 | 16 | `8s.hk` | ¥0.6 | $0.6 / $5.004 | 1 | 全模型自动 | gemini-2.5-flash-thinking-* |
-| 17 | `botcf.com` | ¥0.66 | $0.66 / $5.5 | 1 | 💎gemini-official | gemini-2.5-flash-thinking-* |
-| 18 | `xn--15q04w3tg4kio0a.com` | ¥0.66 | $0.66 / $5.5 | 1 | 💎gemini-official | gemini-2.5-flash-thinking-* |
+| 17 | `botcf.com` | ¥0.66 | $0.66 / $5.5 | 1 | 💎gemini-official (官转) | gemini-2.5-flash-thinking-* |
+| 18 | `xn--15q04w3tg4kio0a.com` | ¥0.66 | $0.66 / $5.5 | 1 | 💎gemini-official (官转) | gemini-2.5-flash-thinking-* |
 | 19 | `ai2.qiqiai.top` | ¥0.8213 | $0.1125 / $0.9375 | 7.3 | gemini画图 | gemini-2.5-flash-thinking-* |
 | 20 | `api.xpluse.plus` | ¥0.87 | $0.87 / $7.2558 | 1 | gemini-T3 | gemini-2.5-flash-thinking-* |
 | 21 | `api.zyai.online` | ¥0.9 | $0.9 / $7.5 | 1 | Banana2_VIP | gemini-2.5-flash-thinking-* |
@@ -36,17 +36,17 @@
 | 24 | `www.hohoapi.com` | ¥1.17 | $0.39 / $3.25 | 3 | default | gemini-2.5-flash-thinking-* |
 | 25 | `api.4xapi.com` | ¥1.533 | $0.21 / $1.75 | 7.3 | gemini-官转 | gemini-2.5-flash-thinking-* |
 | 26 | `api.apib.ai` | ¥2.1 | $0.3 / $2.4999 | 7 | - | gemini-2.5-flash-thinking-* |
-| 27 | `console.qqqrouter.ai` | ¥2.1 | $0.3 / $2.5 | 7 | Gemini_Vertex直连 | gemini-2.5-flash-thinking-* |
+| 27 | `console.qqqrouter.ai` | ¥2.1 | $0.3 / $2.5 | 7 | Gemini_Vertex直连 (GCP) | gemini-2.5-flash-thinking-* |
 | 28 | `nxaiapp.com` | ¥3.066 | $0.42 / $3.5 | 7.3 | gemini_02 | gemini-2.5-flash-thinking-* |
 | 29 | `yinli.one` | ¥3.285 | $0.45 / $3.75 | 7.3 | Gemini-低价-90%稳定性 | gemini-2.5-flash-thinking-* |
 | 30 | `us.pomoai.xyz` | ¥4.38 | $0.6 / $5 | 7.3 | gemini-官转-stable | gemini-2.5-flash-thinking-* |
 | 31 | `yinli.pro` | ¥4.38 | $0.6 / $5 | 7.3 | default | gemini-2.5-flash-thinking-* |
-| 32 | `m78.newapi.botcf.com` | ¥4.77 | $0.6534 / $5.445 | 7.3 | 😡Gemini-Vertex | gemini-2.5-flash-thinking-* |
+| 32 | `m78.newapi.botcf.com` | ¥4.77 | $0.6534 / $5.445 | 7.3 | 😡Gemini-Vertex (GCP) | gemini-2.5-flash-thinking-* |
 | 33 | `api2.4xapi.com` | ¥8.76 | $1.2 / $10 | 7.3 | Gemini-官转 | gemini-2.5-flash-thinking-* |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.vveai.com` | $0.45 / $3.75 | gemini | 1.5 | gemini-2.5-flash-thinking-* |
 | 2 | `officesai.top` | $8.4 / $70 | Image绘图 4K | 1 | gemini-2.5-flash-thinking-* |

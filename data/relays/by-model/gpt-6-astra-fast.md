@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.lgdfort.com` | ¥2 | $2 / $10 | 1 | ChatGPT-Lite | gpt-6-astra-fast |
 | 2 | `new.tianluo.ccwu.cc` | ¥3.2 | $3.2 / $16 | 1 | GPT-Pro小队 | gpt-6-astra-fast |
 | 3 | `api.avemujica.moe` | ¥10 | $10 / $50 | 1 | promax | gpt-6-astra-fast |
-| 4 | `api.openai-labs.com` | ¥10 | $10 / $50 | 1 | codex-enterprise | gpt-6-astra-fast |
+| 4 | `api.openai-labs.com` | ¥10 | $10 / $50 | 1 | codex-enterprise (官转) | gpt-6-astra-fast |
 | 5 | `kucodeapi.com` | ¥22.5 | $22.5 / $45 | 1 | GPT-稳定分组 | gpt-6-astra-fast |
 | 6 | `www.apiloop.top` | ¥71.17 | $9.75 / $19.5 | 7.3 | Codex Plus | gpt-6-astra-fast |
 | 7 | `ihonghu.com.cn` | ¥164.2 | $22.5 / $45 | 7.3 | default | gpt-6-astra-fast |
@@ -22,10 +22,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `cuicuimianhua.top` | $2.1 / $10.5 | GPT-Pro | 0.21 | gpt-6-astra-fast |
-| 2 | `sub.rkshadow.com` | $5.5 / $27.5 | 企业级稳定-不降智 | 0.22 | gpt-6-astra-fast |
+| 2 | `sub.rkshadow.com` | $5.5 / $27.5 | 企业级稳定-不降智 (官转) | 0.22 | gpt-6-astra-fast |
 | 3 | `deepseek-api2.pages.dev` | $20 / $100 | default | 0.5 | gpt-6-astra-fast |
 | 4 | `api.chuangxiangai.asia` | $50 / $250 | gpt不降智-fast/ultrafast专线 0.2x | 2 | gpt-6-astra-fast |
 

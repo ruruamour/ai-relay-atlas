@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.1003 | $0.1003 / $0.1003 | 1 | 海外国产编程模 | glm-4-long |
 | 2 | `api.openlux.ai` | ¥0.1063 | $0.0159 / $0.0636 | 6.68752 | Self-Deployed-1 | glm-4-long |
@@ -58,14 +58,14 @@
 | 46 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-long |
 | 47 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-long |
 | 48 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 49 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official | glm-4-long |
-| 50 | `gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official | glm-4-long |
+| 49 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-long |
+| 50 | `gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-long |
 
 > 另有 41 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.1 / $0.1 | deepseek | 0.1 | glm-4-long |
 | 2 | `api.zhiyikeji.cn` | $0.3 / $1.2 | default | 1 | glm-4-long |

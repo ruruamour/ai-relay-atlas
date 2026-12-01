@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `wyh.apijing.com` | ¥0.0117 | $0.0117 | 1 | gptimage稳定 | img特惠/nano-banana-2 |
 | 2 | `api.manxiaobai.online` | ¥0.025 | $0.025 | 1 | 混组 | Nano Banana 2 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `luckyapi.online` | $0.016 | LuckyAPI | 0.8 | nano-banana-2 |
 | 2 | `kukuai.ai` | $0.0264706 | 线路7 - 推荐 | 1 | nano-banana-2 |
@@ -74,7 +74,7 @@
 | 5 | `api.aicatstudios.com` | $0.0604 | gemini分组（无审核） | 0.4 | Nano-Banana-2 |
 | 6 | `api.cnvip.com.cn` | $0.07 | GPT原生逆向生图+香蕉 | 1 | nano-banana-2 |
 | 7 | `api.1route.dev` | $0.08 | Nano Banana 🍌 | 1 | nano-banana-2 |
-| 8 | `hanhegufei.online` | $0.08 | gemini生图 | 1 | vertex/nano-banana-2 |
+| 8 | `hanhegufei.online` | $0.08 | gemini生图 (GCP) | 1 | vertex/nano-banana-2 |
 | 9 | `sub-lax.autorouter.io` | $0.08 | Gemini | 0.4 | nano-banana-2 |
 | 10 | `qa.dashun9527.com` | $0.09 | Gemini生图 | 1 | nano-banana-2 |
 | 11 | `clodex.xyz` | $0.1 | default | 1 | nano-banana-2 |

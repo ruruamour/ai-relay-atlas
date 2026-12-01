@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `goapi.gptnb.ai` | ¥0.0336 | $0.0336 | 1 | API | nano-banana-2-lite |
 | 2 | `gptnb.ai` | ¥0.0336 | $0.0336 | 1 | API | nano-banana-2-lite |
@@ -24,13 +24,13 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kimera.cc` | $0.0054 | gemini生图分组 | 0.09 | nano-banana-2-lite |
 | 2 | `luckyapi.online` | $0.008 | LuckyAPI | 0.8 | nano-banana-2-lite |
 | 3 | `api.aicatstudios.com` | $0.01344 | gemini分组（无审核） | 0.4 | Nano-Banana-2-Lite |
 | 4 | `clodex.xyz` | $0.03 | default | 1 | nano-banana-2-lite |
-| 5 | `hanhegufei.online` | $0.08 | gemini生图 | 1 | vertex/nano-banana-2-lite |
+| 5 | `hanhegufei.online` | $0.08 | gemini生图 (GCP) | 1 | vertex/nano-banana-2-lite |
 | 6 | `api.yescale.io` | $1.25 | video | 1.25 | nano-banana-2-lite |
 | 7 | `api.nionio2026.xyz` | $1.5 | default | 1 | [绘图R]nano-banana-2-lite |
 

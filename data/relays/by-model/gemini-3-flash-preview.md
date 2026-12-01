@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `gpt.mzlone.top` | ¥0.03 | $0.03 / $0.09 | 1 | gpt 0.03 | gemini-3-flash-preview |
 | 2 | `api.routeeasy.ai` | ¥0.05 | $0.05 / $0.3 | 1 | anti-gemini-0.1-1030 | gemini-3-flash-preview |
@@ -18,28 +18,28 @@
 | 6 | `byteclaude.io` | ¥0.1 | $0.1 / $0.6 | 1 | gemeni | gemini-3-flash-preview |
 | 7 | `claude.bestswifter.com` | ¥0.1 | $0.1 / $0.6 | 1 | gemini-native | gemini-3-flash-preview |
 | 8 | `⚠️codelypixverse.com` | ¥0.1 | $0.1 / $0.32 | 1 | default | gemini-3-flash-preview |
-| 9 | `new.gateway.icu` | ¥0.1 | $0.1 / $0.6 | 1 | gemini-cli | gemini-3-flash-preview |
+| 9 | `new.gateway.icu` | ¥0.1 | $0.1 / $0.6 | 1 | gemini-cli (逆向) | gemini-3-flash-preview |
 | 10 | `status.xcode.best` | ¥0.1 | $0.1 / $0.6 | 1 | gemini | gemini-3-flash-preview |
-| 11 | `api.guaiyun.cc` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-cli-反重力 | gemini-3-flash-preview |
-| 12 | `api.liangrekui.com` | ¥0.125 | $0.125 / $0.75 | 1 | C gemeni-antigravity（反重力） | gemini-3-flash-preview |
+| 11 | `api.guaiyun.cc` | ¥0.125 | $0.125 / $0.75 | 1 | gemini-cli-反重力 (逆向) | gemini-3-flash-preview |
+| 12 | `api.liangrekui.com` | ¥0.125 | $0.125 / $0.75 | 1 | C gemeni-antigravity（反重力） (逆向) | gemini-3-flash-preview |
 | 13 | `dragtokens.com` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini | gemini-3-flash-preview |
 | 14 | `jiujiuapi.com` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini自营号池 | gemini-3-flash-preview |
 | 15 | `moeapi.cloud` | ¥0.125 | $0.125 / $0.75 | 1 | Gemini自营号池 | gemini-3-flash-preview |
-| 16 | `www.mttie.com` | ¥0.125 | $0.125 / $0.75 | 1 | Antigravity_Gemini | gemini-3-flash-preview |
+| 16 | `www.mttie.com` | ¥0.125 | $0.125 / $0.75 | 1 | Antigravity_Gemini (逆向) | gemini-3-flash-preview |
 | 17 | `api.celestiai.dev` | ¥0.1431 | $0.135 / $0.81 | 1.06 | gemini | gemini-3-flash-preview |
 | 18 | `api.aliyunfuwu.top` | ¥0.15 | $0.15 / $1.2495 | 1 | relay | build-gemini-3-flash-preview |
 | 19 | `api.muxllm.com` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini对话模型 | gemini-3-flash-preview |
-| 20 | `api.novaris.com.cn` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini cli | gemini-3-flash-preview |
+| 20 | `api.novaris.com.cn` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini cli (逆向) | gemini-3-flash-preview |
 | 21 | `api.rua.chat` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini-按量 | gemini-3-flash-preview |
 | 22 | `api16z.com` | ¥0.15 | $0.15 / $0.9 | 1 | default | [0.3x][Gemini-AG2] gemini-3-flash-preview |
 | 23 | `b.kr777.top` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini | gemini-3-flash-preview |
 | 24 | `bboluo.com` | ¥0.15 | $0.15 / $0.9 | 1 | default | (反重力量)gemini-3-flash-preview |
-| 25 | `botcf.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity | gemini-3-flash-preview |
+| 25 | `botcf.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity (逆向) | gemini-3-flash-preview |
 | 26 | `chrisapivip.com` | ¥0.15 | $0.15 / $0.9 | 1 | gemini-nx | gemini-3-flash-preview |
 | 27 | `codexcn.ccwu.cc` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini | gemini-3-flash-preview |
 | 28 | `new2.ailjf.cc` | ¥0.15 | $0.15 / $0.9 | 1 | Gemini-Pro | gemini-3-flash-preview |
-| 29 | `www.apilink.cc` | ¥0.15 | $0.15 / $1.25 | 1 | Gemini Cli | gemini-3-flash-preview |
-| 30 | `xn--15q04w3tg4kio0a.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity | gemini-3-flash-preview |
+| 29 | `www.apilink.cc` | ¥0.15 | $0.15 / $1.25 | 1 | Gemini Cli (逆向) | gemini-3-flash-preview |
+| 30 | `xn--15q04w3tg4kio0a.com` | ¥0.15 | $0.15 / $0.9 | 1 | 🪐gemini-antigravity (逆向) | gemini-3-flash-preview |
 | 31 | `yunshuapi.wiki` | ¥0.168 | $0.168 / $1.032 | 1 | vt Gemini | gemini-3-flash-preview |
 | 32 | `api.ethancode.xyz` | ¥0.175 | $0.175 / $1.05 | 1 | gemini | gemini-3-flash-preview |
 | 33 | `deeprouter.top` | ¥0.175 | $0.175 / $1.05 | 1 | Gemini-Mix | gemini-3-flash-preview |
@@ -50,7 +50,7 @@
 | 38 | `www.youzi11.com` | ¥0.175 | $0.175 / $1.05 | 1 | gemini | gemini-3-flash-preview |
 | 39 | `api.cloudpass.space` | ¥0.1785 | $0.175 / $1.05 | 1.02 | Gemini | gemini-3-flash-preview |
 | 40 | `ai.sofurry.cloud` | ¥0.18 | $0.18 / $1.08 | 1 | Gemini 通道 反重力 | gemini-3-flash-preview |
-| 41 | `open.xiaojingai.com` | ¥0.18 | $0.18 / $1.08 | 1 | Antigravity | gemini-3-flash-preview |
+| 41 | `open.xiaojingai.com` | ¥0.18 | $0.18 / $1.08 | 1 | Antigravity (逆向) | gemini-3-flash-preview |
 | 42 | `api.ccode.vip` | ¥0.189 | $0.189 / $1.1745 | 1 | Gemini 反重力 | gemini-3-flash-preview |
 | 43 | `kfcv50.link` | ¥0.19 | $0.19 / $1.14 | 1 | gemini_cli_0401_038 | gemini-3-flash-preview |
 | 44 | `aifast.site` | ¥0.2 | $0.2 / $1.2 | 1 | default | gemini-3-flash-preview |
@@ -58,14 +58,14 @@
 | 46 | `api.yanai.it.com` | ¥0.2 | $0.2 / $1.2 | 1 | gemini-anti-ultra | gemini-3-flash-preview |
 | 47 | `deepkey.top` | ¥0.2 | $0.2 / $1.2 | 1 | gemini-ultra | gemini-3-flash-preview |
 | 48 | `otterl.com` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini | gemini-3-flash-preview |
-| 49 | `pro.gemai.cc` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini Antigravity | gemini-3-flash-preview |
+| 49 | `pro.gemai.cc` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini Antigravity (逆向) | gemini-3-flash-preview |
 | 50 | `www.aiide.com` | ¥0.2 | $0.2 / $1.2 | 1 | gemini | gemini-3-flash-preview |
 
 > 另有 496 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.lingqiaotech.com` | $0.075 / $0.45 | [gemini] antigravity逆向渠道 | 0.15 | gemini-3-flash-preview |
 | 2 | `supersubscribe689.com` | $0.075 / $0.45 | Gemini | 0.15 | gemini-3-flash-preview |
@@ -102,21 +102,21 @@
 | 33 | `x.ailzd.com` | $0.19 / $1.14 | gemini逆向(OpenAI协议) | 0.38 | gemini-3-flash-preview |
 | 34 | `api.aicatstudios.com` | $0.2 / $1.2 | gemini分组（无审核） | 0.4 | gemini-3-flash-preview |
 | 35 | `api.aliuapi.top` | $0.2 / $1.2 | NL - Gemini - 反代无缓 | 0.4 | gemini-3-flash-preview |
-| 36 | `api.tohoqing.com` | $0.2 / $1.2 | gemini cli（支持所有客户端） | 0.4 | gemini-3-flash-preview |
+| 36 | `api.tohoqing.com` | $0.2 / $1.2 | gemini cli（支持所有客户端） (逆向) | 0.4 | gemini-3-flash-preview |
 | 37 | `cccode.pro` | $0.2 / $1.2 | 【反重力】gemini | 0.4 | gemini-3-flash-preview |
 | 38 | `kuai.dmxcode.com` | $0.2 / $1.2 | 按量-gemini-openai | 0.4 | gemini-3-flash-preview |
 | 39 | `sub-lax.autorouter.io` | $0.2 / $1.2 | Gemini | 0.4 | gemini-3-flash-preview |
 | 40 | `sub.aspirinz.cc` | $0.2 / $1.2 | gemini | 0.4 | gemini-3-flash-preview |
 | 41 | `api.maixun.icu` | $0.215 / $1.29 | Gemini.Ultra | 0.43 | gemini-3-flash-preview |
 | 42 | `www.ohmycodex.cn` | $0.215 / $1.29 | Gemini - Ultra | 0.43 | gemini-3-flash-preview |
-| 43 | `llmp.cc` | $0.25 / $1.5 | Gemini-Vertex 企业级 API 账号 | 0.5 | gemini-3-flash-preview |
+| 43 | `llmp.cc` | $0.25 / $1.5 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3-flash-preview |
 | 44 | `onehop.ai` | $0.25 / $1.5 | - | 0.5 | Gemini 3 Flash Preview |
 | 45 | `www.lingqiaotech.com` | $0.25 / $1.5 | [google] Gemini-L 【高并发分组】 | 0.5 | gemini-3-flash-preview |
 | 46 | `api.hy88.my` | $0.3 / $1.8 | gemini_pro | 0.6 | gemini-3-flash-preview |
 | 47 | `cfjwlpro.com` | $0.4 / $2.4 | gemini | 0.8 | gemini-3-flash-preview |
-| 48 | `aiapihub.cloud` | $0.5 / $3 | gemini-cli | 1 | gemini-3-flash-preview |
-| 49 | `aiyiwei.vip` | $0.5 / $3 | gemini-cli | 1 | gemini-3-flash-preview |
-| 50 | `anyaigc.com` | $0.5 / $3 | gemini-cli | 1 | gemini-3-flash-preview |
+| 48 | `aiapihub.cloud` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
+| 49 | `aiyiwei.vip` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
+| 50 | `anyaigc.com` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
 
 > 另有 88 站未列出。
 

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `kfcv50.link` | ¥0.028 | $0.028 | 1 | banana_2_mix_07_1220 | nano-banana |
 | 2 | `api.dogrouter.ai` | ¥0.038 | $0.038 | 1 | default | nano-banana |
@@ -48,7 +48,7 @@
 | 36 | `ai.easysu.cn` | ¥0.19 | $0.19 | 1 | 生图专用 | nano-banana |
 | 37 | `api.tokenfty.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
 | 38 | `autorouter.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
-| 39 | `llm-routers.tokenfty.net` | ¥0.19 | $0.19 | 1 | 企业分组 | nano-banana |
+| 39 | `llm-routers.tokenfty.net` | ¥0.19 | $0.19 | 1 | 企业分组 (官转) | nano-banana |
 | 40 | `x-llm.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
 | 41 | `ai.comfly.org` | ¥0.192 | $0.16 | 1.2 | gemini优质 | nano-banana |
 | 42 | `qxy.jbbt.cc` | ¥0.2 | $0.2 | 1 | 香蕉4k生图 | nano-banana |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kimera.cc` | $0.0054 | gemini生图分组 | 0.09 | nano-banana |
-| 2 | `hanhegufei.online` | $0.05 | gemini生图 | 1 | vertex/nano-banana |
+| 2 | `hanhegufei.online` | $0.05 | gemini生图 (GCP) | 1 | vertex/nano-banana |
 | 3 | `sub.vcnovb.cn` | $0.06 | 香蕉banana | 1 | nano-banana |
 | 4 | `sub-lax.autorouter.io` | $0.076 | Gemini | 0.4 | nano-banana |
 | 5 | `www.linkbus.net` | $3 | nanobanana生图 | 3 | nano-banana |

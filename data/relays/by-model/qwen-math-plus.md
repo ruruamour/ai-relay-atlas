@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `rockapi.ai` | ¥0.4018 | $0.4018 / $1.2047 | 1 | 0.7x | qwen-math-plus |
 | 2 | `e.fishxcode.com` | ¥0.5714 | $0.571429 / $1.71429 | 1 | default | qwen-math-plus |
 | 3 | `api.zyai.online` | ¥1.429 | $1.4286 / $14.286 | 1 | mini | qwen-math-plus-latest |
 | 4 | `pay.magic666.top` | ¥1.429 | $1.4286 / $1.4286 | 1 | 国产 | qwen-math-plus |
-| 5 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-math-plus |
-| 6 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-math-plus |
+| 5 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-math-plus |
+| 6 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-math-plus |
 | 7 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-math-plus |
-| 8 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn | qwen-math-plus-latest |
+| 8 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn (官转) | qwen-math-plus-latest |
 | 9 | `magic666.top` | ¥2 | $2.00004 / $2.00004 | 1 | 国产模型 | qwen-math-plus |
 | 10 | `kfcv50.link` | ¥2.857 | $2.8572 / $2.8572 | 1 | Domestic | qwen-math-plus-latest |
 | 11 | `mb.dmxapi.cn` | ¥3 | $0.6 / $0.522 | 5 | vip | qwen-math-plus |
@@ -26,8 +26,8 @@
 | 14 | `poloapi.top` | ¥3.2 | $3.2 / $9.6 | 1 | qwen千问 | qwen-math-plus |
 | 15 | `api.aiskt.com` | ¥4 | $4 / $12 | 1 | default | qwen-math-plus |
 | 16 | `api.eido.top` | ¥4 | $4 / $12 | 1 | default | qwen-math-plus |
-| 17 | `cn.gptapi.asia` | ¥4.06 | $4.06 / $12.18 | 1 | enterprise | qwen-math-plus |
-| 18 | `yutoapi.com` | ¥4.06 | $4.06 / $12.18 | 1 | enterprise | qwen-math-plus |
+| 17 | `cn.gptapi.asia` | ¥4.06 | $4.06 / $12.18 | 1 | enterprise (官转) | qwen-math-plus |
+| 18 | `yutoapi.com` | ¥4.06 | $4.06 / $12.18 | 1 | enterprise (官转) | qwen-math-plus |
 | 19 | `www.hohoapi.com` | ¥6.24 | $2.08 / $6.24 | 3 | qwen | qwen-math-plus |
 | 20 | `hy88.my` | ¥12.51 | $1.71432 / $17.1432 | 7.3 | qwen | qwen-math-plus-latest |
 | 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-math-plus |

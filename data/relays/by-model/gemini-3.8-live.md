@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `kfcv50.link` | ¥0.285 | $0.285 / $1.71 | 1 | gemini_cli_0401_038 | gemini-3.8-live |
 | 2 | `aruhub.com` | ¥1.4 | $1.4 / $12.6 | 1 | Gemini-官转 全模型 | gemini-3.8-live |
@@ -23,7 +23,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.1125 / $0.675 | Gemini | 0.15 | gemini-3.8-live |
 | 2 | `ai.qystart.top` | $0.15 / $0.9 | Gemini⛰️0.2 | 0.2 | gemini-3.8-live |
@@ -31,7 +31,7 @@
 | 4 | `code.aicodeme.cn` | $0.225 / $1.35 | gemini分组 | 0.3 | gemini-3.8-live |
 | 5 | `aiapibank.com` | $0.2625 / $1.575 | Gemini Ultra分组 | 0.35 | gemini-3.8-live |
 | 6 | `saletoken.org` | $0.3375 / $2.025 | gemini-反重力 | 0.45 | gemini-3.8-live |
-| 7 | `api.aabao.ai` | $0.6 / $3.6 | Gemini直连-3 | 0.8 | gemini-3.8-live |
+| 7 | `api.aabao.ai` | $0.6 / $3.6 | Gemini直连-3 (官转) | 0.8 | gemini-3.8-live |
 | 8 | `api.clawhud.com` | $0.75 / $4.5 | Gemini | 1 | gemini-3.8-live |
 | 9 | `xclaude.cn` | $0.75 / $4.5 | gemini按量计费 | 1 | gemini-3.8-live |
 | 10 | `momoai.asia` | $0.825 / $4.95 | Gemini余额分组 | 1.1 | gemini-3.8-live |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥0.03 | $0.03 / $0.12 | 1 | default | MiniMaxAI/MiniMax-M2.7 |
 | 2 | `api.banban.plus` | ¥0.04027 | $0.040274 / $0.161096 | 1 | 国模合集-自部署 | MiniMax-M2.7 |
@@ -24,7 +24,7 @@
 | 12 | `api.unorouter.com` | ¥0.2 | $0.20001 / $0.80004 | 1 | a7-supplier-id-1101-7178-minimax-m2.7 | minimax-m2.7 |
 | 13 | `ai.kdysite.cloud` | ¥0.21 | $0.21 / $0.84 | 1 | 国产经济区 | minimax-m2.7 |
 | 14 | `www.kamiapi.top` | ¥0.21 | $0.21 / $0.84 | 1 | 国模分组 | minimax-m2.7 |
-| 15 | `xiaoqie.xyz` | ¥0.21 | $0.21 / $0.84 | 1 | OpenRouter官方线路 | minimax/minimax-m2.7 |
+| 15 | `xiaoqie.xyz` | ¥0.21 | $0.21 / $0.84 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m2.7 |
 | 16 | `agentapi.xyz` | ¥0.219 | $0.03 / $0.12 | 7.3 | default | minimax-m2.7 |
 | 17 | `api.zeekai-cn.cc` | ¥0.219 | $0.03 / $0.12 | 7.3 | cn_models 国模聚合按量 | MiniMax-M2.7 |
 | 18 | `apijing.com` | ¥0.24 | $0.24 / $0.96 | 1 | default | minimax/minimax-m2.7 |
@@ -51,7 +51,7 @@
 | 39 | `autorouter.top` | ¥0.31 | $0.31 / $1.24 | 1 | default | MiniMax-M2.7 |
 | 40 | `aipipe.link` | ¥0.314 | $0.314 / $1.26 | 1 | MiniMax | MiniMax-M2.7 |
 | 41 | `1.cnmz.de` | ¥0.315 | $0.315 / $1.26 | 1 | 国模精品极致速度分组 | MiniMax-M2.7 |
-| 42 | `ai.38yun.cn` | ¥0.315 | $0.315 / $1.26 | 1 | 官方全系稳定渠道 | minimax/minimax-m2.7 |
+| 42 | `ai.38yun.cn` | ¥0.315 | $0.315 / $1.26 | 1 | 官方全系稳定渠道 (官转) | minimax/minimax-m2.7 |
 | 43 | `ai.furry.vg` | ¥0.315 | $0.315 / $1.26 | 1 | default | minimax-m2.7 |
 | 44 | `dragon3api.com` | ¥0.315 | $0.315 / $1.26 | 1 | 国模 | MiniMax-M2.7 |
 | 45 | `getezo.com` | ¥0.315 | $0.315 / $1.26 | 1 | 国模精品极致速度分组 | MiniMax-M2.7 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.03 / $0.12 | deepseek | 0.1 | minimax-m2.7 |
 | 2 | `nb.deepsb.com` | $0.03 / $0.12 | 一折国模大杂烩 | 0.1 | MiniMax-M2.7 |
@@ -92,7 +92,7 @@
 | 23 | `hahacode.com` | $0.315 / $1.26 | Minimax | 0.15 | minimax-m2.7 |
 | 24 | `sub.flashcode.cc` | $0.315 / $1.26 | MiniMax 官转 | 0.15 | MiniMax-M2.7 |
 | 25 | `zhiyuanapis.top` | $0.315 / $1.26 | 国内模型 | 0.15 | MiniMax-M2.7 |
-| 26 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 | 1.06 | minimax/minimax-m2.7 |
+| 26 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 (官转) | 1.06 | minimax/minimax-m2.7 |
 | 27 | `tokenkey.vip` | $0.336 / $1.344 | 【国模大全分组】 | 1 | minimax-m2.7 |
 | 28 | `kukuai.ai` | $0.347427 / $1.38971 | 线路1 | 1 | MiniMax-M2.7 |
 | 29 | `api.nornless.com` | $0.368333 / $1.43083 | 国产模型 按量 | 1 | MiniMax-M2.7 |

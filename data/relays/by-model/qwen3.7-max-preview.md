@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.7-max-preview |
 | 2 | `147ai.com` | ¥2 | $2 / $6 | 1 | qwen | qwen3.7-max-preview |
@@ -21,7 +21,7 @@
 | 9 | `aizzz.vip` | ¥8.64 | $21.6 / $64.8 | 0.4 | China | qwen3.7-max-preview |
 | 10 | `kuaipao.ai` | ¥8.64 | $21.6 / $64.8 | 0.4 | China | qwen3.7-max-preview |
 | 11 | `4sapi.com` | ¥9.6 | $9.6 / $28.8 | 1 | 国产全模型 | qwen3.7-max-preview |
-| 12 | `easy88ai.com` | ¥10.49 | $1.54286 / $4.62857 | 6.8 | ✨官方直连 | qwen3.7-max-preview |
+| 12 | `easy88ai.com` | ¥10.49 | $1.54286 / $4.62857 | 6.8 | ✨官方直连 (官转) | qwen3.7-max-preview |
 | 13 | `ai-one.vip` | ¥10.8 | $21.6 / $64.8 | 0.5 | China | qwen3.7-max-preview |
 | 14 | `supertoken.pro` | ¥12 | $1.6438 / $4.9315 | 7.3 | 千问 | qwen3.7-max-preview |
 | 15 | `ainb.space` | ¥12 | $12 / $36 | 1 | China | qwen3.7-max-preview |

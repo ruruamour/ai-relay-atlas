@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.omniroute.cc` | ¥0.36 | $0.36 / $1.8 | 1 | ChatGPT【不降智稳定】 | gpt-6 |
 | 2 | `www.aicentos.com` | ¥0.6 | $0.6 / $3 | 1 | codex | gpt-6 |
-| 3 | `api.ciyuanshen.top` | ¥1.08 | $1.08 / $5.4 | 1 | GPT Pro企业 | gpt-6 |
+| 3 | `api.ciyuanshen.top` | ¥1.08 | $1.08 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-6 |
 | 4 | `pianyitoken.gay` | ¥2.4 | $0.328767 / $1.64384 | 7.3 | 官key兜底 | gpt-6 |
 | 5 | `aiapi.world` | ¥2.555 | $0.3757 / $2.2542 | 6.8 | default | gpt-6 |
 | 6 | `api.mxwell.ai` | ¥2.8 | $2.8 / $14 | 1 | GPT-PRO | gpt-6 |
@@ -27,21 +27,21 @@
 | 15 | `ai.mowen.vip` | ¥13.37 | $2 / $10 | 6.68494 | default | gpt-6 |
 | 16 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
 | 17 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
-| 18 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 | gpt-6 |
+| 18 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
 | 19 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
-| 20 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 | gpt-6 |
+| 20 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
 | 21 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub.geiliapi.com` | $0.225 / $1.125 | GPT 稳定 | 0.15 | gpt-6 |
 | 2 | `myai-gateway.kdns.fr` | $0.3 / $1.5 | OpenAI-中端 | 0.15 | gpt-6 |
 | 3 | `xinghubai.top` | $0.35 / $1.75 | Plus | 0.035 | gpt-6 |
 | 4 | `kimera.cc` | $0.39 / $1.95 | 超便宜Plus池01 | 0.039 | gpt-6 |
 | 5 | `api.247kan.com` | $0.5 / $2.5 | GPT不降智 | 0.05 | gpt-6 |
-| 6 | `api.cnvip.com.cn` | $0.5 / $2.5 | GPT  team | 0.05 | gpt-6 |
+| 6 | `api.cnvip.com.cn` | $0.5 / $2.5 | GPT team | 0.05 | gpt-6 |
 | 7 | `api.hyhawang.com` | $0.5 / $2.5 | gpt低倍率 | 0.05 | gpt-6 |
 | 8 | `www.qianweikeji.fun` | $0.5 / $2.5 | gpt低倍率 | 0.05 | gpt-6 |
 | 9 | `kuafushe.cc` | $0.6 / $3 | GPT-王炸组 | 0.06 | gpt-6 |
@@ -59,7 +59,7 @@
 | 21 | `api.qiuming-ai.com` | $0.95 / $4.75 | GPT Plus | 0.095 | gpt-6 |
 | 22 | `api.qiuming-web.com` | $0.95 / $4.75 | GPT Plus | 0.095 | gpt-6 |
 | 23 | `api.tohoqing.com` | $1 / $5 | plus号池 | 0.1 | gpt-6 |
-| 24 | `api340.com` | $1 / $5 | plus  team  pro混池 | 0.1 | gpt-6 |
+| 24 | `api340.com` | $1 / $5 | plus team pro混池 | 0.1 | gpt-6 |
 | 25 | `jd14l2.auto-code.net` | $1 / $5 | 自营plus | 0.1 | gpt-6 |
 | 26 | `xhyapi.com` | $1 / $5 | gpt-降智池 | 0.1 | gpt-6 |
 | 27 | `api-hub.asia` | $1.1 / $5.5 | ChatGPT-Pro【稳定】（不降智） | 0.11 | gpt-6 |
@@ -72,10 +72,10 @@
 | 34 | `flashcoding.ai` | $1.5 / $7.5 | gpt plus 稳定组 | 0.15 | gpt-6 |
 | 35 | `loveapi.top` | $1.5 / $7.5 | Codex-Pro&Plus混合组0.15x | 0.15 | gpt-6 |
 | 36 | `wqdsjhaoai.site` | $1.5 / $7.5 | newgpt | 0.15 | new-gpt-6 |
-| 37 | `www.deponia.me` | $1.5 / $7.5 | 50x  自营号池优化线路  95+缓存 | 0.15 | gpt-6 |
-| 38 | `zmx.xyz.hr` | $1.5 / $7.5 | GPT官方稳定不降智 | 0.15 | gpt-6 |
+| 37 | `www.deponia.me` | $1.5 / $7.5 | 50x 自营号池优化线路 95+缓存 | 0.15 | gpt-6 |
+| 38 | `zmx.xyz.hr` | $1.5 / $7.5 | GPT官方稳定不降智 (官转) | 0.15 | gpt-6 |
 | 39 | `llm.twinight.co` | $1.6 / $8 | GPT 不降智 · 余额 0.16x | 0.16 | gpt-6 |
-| 40 | `llmp.cc` | $1.6 / $8 | gpt  pro号池  不降智 0.16 | 0.16 | gpt-6 |
+| 40 | `llmp.cc` | $1.6 / $8 | gpt pro号池 不降智 0.16 | 0.16 | gpt-6 |
 | 41 | `aixhub.shop` | $1.7 / $8.5 | Codex 混合池子 | 0.17 | gpt-6 |
 | 42 | `api.nornless.com` | $1.7 / $8.5 | ChatGPT Pro | 0.17 | gpt-6 |
 | 43 | `api-jp.muteki.site` | $1.8 / $9 | OpenAI | 0.18 | gpt-6 |
@@ -83,7 +83,7 @@
 | 45 | `dmit.yyrouter.cc` | $1.8 / $9 | OpenAI-Pro | 0.18 | gpt-6 |
 | 46 | `api.www-cx-api.cn.mt` | $2 / $10 | GPT-纯Pro池 0.20（不降智，禁止逆向、破甲） | 0.2 | gpt-6 |
 | 47 | `kittyapi.xyz` | $2 / $10 | Codex - 外接号池【随意操作】 | 0.2 | gpt-6 |
-| 48 | `yesapi.online` | $2 / $10 |  [ChatGPT B]  -  低倍率分组 | 0.2 | gpt-6 |
+| 48 | `yesapi.online` | $2 / $10 | [ChatGPT B] - 低倍率分组 | 0.2 | gpt-6 |
 | 49 | `spacetimeai.cc` | $2.4 / $12 | Codex Pro | 0.24 | gpt-6 |
 | 50 | `api.gohok.top` | $3 / $15 | gpt-pro订阅 | 0.3 | gpt-6 |
 

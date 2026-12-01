@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥2 | $2 / $2 | 1 | default | llama-3.1-70b |
 | 2 | `hk.moleapi.com` | ¥2.04 | $0.3 / $0.3 | 6.8 | default | hermes-3-llama-3.1-70b |
@@ -16,7 +16,7 @@
 | 4 | `api.ifopen.ai` | ¥3.5 | $1 / $2.8 | 3.5 | default | nousresearch/hermes-3-llama-3.1-70b |
 | 5 | `api2.aigcbest.top` | ¥3.5 | $1 / $2.8 | 3.5 | default | nousresearch/hermes-3-llama-3.1-70b |
 | 6 | `cnapi.kksj.org` | ¥3.6 | $3.6 / $7.2 | 1 | default | llama-3.1-70b |
-| 7 | `ai2.qiqiai.top` | ¥3.942 | $0.54 / $0.54 | 7.3 | 官方合作渠道 | nousresearch/hermes-3-llama-3.1-70b |
+| 7 | `ai2.qiqiai.top` | ¥3.942 | $0.54 / $0.54 | 7.3 | 官方合作渠道 (官转) | nousresearch/hermes-3-llama-3.1-70b |
 | 8 | `ai.soruxgpt.com` | ¥4 | $4 / $4 | 1 | default | llama-3.1-70b |
 | 9 | `api.hopeai.cc` | ¥4 | $4 / $4 | 1 | default | llama-3.1-70b |
 | 10 | `keypool.space` | ¥4 | $4 / $8 | 1 | default | llama-3.1-70b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $4 / $8 | default | 1 | llama-3.1-70b |
 | 2 | `aiyiwei.vip` | $4 / $8 | default | 1 | llama-3.1-70b |

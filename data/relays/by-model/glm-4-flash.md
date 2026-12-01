@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `chrisapivip.com` | ¥0.012 | $0.012 / $0.00018 | 1 | default | glm-4-flash |
 | 2 | `new.gateway.icu` | ¥0.015 | $0.015 / $0.015 | 1 | default | glm-4-flash |
 | 3 | `gpt777.top` | ¥0.016 | $0.016 / $0.016 | 1 | opensource | glm-4-flash |
-| 4 | `goapi.gptnb.ai` | ¥0.018 | $0.018 / $0.018 | 1 | cn_official | glm-4-flash |
-| 5 | `gptnb.ai` | ¥0.018 | $0.018 / $0.018 | 1 | cn_official | glm-4-flash |
+| 4 | `goapi.gptnb.ai` | ¥0.018 | $0.018 / $0.018 | 1 | cn_official (官转) | glm-4-flash |
+| 5 | `gptnb.ai` | ¥0.018 | $0.018 / $0.018 | 1 | cn_official (官转) | glm-4-flash |
 | 6 | `oneapi.gptnb.ai` | ¥0.018 | $0.018 / $0.018 | 1 | CN_discount | glm-4-flash |
 | 7 | `api.ifopen.ai` | ¥0.0182 | $0.0052 / $0.0052 | 3.5 | 通用大模型 | glm-4-flash |
 | 8 | `api2.aigcbest.top` | ¥0.0182 | $0.0052 / $0.0052 | 3.5 | 通用大模型 | glm-4-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zhiyikeji.cn` | $0.3 / $1.2 | default | 1 | glm-4-flash |
 

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `relay.fast` | ¥0.27 | $0.27 | 1 | default | seedance-2.5 |
 | 2 | `router.cheap` | ¥0.27 | $0.27 | 1 | default | seedance-2.5 |
@@ -30,7 +30,7 @@
 | 18 | `api.memeapi.top` | ¥2.5 | $2.5 | 1 | seedance-2 | seedance-2.5 |
 | 19 | `new.lingyicai.xyz` | ¥4.745 | $0.65 | 7.3 | seedance | seedance-2.5 |
 | 20 | `tokhubs.com` | ¥8.76 | $1.2 | 7.3 | auto | seedance-2.5 |
-| 21 | `api.opwan.ai` | ¥9.059 | $1.241 | 7.3 | 官方渠道 | seedance-2.5 |
+| 21 | `api.opwan.ai` | ¥9.059 | $1.241 | 7.3 | 官方渠道 (官转) | seedance-2.5 |
 | 22 | `routerapi.net` | ¥9.99 | $9.99 | 1 | seedance | seedance-2.5 |
 | 23 | `mirgo.top` | ¥36.3 | $36.3 | 1 | Seedance视频 | Seedance-2.5 |
 | 24 | `tokendash.pro` | ¥56.94 | $7.8 | 7.3 | seedance | seedance-2.5 |
@@ -40,7 +40,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/seedance-2.5 |
 | 2 | `hetune.top` | $0.68 | 视频统一分组 | 1 | Seedance-2.5 |

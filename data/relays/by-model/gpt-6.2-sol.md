@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `codex-relay.codes` | ¥0.064 | $0.064 / $0.32 | 1 | default | gpt-6.2-sol |
 | 2 | `liliapi.siphot.com` | ¥0.08 | $0.08 / $0.4 | 1 | gpt-a | gpt-6.2-sol |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub.geiliapi.com` | $0.045 / $0.225 | GPT 稳定 | 0.15 | gpt-6.2-sol |
 | 2 | `⚠️mhapi.net` | $0.058 / $0.29 | 激励gpt | 0.029 | gpt-6.2-sol |
@@ -88,11 +88,11 @@
 | 19 | `ai.entrylk.cn` | $0.12 / $0.6 | codex-超优惠 | 0.06 | gpt-6.2-sol |
 | 20 | `ai.websee.top` | $0.12 / $0.6 | ChatGPT Plus | 0.06 | gpt-6.2-sol |
 | 21 | `api.hualong.online` | $0.12 / $0.6 | GPT万亿补贴分组 | 0.06 | gpt-6.2-sol |
-| 22 | `api.wopally.cn` | $0.12 / $0.6 | GPT 官方反代｜0.06x（可生图） | 0.06 | gpt-6.2-sol |
+| 22 | `api.wopally.cn` | $0.12 / $0.6 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6.2-sol |
 | 23 | `aus.aivra.lat` | $0.12 / $0.6 | Aivra X OpenAI Pro 25x | 0.06 | gpt-6.2-sol |
 | 24 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.2-sol |
 | 25 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.2-sol |
-| 26 | `api.tyasai.com` | $0.13 / $0.65 | GPT  稳定 | 0.065 | gpt-6.2-sol |
+| 26 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.2-sol |
 | 27 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.2-sol |
 | 28 | `www.shitapi.cn` | $0.14 / $0.7 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6.2-sol |
 | 29 | `sheepapi.top` | $0.15 / $0.75 | gpt-混池 | 0.075 | gpt-6.2-sol |
@@ -102,13 +102,13 @@
 | 33 | `loveapi.top` | $0.18 / $0.9 | Codex-Plus 稳定组 0.09x | 0.09 | gpt-6.2-sol |
 | 34 | `onliqiu.com` | $0.18 / $0.9 | GPT-S 使劲蹬 | 0.09 | gpt-6.2-sol |
 | 35 | `oranexa.top` | $0.18 / $0.9 | GPT不降智009 | 0.09 | gpt-6.2-sol |
-| 36 | `poolai.chat` | $0.18 / $0.9 | GPT - 全模型不降智 - 特渠 - 退款流  | 0.09 | gpt-6.2-sol |
+| 36 | `poolai.chat` | $0.18 / $0.9 | GPT - 全模型不降智 - 特渠 - 退款流 | 0.09 | gpt-6.2-sol |
 | 37 | `api.qiuming-ai.com` | $0.19 / $0.95 | GPT Plus | 0.095 | gpt-6.2-sol |
 | 38 | `api.qiuming-web.com` | $0.19 / $0.95 | GPT Plus | 0.095 | gpt-6.2-sol |
 | 39 | `api.apiz.vn` | $0.192308 / $1.15385 | GPT | 0.062 | gpt-6.2-sol |
 | 40 | `api.aisj.ai` | $0.2 / $1 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-sol |
 | 41 | `api.lingqiaotech.com` | $0.2 / $1 | [openai] codex逆向渠道【yh】 | 0.1 | gpt-6.2-sol |
-| 42 | `api340.com` | $0.2 / $1 | plus  team  pro混池 | 0.1 | gpt-6.2-sol |
+| 42 | `api340.com` | $0.2 / $1 | plus team pro混池 | 0.1 | gpt-6.2-sol |
 | 43 | `app.yylx.io` | $0.2 / $1 | GPT Codex - 标准 | 0.1 | gpt-6.2-sol |
 | 44 | `jd14l2.auto-code.net` | $0.2 / $1 | 自营plus | 0.1 | gpt-6.2-sol |
 | 45 | `tk666ai.com` | $0.2 / $1 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-sol |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `b.kr777.top` | ¥0.05625 | $0.05625 / $1.125 | 1 | Gemini | gemini-2.5-flash-preview-tts |
 | 2 | `api.hopeplay.online` | ¥0.2 | $0.2 / $4 | 1 | Gemini | gemini-2.5-flash-preview-tts |
@@ -20,13 +20,13 @@
 | 8 | `www.micuapi.ai` | ¥0.5 | $0.5 / $10 | 1 | - | gemini-2.5-flash-preview-tts |
 | 9 | `xinsuanai.com` | ¥0.5 | $0.5 / $10 | 1 | default | gemini-2.5-flash-preview-tts |
 | 10 | `gpt777.top` | ¥0.75 | $0.75 / $15 | 1 | Gemini-VIP | gemini-2.5-flash-preview-tts |
-| 11 | `beehears.com` | ¥0.8 | $0.8 / $16 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-2.5-flash-preview-tts |
-| 12 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $16 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-2.5-flash-preview-tts |
+| 11 | `beehears.com` | ¥0.8 | $0.8 / $16 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-2.5-flash-preview-tts |
+| 12 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $16 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-2.5-flash-preview-tts |
 | 13 | `kfcv50.link` | ¥1 | $1 / $1 | 1 | gemini_mix_0329_20 | gemini-2.5-flash-preview-tts |
 | 14 | `zen-ai.top` | ¥1 | $1 / $20 | 1 | 优质gemini | gemini-2.5-flash-preview-tts |
 | 15 | `api.cloudpass.space` | ¥1.02 | $1 / $20 | 1.02 | gemini官转 | gemini-2.5-flash-preview-tts |
-| 16 | `test-api.apiqik.online` | ¥1.19 | $0.17 / $3.96667 | 7 | vertex/sp/gemini | gemini-2.5-flash-preview-tts |
-| 17 | `pro.gemai.cc` | ¥1.25 | $1.25 / $25 | 1 | Gemini Vertex | gemini-2.5-flash-preview-tts |
+| 16 | `test-api.apiqik.online` | ¥1.19 | $0.17 / $3.96667 | 7 | vertex/sp/gemini (GCP) | gemini-2.5-flash-preview-tts |
+| 17 | `pro.gemai.cc` | ¥1.25 | $1.25 / $25 | 1 | Gemini Vertex (GCP) | gemini-2.5-flash-preview-tts |
 | 18 | `mgrouter.com` | ¥1.36 | $0.2 / $4 | 6.8 | Gemini-原厂标准版-4折 | gemini-2.5-flash-preview-tts |
 | 19 | `api.openlux.ai` | ¥1.475 | $0.22059 / $4.4118 | 6.68752 | Aistudio-Gemini-3 | gemini-2.5-flash-preview-tts |
 | 20 | `api.relayrouter.ai` | ¥1.475 | $0.22059 / $4.4118 | 6.68752 | Aistudio-Gemini-3 | gemini-2.5-flash-preview-tts |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.075 / $1.5 | Gemini | 0.15 | gemini-2.5-flash-preview-tts |
 | 2 | `ai.qystart.top` | $0.1 / $2 | Gemini⛰️0.2 | 0.2 | gemini-2.5-flash-preview-tts |

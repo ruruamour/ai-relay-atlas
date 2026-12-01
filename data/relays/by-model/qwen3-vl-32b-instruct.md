@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.mowen.vip` | ¥0.6685 | $0.1 / $0.1 | 6.68494 | default | Qwen3-VL-32B-Instruct |
 | 2 | `layso.ai` | ¥0.676 | $0.676 / $2.704 | 1 | Alibaba-1 | qwen3-vl-32b-instruct |
@@ -20,7 +20,7 @@
 | 8 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | qwen3-vl-32b-instruct |
 | 9 | `api.kr777.top` | ¥1.2 | $1.5 / $6 | 0.8 | default | qwen3-vl-32b-instruct |
 | 10 | `ai.lgdfort.com` | ¥1.3 | $1.3 / $5.2 | 1 | default | Qwen/Qwen3-VL-32B-Instruct |
-| 11 | `ai2.qiqiai.top` | ¥1.367 | $0.1872 / $0.7488 | 7.3 | 官方合作渠道 | qwen/qwen3-vl-32b-instruct |
+| 11 | `ai2.qiqiai.top` | ¥1.367 | $0.1872 / $0.7488 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-vl-32b-instruct |
 | 12 | `gpt777.top` | ¥1.6 | $1.6 / $6.4 | 1 | opensource | Qwen/Qwen3-VL-32B-Instruct |
 | 13 | `api.mountainsea.ai` | ¥1.836 | $0.274 / $1.096 | 6.7 | default | Qwen3-VL-32B-Instruct |
 | 14 | `keypool.space` | ¥2 | $2 / $8 | 1 | default | qwen3-vl-32b-instruct |
@@ -36,7 +36,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $8 | default | 1 | qwen3-vl-32b-instruct |
 | 2 | `aiyiwei.vip` | $2 / $8 | default | 1 | qwen3-vl-32b-instruct |

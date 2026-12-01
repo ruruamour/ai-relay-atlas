@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.05715 | $0.05715 / $0.143 | 1 | 海外国产编程模 | glm-4.5-air |
 | 2 | `api.xkj666.top` | ¥0.077 | $0.077 / $0.469 | 1 | 智谱模型 | glm-4.5-air |
 | 3 | `token101.site` | ¥0.1 | $0.1 / $0.5 | 1 | cn_model | zai-org/GLM-4.5-Air |
 | 4 | `api.pezayo.com` | ¥0.1022 | $0.014 / $0.077 | 7.3 | default | glm-4.5-air |
-| 5 | `api.muzeai.top` | ¥0.12 | $0.12 / $0.66 | 1 | glm-official | glm-4.5-air |
+| 5 | `api.muzeai.top` | ¥0.12 | $0.12 / $0.66 | 1 | glm-official (官转) | glm-4.5-air |
 | 6 | `apijing.com` | ¥0.13 | $0.13 / $0.85 | 1 | default | z-ai/glm-4.5-air |
 | 7 | `gpt777.top` | ¥0.16 | $0.16 / $0.88 | 1 | opensource | zai-org/GLM-4.5-Air |
-| 8 | `xiaoqie.xyz` | ¥0.2 | $0.2 / $1.1 | 1 | OpenRouter官方线路 | z-ai/glm-4.5-air |
+| 8 | `xiaoqie.xyz` | ¥0.2 | $0.2 / $1.1 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-4.5-air |
 | 9 | `feiniu-ai.xyz` | ¥0.22 | $0.22 / $1.34 | 1 | default | glm-4.5-air |
 | 10 | `hk.moleapi.com` | ¥0.2366 | $0.0348 / $0.087 | 6.8 | relay | glm-4.5-air |
 | 11 | `aifast.site` | ¥0.24 | $0.24 / $1.6008 | 1 | default | glm-4.5-air |
@@ -65,9 +65,9 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `cc2.cx` | $0.14 / $0.77 | GLM5.3官方 | 0.7 | glm-4.5-air |
+| 1 | `cc2.cx` | $0.14 / $0.77 | GLM5.3官方 (官转) | 0.7 | glm-4.5-air |
 | 2 | `holydreamshome.com` | $0.2 / $1.1 | glm-4.5-air | 1 | glm-4.5-air |
 | 3 | `api.zhiyikeji.cn` | $0.8 / $6 | default | 1 | glm-4.5-air |
 | 4 | `happyapi.org` | $1 / $4 | default | 1 | zai-org/glm-4.5-air |

@@ -8,23 +8,23 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen3.5-397b-a17b |
 | 2 | `new.yunai.link` | ¥0.117 | $0.117 / $0.702 | 1 | Model-vip | Qwen3.5-397B-A17B |
 | 3 | `tokenflowsolution.com` | ¥0.18 | $0.18 / $1.08 | 1 | 国模通用 | qwen3.5-397b-a17b |
 | 4 | `newapi.prorisehub.com` | ¥0.215 | $0.215 / $1.29 | 1 | 海外国产编程模 | qwen3.5-397b-a17b |
 | 5 | `zen-ai.top` | ¥0.24 | $0.24 / $1.44 | 1 | 开源 | qwen3.5-397b-a17b |
-| 6 | `ai.38yun.cn` | ¥0.3675 | $0.3675 / $1.8375 | 1 | 官方全系稳定渠道 | qwen3.5-397b-a17b |
+| 6 | `ai.38yun.cn` | ¥0.3675 | $0.3675 / $1.8375 | 1 | 官方全系稳定渠道 (官转) | qwen3.5-397b-a17b |
 | 7 | `apijing.com` | ¥0.385 | $0.385 / $2.45 | 1 | default | qwen/qwen3.5-397b-a17b |
 | 8 | `mb.dmxapi.cn` | ¥0.4 | $0.08 / $0.48 | 5 | default | qwen3.5-397b-a17b |
 | 9 | `rockapi.ai` | ¥0.42 | $0.42 / $2.52 | 1 | 0.7x | qwen3.5-397b-a17b |
 | 10 | `gptapi.app` | ¥0.6 | $0.6 / $3.6 | 1 | default | qwen3.5-397b-a17b |
 | 11 | `wzw.pp.ua` | ¥0.6 | $0.6 / $3.6 | 1 | default | qwen3.5-397b-a17b |
-| 12 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.6 | 1 | OpenRouter官方线路 | qwen/qwen3.5-397b-a17b |
+| 12 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.6 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.5-397b-a17b |
 | 13 | `llm.kagu.one` | ¥0.6278 | $0.086 / $0.516 | 7.3 | 大杂烩 | qwen/qwen3.5-397b-a17b |
 | 14 | `aifast.site` | ¥0.72 | $0.72 / $4.32 | 1 | 国产文本 | qwen3.5-397b-a17b |
-| 15 | `platform.anyrouter.ai` | ¥0.72 | $0.72 / $4.32 | 1 | official_cn | qwen3.5-397b-a17b |
+| 15 | `platform.anyrouter.ai` | ¥0.72 | $0.72 / $4.32 | 1 | official_cn (官转) | qwen3.5-397b-a17b |
 | 16 | `api.camel-hub.cn` | ¥0.72 | $0.9 / $5.4 | 0.8 | CN | qwen3.5-397b-a17b |
 | 17 | `api.camel-hub.com` | ¥0.72 | $0.9 / $5.4 | 0.8 | default | qwen3.5-397b-a17b |
 | 18 | `api.kr777.top` | ¥0.72 | $0.9 / $5.4 | 0.8 | default | qwen3.5-397b-a17b |
@@ -34,8 +34,8 @@
 | 22 | `api.zyai.online` | ¥1 | $1 / $6 | 1 | mini | qwen3.5-397b-a17b |
 | 23 | `open.cherryin.ai` | ¥1.162 | $0.171428 / $1.02857 | 6.78 | default | qwen/qwen3.5-397b-a17b |
 | 24 | `hk.moleapi.com` | ¥1.183 | $0.174 / $1.044 | 6.8 | default | qwen3.5-397b-a17b |
-| 25 | `coneverse.com` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official | qwen3.5-397b-a17b |
-| 26 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official | qwen3.5-397b-a17b |
+| 25 | `coneverse.com` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.5-397b-a17b |
+| 26 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.5-397b-a17b |
 | 27 | `keypool.space` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.5-397b-a17b |
 | 28 | `new.foxi-api.cn` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.5-397b-a17b |
 | 29 | `onetoken.one` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.5-397b-a17b |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $0.3 / $1.65 | 基础普及通道 | 0.15 | qwen/qwen3.5-397b-a17b |
-| 2 | `tken.lol` | $0.371 / $1.855 | 官方全系稳定渠道 | 1.06 | qwen3.5-397b-a17b |
+| 2 | `tken.lol` | $0.371 / $1.855 | 官方全系稳定渠道 (官转) | 1.06 | qwen3.5-397b-a17b |
 | 3 | `aiapihub.cloud` | $1.2 / $7.2 | default | 1 | qwen3.5-397b-a17b |
 | 4 | `aiyiwei.vip` | $1.2 / $7.2 | default | 1 | qwen3.5-397b-a17b |
 | 5 | `anyaigc.com` | $1.2 / $7.2 | default | 1 | qwen3.5-397b-a17b |

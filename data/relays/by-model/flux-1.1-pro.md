@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.camel-hub.com` | ¥0.032 | $0.04 | 0.8 | default | flux-1.1-pro |
 | 2 | `api.eido.top` | ¥0.16 | $0.16 | 1 | default | black-forest-labs/flux-1.1-pro |
@@ -23,13 +23,13 @@
 | 11 | `api.ifopen.ai` | ¥0.7 | $0.2 | 3.5 | default | black-forest-labs/flux-1.1-pro |
 | 12 | `api2.aigcbest.top` | ¥0.7 | $0.2 | 3.5 | default | black-forest-labs/flux-1.1-pro |
 | 13 | `api.qinzhiai.com` | ¥0.7154 | $0.098 | 7.3 | open_source2 | black-forest-labs/FLUX-1.1-pro |
-| 14 | `layso.ai` | ¥0.975 | $0.975 | 1 | Azure-Gpt-3 | flux-1.1-pro |
+| 14 | `layso.ai` | ¥0.975 | $0.975 | 1 | Azure-Gpt-3 (AZ) | flux-1.1-pro |
 | 15 | `nbapi.net` | ¥2.19 | $0.3 | 7.3 | default | flux-1.1-pro |
-| 16 | `plusx.nyxos.shop` | ¥4.818 | $0.66 | 7.3 | Azure-GPT-3 | flux-1.1-pro |
+| 16 | `plusx.nyxos.shop` | ¥4.818 | $0.66 | 7.3 | Azure-GPT-3 (AZ) | flux-1.1-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $0.12 | default | 3 | FLUX-1.1-pro |
 | 2 | `aiapihub.cloud` | $0.45 | 纯AZ | 1.5 | flux-1.1-pro |

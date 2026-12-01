@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.07 | $0.07 / $0.14 | 1 | relay | DeepSeek-R1-Distill-Llama-70B |
 | 2 | `api.zyai.online` | ¥0.1 | $0.1 / $0.4 | 1 | mini | deepseek-r1-distill-llama-70b |
@@ -23,13 +23,13 @@
 | 11 | `or.mux.la` | ¥5.84 | $0.8 / $0.8 | 7.3 | default | deepseek/deepseek-r1-distill-llama-70b |
 | 12 | `api.ifopen.ai` | ¥7 | $2 / $6 | 3.5 | default | deepseek-ai/DeepSeek-R1-Distill-Llama-70B |
 | 13 | `api2.aigcbest.top` | ¥7 | $2 / $6 | 3.5 | default | deepseek-ai/DeepSeek-R1-Distill-Llama-70B |
-| 14 | `ai2.qiqiai.top` | ¥9.198 | $1.26 / $1.44 | 7.3 | 官方合作渠道 | deepseek/deepseek-r1-distill-llama-70b |
-| 15 | `hightpm.aiearth.dev` | ¥14.6 | $2 / $2 | 7.3 | 官方直连-Azure-Claude-Gemini | deepseek-r1-distill-llama-70b |
+| 14 | `ai2.qiqiai.top` | ¥9.198 | $1.26 / $1.44 | 7.3 | 官方合作渠道 (官转) | deepseek/deepseek-r1-distill-llama-70b |
+| 15 | `hightpm.aiearth.dev` | ¥14.6 | $2 / $2 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | deepseek-r1-distill-llama-70b |
 | 16 | `api.qinzhiai.com` | ¥17.89 | $2.45 / $2.8 | 7.3 | openrouter | deepseek/deepseek-r1-distill-llama-70b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `liangjiewis.com` | $89 / $342.65 | self-hosted | 1 | deepseek-ai/DeepSeek-R1-Distill-Llama-70B |
 

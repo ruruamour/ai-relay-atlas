@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `poloai.top` | ¥0.32 | $0.32 / $3.2 | 1 | qwen千问 | qwen3-vl-235b-a22b-thinking |
 | 2 | `poloapi.top` | ¥0.32 | $0.32 / $3.2 | 1 | qwen千问 | qwen3-vl-235b-a22b-thinking |
@@ -27,14 +27,14 @@
 | 15 | `or.mux.la` | ¥2.92 | $0.4 / $4 | 7.3 | default | qwen/qwen3-vl-235b-a22b-thinking |
 | 16 | `www.hohoapi.com` | ¥3.12 | $1.04 / $10.4 | 3 | qwen | qwen3-vl-235b-a22b-thinking |
 | 17 | `ai.mowen.vip` | ¥3.276 | $0.49 / $1.975 | 6.68494 | default | qwen3-vl-235b-a22b-thinking |
-| 18 | `ai2.qiqiai.top` | ¥3.416 | $0.468 / $4.68 | 7.3 | 官方合作渠道 | qwen/qwen3-vl-235b-a22b-thinking |
+| 18 | `ai2.qiqiai.top` | ¥3.416 | $0.468 / $4.68 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-vl-235b-a22b-thinking |
 | 19 | `api.qinzhiai.com` | ¥6.643 | $0.91 / $9.1 | 7.3 | openrouter | qwen/qwen3-vl-235b-a22b-thinking |
 | 20 | `api.xistree.hk` | ¥7.3 | $1 / $10 | 7.3 | default | qwen3-vl-235b-a22b |
 | 21 | `hy88.my` | ¥8.76 | $1.2 / $12 | 7.3 | qwen | qwen3-vl-235b-a22b-thinking |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $20 | default | 1 | qwen3-vl-235b-a22b-thinking |
 | 2 | `aiyiwei.vip` | $2 / $20 | default | 1 | qwen3-vl-235b-a22b-thinking |

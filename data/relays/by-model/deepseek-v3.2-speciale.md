@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.29 | $0.29 / $0.84 | 1 | 海外国产编程模 | deepseek-v3.2-speciale |
-| 2 | `new.yunai.link` | ¥0.6 | $0.6 / $0.9 | 1 | azure03-0 | deepseek-v3.2-speciale |
+| 2 | `new.yunai.link` | ¥0.6 | $0.6 / $0.9 | 1 | azure03-0 (AZ) | deepseek-v3.2-speciale |
 | 3 | `kfcv50.link` | ¥1 | $1 / $1.5 | 1 | az_act05 | deepseek-v3.2-speciale |
 | 4 | `i-sh.v1api.cc` | ¥1.2 | $1.2 / $1.8 | 1 | china | deepseek-v3.2-speciale |
 | 5 | `i.v1api.cc` | ¥1.2 | $1.2 / $1.8 | 1 | china | deepseek-v3.2-speciale |
@@ -27,16 +27,16 @@
 | 15 | `x.one-origin.ai` | ¥2.095 | $0.287 / $0.431 | 7.3 | Lynx-ALL | deepseek/deepseek-v3.2-speciale |
 | 16 | `api.bianxie.ai` | ¥2.19 | $0.3 / $0.45 | 7.3 | default | deepseek-v3.2-speciale |
 | 17 | `api.bianxieai.com` | ¥2.19 | $0.3 / $0.45 | 7.3 | default | deepseek-v3.2-speciale |
-| 18 | `ai2.qiqiai.top` | ¥3.387 | $0.464 / $1.344 | 7.3 | azure | deepseek-v3.2-speciale |
+| 18 | `ai2.qiqiai.top` | ¥3.387 | $0.464 / $1.344 | 7.3 | azure (AZ) | deepseek-v3.2-speciale |
 | 19 | `platform.modelapi.ai` | ¥4.234 | $0.58 / $1.68 | 7.3 | default | DeepSeek-V3.2-Speciale |
 | 20 | `api.qinzhiai.com` | ¥7.333 | $1.0045 / $1.5085 | 7.3 | openrouter | deepseek/deepseek-v3.2-speciale |
-| 21 | `cn.gptapi.asia` | ¥14 | $14 / $21 | 1 | enterprise | deepseek-v3.2-speciale |
-| 22 | `yutoapi.com` | ¥14 | $14 / $21 | 1 | enterprise | deepseek-v3.2-speciale |
+| 21 | `cn.gptapi.asia` | ¥14 | $14 / $21 | 1 | enterprise (官转) | deepseek-v3.2-speciale |
+| 22 | `yutoapi.com` | ¥14 | $14 / $21 | 1 | enterprise (官转) | deepseek-v3.2-speciale |
 | 23 | `api.xistree.hk` | ¥14.6 | $2 / $3 | 7.3 | default | deepseek-v3.2-speciale |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.yescale.io` | $0.5 / $1 | starter | 1 | deepseek-v3.2-speciale |
 | 2 | `vip.zen-ai.top` | $6 / $9 | default | 3 | deepseek-v3.2-speciale |

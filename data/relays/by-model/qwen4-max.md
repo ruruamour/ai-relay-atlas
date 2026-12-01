@@ -1,6 +1,6 @@
 # qwen4-max
 
-> 98 站提供 · 正常价 58 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥8.138**/1M 输入（56 站公开充值价） · 推算，未对账
+> 99 站提供 · 正常价 59 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥8.276**/1M 输入（57 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `⚠️codelypixverse.com` | ¥0.07692 | $0.0769231 / $0.230769 | 1 | default | qwen4-max |
 | 2 | `ainzy.net` | ¥0.7 | $0.7 / $2.1 | 1 | chinese-model-niche | qwen4-max |
@@ -25,7 +25,7 @@
 | 13 | `tbtk.asia` | ¥2 | $2 / $6 | 1 | 千问 | qwen4-max |
 | 14 | `wetoken.ai` | ¥3 | $3 / $9 | 1 | default | qwen4-max |
 | 15 | `api.morecode.top` | ¥4 | $4 / $16 | 1 | default | qwen4-max |
-| 16 | `beeaicloud.com` | ¥4.2 | $0.6 / $1.8 | 7 | reverse-mix | qwen4-max |
+| 16 | `beeaicloud.com` | ¥4.2 | $0.6 / $1.8 | 7 | reverse-mix (逆向) | qwen4-max |
 | 17 | `www.packyapi.com` | ¥5 | $5 / $15 | 1 | qwen | qwen4-max |
 | 18 | `8stoken.com` | ¥6 | $6 / $18 | 1 | 国产模型聚合专区 | qwen4-max |
 | 19 | `api.zyai.online` | ¥6 | $6 / $18 | 1 | AaLI | qwen4-max |
@@ -43,7 +43,7 @@
 | 31 | `www.vectronode.com` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
 | 32 | `www.xiaoruiera.top` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
 | 33 | `yunwu.org` | ¥8.426 | $1.26 / $3.78 | 6.68752 | Alibaba-2 | qwen4-max |
-| 34 | `www.openseer.ai` | ¥8.5 | $8.5 / $25.5 | 1 | Qwen官方直采-New | qwen4-max |
+| 34 | `www.openseer.ai` | ¥8.5 | $8.5 / $25.5 | 1 | Qwen官方直采-New (官转) | qwen4-max |
 | 35 | `v2.cloudmist.cloud` | ¥8.652 | $1.29375 / $3.88125 | 6.68752 | Alibaba-2 | qwen4-max |
 | 36 | `newapi.xueai.me` | ¥9.103 | $1.36125 / $4.08375 | 6.68752 | Alibaba-2 | qwen4-max |
 | 37 | `moliapi.com` | ¥9.48 | $1.4175 / $4.2525 | 6.68752 | Alibaba-2 | qwen4-max |
@@ -55,17 +55,17 @@
 | 43 | `api.laozhang.ai` | ¥10 | $1.42857 / $4.28571 | 7 | default | qwen4-max |
 | 44 | `zx1.deepwl.net` | ¥10 | $10 / $30 | 1 | Qwen-云厂商 | qwen4-max |
 | 45 | `api.levogat.com` | ¥10.02 | $1.5 / $4.5 | 6.68274 | Self-Deployed-2 | qwen4-max |
-| 46 | `tokeness.io` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen4-max |
-| 47 | `sheepaiplus.top` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
-| 48 | `xiguapi.icu` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
-| 49 | `api.kkdmx.com` | ¥10.8 | $10.8 / $31.8 | 1 | default | qwen4-max |
-| 50 | `apimaster.ai` | ¥11.03 | $1.575 / $4.725 | 7 | default | qwen4-max |
+| 46 | `api.tokenrouter.com` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen/qwen-4-max |
+| 47 | `tokeness.io` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen4-max |
+| 48 | `sheepaiplus.top` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
+| 49 | `xiguapi.icu` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
+| 50 | `api.kkdmx.com` | ¥10.8 | $10.8 / $31.8 | 1 | default | qwen4-max |
 
-> 另有 6 站未列出。
+> 另有 7 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `wahaapi.top` | $1.2 / $3.6 | 国模-自营 | 0.12 | qwen4-max |
 | 2 | `api.lmuai.ai` | $8 / $24 | 阿里Qwen(Anthropic协议) | 0.8 | qwen4-max |

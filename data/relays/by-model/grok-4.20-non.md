@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.zhehentiaohe.cn` | ¥0.15 | $0.15 / $0.3 | 1 | grok | grok-4.20-non-reasoning |
 | 2 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok-4.20-non-reasoning |
@@ -21,13 +21,13 @@
 | 9 | `api.unorouter.com` | ¥1.969 | $1.96875 / $3.9375 | 1 | grokkey-pol-grok-4.20-non-reasoning | grok-4.20-non-reasoning |
 | 10 | `new.yihubang.top` | ¥2 | $2 / $6 | 1 | gork | xai/grok-4.20-non-reasoning |
 | 11 | `ai-api.loft.games` | ¥6.77 | $1 / $2 | 6.77 | default | grok-4.20-non-reasoning |
-| 12 | `api.jiguang.online` | ¥9.125 | $1.25 / $2.5 | 7.3 | grok--cli | grok-4.20-non-reasoning |
+| 12 | `api.jiguang.online` | ¥9.125 | $1.25 / $2.5 | 7.3 | grok--cli (逆向) | grok-4.20-non-reasoning |
 | 13 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | grok-4.20-non-reasoning |
 | 14 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-4.20-non-reasoning |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.0625 / $0.125 | Grok分组0.05 | 0.05 | grok-4.20-non-reasoning |
 | 2 | `api.168box.xyz` | $0.1 / $0.2 | grok | 0.08 | grok-4.20-non-reasoning |

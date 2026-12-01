@@ -19,13 +19,16 @@ import datetime
 import json
 import os
 import re
-import ssl
 import sys
+import time
 import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import *  # noqa
+from common import (  # noqa: E402
+    HTTP_UA, RELAYS, HostThrottle, clean_site_name, fetch_with_tls, fmt,
+    num, path, read_csv, topup_map, valid_topup,
+)
 
 MON = path('data', 'monitor')
 TARGETS = os.path.join(MON, 'targets.txt')
@@ -33,22 +36,16 @@ HISTORY = os.path.join(MON, 'history.csv')
 COLS = ['ts', 'domain', 'http_status', 'latency_ms', 'system', 'status_name', 'topup_cny_per_usd',
         'has_model', 'groups', 'min_usd_m', 'min_call_usd', 'n_models', 'probe', 'note']
 KEYS = os.path.join(MON, 'keys.txt')
-CTX = ssl.create_default_context()
-CTX.check_hostname = False
-CTX.verify_mode = ssl.CERT_NONE
-UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124 ai-relay-atlas monitor'}
+THROTTLE = HostThrottle(min_interval=0.4)
+UA = {'User-Agent': HTTP_UA}
 
 
-def num(v):
-    try:
-        return float(v)
-    except (TypeError, ValueError):
-        return None
-
-
-def get(url, timeout=10):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX) as r:
-        return r.status, r.read(4_000_000)
+def get(url, timeout=10, strict_tls=False):
+    st, body, _, _ = fetch_with_tls(
+        url, headers=UA, timeout=timeout, max_bytes=4_000_000,
+        allow_insecure_fallback=not strict_tls, throttle=THROTTLE,
+    )
+    return st, body
 
 
 def load_keys():
@@ -78,7 +75,7 @@ def probe_real(host, key, pattern, timeout=45):
     req = urllib.request.Request('https://%s/v1/chat/completions' % host, data=payload, method='POST',
                                  headers={**UA, 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
     try:
-        with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             j = _json.loads(r.read())
         ok = bool(j.get('choices'))
         return ('ok' if ok else 'empty'), str(j.get('error') or '')[:60]
@@ -93,18 +90,18 @@ def check(host, pattern, key=None):
     row = dict(ts=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), domain=host, http_status='',
                latency_ms='', system='', status_name='', topup_cny_per_usd='', has_model='',
                groups='', min_usd_m='', min_call_usd='', n_models='', probe='', note='')
-    t0 = __import__('time').time()
+    t0 = time.monotonic()
     try:
         st, body = get('https://%s/api/status' % host)
-        row['http_status'], row['latency_ms'] = st, int((__import__('time').time() - t0) * 1000)
+        row['http_status'], row['latency_ms'] = st, int((time.monotonic() - t0) * 1000)
         d = (json.loads(body).get('data') or {})
-        row['status_name'] = str(d.get('system_name') or '')[:40]
+        row['status_name'] = clean_site_name(d.get('system_name'), max_len=40)
         from scan import topup_cny  # 复用币种换算
         v = valid_topup(topup_cny(d))
         row['topup_cny_per_usd'] = fmt(v) if v else ''
         row['system'] = 'New-API'
     except urllib.error.HTTPError as e:
-        row['http_status'], row['latency_ms'] = e.code, int((__import__('time').time() - t0) * 1000)
+        row['http_status'], row['latency_ms'] = e.code, int((time.monotonic() - t0) * 1000)
         row['note'] = 'status-%d' % e.code
     except Exception as e:
         row['note'] = 'down:' + type(e).__name__
@@ -173,7 +170,7 @@ def cmd_run(a):
             rows.append(r)
     new = not os.path.exists(HISTORY)
     with open(HISTORY, 'a', newline='', encoding='utf-8') as fh:
-        w = csv.DictWriter(fh, fieldnames=COLS, extrasaction='ignore')
+        w = csv.DictWriter(fh, fieldnames=COLS, extrasaction='ignore', lineterminator='\n')
         if new:
             w.writeheader()
         w.writerows(rows)
@@ -261,7 +258,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('mode', choices=['add', 'run', 'report', 'drift'])
     ap.add_argument('domains', nargs='*')
-    ap.add_argument('--workers', type=int, default=32)
+    ap.add_argument('--workers', type=int, default=16)
     ap.add_argument('--pattern', default=r'argon', help='模型名匹配正则')
     ap.add_argument('--label', default='argon')
     ap.add_argument('--days', type=int, default=7)

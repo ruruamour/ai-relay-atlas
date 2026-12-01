@@ -8,32 +8,32 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.yunai.link` | ¥0.25 | $0.25 / $0.5 | 1 | mix | grok-4-20-reasoning |
 | 2 | `yinziapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 稳定grok备用分组2 | grok-4-20 |
 | 3 | `api.openai-labs.com` | ¥0.6 | $0.6 / $1.8 | 1 | geminicli | grok-4-20-reasoning |
 | 4 | `kfcv50.link` | ¥0.625 | $0.625 / $1.25 | 1 | az_act05 | grok-4-20-reasoning |
-| 5 | `dawnnode.com` | ¥0.6761 | $0.101104 / $0.202208 | 6.68752 | Cli-Grok-1 | grok-4-20-reasoning |
-| 6 | `ai.kalehui.cn` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 7 | `gzxbykj.com` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 8 | `vortexapi.cn` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 9 | `api.antmoo.cc` | ¥0.7069 | $0.105699 / $0.211399 | 6.68752 | Cli-Grok-1 | grok-4-20-reasoning |
-| 10 | `makerend.com` | ¥0.7683 | $0.114891 / $0.229781 | 6.68752 | Cli-Grok-1 | grok-4-20-reasoning |
-| 11 | `gptapi.top` | ¥0.7685 | $0.114891 / $0.229781 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 12 | `nodapi.com` | ¥0.8116 | $0.121325 / $0.242649 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 13 | `fluxapi.top` | ¥0.8608 | $0.128678 / $0.257355 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
-| 14 | `new.aigc2d.com` | ¥0.922 | $0.137869 / $0.275738 | 6.68752 | Cli-Grok-1 | grok-4-20-reasoning |
-| 15 | `oyy-ai.xyz` | ¥0.9223 | $0.137869 / $0.275738 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
+| 5 | `dawnnode.com` | ¥0.6761 | $0.101104 / $0.202208 | 6.68752 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 6 | `ai.kalehui.cn` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 7 | `gzxbykj.com` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 8 | `vortexapi.cn` | ¥0.6763 | $0.101104 / $0.202208 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 9 | `api.antmoo.cc` | ¥0.7069 | $0.105699 / $0.211399 | 6.68752 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 10 | `makerend.com` | ¥0.7683 | $0.114891 / $0.229781 | 6.68752 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 11 | `gptapi.top` | ¥0.7685 | $0.114891 / $0.229781 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 12 | `nodapi.com` | ¥0.8116 | $0.121325 / $0.242649 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 13 | `fluxapi.top` | ¥0.8608 | $0.128678 / $0.257355 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 14 | `new.aigc2d.com` | ¥0.922 | $0.137869 / $0.275738 | 6.68752 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 15 | `oyy-ai.xyz` | ¥0.9223 | $0.137869 / $0.275738 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
 | 16 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4-20-reasoning |
 | 17 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $6 | 0.5 | default | grok-4-20-reasoning |
-| 18 | `api.n1n.ai` | ¥1.229 | $0.183825 / $0.36765 | 6.68752 | Cli-Grok-1 | grok-4-20-reasoning |
-| 19 | `token173.net` | ¥1.23 | $0.183825 / $0.36765 | 6.68934 | Cli-Grok-1 | grok-4-20-reasoning |
+| 18 | `api.n1n.ai` | ¥1.229 | $0.183825 / $0.36765 | 6.68752 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
+| 19 | `token173.net` | ¥1.23 | $0.183825 / $0.36765 | 6.68934 | Cli-Grok-1 (逆向) | grok-4-20-reasoning |
 | 20 | `api.routeeasy.ai` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4-20-reasoning |
 | 21 | `api.new.bi` | ¥2 | $2 / $6 | 1 | default | grok-4-20-reasoning |
 | 22 | `ent.yoct.cn` | ¥2 | $2 / $6 | 1 | default | grok-4-20-reasoning |
 | 23 | `proaiapi.tech` | ¥2 | $2 / $6 | 1 | default | grok-4-20-reasoning |
-| 24 | `layso.ai` | ¥3.25 | $3.25 / $6.5 | 1 | Azure-Grok-2 | grok-4-20-reasoning |
+| 24 | `layso.ai` | ¥3.25 | $3.25 / $6.5 | 1 | Azure-Grok-2 (AZ) | grok-4-20-reasoning |
 | 25 | `api.openlux.ai` | ¥3.688 | $0.551475 / $1.10295 | 6.68752 | Xai-Grok-1 | grok-4-20-reasoning |
 | 26 | `api.relayrouter.ai` | ¥3.688 | $0.551475 / $1.10295 | 6.68752 | Xai-Grok-1 | grok-4-20-reasoning |
 | 27 | `openlux.zhongzhuan.chat` | ¥3.688 | $0.551475 / $1.10295 | 6.68752 | Xai-Grok-1 | grok-4-20-reasoning |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `lobe.zen-ai.top` | $1.5 / $3 | mt | 1 | grok-4-20-reasoning |
 | 2 | `vip.zen-ai.top` | $4.5 / $9 | default | 3 | grok-4-20-reasoning |

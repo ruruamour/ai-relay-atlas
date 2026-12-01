@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.bltcy.ai` | ¥0.03 | $0.03 | 1 | default | flux-dev |
 | 2 | `api.eido.top` | ¥0.03 | $0.03 | 1 | default | flux-dev |
@@ -21,8 +21,8 @@
 | 9 | `api.annyun.cn` | ¥0.1 | $0.1 | 1 | default | flux-dev |
 | 10 | `api.xgapi.top` | ¥0.1 | $0.1 | 1 | default | flux-dev |
 | 11 | `api.apiyi.com` | ¥0.14 | $0.02 | 7 | default | flux-dev |
-| 12 | `cn.gptapi.asia` | ¥0.175 | $0.175 | 1 | enterprise | flux-dev |
-| 13 | `yutoapi.com` | ¥0.175 | $0.175 | 1 | enterprise | flux-dev |
+| 12 | `cn.gptapi.asia` | ¥0.175 | $0.175 | 1 | enterprise (官转) | flux-dev |
+| 13 | `yutoapi.com` | ¥0.175 | $0.175 | 1 | enterprise (官转) | flux-dev |
 | 14 | `tokenflux.ai` | ¥0.175 | $0.025 | 7 | default | image/black-forest-labs/flux-dev |
 | 15 | `api.ifopen.ai` | ¥0.4375 | $0.125 | 3.5 | default | black-forest-labs/flux-dev |
 | 16 | `api2.aigcbest.top` | ¥0.4375 | $0.125 | 3.5 | default | black-forest-labs/flux-dev |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `clodex.xyz` | $0.008 | default | 1 | flux-dev |
 

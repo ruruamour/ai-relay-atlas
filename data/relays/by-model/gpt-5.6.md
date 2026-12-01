@@ -1,6 +1,6 @@
 # gpt-5.6
 
-> 523 站提供 · 正常价 257 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（145 站公开充值价） · 推算，未对账
+> 524 站提供 · 正常价 257 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（145 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ikun.love` | ¥0.045 | $0.045 / $0.36 | 1 | ChatGPT Plus | gpt-5.6 |
 | 2 | `codex-relay.codes` | ¥0.064 | $0.064 / $0.32 | 1 | default | gpt-5.6 |
@@ -18,7 +18,7 @@
 | 6 | `cawpu.nervers.com` | ¥0.15 | $0.15 / $1.2 | 1 | s5:plus-downstream-value | gpt-5.6 |
 | 7 | `wuyunai.nervers.com` | ¥0.18 | $0.18 / $1.44 | 1 | s6:gpt-plus | gpt-5.6 |
 | 8 | `azemm.cc` | ¥0.19 | $0.19 / $1.14 | 1 | GPT | gpt-5.6 |
-| 9 | `qilinapi.nervers.com` | ¥0.195 | $0.195 / $1.56 | 1 | s4:gpt_稳定高品质（cursor） | gpt-5.6 |
+| 9 | `qilinapi.nervers.com` | ¥0.195 | $0.195 / $1.56 | 1 | s4:gpt_稳定高品质（cursor） (逆向) | gpt-5.6 |
 | 10 | `ai-kfc.nervers.com` | ¥0.225 | $0.225 / $1.8 | 1 | s19:gpt-pro外接 | gpt-5.6 |
 | 11 | `newapi.ishuhang.top` | ¥0.225 | $0.225 / $1.8 | 1 | vip | gpt-5.6 |
 | 12 | `www.lxooxlai.com` | ¥0.225 | $0.225 / $1.8 | 1 | gpt-plus-稳定0.15 | gpt-5.6 |
@@ -47,12 +47,12 @@
 | 35 | `itkk.cc` | ¥0.7 | $0.7 / $4.2 | 1 | gpt_plus | gpt-5.6 |
 | 36 | `moliapi.cloud` | ¥0.7 | $0.7 / $4.2 | 1 | gpt plus 0.14 | gpt-5.6 |
 | 37 | `8stoken.com` | ¥0.75 | $0.75 / $4.5 | 1 | Codex-Plus | gpt-5.6 |
-| 38 | `api.yuaiapi.com` | ¥0.75 | $0.75 / $6 | 1 | GPT-PRO正价 | gpt-5.6 |
+| 38 | `api.yuaiapi.com` | ¥0.75 | $0.75 / $6 | 1 | GPT-PRO正价 (官转) | gpt-5.6 |
 | 39 | `www.onetopai.com` | ¥0.8 | $0.8 / $4.8 | 1 | GPT-不降智分组 | gpt-5.6 |
 | 40 | `aws.baby` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
 | 41 | `biezou.com` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
 | 42 | `lingtianai.com` | ¥0.84 | $0.84 / $4.2 | 1 | Codex-Gpt Plus | gpt-5.6 |
-| 43 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 | gpt-5.6 |
+| 43 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-5.6 |
 | 44 | `api.tokenbits.net` | ¥0.9 | $0.9 / $5.4 | 1 | codex-高智商 | gpt-5.6 |
 | 45 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-5.6 |
 | 46 | `modelgate.app` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
@@ -65,19 +65,19 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub.geiliapi.com` | $0.1125 / $0.675 | GPT 稳定 | 0.15 | gpt-5.6 |
 | 2 | `salcara.top` | $0.175 / $1.05 | 野生gpt | 0.035 | gpt-5.6 |
 | 3 | `xinghubai.top` | $0.175 / $1.05 | Plus | 0.035 | gpt-5.6 |
 | 4 | `api-hub.asia` | $0.2 / $1.2 | 004不降智 | 0.04 | gpt-5.6 |
-| 5 | `api.cnvip.com.cn` | $0.25 / $1.5 | GPT  team | 0.05 | gpt-5.6 |
+| 5 | `api.cnvip.com.cn` | $0.25 / $1.5 | GPT team | 0.05 | gpt-5.6 |
 | 6 | `api.hyhawang.com` | $0.25 / $1.5 | gpt低倍率 | 0.05 | gpt-5.6 |
 | 7 | `sub.sixoner.com` | $0.25 / $1.5 | GPT005 | 0.05 | gpt-5.6 |
 | 8 | `www.qianweikeji.fun` | $0.25 / $1.5 | gpt低倍率 | 0.05 | gpt-5.6 |
 | 9 | `kukuai.ai` | $0.293263 / $1.75924 | 线路21 | 1 | gpt-5.6 |
 | 10 | `ai.entrylk.cn` | $0.3 / $1.8 | codex-超优惠 | 0.06 | gpt-5.6 |
-| 11 | `api.wopally.cn` | $0.3 / $1.8 | GPT 官方反代｜0.06x（可生图） | 0.06 | gpt-5.6 |
+| 11 | `api.wopally.cn` | $0.3 / $1.8 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-5.6 |
 | 12 | `api.xag-api.com` | $0.3 / $1.8 | GPT PLUS组 | 0.06 | gpt-5.6 |
 | 13 | `kuafushe.cc` | $0.3 / $1.8 | GPT-王炸组 | 0.06 | gpt-5.6 |
 | 14 | `linfengx.xyz` | $0.3 / $1.8 | 常规 | 0.06 | gpt-5.6 |
@@ -104,7 +104,7 @@
 | 35 | `api.clawhud.com` | $0.5 / $3 | Nvidia | 0.1 | gpt-5.6 |
 | 36 | `api.socode.cc` | $0.5 / $3 | GPT[Main] | 0.1 | gpt-5.6 |
 | 37 | `api.tohoqing.com` | $0.5 / $3 | plus号池 | 0.1 | gpt-5.6 |
-| 38 | `api340.com` | $0.5 / $3 | plus  team  pro混池 | 0.1 | gpt-5.6 |
+| 38 | `api340.com` | $0.5 / $3 | plus team pro混池 | 0.1 | gpt-5.6 |
 | 39 | `jd14l2.auto-code.net` | $0.5 / $3 | 自营plus | 0.1 | gpt-5.6 |
 | 40 | `sub2.molytea.ccwu.cc` | $0.5 / $3 | Codex Plus 号池 | 0.1 | gpt-5.6 |
 | 41 | `xhyapi.com` | $0.5 / $3 | gpt-降智池 | 0.1 | gpt-5.6 |
@@ -120,4 +120,4 @@
 
 > 另有 62 站未列出。
 
-> 266 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 267 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

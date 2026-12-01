@@ -1,4 +1,4 @@
-# qwen-72b-chat
+# qwen72b-chat
 
 > 24 站提供 · 正常价 13 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥2.857**/1M 输入（13 站公开充值价） · 推算，未对账
 
@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.mowen.vip` | ¥0.9693 | $0.145 / $0.58 | 6.68494 | default | qwen-72b-chat |
-| 2 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-72b-chat |
-| 3 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-72b-chat |
+| 2 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-72b-chat |
+| 3 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-72b-chat |
 | 4 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-72b-chat |
-| 5 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn | qwen-72b-chat |
+| 5 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn (官转) | qwen-72b-chat |
 | 6 | `api.aiskt.com` | ¥2.857 | $2.8572 / $4.0818 | 1 | default | qwen-72b-chat |
 | 7 | `api.xi-ai.cn` | ¥2.857 | $2.8572 / $2.8572 | 1 | 国产模型 | qwen-72b-chat |
 | 8 | `kfcv50.link` | ¥2.857 | $2.8572 / $2.8572 | 1 | Domestic | qwen-72b-chat |

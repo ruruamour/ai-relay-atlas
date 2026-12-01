@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `api.hubagi.ai` | ¥0.1148 | $0.1148 / $0.4588 | 1 | 百度官方 | deepseek-v3 |
+| 1 | `api.hubagi.ai` | ¥0.1148 | $0.1148 / $0.4588 | 1 | 百度官方 (官转) | deepseek-v3 |
 | 2 | `api.aliyunfuwu.top` | ¥0.126 | $0.126 / $0.252 | 1 | SiliconFlow | Pro/deepseek-ai/DeepSeek-V3 |
-| 3 | `goapi.gptnb.ai` | ¥0.1704 | $0.1704 / $0.6816 | 1 | cn_official | deepseek-v3 |
-| 4 | `gptnb.ai` | ¥0.1704 | $0.1704 / $0.6816 | 1 | cn_official | deepseek-v3-0324 |
+| 3 | `goapi.gptnb.ai` | ¥0.1704 | $0.1704 / $0.6816 | 1 | cn_official (官转) | deepseek-v3 |
+| 4 | `gptnb.ai` | ¥0.1704 | $0.1704 / $0.6816 | 1 | cn_official (官转) | deepseek-v3-0324 |
 | 5 | `oneapi.gptnb.ai` | ¥0.1704 | $0.1704 / $0.6816 | 1 | CN_discount | deepseek-v3 |
 | 6 | `www.ggwk1.online` | ¥0.19 | $0.19 / $0.4446 | 1 | 国产模型组 | deepseek-ai/DeepSeek-V3 |
 | 7 | `e.fishxcode.com` | ¥0.25 | $0.25 / $1 | 1 | default | siliconflow/deepseek-v3-0324 |
@@ -25,8 +25,8 @@
 | 13 | `chrisapivip.com` | ¥0.4 | $0.4 / $1.6 | 1 | default | deepseek-ai/DeepSeek-V3 |
 | 14 | `api.chatfire.cn` | ¥0.5 | $0.5 / $2 | 1 | OpenSource | deepseek-v3 |
 | 15 | `api.unorouter.com` | ¥0.5043 | $0.504336 / $1.89126 | 1 | open1-siliconflow-fp8-deepseek-v3-0324 | deepseek-v3-0324 |
-| 16 | `ai.38yun.cn` | ¥0.588 | $0.588 / $1.764 | 1 | 官方全系稳定渠道 | deepseek-v3 |
-| 17 | `new.gateway.icu` | ¥0.6 | $0.6 / $2.4 | 1 | windsurf | deepseek-v3 |
+| 16 | `ai.38yun.cn` | ¥0.588 | $0.588 / $1.764 | 1 | 官方全系稳定渠道 (官转) | deepseek-v3 |
+| 17 | `new.gateway.icu` | ¥0.6 | $0.6 / $2.4 | 1 | windsurf (逆向) | deepseek-v3 |
 | 18 | `ai.mowen.vip` | ¥0.6685 | $0.1 / $0.385 | 6.68494 | default | DeepSeek-V3-0324 |
 | 19 | `laysoai.com` | ¥0.7537 | $0.75374 / $3.01496 | 1 | DeepSeek-2 | deepseek-v3 |
 | 20 | `go.sbgpt.site` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-0.4 | deepseek-v3 |
@@ -37,7 +37,7 @@
 | 25 | `mgrouter.com` | ¥0.9326 | $0.137141 / $0.548568 | 6.8 | DeepSeek-原厂标准版-4.8折 | deepseek-v3-250324 |
 | 26 | `aizex.top` | ¥1 | $1 / $1 | 1 | default | deepseek-v3 |
 | 27 | `api.qiqiai.top` | ¥1 | $0.5 / $2 | 2 | 国产模型系列 | deepseek-v3 |
-| 28 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 | deepseek-v3 |
+| 28 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3 |
 | 29 | `api.zyai.online` | ¥1 | $1 / $4 | 1 | mini | deepseek-v3 |
 | 30 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | default | deepseek-ai/DeepSeek-V3 |
 | 31 | `kfcv50.link` | ¥1 | $1 / $4 | 1 | Domestic_act | deepseek-v3 |
@@ -49,7 +49,7 @@
 | 37 | `i-sh.v1api.cc` | ¥1.2 | $1.2 / $4.8 | 1 | deepseek | deepseek-v3 |
 | 38 | `i.v1api.cc` | ¥1.2 | $1.2 / $4.8 | 1 | china | deepseek-v3 |
 | 39 | `newapi.link` | ¥1.2 | $1.2 / $4.8 | 1 | 国产模型 | deepseek-v3 |
-| 40 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn | deepseek-v3 |
+| 40 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn (官转) | deepseek-v3 |
 | 41 | `api.camel-hub.cn` | ¥1.2 | $1.5 / $6 | 0.8 | default | deepseek-v3 |
 | 42 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | deepseek-v3 |
 | 43 | `api.kr777.top` | ¥1.2 | $1.5 / $6 | 0.8 | default | deepseek-v3 |
@@ -57,7 +57,7 @@
 | 45 | `aiapi.world` | ¥1.356 | $0.19941 / $0.713888 | 6.8 | cmodels | deepseek-v3-0324 |
 | 46 | `hboom.ai` | ¥1.36 | $0.199997 / $0.799995 | 6.8 | DeepSeek-Ali | deepseek-v3-250324 |
 | 47 | `hk.hbapis.com` | ¥1.36 | $0.199997 / $0.799995 | 6.8 | DeepSeek-Ali | deepseek-v3-250324 |
-| 48 | `ai2.qiqiai.top` | ¥1.46 | $0.2 / $0.56 | 7.3 | azure | deepseek-v3-0324 |
+| 48 | `ai2.qiqiai.top` | ¥1.46 | $0.2 / $0.56 | 7.3 | azure (AZ) | deepseek-v3-0324 |
 | 49 | `runapi.co` | ¥1.543 | $0.22857 / $0.91428 | 6.75 | default | deepseek-v3 |
 | 50 | `api.paasai.cc` | ¥1.6 | $1.6 / $6.4 | 1 | 八折 国模 | deepseek-v3 |
 
@@ -65,12 +65,12 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.168box.xyz` | $0.195 / $0.78 | deepseek | 0.65 | deepseek-v3-0324 |
 | 2 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:deepseek-v3-0324 |
 | 3 | `ai.saigou.work` | $0.4 / $2 | workbuddy | 0.2 | cn:deepseek-v3-0324 |
-| 4 | `tken.lol` | $0.5936 / $1.7808 | 官方全系稳定渠道 | 1.06 | deepseek-v3 |
+| 4 | `tken.lol` | $0.5936 / $1.7808 | 官方全系稳定渠道 (官转) | 1.06 | deepseek-v3 |
 | 5 | `api.yescale.io` | $1 / $4 | normal | 1 | deepseek-v3 |
 | 6 | `nodeai.cc` | $1 / $4 | DeepSeek | 0.5 | deepseek-v3-0324 |
 | 7 | `aiapihub.cloud` | $2 / $8 | default | 1 | deepseek-v3 |

@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.camel-hub.com` | ¥0.12 | $0.15 | 0.8 | default | wan2.6-i2v |
-| 2 | `test-api.apiqik.online` | ¥0.3701 | $0.0528696 | 7 | aliyun/official | wan2.6-i2v |
+| 2 | `test-api.apiqik.online` | ¥0.3701 | $0.0528696 | 7 | aliyun/official (官转) | wan2.6-i2v |
 | 3 | `api.openlux.ai` | ¥0.4793 | $0.0716765 | 6.68752 | Alibaba-1 | wan2.6-i2v |
 | 4 | `api.relayrouter.ai` | ¥0.4793 | $0.0716765 | 6.68752 | Alibaba-1 | wan2.6-i2v |
 | 5 | `openlux.zhongzhuan.chat` | ¥0.4793 | $0.0716765 | 6.68752 | Alibaba-1 | wan2.6-i2v |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1 | default | 1 | wan2.6-i2v |
 | 2 | `aiyiwei.vip` | $1 | default | 1 | wan2.6-i2v |

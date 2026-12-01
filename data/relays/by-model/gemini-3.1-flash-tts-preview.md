@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `b.kr777.top` | ¥0.225 | $0.225 / $4.5 | 1 | Gemini | gemini-3.1-flash-tts-preview |
 | 2 | `kfcv50.link` | ¥0.38 | $0.38 / $0.38 | 1 | gemini_cli_0401_038 | gemini-3.1-flash-tts-preview |
@@ -21,16 +21,16 @@
 | 9 | `www.micuapi.ai` | ¥1 | $1 / $4 | 1 | - | gemini-3.1-flash-tts-preview |
 | 10 | `tiantianai.pro` | ¥1.4 | $1.4 / $28 | 1 | default | gemini-3.1-flash-tts-preview |
 | 11 | `gpt777.top` | ¥1.5 | $1.5 / $6 | 1 | Gemini-VIP | gemini-3.1-flash-tts-preview |
-| 12 | `beehears.com` | ¥1.6 | $1.6 / $32 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-3.1-flash-tts-preview |
-| 13 | `ucenter.beehears.com` | ¥1.6 | $1.6 / $32 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-3.1-flash-tts-preview |
-| 14 | `hboom.ai` | ¥1.632 | $0.24 / $0.96 | 6.8 | Vertex-Mid | gemini-3.1-flash-tts-preview |
-| 15 | `hk.hbapis.com` | ¥1.632 | $0.24 / $0.96 | 6.8 | Vertex-Mid | gemini-3.1-flash-tts-preview |
+| 12 | `beehears.com` | ¥1.6 | $1.6 / $32 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-3.1-flash-tts-preview |
+| 13 | `ucenter.beehears.com` | ¥1.6 | $1.6 / $32 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-3.1-flash-tts-preview |
+| 14 | `hboom.ai` | ¥1.632 | $0.24 / $0.96 | 6.8 | Vertex-Mid (GCP) | gemini-3.1-flash-tts-preview |
+| 15 | `hk.hbapis.com` | ¥1.632 | $0.24 / $0.96 | 6.8 | Vertex-Mid (GCP) | gemini-3.1-flash-tts-preview |
 | 16 | `api.routeeasy.ai` | ¥1.7 | $1.7 / $1.7 | 1 | Gemini-纯v-1102-1.7 | gemini-3.1-flash-tts-preview |
 | 17 | `api.openlux.ai` | ¥1.77 | $0.26471 / $5.2942 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 18 | `api.relayrouter.ai` | ¥1.77 | $0.26471 / $5.2942 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 19 | `openlux.zhongzhuan.chat` | ¥1.77 | $0.26471 / $5.2942 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 20 | `api.qiqiai.top` | ¥1.8 | $0.9 / $3.6 | 2 | as | gemini-3.1-flash-tts-preview |
-| 21 | `api.yourapi.cn` | ¥1.9 | $1.9 / $7.6 | 1 | 企业池-gemini-官key | gemini-3.1-flash-tts-preview |
+| 21 | `api.yourapi.cn` | ¥1.9 | $1.9 / $7.6 | 1 | 企业池-gemini-官key (官转) | gemini-3.1-flash-tts-preview |
 | 22 | `4zapi.com` | ¥1.947 | $0.291181 / $5.82362 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 23 | `aiopus.top` | ¥1.947 | $0.291181 / $5.82362 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 24 | `aipipe.site` | ¥1.947 | $0.291181 / $5.82362 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
@@ -46,8 +46,8 @@
 | 34 | `ai.kalehui.cn` | ¥1.948 | $0.291181 / $5.82362 | 6.68934 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 35 | `gzxbykj.com` | ¥1.948 | $0.291181 / $5.82362 | 6.68934 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 36 | `vortexapi.cn` | ¥1.948 | $0.291181 / $5.82362 | 6.68934 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
-| 37 | `botcf.com` | ¥1.98 | $1.98 / $7.92 | 1 | 📐gemini-vertex | gemini-3.1-flash-tts-preview |
-| 38 | `xn--15q04w3tg4kio0a.com` | ¥1.98 | $1.98 / $7.92 | 1 | 📐gemini-vertex | gemini-3.1-flash-tts-preview |
+| 37 | `botcf.com` | ¥1.98 | $1.98 / $7.92 | 1 | 📐gemini-vertex (GCP) | gemini-3.1-flash-tts-preview |
+| 38 | `xn--15q04w3tg4kio0a.com` | ¥1.98 | $1.98 / $7.92 | 1 | 📐gemini-vertex (GCP) | gemini-3.1-flash-tts-preview |
 | 39 | `yunwu.org` | ¥1.983 | $0.296475 / $5.9295 | 6.68752 | Aistudio-Gemini-2 | gemini-3.1-flash-tts-preview |
 | 40 | `4sapi.com` | ¥2 | $2 / $40 | 1 | default | gemini-3.1-flash-tts-preview |
 | 41 | `zen-ai.top` | ¥2 | $2 / $40 | 1 | 优质gemini | gemini-3.1-flash-tts-preview |
@@ -65,9 +65,9 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `api.aabao.ai` | $0.8 / $16 | Gemini直连-3 | 0.8 | gemini-3.1-flash-tts-preview |
+| 1 | `api.aabao.ai` | $0.8 / $16 | Gemini直连-3 (官转) | 0.8 | gemini-3.1-flash-tts-preview |
 | 2 | `api.rcouyi.com` | $1 / $6 | default | 1 | gemini-3.1-flash-tts-preview |
 | 3 | `lobe.zen-ai.top` | $1 / $20 | default | 1 | gemini-3.1-flash-tts-preview |
 | 4 | `api.yescale.io` | $1.25 / $25 | plus | 1.25 | gemini-3.1-flash-tts-preview |

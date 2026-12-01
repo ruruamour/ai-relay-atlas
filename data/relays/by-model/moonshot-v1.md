@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.ocoolai.com` | ¥0.3 | $0.3 / $3 | 1 | default | moonshot-v1-8k |
 | 2 | `ocool.cn` | ¥0.3 | $0.3 / $3 | 1 | default | moonshot-v1-8k |
 | 3 | `one.ooo.cool` | ¥0.3 | $0.3 / $3 | 1 | default | moonshot-v1-8k |
-| 4 | `new.gateway.icu` | ¥0.852 | $0.852 / $0.852 | 1 | reverse | moonshot-v1-8k |
+| 4 | `new.gateway.icu` | ¥0.852 | $0.852 / $0.852 | 1 | reverse (逆向) | moonshot-v1-8k |
 | 5 | `big.sbgpt.site` | ¥1.2 | $1.2 / $1.2 | 1 | openai逆向 | moonshot-v1-8k |
 | 6 | `go.sbgpt.site` | ¥1.4 | $1.4 / $1.4 | 1 | openai逆向 | moonshot-v1-8k |
 | 7 | `gpt777.top` | ¥1.6 | $1.6 / $8 | 1 | opensource | moonshot-v1-8k |
@@ -23,18 +23,18 @@
 | 11 | `api.eido.top` | ¥2 | $2 / $10 | 1 | default | moonshot-v1-8k |
 | 12 | `new.foxi-api.cn` | ¥3.6 | $3.6 / $3.6 | 1 | 纯AZ | moonshot-v1-8k |
 | 13 | `llm.kagu.one` | ¥3.65 | $0.5 / $1.5 | 7.3 | 大杂烩 | moonshot-v1-32k |
-| 14 | `goapi.gptnb.ai` | ¥6 | $6 / $60 | 1 | cn_official | moonshot-v1-8k |
-| 15 | `gptnb.ai` | ¥6 | $6 / $60 | 1 | cn_official | moonshot-v1-8k |
+| 14 | `goapi.gptnb.ai` | ¥6 | $6 / $60 | 1 | cn_official (官转) | moonshot-v1-8k |
+| 15 | `gptnb.ai` | ¥6 | $6 / $60 | 1 | cn_official (官转) | moonshot-v1-8k |
 | 16 | `oneapi.gptnb.ai` | ¥6 | $6 / $60 | 1 | CN_discount | moonshot-v1-8k |
 | 17 | `webapi.xjai.cc` | ¥6 | $2 / $2 | 3 | default | moonshot-v1-8k |
 | 18 | `api.34ku.com` | ¥7.8 | $7.8 / $7.8 | 1 | default | moonshot-v1-8k |
-| 19 | `cn.gptapi.asia` | ¥14 | $14 / $70 | 1 | enterprise | moonshot-v1-8k |
-| 20 | `yutoapi.com` | ¥14 | $14 / $70 | 1 | enterprise | moonshot-v1-8k |
+| 19 | `cn.gptapi.asia` | ¥14 | $14 / $70 | 1 | enterprise (官转) | moonshot-v1-8k |
+| 20 | `yutoapi.com` | ¥14 | $14 / $70 | 1 | enterprise (官转) | moonshot-v1-8k |
 | 21 | `www.hohoapi.com` | ¥23.4 | $7.8 / $7.8 | 3 | default | moonshot-v1-8k |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $3.6 / $3.6 | 纯AZ | 1.5 | moonshot-v1-8k |
 | 2 | `aiyiwei.vip` | $3.6 / $3.6 | 纯AZ | 1.5 | moonshot-v1-8k |

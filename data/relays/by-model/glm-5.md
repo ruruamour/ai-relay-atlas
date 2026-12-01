@@ -1,6 +1,6 @@
 # glm-5
 
-> 412 站提供 · 正常价 318 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4**/1M 输入（247 站公开充值价） · 推算，未对账
+> 414 站提供 · 正常价 318 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4**/1M 输入（247 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥0.1 | $0.1 / $0.32 | 1 | default | zai-org/GLM-5 |
 | 2 | `api.renice.cc` | ¥0.2 | $0.2 / $1 | 1 | openllm | glm-5 |
@@ -23,7 +23,7 @@
 | 11 | `otoken.pro` | ¥0.48 | $0.48 / $1.9 | 1 | default | glm-5 |
 | 12 | `coneverse.com` | ¥0.5479 | $0.547945 / $2.46575 | 1 | supply-c8b615a9916b720126c045d3 | glm-5 |
 | 13 | `infistar.ai` | ¥0.5479 | $0.547945 / $2.46575 | 1 | supply-c8b615a9916b720126c045d3 | glm-5 |
-| 14 | `api.muzeai.top` | ¥0.6 | $0.6 / $1.92 | 1 | glm-official | glm-5 |
+| 14 | `api.muzeai.top` | ¥0.6 | $0.6 / $1.92 | 1 | glm-official (官转) | glm-5 |
 | 15 | `apijing.com` | ¥0.6 | $0.6 / $1.92 | 1 | default | z-ai/glm-5 |
 | 16 | `agentapi.xyz` | ¥0.6278 | $0.086 / $0.315 | 7.3 | default | glm-5 |
 | 17 | `cn.jbbt.cc` | ¥0.7 | $0.7 / $2.2 | 1 | 国产模型 | glm-5 |
@@ -34,14 +34,14 @@
 | 22 | `e.fishxcode.com` | ¥0.8571 | $0.857143 / $3.14286 | 1 | default | ZHIPU/GLM-5 |
 | 23 | `www.mrouter.com` | ¥0.858 | $0.858 / $3.143 | 1 | cn | glm-5 |
 | 24 | `tokenworldapi.com` | ¥0.8595 | $0.8595 / $3.87 | 1 | default | ZHIPU/GLM-5 |
-| 25 | `aiapi.cc` | ¥0.86 | $0.86 / $3.15 | 1 | kiro | glm-5 |
+| 25 | `aiapi.cc` | ¥0.86 | $0.86 / $3.15 | 1 | kiro (逆向) | glm-5 |
 | 26 | `tokensupply.ai` | ¥0.86 | $0.86 / $3.15 | 1 | default | glm-5 |
 | 27 | `novaapi.ai` | ¥0.89 | $0.89 / $3.26 | 1 | default | glm-5 |
-| 28 | `ai.38yun.cn` | ¥0.9975 | $0.9975 / $3.3075 | 1 | 官方全系稳定渠道 | z-ai/glm-5 |
+| 28 | `ai.38yun.cn` | ¥0.9975 | $0.9975 / $3.3075 | 1 | 官方全系稳定渠道 (官转) | z-ai/glm-5 |
 | 29 | `api.tokenreply.com` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
 | 30 | `easyrouter.io` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
 | 31 | `gptapi.app` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
-| 32 | `xiaoqie.xyz` | ¥1 | $1 / $3.2 | 1 | OpenRouter官方线路 | z-ai/glm-5 |
+| 32 | `xiaoqie.xyz` | ¥1 | $1 / $3.2 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5 |
 | 33 | `feiniu-ai.xyz` | ¥1.08 | $1.08 / $3.44 | 1 | default | glm-5 |
 | 34 | `jiugx.com` | ¥1.1 | $1.1 / $3.52 | 1 | vip | z-ai/glm-5 |
 | 35 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.783 | 6.8 | relay | glm-5 |
@@ -65,16 +65,16 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `z30.top` | $0.24 / $1.08 | GLM | 0.06 | glm-5 |
 | 2 | `subapi.ishuhang.top` | $0.294807 / $1.32663 | glm | 0.5 | glm-5 |
 | 3 | `you.loveme.space` | $0.32 / $1.28 | 国产模型-workbuddy | 0.08 | glm-5 |
 | 4 | `aixhub.shop` | $0.4 / $1.8 | deepseek | 0.1 | glm-5 |
-| 5 | `cc2.cx` | $0.41273 / $1.85728 | GLM5.3官方 | 0.7 | glm-5 |
+| 5 | `cc2.cx` | $0.41273 / $1.85728 | GLM5.3官方 (官转) | 0.7 | glm-5 |
 | 6 | `api.clawhud.com` | $0.589614 / $2.65326 | GLM | 1 | glm-5 |
 | 7 | `pro.fan142.top` | $1 / $3.2 | coding api | 1 | zai-org/GLM-5 |
-| 8 | `tken.lol` | $1.007 / $3.339 | 官方全系稳定渠道 | 1.06 | z-ai/glm-5 |
+| 8 | `tken.lol` | $1.007 / $3.339 | 官方全系稳定渠道 (官转) | 1.06 | z-ai/glm-5 |
 | 9 | `rapidapi.cc` | $1.575 / $5.7 | 国模二组（官key） | 0.15 | glm-5 |
 | 10 | `happyapi.org` | $1.6 / $6.4 | default | 1 | glm-5 |
 | 11 | `xmapi.me` | $2.3 / $10.35 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | glm-5 |
@@ -120,4 +120,4 @@
 
 > 另有 21 站未列出。
 
-> 94 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 96 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

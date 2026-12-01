@@ -8,20 +8,20 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.05 | 1 | relay | ernie-tiny-8k |
 | 2 | `api.ocoolai.com` | ¥0.213 | $0.213 / $0.213 | 1 | default | ERNIE-Tiny-8K |
 | 3 | `ocool.cn` | ¥0.213 | $0.213 / $0.213 | 1 | default | ERNIE-Tiny-8K |
 | 4 | `one.ooo.cool` | ¥0.213 | $0.213 / $0.213 | 1 | default | ERNIE-Tiny-8K |
-| 5 | `api.wukong.support` | ¥0.849 | $0.849 / $0.849 | 1 | gemini官渠 | ERNIE-Tiny-8K |
+| 5 | `api.wukong.support` | ¥0.849 | $0.849 / $0.849 | 1 | gemini官渠 (官转) | ERNIE-Tiny-8K |
 | 6 | `api.qhhengxin.top` | ¥1 | $0.136986 / $0.136986 | 7.3 | default | ERNIE-Tiny-8K |
 | 7 | `kubernetes-test-api.apiqik.online` | ¥1 | $0.136986 / $0.136986 | 7.3 | default | ERNIE-Tiny-8K |
 | 8 | `newapi.ailingnan.top` | ¥1 | $0.136986 / $0.136986 | 7.3 | default | ERNIE-Tiny-8K |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $0.283 / $0.283 | default | 1 | ERNIE-Tiny-8K |
 | 2 | `api.token173.net` | $0.283 / $0.283 | default | 1 | ERNIE-Tiny-8K |

@@ -132,6 +132,24 @@ def render_relays(s):
     lines += [
         '',
         '同后端编号每次重建可能变化。更多统计见 [data/stats.md](../data/stats.md)，发现和验证过程见 [来源注册表](../data/raw/sources/README.md)。',
+    ]
+    suspicious = s.get('suspicious') or []
+    if suspicious:
+        lines += [
+            '',
+            '<a id="suspicious-clues"></a>',
+            '## 价格异常复核线索（待人工核实）',
+            '',
+            f"自动比价共检出 **{len(suspicious)}** 个站点存在 ≥2 个旗舰模型挂牌价低于全网中位价 10% 的情况（完整列表见 [suspicious.csv](../data/relays/suspicious.csv)）。这仅是价格线索，不构成掺水结论，未自动写入人工标注。下表列出得分前 10 项：",
+            '',
+            '| 站点 | 分数 | 命中数 | 最低占比 | 样例 |',
+            '|---|---|---|---|---|',
+        ]
+        for row in suspicious[:10]:
+            lines.append('| `%s` | %s | %s | %s%% | %s |' % (
+                esc(row['domain']), esc(row['score']), esc(row['flags']),
+                esc(row['worst_pct']), esc(row['examples'])[:120]))
+    lines += [
         '',
         '[↑ 回到报告中心](README.md)',
     ]

@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.openai-labs.com` | ¥1.25 | $1.25 / $10 | 1 | default | gemini-2.5-computer-use-preview-10-2025 |
 | 2 | `kfcv50.link` | ¥1.25 | $1.25 / $10 | 1 | Gemini_vip | gemini-2.5-computer-use-preview-10-2025 |
 | 3 | `api.qiqiai.top` | ¥2.25 | $1.125 / $9 | 2 | as | gemini-2.5-computer-use-preview-10-2025 |
-| 4 | `api.yourapi.cn` | ¥2.375 | $2.375 / $19 | 1 | 企业池-gemini-官key | gemini-2.5-computer-use-preview-10-2025 |
-| 5 | `test-api.apiqik.online` | ¥2.975 | $0.425 / $3.4 | 7 | vertex/sp/gemini | gemini-2.5-computer-use-preview-10-2025 |
+| 4 | `api.yourapi.cn` | ¥2.375 | $2.375 / $19 | 1 | 企业池-gemini-官key (官转) | gemini-2.5-computer-use-preview-10-2025 |
+| 5 | `test-api.apiqik.online` | ¥2.975 | $0.425 / $3.4 | 7 | vertex/sp/gemini (GCP) | gemini-2.5-computer-use-preview-10-2025 |
 | 6 | `kelaiapi.cc` | ¥3.125 | $3.125 / $25 | 1 | Gemini | gemini-2.5-computer-use-preview-10-2025 |
 | 7 | `aruhub.com` | ¥3.5 | $3.5 / $28 | 1 | Gemini-官转 全模型 | gemini-2.5-computer-use-preview-10-2025 |
 | 8 | `easymax.ai` | ¥3.75 | $3.75 / $30 | 1 | gemini | gemini-2.5-computer-use-preview-10-2025 |

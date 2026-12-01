@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.2286 | $0.228571 / $0.571429 | 1 | default | qwen-vl-max |
 | 2 | `api.zyai.online` | ¥0.8 | $0.8 / $2 | 1 | mini | qwen-vl-max |
@@ -26,10 +26,10 @@
 | 14 | `kfcv50.link` | ¥1.6 | $1.6 / $4 | 1 | Domestic | qwen-vl-max |
 | 15 | `new.foxi-api.cn` | ¥1.6 | $1.6 / $4 | 1 | default | qwen-vl-max-2025-08-13 |
 | 16 | `xinsuanai.com` | ¥1.6 | $1.6 / $4 | 1 | default | qwen-vl-max |
-| 17 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-vl-max |
-| 18 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-vl-max |
+| 17 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-vl-max |
+| 18 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-vl-max |
 | 19 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-vl-max |
-| 20 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn | qwen-vl-max-latest |
+| 20 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn (官转) | qwen-vl-max-latest |
 | 21 | `apiai.shop` | ¥1.92 | $1.6 / $4 | 1.2 | default | qwen-vl-max |
 | 22 | `api.ocoolai.com` | ¥2.4 | $2.4 / $6 | 1 | default | qwen-vl-max |
 | 23 | `ocool.cn` | ¥2.4 | $2.4 / $6 | 1 | default | qwen-vl-max |
@@ -50,7 +50,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $1 / $8 | default | 1 | qwen-vl-max |
 | 2 | `aiapihub.cloud` | $1.6 / $4 | default | 1 | qwen-vl-max-2025-08-13 |

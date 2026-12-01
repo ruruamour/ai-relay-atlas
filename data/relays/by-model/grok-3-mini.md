@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `daoxe.com` | ¥0.01545 | $0.015 / $0.025 | 1.03 | Grok | grok-3-mini |
 | 2 | `api.vllmproxy.com` | ¥0.024 | $0.024 / $0.04 | 1 | grok | grok-3-mini |
@@ -17,15 +17,15 @@
 | 5 | `api.aitokensflux.com` | ¥0.06 | $0.06 / $0.1 | 1 | grok | grok-3-mini |
 | 6 | `api.996444.cn` | ¥0.09 | $0.09 / $0.15 | 1 | Grok-Heavy | grok-3-mini |
 | 7 | `new.yihubang.top` | ¥0.09 | $0.09 / $0.15 | 1 | gork 4.5 | grok-3-mini |
-| 8 | `new.yunai.link` | ¥0.09 | $0.09 / $0.1503 | 1 | azure03-0 | grok-3-mini |
+| 8 | `new.yunai.link` | ¥0.09 | $0.09 / $0.1503 | 1 | azure03-0 (AZ) | grok-3-mini |
 | 9 | `aifast.site` | ¥0.12 | $0.12 / $0.2004 | 1 | default | grok-3-mini |
 | 10 | `go.sbgpt.site` | ¥0.12 | $0.12 / $0.12 | 1 | 无审核az-0.4倍率 | grok-3-mini |
 | 11 | `api.zyai.online` | ¥0.15 | $0.15 / $0.2505 | 1 | mini | grok-3-mini |
 | 12 | `kfcv50.link` | ¥0.15 | $0.15 / $0.02505 | 1 | az_act05 | grok-3-mini |
 | 13 | `tokenflux.cloud` | ¥0.15 | $0.15 / $0.25 | 1 | Gork | grok-3-mini |
-| 14 | `azapi.com.cn` | ¥0.18 | $0.18 / $0.30006 | 1 | Azure | grok-3-mini |
+| 14 | `azapi.com.cn` | ¥0.18 | $0.18 / $0.30006 | 1 | Azure (AZ) | grok-3-mini |
 | 15 | `gcp-proxy.proxy-ai.tech` | ¥0.18 | $0.18 / $0.3 | 1 | Grok | grok-3-mini |
-| 16 | `api.aiskt.com` | ¥0.3 | $0.3 / $0.5 | 1 | azure1 | grok-3-mini |
+| 16 | `api.aiskt.com` | ¥0.3 | $0.3 / $0.5 | 1 | azure1 (AZ) | grok-3-mini |
 | 17 | `api.routeeasy.ai` | ¥0.3 | $0.3 / $0.0501 | 1 | default | grok-3-mini |
 | 18 | `apiai.shop` | ¥0.3 | $0.25 / $1.25 | 1.2 | default | grok-3-mini |
 | 19 | `easymax.ai` | ¥0.3 | $0.3 / $0.5 | 1 | grok | grok-3-mini |
@@ -42,30 +42,30 @@
 | 30 | `8s.hk` | ¥0.6 | $0.6 / $1 | 1 | 全模型自动 | grok-3-mini |
 | 31 | `chrisapivip.com` | ¥0.6 | $0.6 / $1.002 | 1 | grok | grok-3-mini |
 | 32 | `zen-ai.top` | ¥0.6 | $0.6 / $0.9996 | 1 | default | grok-3-mini |
-| 33 | `api.ccode.vip` | ¥0.84 | $0.84 / $1.45 | 1 | Grok Official | grok-3-mini |
+| 33 | `api.ccode.vip` | ¥0.84 | $0.84 / $1.45 | 1 | Grok Official (官转) | grok-3-mini |
 | 34 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-3-mini |
 | 35 | `ai.mowen.vip` | ¥1.003 | $0.15 / $0.25 | 6.68494 | default | grok-3-mini |
 | 36 | `modelsell.com` | ¥1.224 | $0.18 / $0.3006 | 6.8 | xAI | grok-3-mini |
 | 37 | `mgrouter.com` | ¥1.387 | $0.204 / $0.34 | 6.8 | Grok-原厂稳定版-6.8折 | grok-3-mini |
 | 38 | `mb.dmxapi.cn` | ¥1.5 | $0.3 / $0.501 | 5 | default | grok-3-mini |
 | 39 | `getgoapi.com` | ¥1.728 | $0.24 / $0.4 | 7.2 | default | grok-3-mini |
-| 40 | `ai2.qiqiai.top` | ¥1.752 | $0.24 / $0.4 | 7.3 | azure | grok-3-mini |
-| 41 | `api.ocoolai.com` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini |
-| 42 | `ocool.cn` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini |
-| 43 | `one.ooo.cool` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini |
+| 40 | `ai2.qiqiai.top` | ¥1.752 | $0.24 / $0.4 | 7.3 | azure (AZ) | grok-3-mini |
+| 41 | `api.ocoolai.com` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini |
+| 42 | `ocool.cn` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini |
+| 43 | `one.ooo.cool` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini |
 | 44 | `aidianwo.com` | ¥2 | $2 / $4 | 1 | default | grok-3-mini |
 | 45 | `api.aialma.club` | ¥2.01 | $0.3 / $0.3 | 6.7 | default | grok-3-mini |
 | 46 | `api.mountainsea.ai` | ¥2.01 | $0.3 / $0.501 | 6.7 | default | grok-3-mini |
 | 47 | `api.apipro.ai` | ¥2.1 | $0.3 / $0.5 | 7 | grok | grok-3-mini |
 | 48 | `api.laozhang.ai` | ¥2.1 | $0.3 / $1.8 | 7 | default | grok-3-mini |
-| 49 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $3.507 | 1 | enterprise | grok-3-mini |
-| 50 | `yutoapi.com` | ¥2.1 | $2.1 / $3.507 | 1 | enterprise | grok-3-mini |
+| 49 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $3.507 | 1 | enterprise (官转) | grok-3-mini |
+| 50 | `yutoapi.com` | ¥2.1 | $2.1 / $3.507 | 1 | enterprise (官转) | grok-3-mini |
 
 > 另有 21 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.168box.xyz` | $0.024 / $0.04 | grok | 0.08 | grok-3-mini |
 | 2 | `api.wopally.cn` | $0.027 / $0.045 | grok｜0.09x | 0.09 | grok-3-mini |

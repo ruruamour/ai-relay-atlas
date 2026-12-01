@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.qinzhiai.com` | ¥0.1789 | $0.0245 / $0.0245 | 7.3 | open_source2 | Qwen/Qwen3-Embedding-8B |
 | 2 | `api.eido.top` | ¥0.2 | $0.2 / $0.2 | 1 | default | qwen3-embedding-8b |
@@ -31,8 +31,8 @@
 | 19 | `botcf.com` | ¥0.5 | $0.5 / $0.5 | 1 | 🧬embedding | Qwen3-Embedding-8B |
 | 20 | `xn--15q04w3tg4kio0a.com` | ¥0.5 | $0.5 / $0.5 | 1 | 🧬embedding | Qwen3-Embedding-8B |
 | 21 | `api.pie-xian.com` | ¥0.584 | $0.08 / $0.08 | 7.3 | 嵌入 | qwen3-embedding-8b |
-| 22 | `cn.gptapi.asia` | ¥0.7 | $0.7 / $0.7 | 1 | enterprise | qwen3-embedding-8b |
-| 23 | `yutoapi.com` | ¥0.7 | $0.7 / $0.7 | 1 | enterprise | qwen3-embedding-8b |
+| 22 | `cn.gptapi.asia` | ¥0.7 | $0.7 / $0.7 | 1 | enterprise (官转) | qwen3-embedding-8b |
+| 23 | `yutoapi.com` | ¥0.7 | $0.7 / $0.7 | 1 | enterprise (官转) | qwen3-embedding-8b |
 | 24 | `mayi-eur.llmport.io` | ¥0.73 | $0.1 / $0.1 | 7.3 | default | qwen3-embedding-8b |
 | 25 | `tokensmind.ai` | ¥0.73 | $0.1 / $0.28 | 7.3 | default | qwen3-embedding-8b |
 | 26 | `1sapi.com` | ¥1.825 | $0.25 / $0.25 | 7.3 | qwen | qwen3-embedding-8b |
@@ -44,11 +44,11 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kukuai.ai` | $0.132354 / $0.132354 | 线路19 | 1 | qwen3-embedding-8b |
 | 2 | `api.akko.space` | $0.15 / - | Embedding | 1 | embed-Qwen/Qwen3-Embedding-8B |
-| 3 | `openai.sharkmagic.top` | $40 / $0 | 官渠 | 1 | [sf]u\|qwen3-embedding-8b |
+| 3 | `openai.sharkmagic.top` | $40 / $0 | 官渠 (官转) | 1 | [sf]u\|qwen3-embedding-8b |
 | 4 | `vip.zen-ai.top` | $240 / $960 | deepseek | 4 | qwen3-embedding-8b |
 
 > 38 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

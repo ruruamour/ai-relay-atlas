@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apibasis.com` | ¥0.12 | $0.12 / $0.12 | 1 | Grok Heavy | grok-build |
 | 2 | `newapi.prorisehub.com` | ¥0.15 | $0.15 / $0.3 | 1 | Grok | grok-build |
@@ -32,7 +32,7 @@
 | 20 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | grok-build |
 | 21 | `ai.vale.xin` | ¥2.373 | $0.325 / $0.65 | 7.3 | vale-text | grok-build |
 | 22 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-build |
-| 23 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli | grok-build-latest |
+| 23 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-build-latest |
 | 24 | `newapi.makelove.cloud` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
 | 25 | `nianhuaapi.com` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
 | 26 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-build |
@@ -41,7 +41,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-build |
 | 2 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-build |

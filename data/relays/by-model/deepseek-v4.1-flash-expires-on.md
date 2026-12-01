@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.token.me.uk` | ¥0.09 | $0.09 / $0.36 | 1 | DeepSeek 稳定-海外版 | deepseek-v4.1-flash-expires-on-0910 |
 | 2 | `api.kbq.de5.net` | ¥0.18 | $0.18 / $0.18 | 1 | default | [0.12]deepseek-v4.1-flash-expires-on-0910 |
@@ -16,13 +16,13 @@
 | 4 | `xn--vduyey89e.com` | ¥0.18 | $0.18 / $0.18 | 1 | default | [0.12]deepseek-v4.1-flash-expires-on-0910 |
 | 5 | `api.nfffff.dpdns.org` | ¥0.4 | $0.0547945 / $0.219178 | 7.3 | deepseek_B300 | deepseek-v4.1-flash-expires-on-0910 |
 | 6 | `www.onetopai.com` | ¥0.4 | $0.4 / $1.6 | 1 | 国模分组 | deepseek-v4.1-flash-expires-on-0910 |
-| 7 | `newapi.aiopus.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 | deepseek-v4.1-flash-expires-on-0910 |
-| 8 | `newapi.aisonnet.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 | deepseek-v4.1-flash-expires-on-0910 |
+| 7 | `newapi.aiopus.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 (官转) | deepseek-v4.1-flash-expires-on-0910 |
+| 8 | `newapi.aisonnet.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 (官转) | deepseek-v4.1-flash-expires-on-0910 |
 | 9 | `api.yunhe.one` | ¥0.6 | $0.6 / $2.4 | 1 | 自部署国产模型 | deepseek-v4.1-flash-expires-on-0910 |
 | 10 | `chrisapivip.com` | ¥0.7 | $0.7 / $2.8 | 1 | HS火山引擎 | deepseek-v4.1-flash-expires-on-0910 |
 | 11 | `byesu.com` | ¥0.7224 | $0.105 / $0.42 | 6.88 | DeepSeek | deepseek-v4.1-flash-expires-on-0910 |
 | 12 | `www.nexotoken.net` | ¥0.8 | $0.8 / $3.2 | 1 | 综合破甲分组 | deepseek-v4.1-flash-expires-on-0910 |
-| 13 | `ycyapi.cn` | ¥1.095 | $0.15 / $0.45 | 7.3 | 21-国模-deep  seek | deepseek-v4.1-flash-expires-on-0910 |
+| 13 | `ycyapi.cn` | ¥1.095 | $0.15 / $0.45 | 7.3 | 21-国模-deep seek | deepseek-v4.1-flash-expires-on-0910 |
 | 14 | `superxihe.com` | ¥1.643 | $0.225 / $0.6 | 7.3 | deepseek | deepseek-v4.1-flash-expires-on-0910 |
 | 15 | `aispot.swj0227.icu` | ¥1.752 | $0.24 / $0.96 | 7.3 | deepseek-HK | deepseek-v4.1-flash-expires-on-0910 |
 | 16 | `api.wapq.cn` | ¥3.65 | $0.5 / $0.5 | 7.3 | default | deepseek-v4.1-flash-expires-on-0910 |
@@ -33,7 +33,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.rumeng-ai.com` | $0.021 / $0.084 | Deepseek模型-独立分组-全模型【78%-90%缓】 | 0.14 | deepseek-v4.1-flash-expires-on-0910 |
 | 2 | `kuafushe.cc` | $0.04 / $0.16 | 国模-王炸组 | 0.02 | deepseek-v4.1-flash-expires-on-0910 |

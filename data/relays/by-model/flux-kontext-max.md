@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.eido.top` | ¥0.24 | $0.24 | 1 | default | flux-kontext-max |
 | 2 | `toapis.com` | ¥0.28 | $0.04 | 7 | default | flux-kontext-max |
@@ -24,10 +24,10 @@
 | 12 | `api.apiyi.com` | ¥0.49 | $0.07 | 7 | default | flux-kontext-max |
 | 13 | `api.laozhang.ai` | ¥0.49 | $0.07 | 7 | default | flux-kontext-max |
 | 14 | `synthapi.asia` | ¥0.5373 | $0.0736 | 7.3 | 视频模型聚合 | flux-kontext-max |
-| 15 | `cn.gptapi.asia` | ¥0.56 | $0.56 | 1 | enterprise | flux-kontext-max |
+| 15 | `cn.gptapi.asia` | ¥0.56 | $0.56 | 1 | enterprise (官转) | flux-kontext-max |
 | 16 | `metaapi.tech` | ¥0.56 | $0.08 | 7 | default | flux-kontext-max |
 | 17 | `tokenflux.ai` | ¥0.56 | $0.08 | 7 | default | image/black-forest-labs/flux-kontext-max |
-| 18 | `yutoapi.com` | ¥0.56 | $0.56 | 1 | enterprise | flux-kontext-max |
+| 18 | `yutoapi.com` | ¥0.56 | $0.56 | 1 | enterprise (官转) | flux-kontext-max |
 | 19 | `api.ilaien.com` | ¥0.584 | $0.08 | 7.3 | default | flux-kontext-max |
 | 20 | `api.hopeai.cc` | ¥0.8 | $0.8 | 1 | default | flux-kontext-max |
 | 21 | `api.chatshare.one` | ¥0.876 | $0.12 | 7.3 | default | flux-kontext-max |
@@ -36,12 +36,12 @@
 | 24 | `token.34ku.com` | ¥0.876 | $0.12 | 7.3 | default | flux-kontext-max |
 | 25 | `api.ifopen.ai` | ¥1.4 | $0.4 | 3.5 | default | black-forest-labs/flux-kontext-max |
 | 26 | `api2.aigcbest.top` | ¥1.4 | $0.4 | 3.5 | default | black-forest-labs/flux-kontext-max |
-| 27 | `api.wukong.support` | ¥1.44 | $1.44 | 1 | gemini官渠 | flux-kontext-max |
+| 27 | `api.wukong.support` | ¥1.44 | $1.44 | 1 | gemini官渠 (官转) | flux-kontext-max |
 | 28 | `api.xistree.hk` | ¥2.92 | $0.4 | 7.3 | default | black-forest-labs/flux-kontext-max |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $4 | 逆向 | 10 | flux-kontext-max |
 | 2 | `windhub.online` | $57 | Fenghe 桌面统一路由 | 1 | flux-kontext-max |

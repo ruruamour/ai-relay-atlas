@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.2857 | $0.285714 / $0.857143 | 1 | default | deepseek-r1-distill-qwen-32b |
 | 2 | `windhub.cc` | ¥0.7728 | $0.2485 / $2.4405 | 3.11 | Translate | deepseek-r1-distill-qwen-32b |
@@ -26,15 +26,15 @@
 | 14 | `xinsuanai.com` | ¥2 | $2 / $6 | 1 | default | deepseek-r1-distill-qwen-32b |
 | 15 | `www.dayueai.fun` | ¥2.5 | $2.5 / $6.5 | 1 | vip | deepseek-r1-distill-qwen-32b |
 | 16 | `kfcv50.link` | ¥3 | $3 / $12 | 1 | cn_discount_0407_075 | deepseek-r1-distill-qwen-32b |
-| 17 | `api.wukong.support` | ¥6 | $6 / $18 | 1 | gemini官渠 | deepseek-r1-distill-qwen-32b |
-| 18 | `hightpm.aiearth.dev` | ¥7.3 | $1 / $1 | 7.3 | 官方直连-Azure-Claude-Gemini | deepseek-r1-distill-qwen-32b |
+| 17 | `api.wukong.support` | ¥6 | $6 / $18 | 1 | gemini官渠 (官转) | deepseek-r1-distill-qwen-32b |
+| 18 | `hightpm.aiearth.dev` | ¥7.3 | $1 / $1 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | deepseek-r1-distill-qwen-32b |
 | 19 | `api.qinzhiai.com` | ¥7.409 | $1.015 / $1.015 | 7.3 | openrouter | deepseek/deepseek-r1-distill-qwen-32b |
 | 20 | `codeyy.top` | ¥14.6 | $2 / $6 | 7.3 | default | deepseek-r1-distill-qwen-32b |
 | 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | deepseek-r1-distill-qwen-32b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $6 | default | 1 | deepseek-r1-distill-qwen-32b |
 | 2 | `aiyiwei.vip` | $2 / $6 | default | 1 | deepseek-r1-distill-qwen-32b |

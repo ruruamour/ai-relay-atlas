@@ -1,0 +1,55 @@
+name: 数据纠错
+description: 纠正价格、模型归一、误合并/漏合并、标注或监控记录
+title: "[纠错] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        误合并请给出两个域名与独立依据（对应 `data/relays/split.txt`）；漏合并请给出站方跳转或同运营依据（对应 `data/relays/reviewed-aliases.csv`）。详见 `CONTRIBUTING.md`。
+
+  - type: dropdown
+    id: target_table
+    attributes:
+      label: 受影响的数据表
+      options:
+        - data/relays/relays.csv（中转站主表）
+        - data/relays/aliases.csv / split.txt（别名与合并）
+        - data/relays/relay-models.csv（模型报价与标记）
+        - data/relays/annotations.csv（人工风险标注）
+        - data/shops/shops.csv / products.csv（发卡店铺与商品）
+        - data/monitor/（监控记录）
+    validations:
+      required: true
+
+  - type: input
+    id: target_entity
+    attributes:
+      label: 受影响的站点域名 / 店铺名 / 模型名
+      placeholder: api.example.com
+    validations:
+      required: true
+
+  - type: textarea
+    id: diff_desc
+    attributes:
+      label: 当前值 → 期望值
+      description: 监控数据请同时注明观测时间（ts）
+    validations:
+      required: true
+
+  - type: input
+    id: checked_date
+    attributes:
+      label: 核验日期（YYYY-MM-DD）
+      placeholder: "2026-12-01"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开依据与事实说明
+      description: 贴出可复核的公开页面链接与简短事实，不要附响应正文、凭据或联系方式
+    validations:
+      required: true

@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `test-api.apiqik.online` | ¥1.19 | $0.17 / $1.02 | 7 | vertex/sp/gemini | gemini-2.5-flash-native-audio-preview-09-2025 |
+| 1 | `test-api.apiqik.online` | ¥1.19 | $0.17 / $1.02 | 7 | vertex/sp/gemini (GCP) | gemini-2.5-flash-native-audio-preview-09-2025 |
 | 2 | `8s.hk` | ¥3 | $3 / $18 | 1 | 全模型自动 | gemini-2.5-flash-native-audio-preview-09-2025 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.075 / $0.3 | Gemini | 0.15 | gemini-2.5-flash-native-audio-preview-09-2025 |
 | 2 | `ai.qystart.top` | $0.1 / $0.4 | Gemini⛰️0.2 | 0.2 | gemini-2.5-flash-native-audio-preview-09-2025 |

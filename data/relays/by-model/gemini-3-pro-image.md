@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `wyh.apijing.com` | ¥0.0156 | $0.0156 | 1 | gptimage稳定 | img特惠/gemini-3-pro-image |
 | 2 | `api.68886868.xyz` | ¥0.025 | $0.025 | 1 | 生图1 | gemini-3-pro-image |
@@ -29,7 +29,7 @@
 | 17 | `img.yunfei.best` | ¥0.06 | $0.06 | 1 | 香蕉生图 | gemini-3-pro-image |
 | 18 | `meinianda.top` | ¥0.06 | $0.06 | 1 | 画图分组 | gemini-3-pro-image |
 | 19 | `momoapi.xin` | ¥0.06 | $0.06 | 1 | img | gemini-3-pro-image |
-| 20 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex | gemini-3-pro-image |
+| 20 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex (GCP) | gemini-3-pro-image |
 | 21 | `moyuu.cc` | ¥0.0675 | $0.0675 | 1 | gemini | gemini-3-pro-image |
 | 22 | `tk.8t.chat` | ¥0.07 | $0.07 | 1 | nanobanana | gemini-3-pro-image |
 | 23 | `api.ciyuanapis.xyz` | ¥0.075 | $0.075 | 1 | Gemini生图 | gemini-3-pro-image |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `apiai.fun` | $0.015 | Gemini【反重力】 | 0.25 | gemini-3-pro-image |
 | 2 | `api.apikl.ai` | $0.018 | Gemini【反重力】 | 0.3 | gemini-3-pro-image |
@@ -88,7 +88,7 @@
 | 19 | `www.kk-vibe.top` | $0.12 | 无限画布 -- nano-banana 模型 | 1 | gemini-3-pro-image |
 | 20 | `emooo.cc` | $0.132 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3-pro-image |
 | 21 | `code.aicodeme.cn` | $0.15 | 生图分组-香蕉生图 | 1 | gemini-3-pro-image |
-| 22 | `ican-gpt.com` | $0.15 | 【生图】Nano Banana -  4k | 1 | gemini-3-pro-image |
+| 22 | `ican-gpt.com` | $0.15 | 【生图】Nano Banana - 4k | 1 | gemini-3-pro-image |
 | 23 | `mollycloud.cn` | $0.15 | gemini 生图组 | 1 | gemini-3-pro-image |
 | 24 | `nuoapi.net` | $0.18 | image | 1 | gemini-3-pro-image |
 | 25 | `relaybases.com` | $0.2 | media | 1 | gemini-3-pro-image |

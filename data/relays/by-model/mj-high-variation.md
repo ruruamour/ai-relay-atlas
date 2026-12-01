@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `tian-shu.org` | ¥0.05 | $0.05 | 1 | midjourney | mj_high_variation |
 | 2 | `api.camel-hub.com` | ¥0.08 | $0.1 | 0.8 | default | mj_high_variation |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.aabao.ai` | $0.25 | default | 1 | mj_high_variation |
 | 2 | `chatapi.onechats.ai` | $3 | default | 1 | mj_high_variation |

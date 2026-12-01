@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.kamiapi.top` | ¥0.1 | $0.1 / $0.2 | 1 | 国模分组 | mimo-v2-omni |
 | 2 | `feiniu-ai.xyz` | ¥0.14 | $0.14 / $0.28 | 1 | default | mimo-v2-omni |
 | 3 | `botcf.com` | ¥0.6 | $0.6 / $1.2 | 1 | 📱xiaomi-mix | mimo-v2-omni |
 | 4 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $1.2 | 1 | 📱xiaomi-mix | mimo-v2-omni |
-| 5 | `ai.38yun.cn` | ¥1.05 | $1.05 / $2.1 | 1 | 官方全系稳定渠道 | mimo-v2-omni |
+| 5 | `ai.38yun.cn` | ¥1.05 | $1.05 / $2.1 | 1 | 官方全系稳定渠道 (官转) | mimo-v2-omni |
 | 6 | `api.pezayo.com` | ¥1.46 | $0.2 / $0.2 | 7.3 | coding anthropic | mimo-v2-omni |
 | 7 | `aidianwo.com` | ¥2 | $2 / $20 | 1 | default | mimo-v2-omni |
 | 8 | `mgrouter.com` | ¥2.122 | $0.312 / $1.56 | 6.8 | Xiaomi-原厂旗舰版-7.8折 | mimo-v2-omni |
@@ -22,17 +22,17 @@
 | 10 | `freegpt.tech` | ¥2.8 | $2.8 / $14 | 1 | default | mimo-v2-omni |
 | 11 | `api.tokenrouter.com` | ¥2.8 | $0.4 / $2 | 7 | default | xiaomi/mimo-v2-omni |
 | 12 | `aiberm.com` | ¥3.197 | $0.46 / $1.38 | 6.95 | default | mimo-v2-omni |
-| 13 | `cn.gptapi.asia` | ¥19.6 | $19.6 / $98 | 1 | enterprise | mimo-v2-omni |
-| 14 | `yutoapi.com` | ¥19.6 | $19.6 / $98 | 1 | enterprise | mimo-v2-omni |
+| 13 | `cn.gptapi.asia` | ¥19.6 | $19.6 / $98 | 1 | enterprise (官转) | mimo-v2-omni |
+| 14 | `yutoapi.com` | ¥19.6 | $19.6 / $98 | 1 | enterprise (官转) | mimo-v2-omni |
 | 15 | `api.ai-gaochao.cn` | ¥20.44 | $2.8 / $14 | 7.3 | SSVIP | mimo-v2-omni |
 | 16 | `apius.shubiaobiao.cn` | ¥20.44 | $2.8 / $14 | 7.3 | SSVIP | mimo-v2-omni |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `levelup.mom` | $0.196 / $0.392 | OpenCode Go满血号池 | 0.2 | mimo-v2-omni |
-| 2 | `tken.lol` | $1.06 / $2.12 | 官方全系稳定渠道 | 1.06 | mimo-v2-omni |
+| 2 | `tken.lol` | $1.06 / $2.12 | 官方全系稳定渠道 (官转) | 1.06 | mimo-v2-omni |
 | 3 | `api.mytokenland.com` | $8 / $40 | default | 1 | mimo-v2-omni |
 
 > 6 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

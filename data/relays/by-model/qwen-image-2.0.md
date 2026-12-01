@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `tokenworldapi.com` | ¥0.04301 | $0.0430065 | 1 | default | qwen-image-2.0 |
 | 2 | `api.camel-hub.cn` | ¥0.08 | $0.1 | 0.8 | default | qwen-image-2.0-2026-03-03 |
@@ -16,7 +16,7 @@
 | 4 | `api.kr777.top` | ¥0.08 | $0.1 | 0.8 | default | qwen-image-2.0-2026-03-03 |
 | 5 | `ai.mowen.vip` | ¥0.09157 | $0.0136986 | 6.68494 | default | Qwen-Image-2.0 |
 | 6 | `www.dayueai.fun` | ¥0.12 | $0.12 | 1 | vip | qwen-image-2.0 |
-| 7 | `test-api.apiqik.online` | ¥0.126 | $0.0179991 | 7 | aliyun/official | qwen-image-2.0 |
+| 7 | `test-api.apiqik.online` | ¥0.126 | $0.0179991 | 7 | aliyun/official (官转) | qwen-image-2.0 |
 | 8 | `api.openlux.ai` | ¥0.1279 | $0.0191178 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 | 9 | `api.relayrouter.ai` | ¥0.1279 | $0.0191178 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 | 10 | `openlux.zhongzhuan.chat` | ¥0.1279 | $0.0191178 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aichronos.xyz` | $0.12 | 国模 | 0.6 | qwen-image-2.0 |
 | 2 | `api.lmuai.ai` | $0.16 | 阿里Qwen(Openai协议) | 0.8 | qwen-image-2.0 |

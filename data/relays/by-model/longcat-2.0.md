@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.09 | 1 | SiliconFlow | meituan-longcat/LongCat-2.0 |
 | 2 | `apipaths.com` | ¥0.1125 | $0.1125 / $0.45 | 1 | opencode-渠道 | longcat-2.0 |
 | 3 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | longcat-2.0 |
-| 4 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 | meituan/longcat-2.0 |
+| 4 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 (官转) | meituan/longcat-2.0 |
 | 5 | `otoken.pro` | ¥0.75 | $0.75 / $2.95 | 1 | default | LongCat-2.0 |
 | 6 | `new2.ailjf.cc` | ¥1 | $1 / $4 | 1 | Longcat | longcat-2.0 |
 | 7 | `api.unorouter.com` | ¥1.5 | $1.49998 / $8.57132 | 1 | open1-atlas-cloud-fp8-longcat-2.0 | longcat-2.0 |
@@ -32,11 +32,11 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `tuzkiapi.tuzki.online` | $0.86 / $3.45 | 国模兜底 | 0.1 | longcat-2.0 |
 | 2 | `rapidapi.cc` | $1.29 / $5.175 | 国模二组（官key） | 0.15 | longcat-2.0 |
 | 3 | `openclawroot.com` | $8 / $32 | default | 1 | LongCat-2.0 |
-| 4 | `meta-api.vip` | $9.97932 / $39.9173 | 企业级 | 1 | longcat-2.0 |
+| 4 | `meta-api.vip` | $9.97932 / $39.9173 | 企业级 (官转) | 1 | longcat-2.0 |
 
 > 23 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

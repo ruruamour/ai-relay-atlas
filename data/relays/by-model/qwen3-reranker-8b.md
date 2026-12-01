@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | Qwen/Qwen3-Reranker-8B |
 | 2 | `zen-ai.top` | ¥0.112 | $0.112 / $0.112 | 1 | 开源 | qwen3-reranker-8b |
@@ -35,10 +35,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.akko.space` | $0.2 / - | Rerank | 1 | rerank-Qwen/Qwen3-Reranker-8B |
 | 2 | `vip.zen-ai.top` | $1.12 / $1.12 | deepseek | 4 | qwen3-reranker-8b |
-| 3 | `openai.sharkmagic.top` | $40 / $0 | 官渠 | 1 | [sf]u\|qwen3-reranker-8b |
+| 3 | `openai.sharkmagic.top` | $40 / $0 | 官渠 (官转) | 1 | [sf]u\|qwen3-reranker-8b |
 
 > 21 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

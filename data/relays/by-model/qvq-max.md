@@ -8,28 +8,28 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aiskt.com` | ¥1.2 | $1.2 / $4.8 | 1 | default | qvq-max-latest |
 | 2 | `opus.v1api.cc` | ¥3.2 | $4 / $16 | 0.8 | default | qvq-max |
 | 3 | `xh.v1api.cc` | ¥3.2 | $4 / $16 | 0.8 | default | qvq-max |
 | 4 | `api.zyai.online` | ¥4 | $4 / $16 | 1 | mini | qvq-max |
-| 5 | `platform.anyrouter.ai` | ¥4.8 | $4.8 / $19.2 | 1 | official_cn | qvq-max |
+| 5 | `platform.anyrouter.ai` | ¥4.8 | $4.8 / $19.2 | 1 | official_cn (官转) | qvq-max |
 | 6 | `gpt777.top` | ¥6.4 | $6.4 / $25.6 | 1 | opensource | qvq-max |
 | 7 | `keypool.space` | ¥8 | $8 / $32 | 1 | vip | qvq-max |
 | 8 | `kfcv50.link` | ¥8 | $8 / $32 | 1 | Domestic | qvq-max |
 | 9 | `new.foxi-api.cn` | ¥8 | $8 / $32 | 1 | default | qvq-max |
 | 10 | `xinsuanai.com` | ¥8 | $8 / $32 | 1 | default | qvq-max |
 | 11 | `ssvip.dmxapi.com` | ¥8.03 | $1.1 / $4.4 | 7.3 | default | qvq-max |
-| 12 | `cn.gptapi.asia` | ¥8.12 | $8.12 / $32.48 | 1 | enterprise | qvq-max |
-| 13 | `yutoapi.com` | ¥8.12 | $8.12 / $32.48 | 1 | enterprise | qvq-max |
+| 12 | `cn.gptapi.asia` | ¥8.12 | $8.12 / $32.48 | 1 | enterprise (官转) | qvq-max |
+| 13 | `yutoapi.com` | ¥8.12 | $8.12 / $32.48 | 1 | enterprise (官转) | qvq-max |
 | 14 | `tokensmind.ai` | ¥8.322 | $1.14 / $4.57 | 7.3 | default | qvq-max |
 | 15 | `codeyy.top` | ¥58.4 | $8 / $32 | 7.3 | default | qvq-max |
 | 16 | `nbapi.net` | ¥58.4 | $8 / $32 | 7.3 | default | qvq-max |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $8 / $32 | default | 1 | qvq-max |
 | 2 | `aiyiwei.vip` | $8 / $32 | default | 1 | qvq-max |

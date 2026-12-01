@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `kfcv50.link` | ¥1 | $1 / $5 | 1 | Gemini_vip | gemini-robotics-er-1.6-preview |
 | 2 | `gpt777.top` | ¥1.5 | $1.5 / $7.5 | 1 | Gemini-VIP | gemini-robotics-er-1.6-preview |
 | 3 | `api.qiqiai.top` | ¥1.8 | $0.9 / $4.5 | 2 | as | gemini-robotics-er-1.6-preview |
-| 4 | `api.yourapi.cn` | ¥1.9 | $1.9 / $9.5 | 1 | 企业池-gemini-官key | gemini-robotics-er-1.6-preview |
+| 4 | `api.yourapi.cn` | ¥1.9 | $1.9 / $9.5 | 1 | 企业池-gemini-官key (官转) | gemini-robotics-er-1.6-preview |
 | 5 | `api.pezayo.com` | ¥2.19 | $0.3 / $2.5 | 7.3 | default | gemini-robotics-er-1.6-preview |
 | 6 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | Gemini | gemini-robotics-er-1.6-preview |
 | 7 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | Gemini | gemini-robotics-er-1.6-preview |
@@ -31,7 +31,7 @@
 | 19 | `code28.ccwu.cc` | ¥4.2 | $4.2 / $10.5 | 1 | AiStudio Gemini | gemini-robotics-er-1.6-preview |
 | 20 | `api.4xapi.com` | ¥5.11 | $0.7 / $3.5 | 7.3 | gemini-官转 | gemini-robotics-er-1.6-preview |
 | 21 | `api.apipro.ai` | ¥7 | $1 / $5 | 7 | aistudio | gemini-robotics-er-1.6-preview |
-| 22 | `console.qqqrouter.ai` | ¥7 | $1 / $5 | 7 | Gemini_Vertex直连 | gemini-robotics-er-1.6-preview |
+| 22 | `console.qqqrouter.ai` | ¥7 | $1 / $5 | 7 | Gemini_Vertex直连 (GCP) | gemini-robotics-er-1.6-preview |
 | 23 | `api.bianxie.ai` | ¥7.3 | $1 / $5 | 7.3 | default | gemini-robotics-er-1.6-preview |
 | 24 | `api.bianxieai.com` | ¥7.3 | $1 / $5 | 7.3 | default | gemini-robotics-er-1.6-preview |
 | 25 | `api.orcarouter.ai` | ¥7.3 | $1 / $5 | 7.3 | default | google/gemini-robotics-er-1.6-preview |
@@ -42,7 +42,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.rcouyi.com` | $60 / $240 | default | 1 | gemini-robotics-er-1.6-preview |
 

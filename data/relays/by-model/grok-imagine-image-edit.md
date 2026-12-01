@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `fast.unmcode.cc` | ¥0.0105 | $0.0105 | 1 | GLM-满血 | grok-imagine-image-edit |
 | 2 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | grok生图 | grok-imagine-image-edit |
@@ -29,7 +29,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.aicatstudios.com` | $0.004 | Grok Heavy 分组 | 0.2 | grok-imagine-image-edit |
 | 2 | `meta-api.vip` | $0.05 | 生图和视频 | 0.05 | grok-imagine-image-edit |

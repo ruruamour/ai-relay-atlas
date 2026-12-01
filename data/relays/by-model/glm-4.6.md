@@ -8,18 +8,18 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.143 | $0.143 / $0.571 | 1 | 海外国产编程模 | glm-4.6 |
 | 2 | `xckjj.com` | ¥0.15 | $0.15 / $0.55 | 1 | 国模 | glm-4.6 |
 | 3 | `api.xkj666.top` | ¥0.21 | $0.21 / $0.77 | 1 | 智谱模型 | glm-4.6 |
 | 4 | `laysoai.com` | ¥0.24 | $0.24 / $0.96 | 1 | Glm-1 | glm-4.6 |
 | 5 | `api.qiqiai.top` | ¥0.3 | $0.15 / $0.55 | 2 | 国产模型系列 | glm-4.6 |
-| 6 | `api.muzeai.top` | ¥0.36 | $0.36 / $1.32 | 1 | glm-official | glm-4.6 |
+| 6 | `api.muzeai.top` | ¥0.36 | $0.36 / $1.32 | 1 | glm-official (官转) | glm-4.6 |
 | 7 | `token101.site` | ¥0.4 | $0.4 / $1.75 | 1 | cn_model | zai-org/GLM-4.6 |
 | 8 | `apijing.com` | ¥0.43 | $0.43 / $1.74 | 1 | default | z-ai/glm-4.6 |
 | 9 | `api456.me` | ¥0.48 | $0.48 / $1.76 | 1 | default | glm-4.6 |
-| 10 | `xiaoqie.xyz` | ¥0.5 | $0.5 / $2 | 1 | OpenRouter官方线路 | z-ai/glm-4.6 |
+| 10 | `xiaoqie.xyz` | ¥0.5 | $0.5 / $2 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-4.6 |
 | 11 | `gptapi.app` | ¥0.6 | $0.6 / $2.2 | 1 | default | glm-4.6 |
 | 12 | `otoken.pro` | ¥0.6 | $0.6 / $2.2 | 1 | default | glm-4.6 |
 | 13 | `aifast.site` | ¥0.8 | $0.8 / $3.2 | 1 | default | glm-4.6 |
@@ -29,11 +29,11 @@
 | 17 | `api.unorouter.com` | ¥1.1 | $1.09998 / $4.0333 | 1 | open1-novita-bf16-glm-4.6 | glm-4.6 |
 | 18 | `api.nekoapi.com` | ¥1.2 | $0.6 / $2.4 | 2 | open-source | glm-4.6 |
 | 19 | `api.zyai.online` | ¥1.2 | $1.2 / $4.8 | 1 | Guochan6 | glm-4.6 |
-| 20 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official | glm-4.6 |
-| 21 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official | glm-4.6 |
+| 20 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | glm-4.6 |
+| 21 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | glm-4.6 |
 | 22 | `i-sh.v1api.cc` | ¥1.2 | $1.2 / $4.8 | 1 | china | glm-4.6 |
 | 23 | `i.v1api.cc` | ¥1.2 | $1.2 / $4.8 | 1 | china | glm-4.6 |
-| 24 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn | glm-4.6 |
+| 24 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn (官转) | glm-4.6 |
 | 25 | `api.camel-hub.cn` | ¥1.2 | $1.5 / $6 | 0.8 | default | glm-4.6 |
 | 26 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | glm-4.6 |
 | 27 | `api.kr777.top` | ¥1.2 | $1.5 / $6 | 0.8 | default | glm-4.6 |
@@ -65,13 +65,13 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.06 / $0.22 | deepseek | 0.1 | glm-4.6 |
 | 2 | `api.168box.xyz` | $0.27 / $0.99 | china | 0.45 | glm-4.6 |
 | 3 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6 |
 | 4 | `ai.saigou.work` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6 |
-| 5 | `cc2.cx` | $0.42 / $1.54 | GLM5.3官方 | 0.7 | glm-4.6 |
+| 5 | `cc2.cx` | $0.42 / $1.54 | GLM5.3官方 (官转) | 0.7 | glm-4.6 |
 | 6 | `api.yescale.io` | $1.2 / $4.4004 | starter | 1 | glm-4.6 |
 | 7 | `happyapi.org` | $1.6 / $6.4 | default | 1 | glm-4.6 |
 | 8 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | glm-4.6 |

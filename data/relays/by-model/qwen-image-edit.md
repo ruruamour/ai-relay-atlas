@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.mowen.vip` | ¥0.04994 | $0.007471 | 6.68494 | default | Qwen-Image-Edit-2511 |
 | 2 | `api.eido.top` | ¥0.05 | $0.05 | 1 | default | qwen-image-edit |
@@ -28,8 +28,8 @@
 | 16 | `open.cherryin.ai` | ¥0.2786 | $0.0410959 | 6.78 | default | qwen/qwen-image-edit-2509 |
 | 17 | `express-ent-admin.cherryin.net` | ¥0.2959 | $0.0410959 | 7.2 | default | qwen/qwen-image-edit-2509 |
 | 18 | `ai.hwdrama.com` | ¥0.3 | $0.3 | 1 | default | qwen-image-edit |
-| 19 | `cn.gptapi.asia` | ¥0.3157 | $0.315658 | 1 | enterprise | qwen-image-edit |
-| 20 | `yutoapi.com` | ¥0.3157 | $0.315658 | 1 | enterprise | qwen-image-edit |
+| 19 | `cn.gptapi.asia` | ¥0.3157 | $0.315658 | 1 | enterprise (官转) | qwen-image-edit |
+| 20 | `yutoapi.com` | ¥0.3157 | $0.315658 | 1 | enterprise (官转) | qwen-image-edit |
 | 21 | `api.bianxie.ai` | ¥0.3285 | $0.045 | 7.3 | default | qwen-image-edit |
 | 22 | `api.bianxieai.com` | ¥0.3285 | $0.045 | 7.3 | default | qwen-image-edit |
 | 23 | `yibuapi.com` | ¥0.36 | $0.24 | 1.5 | claude-code | qwen-image-edit-2509 |
@@ -46,7 +46,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.12 | default | 1 | qwen-image-edit-2509 |
 | 2 | `aiyiwei.vip` | $0.12 | default | 1 | qwen-image-edit-2509 |

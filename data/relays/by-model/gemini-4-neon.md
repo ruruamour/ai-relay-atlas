@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ainzy.net` | ¥0.7 | $0.7 / $2.8 | 1 | gemini-turbo | gemini-4-neon |
 | 2 | `7k7kapi.xyz` | ¥0.81 | $0.81 / $4.05 | 1 | gemini | gemini-4-neon |
@@ -22,7 +22,7 @@
 | 10 | `linapi.net` | ¥1.5 | $1.5 / $7.5 | 1 | default | gemini-4-neon |
 | 11 | `newapi.aiopus.org` | ¥1.5 | $1.5 / $7.5 | 1 | gemini低价 | gemini-4-neon |
 | 12 | `newapi.aisonnet.org` | ¥1.5 | $1.5 / $7.5 | 1 | gemini低价 | gemini-4-neon |
-| 13 | `zx1.deepwl.net` | ¥1.5 | $1.5 / $7.5 | 1 | gemini-official | gemini-4-neon |
+| 13 | `zx1.deepwl.net` | ¥1.5 | $1.5 / $7.5 | 1 | gemini-official (官转) | gemini-4-neon |
 | 14 | `www.dogapi.cc` | ¥1.8 | $1.8 / $9 | 1 | default | gemini-4-neon |
 | 15 | `bettertoken.ai` | ¥2.04 | $2.04 / $10.2 | 1 | Gemini | gemini-4-neon |
 | 16 | `tokencount.aigemini.org` | ¥2.94 | $2.94 / $14.7 | 1 | gemini-反重力ultra | gemini-4-neon |
@@ -35,20 +35,20 @@
 | 23 | `api.levogat.com` | ¥6.014 | $0.9 / $4.5 | 6.68274 | Anti-Gemini-2 | gemini-4-neon |
 | 24 | `mirgo.top` | ¥6.177 | $6.177 / $30.885 | 1 | Gemini稳定 | gemini-4-neon |
 | 25 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-4-neon |
-| 26 | `api.ccmin.ai` | ¥6.9 | $6.9 / $34.5 | 1 | GEMINI-VERTEX-1 | gemini-4-neon |
+| 26 | `api.ccmin.ai` | ¥6.9 | $6.9 / $34.5 | 1 | GEMINI-VERTEX-1 (GCP) | gemini-4-neon |
 | 27 | `flyrouter.ai` | ¥12.06 | $1.8 / $9 | 6.7 | default | gemini-4-neon |
 | 28 | `yapi.click` | ¥13.14 | $1.8 / $9 | 7.3 | default | gemini-4-neon |
-| 29 | `4sapi.com` | ¥15 | $15 / $75 | 1 | Gemini-官方 | gemini-4-neon |
+| 29 | `4sapi.com` | ¥15 | $15 / $75 | 1 | Gemini-官方 (官转) | gemini-4-neon |
 | 30 | `api.opengw.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini | gemini-4-neon |
 | 31 | `api.passionapi.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini 默认分组 | enp/gemini-4-neon |
 | 32 | `apimaster.ai` | ¥22.05 | $3.15 / $15.75 | 7 | default | gemini-4-neon |
-| 33 | `cheapaimodel.com` | ¥52.56 | $7.2 / $36 | 7.3 | Gemini-Vertex | gemini-4-neon |
+| 33 | `cheapaimodel.com` | ¥52.56 | $7.2 / $36 | 7.3 | Gemini-Vertex (GCP) | gemini-4-neon |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `⚠️mhapi.net` | $0.15 / $0.75 | Claude Kiro 有缓90 | 0.05 | gemini-4-neon |
+| 1 | `⚠️mhapi.net` | $0.15 / $0.75 | Claude Kiro 有缓90 (逆向) | 0.05 | gemini-4-neon |
 | 2 | `www.lingzhan.top` | $0.54 / $2.7 | Gemini 3.8 Flash | 0.18 | gemini-4-neon |
 | 3 | `jizhiapi.site` | $0.75 / $3.75 | gemini 全模型线路 | 0.25 | gemini-4-neon |
 | 4 | `api.hy88.my` | $1.8 / $9 | gemini_pro | 0.6 | gemini-4-neon |

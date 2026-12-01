@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.14 | $0.14 / $0.21 | 1 | relay | deepseek-reasoner |
 | 2 | `otoken.pro` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-reasoner |
@@ -18,12 +18,12 @@
 | 6 | `panda.api520.pro` | ¥1.35 | $1.35 / $4.05 | 1 | deepseek | deepseek-reasoner |
 | 7 | `go.sbgpt.site` | ¥1.6 | $1.6 / $6.4 | 1 | deepseek-0.4 | deepseek-reasoner |
 | 8 | `api.hopeai.cc` | ¥1.65 | $1.65 / $1.65 | 1 | default | deepseek-reasoner |
-| 9 | `api.wukong.support` | ¥1.65 | $1.65 / $1.65 | 1 | gemini官渠 | deepseek-reasoner |
+| 9 | `api.wukong.support` | ¥1.65 | $1.65 / $1.65 | 1 | gemini官渠 (官转) | deepseek-reasoner |
 | 10 | `test.yibuapi.com` | ¥1.65 | $1.1 / $1.1 | 1.5 | default | deepseek-reasoner |
 | 11 | `api.orcarouter.ai` | ¥1.767 | $0.242 / $0.726 | 7.3 | default | deepseek/deepseek-reasoner |
 | 12 | `newapi.link` | ¥1.8 | $1.8 / $7.2 | 1 | 国产模型 | deepseek-reasoner |
-| 13 | `big.sbgpt.site` | ¥1.92 | $1.92 / $7.68 | 1 | az-0.4 | deepseek-reasoner |
-| 14 | `api.wamwuai.com` | ¥2 | $2 / $8 | 1 | deep直连 | deepseek-reasoner |
+| 13 | `big.sbgpt.site` | ¥1.92 | $1.92 / $7.68 | 1 | az-0.4 (AZ) | deepseek-reasoner |
+| 14 | `api.wamwuai.com` | ¥2 | $2 / $8 | 1 | deep直连 (官转) | deepseek-reasoner |
 | 15 | `kfcv50.link` | ¥2 | $2 / $8 | 1 | Domestic_act | deepseek-reasoner |
 | 16 | `new.gateway.icu` | ¥2 | $2 / $8 | 1 | default | deepseek-reasoner |
 | 17 | `www.qhaigc.net` | ¥2 | $2 / $3 | 1 | default | deepseek-reasoner |
@@ -46,11 +46,11 @@
 | 34 | `api.ocoolai.com` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
 | 35 | `ocool.cn` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
 | 36 | `one.ooo.cool` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
-| 37 | `cn.gptapi.asia` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise | deepseek-reasoner |
+| 37 | `cn.gptapi.asia` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
 | 38 | `freegpt.tech` | ¥3.85 | $3.85 / $3.85 | 1 | default | deepseek-reasoner |
-| 39 | `yutoapi.com` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise | deepseek-reasoner |
+| 39 | `yutoapi.com` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
 | 40 | `ai.soruxgpt.com` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 41 | `api.aiskt.com` | ¥4 | $4 / $16 | 1 | azure1 | deepseek-reasoner |
+| 41 | `api.aiskt.com` | ¥4 | $4 / $16 | 1 | azure1 (AZ) | deepseek-reasoner |
 | 42 | `api.eido.top` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
 | 43 | `api.xi-ai.cn` | ¥4 | $4 / $16 | 1 | 国产模型 | deepseek-reasoner |
 | 44 | `api.zyai.online` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.1route.dev` | $0.15 / $0.6 | DeepSeek 🐋 (OpenAI协议) | 0.5 | deepseek-reasoner |
 | 2 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-reasoner |

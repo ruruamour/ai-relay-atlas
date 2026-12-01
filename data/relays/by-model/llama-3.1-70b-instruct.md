@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.kkdmx.com` | ¥0.1 | $0.1 / $0.5 | 1 | 默认分组(不能用GPT) | abacusai/dracarys-llama-3.1-70b-instruct |
 | 2 | `apijing.com` | ¥0.4 | $0.4 / $0.4 | 1 | default | meta-llama/llama-3.1-70b-instruct |
-| 3 | `xiaoqie.xyz` | ¥0.72 | $0.72 / $0.72 | 1 | OpenRouter官方线路 | meta-llama/llama-3.1-70b-instruct |
+| 3 | `xiaoqie.xyz` | ¥0.72 | $0.72 / $0.72 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-3.1-70b-instruct |
 | 4 | `botcf.com` | ¥1.608 | $1.608 / $1.608 | 1 | 🧺otheropenweight-mix | llama-3.1-70b-instruct |
 | 5 | `xn--15q04w3tg4kio0a.com` | ¥1.608 | $1.608 / $1.608 | 1 | 🧺otheropenweight-mix | llama-3.1-70b-instruct |
 | 6 | `hk.moleapi.com` | ¥2.72 | $0.4 / $0.4 | 6.8 | default | meta-llama-3.1-70b-instruct |
@@ -23,7 +23,7 @@
 | 11 | `api.eido.top` | ¥4 | $4 / $8 | 1 | default | llama-3.1-70b-instruct |
 | 12 | `keypool.space` | ¥4 | $4 / $4 | 1 | vip | llama-3.1-70b-instruct |
 | 13 | `xinsuanai.com` | ¥4 | $4 / $4 | 1 | default | llama-3.1-70b-instruct |
-| 14 | `ai2.qiqiai.top` | ¥5.256 | $0.72 / $0.72 | 7.3 | 官方合作渠道 | meta-llama/llama-3.1-70b-instruct |
+| 14 | `ai2.qiqiai.top` | ¥5.256 | $0.72 / $0.72 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-3.1-70b-instruct |
 | 15 | `api.ifopen.ai` | ¥5.6 | $1.6 / $4.48 | 3.5 | default | Meta-Llama-3.1-70B-Instruct |
 | 16 | `api2.aigcbest.top` | ¥5.6 | $1.6 / $4.48 | 3.5 | default | Meta-Llama-3.1-70B-Instruct |
 | 17 | `api.tacklekey.com` | ¥8.086 | $1.10769 / $1.10769 | 7.3 | default | meta-llama/llama-3.1-70b-instruct |
@@ -33,7 +33,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2 / $8 | default | 1 | meta-llama/llama-3.1-70b-instruct |
 

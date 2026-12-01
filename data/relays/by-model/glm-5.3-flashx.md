@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ainzy.net` | ¥0.065 | $0.065 / $0.216667 | 1 | chinese-model-flash | glm-5.3-flashx |
 | 2 | `tokens1688.cn` | ¥0.07 | $0.07 / $0.4 | 1 | default | glm-5.3-flashx |
@@ -37,7 +37,7 @@
 | 25 | `suanlitaikong.com` | ¥0.304 | $0.304 / $1 | 1 | GLM-额度计费 | glm-5.3-flashx |
 | 26 | `yutoapi.com` | ¥0.304 | $0.304 / $1.02752 | 1 | default | glm-5.3-flashx |
 | 27 | `easyrouter.io` | ¥0.37 | $0.37 / $1.25 | 1 | default | glm-5.3-flashx |
-| 28 | `xiaoqie.xyz` | ¥0.37 | $0.37 / $1.25 | 1 | OpenRouter官方线路 | z-ai/glm-5.3-flashx |
+| 28 | `xiaoqie.xyz` | ¥0.37 | $0.37 / $1.25 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5.3-flashx |
 | 29 | `ahei.asia` | ¥0.4 | $0.4 / $1.4 | 1 | 国产之光 | glm-5.3-flashx |
 | 30 | `api.aisecur1ty.top` | ¥0.4 | $0.4 / $1.4 | 1 | GLM | glm-5.3-flashx |
 | 31 | `api.slomerex.xyz` | ¥0.4 | $0.4 / $1.4 | 1 | GLM | glm-5.3-flashx |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kuafushe.cc` | $0.04 / $0.14 | 国模-王炸组 | 0.02 | glm-5.3-flashx |
 | 2 | `kedaya.ai` | $0.045 / $0.15 | Kimi 官key | 0.3 | glm-5.3-flashx |

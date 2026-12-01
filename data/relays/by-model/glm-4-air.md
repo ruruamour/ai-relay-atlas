@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `kfcv50.link` | ¥0.071 | $0.071 / $0.071 | 1 | Domestic | glm-4-air |
 | 2 | `big.sbgpt.site` | ¥0.08219 | $0.0821918 / $0.0821918 | 1 | openai逆向 | glm-4-air |
 | 3 | `go.sbgpt.site` | ¥0.09589 | $0.0958904 / $0.0958904 | 1 | openai逆向 | glm-4-air |
 | 4 | `newapi.prorisehub.com` | ¥0.1003 | $0.1003 / $0.1003 | 1 | 海外国产编程模 | glm-4-air |
 | 5 | `newapi.link` | ¥0.137 | $0.136986 / $0.136986 | 1 | 备用 | glm-4-air |
-| 6 | `new.gateway.icu` | ¥0.15 | $0.15 / $0.15 | 1 | reverse | glm-4-air |
-| 7 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official | glm-4-air |
-| 8 | `gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official | glm-4-air |
+| 6 | `new.gateway.icu` | ¥0.15 | $0.15 / $0.15 | 1 | reverse (逆向) | glm-4-air |
+| 7 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-air |
+| 8 | `gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-air |
 | 9 | `i-sh.v1api.cc` | ¥0.18 | $0.18 / $0.18 | 1 | china | glm-4-air |
 | 10 | `i.v1api.cc` | ¥0.18 | $0.18 / $0.18 | 1 | china | glm-4-air |
 | 11 | `oneapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | CN_discount | glm-4-air |
@@ -49,7 +49,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.05 / $0.05 | deepseek | 0.1 | glm-4-air-250414 |
 | 2 | `api.gpt666claude.top` | $0.3 / $0.3 | default | 1 | glm-4-air |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.onetopai.com` | ¥0.12 | $0.12 / $0.72 | 1 | default | gpt-reserve |
 | 2 | `api.inxk.com` | ¥0.364 | $0.052 / $0.312 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-reserve |
@@ -24,12 +24,12 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.xem8k5.top` | $0.1 / $0.6 | plus | 0.5 | gpt-reserve |
 | 2 | `pureai.ink` | $0.15 / $0.9 | Z-GPT-Team | 0.06 | gpt-reserve |
 | 3 | `sub.sixoner.com` | $0.2 / $1.2 | GPT008 | 0.08 | gpt-reserve |
-| 4 | `www.deponia.me` | $0.2 / $1.2 | 全模型分组（不降智） 自营  | 0.08 | gpt-reserve |
+| 4 | `www.deponia.me` | $0.2 / $1.2 | 全模型分组（不降智） 自营 | 0.08 | gpt-reserve |
 | 5 | `api.tohoqing.com` | $0.25 / $1.5 | plus号池 | 0.1 | gpt-reserve |
 | 6 | `api.luciferai.cc` | $0.3 / $1.8 | GPT不降智 | 0.12 | gpt-reserve |
 | 7 | `api340.com` | $0.3 / $1.8 | GPT满血不降智，不限速 ，站长自用 | 0.12 | gpt-reserve |
@@ -50,7 +50,7 @@
 | 22 | `api.text168.com` | $0.45 / $2.7 | GPT-不降智50x号池高缓 | 0.18 | gpt-reserve |
 | 23 | `dmit.yyrouter.cc` | $0.45 / $2.7 | OpenAI-Pro | 0.18 | gpt-reserve |
 | 24 | `www.kk-vibe.top` | $0.45 / $2.7 | 018 — GPT Pro 池 | 0.18 | gpt-reserve |
-| 25 | `chain888.vip` | $0.5 / $3 | Pro 官方充值 【最稳、最快、最强】推荐！ | 0.2 | gpt-reserve |
+| 25 | `chain888.vip` | $0.5 / $3 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-reserve |
 | 26 | `cuicuimianhua.top` | $0.525 / $3.15 | GPT-Pro | 0.21 | gpt-reserve |
 | 27 | `api.akko.space` | $0.55 / $3.3 | Codex Pro | 0.22 | gpt-reserve |
 | 28 | `api-hub.asia` | $0.6 / $3.6 | openAI宝宝分组 | 0.24 | gpt-reserve |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.astrumflow.com` | ¥0.1 | $0.1 | 1 | Suno | suno_music |
 | 2 | `api.nekoapi.com` | ¥0.2 | $0.1 | 2 | default | suno_music |
@@ -25,8 +25,8 @@
 | 13 | `test-ssl.bltcy.ai` | ¥0.5 | $0.5 | 1 | default | suno_music |
 | 14 | `runapi.co` | ¥0.54 | $0.08 | 6.75 | default | suno_music |
 | 15 | `ccapi.ai` | ¥0.552 | $0.08 | 6.9 | suno-A | suno_music |
-| 16 | `cn.gptapi.asia` | ¥0.56 | $0.56 | 1 | enterprise | suno_music |
-| 17 | `yutoapi.com` | ¥0.56 | $0.56 | 1 | enterprise | suno_music |
+| 16 | `cn.gptapi.asia` | ¥0.56 | $0.56 | 1 | enterprise (官转) | suno_music |
+| 17 | `yutoapi.com` | ¥0.56 | $0.56 | 1 | enterprise (官转) | suno_music |
 | 18 | `ai.comfly.org` | ¥0.6 | $0.5 | 1.2 | default | suno_music |
 | 19 | `api.eido.top` | ¥0.6 | $0.6 | 1 | default | suno_music |
 | 20 | `ai.t8star.org` | ¥0.675 | $0.5 | 1.35 | default | suno_music |
@@ -46,7 +46,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $0.0400005 | 纯AZ | 1.5 | suno_music |
 | 2 | `api.token173.net` | $0.0400005 | 纯AZ | 1.5 | suno_music |

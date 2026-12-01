@@ -1,6 +1,6 @@
 # gpt-5.4-mini
 
-> 895 站提供 · 正常价 704 站 · 名义中位价 **$0.62275**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（532 站公开充值价） · 推算，未对账
+> 898 站提供 · 正常价 705 站 · 名义中位价 **$0.6375**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（532 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aiport.me` | ¥0.03 | $0.03 / $0.18 | 1 | Codex-pro | gpt-5.4-mini |
 | 2 | `orange-ai.online` | ¥0.045 | $0.045 / $0.27 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.4-mini |
@@ -41,7 +41,7 @@
 | 29 | `weishaxdev.nervers.com` | ¥0.09 | $0.09 / $0.54 | 1 | s40:gpt-plus(外接)下游-稳定组 | gpt-5.4-mini |
 | 30 | `wuyunai.nervers.com` | ¥0.09 | $0.09 / $0.54 | 1 | s6:gpt稳定组 | gpt-5.4-mini |
 | 31 | `guaidada.nervers.com` | ¥0.0975 | $0.0975 / $0.585 | 1 | s10:gpt-plus-稳定组 | gpt-5.4-mini |
-| 32 | `rivoapi.com` | ¥0.0975 | $0.0975 / $0.585 | 1 | OpenAI 官方 | gpt-5.4-mini |
+| 32 | `rivoapi.com` | ¥0.0975 | $0.0975 / $0.585 | 1 | OpenAI 官方 (官转) | gpt-5.4-mini |
 | 33 | `yuesub.qxy.one` | ¥0.0975 | $0.0975 / $0.585 | 1 | gpt-plus | gpt-5.4-mini |
 | 34 | `aigame.nervers.com` | ¥0.105 | $0.105 / $0.63 | 1 | s26:gpt-plus-稳定组 | gpt-5.4-mini |
 | 35 | `moliapi.cloud` | ¥0.105 | $0.105 / $0.63 | 1 | gpt plus 0.14 | gpt-5.4-mini |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api-hub.asia` | $0.03 / $0.18 | 004不降智 | 0.04 | gpt-5.4-mini |
 | 2 | `ai.entrylk.cn` | $0.045 / $0.27 | codex-超优惠 | 0.06 | gpt-5.4-mini |
@@ -105,19 +105,19 @@
 | 36 | `wqdsjhaoai.site` | $0.1125 / $0.675 | newgpt | 0.15 | new-gpt-5.4-mini |
 | 37 | `ai.mzlone.top` | $0.12 / $0.72 | Codex - Pro | 0.16 | gpt-5.4-mini |
 | 38 | `aixhub.shop` | $0.1275 / $0.765 | Codex 混合池子 | 0.17 | gpt-5.4-mini |
-| 39 | `aixlau.me` | $0.135 / $0.81 | Codex  Pro 旗舰订阅 | 0.18 | gpt-5.4-mini |
+| 39 | `aixlau.me` | $0.135 / $0.81 | Codex Pro 旗舰订阅 | 0.18 | gpt-5.4-mini |
 | 40 | `sub.yancc.cloud` | $0.135 / $0.81 | gpt-pro | 0.18 | gpt-5.4-mini |
 | 41 | `supersubscribe689.com` | $0.135 / $0.81 | Plus Discount Group Plus 优惠分组 | 0.18 | gpt-5.4-mini |
 | 42 | `wandefu.ai` | $0.135 / $0.81 | Codex | 0.18 | gpt-5.4-mini |
 | 43 | `kukuai.ai` | $0.149625 / $0.89775 | 线路22 | 1 | gpt-5.4-mini |
 | 44 | `cdn.hanhanai.cc` | $0.15 / $0.9 | Codex-luna | 0.2 | gpt-5.4-mini |
 | 45 | `saletoken.org` | $0.15 / $0.9 | CODEX-pro | 0.2 | gpt-5.4-mini |
-| 46 | `sub2api.hyl2api.com` | $0.15 / $0.9 | GPT  | 0.2 | gpt-5.4-mini |
+| 46 | `sub2api.hyl2api.com` | $0.15 / $0.9 | GPT | 0.2 | gpt-5.4-mini |
 | 47 | `www.97api.com` | $0.15 / $0.9 | Codex | 0.2 | gpt-5.4-mini |
 | 48 | `cuicuimianhua.top` | $0.1575 / $0.945 | GPT-Pro | 0.21 | gpt-5.4-mini |
 | 49 | `xigong.cloud` | $0.165 / $0.99 | GPT-模拟官key | 0.22 | gpt-5.4-mini |
 | 50 | `new.984275579.xyz` | $0.1725 / $1.035 | Codex-官KEY | 0.23 | gpt-5.4-mini-2026-03-17 |
 
-> 另有 122 站未列出。
+> 另有 123 站未列出。
 
-> 191 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 193 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

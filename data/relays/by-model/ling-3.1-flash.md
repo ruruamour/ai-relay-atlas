@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.021 | $0.021 / $0.063 | 1 | default | ling-3.1-flash |
-| 2 | `xiaoqie.xyz` | ¥0.045 | $0.045 / $0.135 | 1 | OpenRouter官方线路 | inclusionai/ling-3.1-flash |
+| 2 | `xiaoqie.xyz` | ¥0.045 | $0.045 / $0.135 | 1 | OpenRouter官方线路 (官转) | inclusionai/ling-3.1-flash |
 | 3 | `easyrouter.io` | ¥0.075 | $0.075 / $0.225 | 1 | default | ling-3.1-flash |
 | 4 | `ai.mowen.vip` | ¥0.5014 | $0.075 / $0.22 | 6.68494 | default | Ling-3.1-flash |
 | 5 | `api.tacklekey.com` | ¥0.8423 | $0.115385 / $0.346154 | 7.3 | default | inclusionai/ling-3.1-flash |

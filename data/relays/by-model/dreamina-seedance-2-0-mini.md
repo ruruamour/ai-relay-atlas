@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `easyrouter.io` | ¥3.5 | $3.5 / $3.5 | 1 | default | dreamina-seedance-2-0-mini |
 | 2 | `art.taluna.ai` | ¥3.658 | $3.6575 / $3.6575 | 1 | seedance | dreamina-seedance-2-0-mini-260615 |
 | 3 | `wetoken.ai` | ¥7 | $7 / $7 | 1 | default | dreamina-seedance-2-0-mini |
 | 4 | `sub.666api.ai` | ¥15.33 | $2.1 / $2.1 | 7.3 | svip | dreamina-seedance-2-0-mini |
-| 5 | `ccoo.ai` | ¥23.8 | $3.5 / $3.5 | 6.8 | Byteplus 官方 | dreamina-seedance-2-0-mini-260615 |
+| 5 | `ccoo.ai` | ¥23.8 | $3.5 / $3.5 | 6.8 | Byteplus 官方 (官转) | dreamina-seedance-2-0-mini-260615 |
 | 6 | `aiapi.hk` | ¥24.5 | $3.5 / $3.5 | 7 | seedance-2-0-mini | dreamina-seedance-2-0-mini-260615 |
 | 7 | `ai.centos.hk` | ¥29.7 | $29.7 / $29.7 | 1 | 海外-dreamina-seedance2 | dreamina-seedance-2-0-mini-260615 |
 | 8 | `maisi-ai.com` | ¥178.8 | $24.5 / $24.5 | 7.3 | 视频分组 | dreamina-seedance-2-0-mini-260615 |
@@ -23,7 +23,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.hy88.my` | $3.5 / $3.5 | seedance | 0.95 | dreamina-seedance-2-0-mini-260615 |
 

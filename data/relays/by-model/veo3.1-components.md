@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.zyai.online` | ¥0.25 | $0.25 | 1 | mini | veo3.1-components |
 | 2 | `new.gateway.icu` | ¥0.5 | $0.5 | 1 | default | veo3.1-components |
@@ -28,7 +28,7 @@
 | 16 | `kfcv50.link` | ¥2 | $2 | 1 | default | veo3.1-components |
 | 17 | `www.dayueai.fun` | ¥2.2 | $2.2 | 1 | vip | veo3.1-components |
 | 18 | `token.ithinkai.cn` | ¥2.8 | $2.8 | 1 | default | veo3.1-components-4k |
-| 19 | `api.wukong.support` | ¥3 | $3 | 1 | gemini官渠 | veo3.1-components-4k |
+| 19 | `api.wukong.support` | ¥3 | $3 | 1 | gemini官渠 (官转) | veo3.1-components-4k |
 | 20 | `api.llms.best` | ¥3.6 | $0.5 | 7.2 | default | veo3.1-components |
 | 21 | `nbapi.net` | ¥5.11 | $0.7 | 7.3 | default | veo3.1-components |
 

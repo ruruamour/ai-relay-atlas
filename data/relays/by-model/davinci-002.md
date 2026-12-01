@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `aizex.top` | ¥2 | $2 / $2 | 1 | default | davinci-002 |
 | 2 | `api.eido.top` | ¥2 | $2 / $2 | 1 | default | davinci-002 |
@@ -16,11 +16,11 @@
 | 4 | `go.sbgpt.site` | ¥2 | $2 / $2 | 1 | default | davinci-002 |
 | 5 | `rockapi.ai` | ¥2 | $2 / $2 | 1 | default | davinci-002 |
 | 6 | `api.34ku.com` | ¥2.6 | $2.6 / $2.6 | 1 | default | davinci-002 |
-| 7 | `deepkey.top` | ¥3.6 | $3.6 / $3.6 | 1 | gpt-azure-18 | davinci-002 |
+| 7 | `deepkey.top` | ¥3.6 | $3.6 / $3.6 | 1 | gpt-azure-18 (AZ) | davinci-002 |
 | 8 | `api.annyun.cn` | ¥4 | $4 / $4 | 1 | default | davinci-002 |
 | 9 | `api.xi-ai.cn` | ¥4 | $4 / $4 | 1 | 优惠模型 | davinci-002 |
-| 10 | `gpt777.top` | ¥4 | $4 / $4 | 1 | Azure | davinci-002 |
-| 11 | `api.wukong.support` | ¥6 | $6 / $6 | 1 | gemini官渠 | davinci-002 |
+| 10 | `gpt777.top` | ¥4 | $4 / $4 | 1 | Azure (AZ) | davinci-002 |
+| 11 | `api.wukong.support` | ¥6 | $6 / $6 | 1 | gemini官渠 (官转) | davinci-002 |
 | 12 | `webapi.xjai.cc` | ¥6 | $2 / $2 | 3 | vip | davinci-002 |
 | 13 | `new.gateway.icu` | ¥7 | $7 / $7 | 1 | openai | davinci-002 |
 | 14 | `api.routeeasy.ai` | ¥7.2 | $7.2 / $7.2 | 1 | oai-官转-3.6-1116 | davinci-002 |
@@ -33,23 +33,23 @@
 | 21 | `newapi.link` | ¥10 | $10 / $10 | 1 | Openai模型 | davinci-002 |
 | 22 | `ai.t8star.org` | ¥10.8 | $8 / $8 | 1.35 | openai官-优质 | davinci-002 |
 | 23 | `api.ycapi.xyz` | ¥12.17 | $12.1739 / $12.1739 | 1 | gpt-openai2 | davinci-002 |
-| 24 | `api.ocoolai.com` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official | davinci-002 |
-| 25 | `ocool.cn` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official | davinci-002 |
-| 26 | `one.ooo.cool` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official | davinci-002 |
+| 24 | `api.ocoolai.com` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official (官转) | davinci-002 |
+| 25 | `ocool.cn` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official (官转) | davinci-002 |
+| 26 | `one.ooo.cool` | ¥12.6 | $12.6 / $12.6 | 1 | claude_official (官转) | davinci-002 |
 | 27 | `hk.moleapi.com` | ¥13.6 | $2 / $2 | 6.8 | default | davinci-002 |
 | 28 | `apicdn.xyc.ai` | ¥13.8 | $2 / $2 | 6.9 | gpt-flow | davinci-002 |
 | 29 | `apicdn.xycai.us` | ¥13.8 | $2 / $2 | 6.9 | gpt-flow | davinci-002 |
-| 30 | `cn.gptapi.asia` | ¥14 | $14 / $14 | 1 | enterprise | davinci-002 |
-| 31 | `yutoapi.com` | ¥14 | $14 / $14 | 1 | enterprise | davinci-002 |
+| 30 | `cn.gptapi.asia` | ¥14 | $14 / $14 | 1 | enterprise (官转) | davinci-002 |
+| 31 | `yutoapi.com` | ¥14 | $14 / $14 | 1 | enterprise (官转) | davinci-002 |
 | 32 | `api.qhhengxin.top` | ¥14.6 | $2 / $2 | 7.3 | default | davinci-002 |
 | 33 | `kubernetes-test-api.apiqik.online` | ¥14.6 | $2 / $2 | 7.3 | default | davinci-002 |
 | 34 | `newapi.ailingnan.top` | ¥14.6 | $2 / $2 | 7.3 | default | davinci-002 |
 | 35 | `tenzen.ai` | ¥14.6 | $2 / $2 | 7.3 | default | davinci-002 |
-| 36 | `gptnb.ai` | ¥17 | $17 / $17 | 1 | official | davinci-002 |
+| 36 | `gptnb.ai` | ¥17 | $17 / $17 | 1 | official (官转) | davinci-002 |
 | 37 | `api.hopeai.cc` | ¥20 | $20 / $20 | 1 | vip | davinci-002 |
-| 38 | `goapi.gptnb.ai` | ¥23 | $23 / $23 | 1 | official | davinci-002 |
-| 39 | `oneapi.gptnb.ai` | ¥23 | $23 / $23 | 1 | official | davinci-002 |
-| 40 | `ai2.qiqiai.top` | ¥26.28 | $3.6 / $3.6 | 7.3 | 官方合作渠道 | davinci-002 |
+| 38 | `goapi.gptnb.ai` | ¥23 | $23 / $23 | 1 | official (官转) | davinci-002 |
+| 39 | `oneapi.gptnb.ai` | ¥23 | $23 / $23 | 1 | official (官转) | davinci-002 |
+| 40 | `ai2.qiqiai.top` | ¥26.28 | $3.6 / $3.6 | 7.3 | 官方合作渠道 (官转) | davinci-002 |
 | 41 | `test.thinkai.tv` | ¥33.75 | $67.5 / $67.5 | 0.5 | default | davinci-002 |
 | 42 | `api.qinzhiai.com` | ¥36.5 | $5 / $5 | 7.3 | openai | davinci-002 |
 | 43 | `keypool.space` | ¥40 | $40 / $40 | 1 | default | davinci-002 |
@@ -58,14 +58,14 @@
 | 46 | `api.ysaikeji.cn` | ¥43.8 | $6 / $6 | 7.3 | Gpt官转(3倍消耗) | davinci-002 |
 | 47 | `api2.4xapi.com` | ¥58.4 | $8 / $8 | 7.3 | GPT-OpenAI | davinci-002 |
 | 48 | `147ai.online` | ¥64 | $80 / $80 | 0.8 | default | davinci-002 |
-| 49 | `vip.yinli.one` | ¥73 | $10 / $10 | 7.3 | GPT-Azure-高价-99%稳定性 | davinci-002 |
-| 50 | `yinli.one` | ¥73 | $10 / $10 | 7.3 | GPT-Azure-高价-99%稳定性 | davinci-002 |
+| 49 | `vip.yinli.one` | ¥73 | $10 / $10 | 7.3 | GPT-Azure-高价-99%稳定性 (AZ) | davinci-002 |
+| 50 | `yinli.one` | ¥73 | $10 / $10 | 7.3 | GPT-Azure-高价-99%稳定性 (AZ) | davinci-002 |
 
 > 另有 7 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $40 / $40 | default | 1 | davinci-002 |
 | 2 | `aiyiwei.vip` | $40 / $40 | default | 1 | davinci-002 |

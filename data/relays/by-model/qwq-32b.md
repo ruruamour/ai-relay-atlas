@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.mrouter.com` | ¥0.286 | $0.286 / $0.858 | 1 | sp1 | QwQ-32B |
 | 2 | `new.gateway.icu` | ¥0.7286 | $0.7286 / $0.7286 | 1 | default | qwq-32b |
 | 3 | `api.eido.top` | ¥1 | $1 / $2 | 1 | default | qwq-32b |
 | 4 | `api.zyai.online` | ¥1 | $1 / $3 | 1 | mini | qwq-32b |
-| 5 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn | qwq-32b |
+| 5 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn (官转) | qwq-32b |
 | 6 | `api.camel-hub.cn` | ¥1.2 | $1.5 / $4.5 | 0.8 | default | qwq-32b |
 | 7 | `api.camel-hub.com` | ¥1.2 | $1.5 / $4.5 | 0.8 | default | qwq-32b |
 | 8 | `api.kr777.top` | ¥1.2 | $1.5 / $4.5 | 0.8 | default | qwq-32b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zhiyikeji.cn` | $2 / $6 | default | 1 | qwq-32b |
 

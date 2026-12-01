@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.eido.top` | ¥2.572 | $2.5716 / $2.5716 | 1 | default | SparkDesk-v1.1 |
 | 2 | `api.apipro.ai` | ¥18 | $2.5716 / $2.5716 | 7 | default | SparkDesk-v1.1 |
-| 3 | `cn.gptapi.asia` | ¥18 | $18.0012 / $18.0012 | 1 | enterprise | SparkDesk-v1.1 |
-| 4 | `yutoapi.com` | ¥18 | $18.0012 / $18.0012 | 1 | enterprise | SparkDesk-v1.1 |
+| 3 | `cn.gptapi.asia` | ¥18 | $18.0012 / $18.0012 | 1 | enterprise (官转) | SparkDesk-v1.1 |
+| 4 | `yutoapi.com` | ¥18 | $18.0012 / $18.0012 | 1 | enterprise (官转) | SparkDesk-v1.1 |
 | 5 | `api.qhhengxin.top` | ¥18.77 | $2.5716 / $2.5716 | 7.3 | default | SparkDesk-v1.1 |
 | 6 | `kubernetes-test-api.apiqik.online` | ¥18.77 | $2.5716 / $2.5716 | 7.3 | default | SparkDesk-v1.1 |
 | 7 | `newapi.ailingnan.top` | ¥18.77 | $2.5716 / $2.5716 | 7.3 | default | SparkDesk-v1.1 |
@@ -38,7 +38,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $20 / $20 | default | 1 | SparkDesk-v1.1 |
 | 2 | `aiyiwei.vip` | $20 / $20 | default | 1 | SparkDesk-v1.1 |

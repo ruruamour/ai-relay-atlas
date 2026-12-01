@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥2 | $2 / $2 | 1 | default | text-davinci-edit-001 |
 | 2 | `aizzz.vip` | ¥4 | $10 / $10 | 0.4 | default | text-davinci-edit-001 |
@@ -16,7 +16,7 @@
 | 4 | `ai-one.vip` | ¥5 | $10 / $10 | 0.5 | default | text-davinci-edit-001 |
 | 5 | `monking.ai` | ¥7 | $7 / $7 | 1 | codex-Pro | text-davinci-edit-001 |
 | 6 | `api.aliyunfuwu.top` | ¥10 | $10 / $10 | 1 | relay | text-davinci-edit-001 |
-| 7 | `new.gateway.icu` | ¥10 | $10 / $10 | 1 | reverse | text-davinci-edit-001 |
+| 7 | `new.gateway.icu` | ¥10 | $10 / $10 | 1 | reverse (逆向) | text-davinci-edit-001 |
 | 8 | `big.sbgpt.site` | ¥12 | $12 / $12 | 1 | openai逆向 | text-davinci-edit-001 |
 | 9 | `go.sbgpt.site` | ¥14 | $14 / $14 | 1 | openai逆向 | text-davinci-edit-001 |
 | 10 | `123api.co` | ¥20 | $20 / $20 | 1 | default | text-davinci-edit-001 |
@@ -35,9 +35,9 @@
 | 23 | `gpt-api.soruxgpt.com` | ¥38 | $19 / $19 | 2 | vip | text-davinci-edit-001 |
 | 24 | `api.132999.xyz` | ¥40 | $20 / $200 | 2 | default | text-davinci-edit-001 |
 | 25 | `api.xi-ai.cn` | ¥40 | $40 / $40 | 1 | 优惠模型 | text-davinci-edit-001 |
-| 26 | `vakv.cn` | ¥44 | $44 / $44 | 1 | az-gpt-企业专供 | text-davinci-edit-001 |
-| 27 | `closedai.kylenqaq.com` | ¥46 | $46 / $46 | 1 | AzureGPT T5 | text-davinci-edit-001 |
-| 28 | `api.wukong.support` | ¥60 | $60 / $60 | 1 | gemini官渠 | text-davinci-edit-001 |
+| 26 | `vakv.cn` | ¥44 | $44 / $44 | 1 | az-gpt-企业专供 (AZ) | text-davinci-edit-001 |
+| 27 | `closedai.kylenqaq.com` | ¥46 | $46 / $46 | 1 | AzureGPT T5 (AZ) | text-davinci-edit-001 |
+| 28 | `api.wukong.support` | ¥60 | $60 / $60 | 1 | gemini官渠 (官转) | text-davinci-edit-001 |
 | 29 | `webapi.xjai.cc` | ¥60 | $20 / $20 | 3 | svip | text-davinci-edit-001 |
 | 30 | `cnapi.kksj.org` | ¥76 | $76 / $76 | 1 | guan | text-davinci-edit-001 |
 | 31 | `api.bltcy.ai` | ¥80 | $80 / $80 | 1 | openai官-优质 | text-davinci-edit-001 |
@@ -54,7 +54,7 @@
 | 42 | `tenzen.ai` | ¥146 | $20 / $20 | 7.3 | default | text-davinci-edit-001 |
 | 43 | `kfcv50.link` | ¥150 | $150 / $150 | 1 | pure_new75_fast | text-davinci-edit-001 |
 | 44 | `wrduai.com` | ¥273.8 | $37.5 / $37.5 | 7.3 | 官转 | text-davinci-edit-001 |
-| 45 | `yinli.pro` | ¥438 | $60 / $60 | 7.3 | GPT-Azure-低价-90%稳定性 | text-davinci-edit-001 |
+| 45 | `yinli.pro` | ¥438 | $60 / $60 | 7.3 | GPT-Azure-低价-90%稳定性 (AZ) | text-davinci-edit-001 |
 | 46 | `ai.ydcloud.org` | ¥467.2 | $64 / $64 | 7.3 | openai 官转 | text-davinci-edit-001 |
 
 > 9 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

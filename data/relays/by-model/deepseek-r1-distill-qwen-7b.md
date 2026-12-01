@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.07 | $0.07 / $0.14 | 1 | relay | DeepSeek-R1-Distill-Qwen-7B |
 | 2 | `e.fishxcode.com` | ¥0.07143 | $0.0714286 / $0.142857 | 1 | default | deepseek-r1-distill-qwen-7b |
@@ -32,14 +32,14 @@
 | 20 | `api.camel-hub.cn` | ¥1.5 | $1.875 / $3.75 | 0.8 | OFC | deepseek-r1-distill-qwen-7b |
 | 21 | `api.camel-hub.com` | ¥1.5 | $1.875 / $3.75 | 0.8 | OFC | deepseek-r1-distill-qwen-7b |
 | 22 | `api.kr777.top` | ¥1.5 | $1.875 / $3.75 | 0.8 | OFC | deepseek-r1-distill-qwen-7b |
-| 23 | `api.wukong.support` | ¥1.5 | $1.5 / $3 | 1 | gemini官渠 | deepseek-r1-distill-qwen-7b |
+| 23 | `api.wukong.support` | ¥1.5 | $1.5 / $3 | 1 | gemini官渠 (官转) | deepseek-r1-distill-qwen-7b |
 | 24 | `codeyy.top` | ¥3.65 | $0.5 / $1 | 7.3 | default | deepseek-r1-distill-qwen-7b |
 | 25 | `hy88.my` | ¥8.76 | $1.2 / $4.8 | 7.3 | qwen | deepseek-r1-distill-qwen-7b |
 | 26 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | deepseek-r1-distill-qwen-7b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `newapi.relayport17.asia` | $0.0396 / $0.1188 | 不降智分组 | 0.09 | deepseek-r1-distill-qwen-7b |
 | 2 | `aiapihub.cloud` | $0.5 / $1 | default | 1 | deepseek-r1-distill-qwen-7b |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `keypool.space` | ¥0.016 | $0.016 | 1 | default | MiniMax-Hailuo-2.3 |
 | 2 | `new.foxi-api.cn` | ¥0.016 | $0.016 | 1 | default | MiniMax-Hailuo-2.3 |
@@ -35,15 +35,15 @@
 | 23 | `runapi.co` | ¥3.172 | $0.47 | 6.75 | default | MiniMax-Hailuo-2.3 |
 | 24 | `api.ifopen.ai` | ¥3.185 | $0.91 | 3.5 | 通用大模型 | MiniMax-Hailuo-2.3 |
 | 25 | `api2.aigcbest.top` | ¥3.185 | $0.91 | 3.5 | 通用大模型 | MiniMax-Hailuo-2.3 |
-| 26 | `cn.gptapi.asia` | ¥4.34 | $4.34 | 1 | enterprise | MiniMax-Hailuo-2.3 |
-| 27 | `yutoapi.com` | ¥4.34 | $4.34 | 1 | enterprise | MiniMax-Hailuo-2.3 |
+| 26 | `cn.gptapi.asia` | ¥4.34 | $4.34 | 1 | enterprise (官转) | MiniMax-Hailuo-2.3 |
+| 27 | `yutoapi.com` | ¥4.34 | $4.34 | 1 | enterprise (官转) | MiniMax-Hailuo-2.3 |
 | 28 | `kapibala.asia` | ¥4.5 | $15 | 0.3 | default | MiniMax-Hailuo-2.3 |
 | 29 | `api-x.top` | ¥14 | $2 | 7 | default | MiniMax-Hailuo-2.3 |
 | 30 | `api-x.vip` | ¥27.2 | $27.2 | 1 | default | MiniMax-Hailuo-2.3 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.016 | default | 1 | MiniMax-Hailuo-2.3 |
 | 2 | `aiyiwei.vip` | $0.016 | default | 1 | MiniMax-Hailuo-2.3 |

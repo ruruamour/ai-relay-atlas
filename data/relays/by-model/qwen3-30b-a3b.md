@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `rockapi.ai` | ¥0.07 | $0.07 / $0.07 | 1 | 0.7x | qwen3-30b-a3b-thinking-2507 |
 | 2 | `token101.site` | ¥0.09 | $0.09 / $0.3 | 1 | cn_model | Qwen/Qwen3-30B-A3B-Thinking-2507 |
 | 3 | `gptapi.app` | ¥0.1 | $0.1 / $0.1 | 1 | default | qwen3-30b-a3b-thinking-2507 |
 | 4 | `e.fishxcode.com` | ¥0.1071 | $0.107143 / $1.07143 | 1 | default | qwen3-30b-a3b |
 | 5 | `apijing.com` | ¥0.12 | $0.12 / $0.5 | 1 | default | qwen/qwen3-30b-a3b |
-| 6 | `xiaoqie.xyz` | ¥0.12 | $0.12 / $0.5 | 1 | OpenRouter官方线路 | qwen/qwen3-30b-a3b |
+| 6 | `xiaoqie.xyz` | ¥0.12 | $0.12 / $0.5 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-30b-a3b |
 | 7 | `ai.mowen.vip` | ¥0.2674 | $0.04 / $0.145 | 6.68494 | default | qwen3-30b-a3b |
 | 8 | `api.zyai.online` | ¥0.375 | $0.375 / $3.75 | 1 | mini | qwen3-30b-a3b |
 | 9 | `llm.kagu.one` | ¥0.3942 | $0.054 / $0.538 | 7.3 | 大杂烩 | qwen/qwen3-30b-a3b |
@@ -26,7 +26,7 @@
 | 14 | `gpt777.top` | ¥0.6 | $0.6 / $6 | 1 | opensource | qwen3-30b-a3b |
 | 15 | `opus.v1api.cc` | ¥0.6 | $0.75 / $7.5 | 0.8 | default | qwen3-30b-a3b |
 | 16 | `xh.v1api.cc` | ¥0.6 | $0.75 / $7.5 | 0.8 | default | qwen3-30b-a3b |
-| 17 | `ai2.qiqiai.top` | ¥0.6701 | $0.0918 / $0.612 | 7.3 | 官方合作渠道 | qwen/qwen3-30b-a3b-thinking-2507 |
+| 17 | `ai2.qiqiai.top` | ¥0.6701 | $0.0918 / $0.612 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-30b-a3b-thinking-2507 |
 | 18 | `api.xhuoai.com` | ¥0.675 | $0.45 / $4.5 | 1.5 | deepseek | qwen3-30b-a3b |
 | 19 | `poloai.top` | ¥0.675 | $0.675 / $6.75 | 1 | qwen-new | qwen3-30b-a3b |
 | 20 | `poloapi.top` | ¥0.675 | $0.675 / $6.75 | 1 | qwen-new | qwen3-30b-a3b |
@@ -37,7 +37,7 @@
 | 25 | `n.lconai.com` | ¥0.75 | $0.75 / $3 | 1 | A2 | qwen3-30b-a3b |
 | 26 | `new.foxi-api.cn` | ¥0.75 | $0.75 / $7.5 | 1 | default | qwen3-30b-a3b-thinking-2507 |
 | 27 | `new.gateway.icu` | ¥0.75 | $0.75 / $7.5 | 1 | default | qwen3-30b-a3b |
-| 28 | `ai.38yun.cn` | ¥0.7875 | $0.7875 / $7.875 | 1 | 官方全系稳定渠道 | qwen3-30b-a3b |
+| 28 | `ai.38yun.cn` | ¥0.7875 | $0.7875 / $7.875 | 1 | 官方全系稳定渠道 (官转) | qwen3-30b-a3b |
 | 29 | `or.mux.la` | ¥0.876 | $0.12 / $0.5 | 7.3 | default | qwen/qwen3-30b-a3b |
 | 30 | `api.camel-hub.cn` | ¥0.896 | $1.12 / $1.12 | 0.8 | default | qwen3-30b-a3b |
 | 31 | `api.camel-hub.com` | ¥0.896 | $1.12 / $1.12 | 0.8 | default | qwen3-30b-a3b |
@@ -59,13 +59,13 @@
 | 47 | `ai.tiantoken.com` | ¥3.559 | $0.4875 / $1.95 | 7.3 | 鹏宇国内模型1 | qwen3-30b-a3b |
 | 48 | `ai.nodeloc.com` | ¥3.65 | $0.5 / $3 | 7.3 | default | qwen3-30b-a3b-think |
 | 49 | `webapi.xjai.cc` | ¥4.5 | $1.5 / $1.5 | 3 | svip | qwen3-30b-a3b |
-| 50 | `cn.gptapi.asia` | ¥4.9 | $4.9 / $49 | 1 | enterprise | qwen3-30b-a3b-thinking-2507 |
+| 50 | `cn.gptapi.asia` | ¥4.9 | $4.9 / $49 | 1 | enterprise (官转) | qwen3-30b-a3b-thinking-2507 |
 
 > 另有 7 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zhiyikeji.cn` | $0.7 / $2.8 | default | 1 | qwen3-30b-a3b-think |
 | 2 | `aiapihub.cloud` | $0.75 / $7.5 | default | 1 | qwen3-30b-a3b-thinking-2507 |

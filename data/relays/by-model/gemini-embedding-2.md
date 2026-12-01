@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `kfcv50.link` | ¥0.076 | $0.076 / $0.076 | 1 | gemini_cli_0401_038 | gemini-embedding-2 |
 | 2 | `api.unorouter.com` | ¥0.1118 | $0.11176 / $0.11176 | 1 | AIS-Gemini-2-olx1-gemini-embedding-2 | gemini-embedding-2 |
-| 3 | `cn.gptapi.asia` | ¥0.14 | $0.14 / $0 | 1 | enterprise | gemini-embedding-2 |
-| 4 | `yutoapi.com` | ¥0.14 | $0.14 / $0 | 1 | enterprise | gemini-embedding-2 |
+| 3 | `cn.gptapi.asia` | ¥0.14 | $0.14 / $0 | 1 | enterprise (官转) | gemini-embedding-2 |
+| 4 | `yutoapi.com` | ¥0.14 | $0.14 / $0 | 1 | enterprise (官转) | gemini-embedding-2 |
 | 5 | `api.yuboar.com` | ¥0.2 | $0.2 / $0.2 | 1 | Gemini | gemini-embedding-2 |
 | 6 | `gptimgaz.aiearth.dev` | ¥0.2 | $0.2 / $0.2 | 1 | Gemini | gemini-embedding-2 |
 | 7 | `www.micuapi.ai` | ¥0.2 | $0.2 / $0.8 | 1 | - | gemini-embedding-2 |
@@ -21,10 +21,10 @@
 | 9 | `www.xpivot.top` | ¥0.32 | $0.32 / $0 | 1 | Gemini | gemini-embedding-2 |
 | 10 | `api.qiqiai.top` | ¥0.36 | $0.18 / $0.72 | 2 | as | gemini-embedding-2 |
 | 11 | `api.pie-xian.com` | ¥0.365 | $0.05 / $0.2 | 7.3 | model | gemini-embedding-2 |
-| 12 | `api.yourapi.cn` | ¥0.38 | $0.38 / $1.52 | 1 | 企业池-gemini-官key | gemini-embedding-2 |
-| 13 | `botcf.com` | ¥0.396 | $0.396 / $1.584 | 1 | 📐gemini-vertex | gemini-embedding-2 |
-| 14 | `xn--15q04w3tg4kio0a.com` | ¥0.396 | $0.396 / $1.584 | 1 | 📐gemini-vertex | gemini-embedding-2 |
-| 15 | `ocean-way.top` | ¥0.46 | $0.46 / $1.84 | 1 | Gemini_Vertex | gemini-embedding-2 |
+| 12 | `api.yourapi.cn` | ¥0.38 | $0.38 / $1.52 | 1 | 企业池-gemini-官key (官转) | gemini-embedding-2 |
+| 13 | `botcf.com` | ¥0.396 | $0.396 / $1.584 | 1 | 📐gemini-vertex (GCP) | gemini-embedding-2 |
+| 14 | `xn--15q04w3tg4kio0a.com` | ¥0.396 | $0.396 / $1.584 | 1 | 📐gemini-vertex (GCP) | gemini-embedding-2 |
+| 15 | `ocean-way.top` | ¥0.46 | $0.46 / $1.84 | 1 | Gemini_Vertex (GCP) | gemini-embedding-2 |
 | 16 | `kelaiapi.cc` | ¥0.5 | $0.5 / $2 | 1 | Gemini | gemini-embedding-2 |
 | 17 | `aruhub.com` | ¥0.56 | $0.56 / $2.24 | 1 | Gemini-官转 全模型 | gemini-embedding-2 |
 | 18 | `easymax.ai` | ¥0.6 | $0.6 / $2.4 | 1 | gemini | gemini-embedding-2 |
@@ -44,13 +44,13 @@
 | 32 | `www.amutes.com` | ¥2.19 | $0.3 / $1.2 | 7.3 | aistudio-Inject | gemini-embedding-2 |
 | 33 | `cdn.sta1n.cn` | ¥2.4 | $2.4 / $9.6 | 1 | default | gemini-embedding-2 |
 | 34 | `api2.4xapi.com` | ¥5.84 | $0.8 / $3.2 | 7.3 | Gemini-官转 | gemini-embedding-2 |
-| 35 | `us1.beehears.com` | ¥8.76 | $1.2 / $4.8 | 7.3 | 🌐 企业专线-Gemini | gemini-embedding-2 |
+| 35 | `us1.beehears.com` | ¥8.76 | $1.2 / $4.8 | 7.3 | 🌐 企业专线-Gemini (官转) | gemini-embedding-2 |
 | 36 | `ai.xfws88.com` | ¥12 | $12 / $42 | 1 | vip | gemini-embedding-2 |
 | 37 | `api.humanwill.xyz` | ¥118.6 | $16.25 / $65 | 7.3 | Gemini | gemini-embedding-2 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `levelup.mom` | $0.05 / $0 | Gemini 满血号池 | 0.25 | gemini-embedding-2 |
 | 2 | `wish.sillydream.top` | $36 / $144 | Gemini T3 | 3 | gemini-embedding-2 |

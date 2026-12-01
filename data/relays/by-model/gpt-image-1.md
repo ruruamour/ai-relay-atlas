@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ikun.love` | ¥0.3 | $0.3 / $2.4 | 1 | ChatGPT Pro | gpt-image-1 |
 | 2 | `www.kamiapi.top` | ¥0.325 | $0.325 / $2.6 | 1 | GPT Standard 标准号池 | gpt-image-1 |
@@ -26,19 +26,19 @@
 | 14 | `yostoken.cc` | ¥1 | $1 / $8 | 1 | GPT Pro | gpt-image-1 |
 | 15 | `hubcodex.fun` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-image-1 |
 | 16 | `b.kr777.top` | ¥1.32 | $1.32 / $10.56 | 1 | gpt-pro | gpt-image-1 |
-| 17 | `api.codedisk.top` | ¥1.5 | $1.5 / $12 | 1 | ChatGPT【企业级】 | gpt-image-1 |
+| 17 | `api.codedisk.top` | ¥1.5 | $1.5 / $12 | 1 | ChatGPT【企业级】 (官转) | gpt-image-1 |
 | 18 | `kapibala.asia` | ¥1.5 | $5 / $10 | 0.3 | default | gpt-image-1 |
 | 19 | `wyh.apijing.com` | ¥1.5 | $1.5 / $3 | 1 | gpt-plus | gpt-image-1 |
 | 20 | `zen-ai.top` | ¥1.5 | $1.5 / $12 | 1 | codex | gpt-image-1 |
 | 21 | `monking.ai` | ¥1.75 | $1.75 / $14 | 1 | codex-Pro | gpt-image-1 |
 | 22 | `boluotoken.com` | ¥1.8 | $5 / $40 | 0.36 | 默认分组 | gpt-image-1 |
 | 23 | `www.sjapi.top` | ¥1.9 | $1.9 / $15.2 | 1 | GPT Pro | gpt-image-1 |
-| 24 | `big.sbgpt.site` | ¥2.4 | $2.4 / $19.2 | 1 | az-0.4 | gpt-image-1 |
+| 24 | `big.sbgpt.site` | ¥2.4 | $2.4 / $19.2 | 1 | az-0.4 (AZ) | gpt-image-1 |
 | 25 | `go.sbgpt.site` | ¥2.4 | $2.4 / $19.2 | 1 | 无审核az-0.38 | gpt-image-1 |
 | 26 | `api.xkj666.top` | ¥2.5 | $2.5 / $20 | 1 | GPT-官Key | gpt-image-1 |
 | 27 | `bridge.pulseneko.com` | ¥2.5 | $2.5 / $20 | 1 | codex | gpt-image-1 |
-| 28 | `new.gateway.icu` | ¥2.5 | $2.5 / $20 | 1 | az-L1 | gpt-image-1 |
-| 29 | `new.yunai.link` | ¥2.5 | $2.5 / $20 | 1 | Azure | gpt-image-1 |
+| 28 | `new.gateway.icu` | ¥2.5 | $2.5 / $20 | 1 | az-L1 (AZ) | gpt-image-1 |
+| 29 | `new.yunai.link` | ¥2.5 | $2.5 / $20 | 1 | Azure (AZ) | gpt-image-1 |
 | 30 | `newapi.link` | ¥2.5 | $2.5 / $20 | 1 | default | gpt-image-1 |
 | 31 | `tokenone.shop` | ¥2.5 | $2.5 / $20 | 1 | default | gpt-image-1 |
 | 32 | `fishxcode.cyou` | ¥3 | $3 / $6 | 1 | codex_pro | gpt-image-1 |
@@ -57,15 +57,15 @@
 | 45 | `hotrouter.cc` | ¥4.5 | $4.5 / $36 | 1 | default | gpt-image-1 |
 | 46 | `orange-ai.online` | ¥4.5 | $4.5 / $9 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-image-1 |
 | 47 | `www.apiloop.top` | ¥4.745 | $0.65 / $5.2 | 7.3 | Codex Plus | gpt-image-1 |
-| 48 | `layso.ai` | ¥4.875 | $4.875 / $39 | 1 | Azure-Gpt-1 | gpt-image-1 |
+| 48 | `layso.ai` | ¥4.875 | $4.875 / $39 | 1 | Azure-Gpt-1 (AZ) | gpt-image-1 |
 | 49 | `ai.soruxgpt.com` | ¥5 | $5 / $40 | 1 | default | gpt-image-1 |
-| 50 | `api.aiskt.com` | ¥5 | $5 / $40 | 1 | azure1 | gpt-image-1-2025-04-15 |
+| 50 | `api.aiskt.com` | ¥5 | $5 / $40 | 1 | azure1 (AZ) | gpt-image-1-2025-04-15 |
 
 > 另有 204 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.entrylk.cn` | $0.3 / $2.4 | codex-超优惠 | 0.06 | gpt-image-1 |
 | 2 | `s169.bjhuiqu.net` | $0.3 / - | pro | 0.06 | gpt-image-1 |
@@ -73,7 +73,7 @@
 | 4 | `jinglin.cc` | $0.45 / - | gpt plus(稳定性欠缺） | 0.09 | gpt-image-1 |
 | 5 | `api.clawhud.com` | $0.5 / - | Nvidia | 0.1 | gpt-image-1 |
 | 6 | `api.socode.cc` | $0.5 / - | GPT[Main] | 0.1 | gpt-image-1 |
-| 7 | `api340.com` | $0.5 / - | plus  team  pro混池 | 0.1 | gpt-image-1 |
+| 7 | `api340.com` | $0.5 / - | plus team pro混池 | 0.1 | gpt-image-1 |
 | 8 | `gptcodex.top` | $0.6 / - | Codex-PLUS | 0.12 | gpt-image-1 |
 | 9 | `api.168box.xyz` | $0.675 / - | codex | 0.135 | gpt-image-1 |
 | 10 | `sub2api.yunquedev.online` | $0.75 / - | GPT 稳定池 | 0.15 | gpt-image-1 |
@@ -85,13 +85,13 @@
 | 16 | `kekeshop.top` | $0.9 / - | GPT 生图池 | 0.18 | gpt-image-1 |
 | 17 | `ai.kunkun.chat` | $1 / $8 | workbuddy | 0.2 | gpt-image-1 |
 | 18 | `saletoken.org` | $1 / $0 | CODEX-pro | 0.2 | gpt-image-1 |
-| 19 | `sub2api.hyl2api.com` | $1 / - | GPT  | 0.2 | gpt-image-1 |
+| 19 | `sub2api.hyl2api.com` | $1 / - | GPT | 0.2 | gpt-image-1 |
 | 20 | `new.984275579.xyz` | $1.15 / - | Codex-官KEY | 0.23 | gpt-image-1 |
 | 21 | `api.geniuscoder.net` | $1.25 / - | gpt优惠 | 0.25 | gpt-image-1 |
 | 22 | `api.aixingialaire.shop` | $1.3 / $0 | ChatGPT | 0.26 | gpt-image-1 |
-| 23 | `fengchao-api.com` | $1.4 / - | 企业专属定制分组 | 0.28 | gpt-image-1 |
+| 23 | `fengchao-api.com` | $1.4 / - | 企业专属定制分组 (官转) | 0.28 | gpt-image-1 |
 | 24 | `meilinn.xyz` | $1.5 / $0 | 生图专用分组 Image2 专用 | 0.3 | gpt-image-1 |
-| 25 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x | 0.35 | gpt-image-1 |
+| 25 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-image-1 |
 | 26 | `cc2.cx` | $2 / - | 优化极速通道 | 0.4 | gpt-image-1 |
 | 27 | `niceapi.ai` | $2 / - | GPT 按量 | 0.4 | gpt-image-1 |
 | 28 | `api.milesai.pro` | $2.25 / - | GPT-Plus铂金版 | 0.45 | gpt-image-1 |
@@ -111,7 +111,7 @@
 | 42 | `ciyuan.fast` | $10 / - | GPT-不降智【稳定高缓】 | 2 | gpt-image-1 |
 | 43 | `cmetricy.xyz` | $10 / $0 | gpt 普通 | 2 | gpt-image-1 |
 | 44 | `cqwlapi.com` | $10 / - | GPT-image | 2 | gpt-image-1 |
-| 45 | `api.akko.space` | $12.5 / - | Codex Azure | 2.5 | gpt-image-1 |
+| 45 | `api.akko.space` | $12.5 / - | Codex Azure (AZ) | 2.5 | gpt-image-1 |
 | 46 | `vip.zen-ai.top` | $15 / $120 | default | 3 | gpt-image-1 |
 | 47 | `ai.nodeseek.in` | $20 / $40 | GPT-Pro | 2 | gpt-image-1 |
 | 48 | `api.networkcloak.xyz` | $25 / $50 | 【标准2K】-生图 | 5 | gpt-image-1 |

@@ -1,6 +1,6 @@
 # grok-imagine-image-2.0
 
-> 405 站提供 · 正常价 295 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（240 站公开充值价） · 推算，未对账
+> 406 站提供 · 正常价 295 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（240 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `liliapi.siphot.com` | ¥0.0036 | $0.0036 | 1 | grok ultra | grok-imagine-image-2.0 |
 | 2 | `sudobug.top` | ¥0.004 | $0.004 | 1 | Grok Heavy | grok-imagine-image-2.0 |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.004 | Nvidia | 0.1 | grok-imagine-image-2.0 |
-| 2 | `yzstudio.vip` | $0.006 | 正价grok heavy | 0.2 | grok- imagine-image-2.0 |
+| 2 | `yzstudio.vip` | $0.006 | 正价grok heavy (官转) | 0.2 | grok- imagine-image-2.0 |
 | 3 | `api.wopally.cn` | $0.0072 | grok｜0.09x | 0.09 | grok-imagine-image-2.0 |
 | 4 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image-2.0 |
 | 5 | `new.984275579.xyz` | $0.0075 | grok heavy | 0.15 | grok-imagine-image-2.0 |
@@ -120,4 +120,4 @@
 
 > 另有 5 站未列出。
 
-> 110 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 111 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

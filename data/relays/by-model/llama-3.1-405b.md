@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥3 | $3 / $3 | 1 | default | llama-3.1-405b |
 | 2 | `api.camel-hub.com` | ¥3.6 | $4.5 / $9 | 0.8 | default | llama-3.1-405b |
@@ -24,7 +24,7 @@
 | 12 | `or.mux.la` | ¥7.3 | $1 / $1 | 7.3 | default | nousresearch/hermes-3-llama-3.1-405b |
 | 13 | `api.34ku.com` | ¥7.8 | $7.8 / $15.6 | 1 | default | llama-3.1-405b |
 | 14 | `chat.cloudapi.vip` | ¥12 | $6 / $12 | 2 | svip | llama-3.1-405b |
-| 15 | `ai2.qiqiai.top` | ¥13.14 | $1.8 / $1.8 | 7.3 | 官方合作渠道 | nousresearch/hermes-3-llama-3.1-405b |
+| 15 | `ai2.qiqiai.top` | ¥13.14 | $1.8 / $1.8 | 7.3 | 官方合作渠道 (官转) | nousresearch/hermes-3-llama-3.1-405b |
 | 16 | `api.apipro.ai` | ¥16.8 | $2.4 / $4.8 | 7 | default | Llama-3.1-405B |
 | 17 | `api.openlux.ai` | ¥20.06 | $3 / $6 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
 | 18 | `api.relayrouter.ai` | ¥20.06 | $3 / $6 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $6 / $12 | default | 1 | llama-3.1-405b |
 | 2 | `aiyiwei.vip` | $6 / $12 | default | 1 | llama-3.1-405b |

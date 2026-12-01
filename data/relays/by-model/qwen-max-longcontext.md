@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.1725 | $0.1725 / $0.6885 | 1 | 阿里-官-key | qwen-max-longcontext |
 | 2 | `ai.mowen.vip` | ¥0.9693 | $0.145 / $0.58 | 6.68494 | default | qwen-max-longcontext |
@@ -17,10 +17,10 @@
 | 5 | `poloai.top` | ¥1.28 | $1.28 / $5.12 | 1 | qwen千问 | qwen-max-longcontext |
 | 6 | `poloapi.top` | ¥1.28 | $1.28 / $5.12 | 1 | qwen千问 | qwen-max-longcontext |
 | 7 | `magic666.top` | ¥1.68 | $1.68 / $6.72 | 1 | 国产模型 | qwen-max-longcontext |
-| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-max-longcontext |
-| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-max-longcontext |
+| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-max-longcontext |
+| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-max-longcontext |
 | 10 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-max-longcontext |
-| 11 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn | qwen-max-longcontext |
+| 11 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn (官转) | qwen-max-longcontext |
 | 12 | `kfcv50.link` | ¥2.857 | $2.8572 / $2.8572 | 1 | Domestic | qwen-max-longcontext |
 | 13 | `hy88.my` | ¥8.76 | $1.2 / $12 | 7.3 | qwen | qwen-max-longcontext |
 | 14 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-max-longcontext |

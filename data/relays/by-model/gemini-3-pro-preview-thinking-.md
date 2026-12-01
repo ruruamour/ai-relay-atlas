@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.openai-labs.com` | ¥2 | $2 / $12 | 1 | default | gemini-3-pro-preview-thinking-* |
 | 2 | `gpt777.top` | ¥3 | $3 / $18 | 1 | Gemini-VIP | gemini-3-pro-preview-thinking-* |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.rcouyi.com` | $2 / $12 | default | 1 | gemini-3-pro-preview-thinking-* |
 | 2 | `officesai.top` | $56 / $336 | Image绘图 4K | 1 | gemini-3-pro-preview-thinking-* |

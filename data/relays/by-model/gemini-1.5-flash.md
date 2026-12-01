@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `big.sbgpt.site` | ¥0.0375 | $0.0375 / $0.15 | 1 | gemini | gemini-1.5-flash |
 | 2 | `go.sbgpt.site` | ¥0.045 | $0.045 / $0.18 | 1 | gemini全模型 | gemini-1.5-flash |
@@ -26,8 +26,8 @@
 | 14 | `n.lconai.com` | ¥0.3 | $0.3 / $1.2 | 1 | B1 | gemini-1.5-flash-latest |
 | 15 | `new.gateway.icu` | ¥0.35 | $0.35 / $1.4 | 1 | default | gemini-1.5-flash |
 | 16 | `apiai.shop` | ¥0.36 | $0.3 / $1.2 | 1.2 | default | gemini-1.5-flash-latest |
-| 17 | `hightpm.aiearth.dev` | ¥0.365 | $0.05 / $0.2 | 7.3 | 官方直连-Azure-Claude-Gemini | gemini-1.5-flash-latest |
-| 18 | `api.wukong.support` | ¥0.45 | $0.45 / $1.8 | 1 | gemini官渠 | gemini-1.5-flash-latest |
+| 17 | `hightpm.aiearth.dev` | ¥0.365 | $0.05 / $0.2 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | gemini-1.5-flash-latest |
+| 18 | `api.wukong.support` | ¥0.45 | $0.45 / $1.8 | 1 | gemini官渠 (官转) | gemini-1.5-flash-latest |
 | 19 | `one.zhihuiapi.top` | ¥0.5475 | $0.075 / $0.3 | 7.3 | jy合作 | gemini-1.5-flash |
 | 20 | `ai.soruxgpt.com` | ¥0.7 | $0.7 / $2.8 | 1 | default | gemini-1.5-flash |
 | 21 | `api.hopeai.cc` | ¥0.7 | $0.7 / $2.8 | 1 | default | gemini-1.5-flash |
@@ -43,7 +43,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $0.065 / $0.26 | - | - | gemini-1.5-flash |
 | 2 | `chat-api4.087654.xyz` | $0.15 / $0.6 | default | 2 | gemini-1.5-flash |

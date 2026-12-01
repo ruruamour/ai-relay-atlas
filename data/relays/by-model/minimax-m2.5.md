@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `laysoai.com` | ¥0.06298 | $0.062985 / $0.366925 | 1 | MiniMax-1 | minimax-m2.5 |
 | 2 | `llmai.freebird2913.tech` | ¥0.066 | $0.22 / $0.88 | 0.3 | 其他渠道 | minimax-m2.5 |
@@ -27,7 +27,7 @@
 | 15 | `www.kamiapi.top` | ¥0.21 | $0.21 / $0.84 | 1 | 国模分组 | minimax-m2.5 |
 | 16 | `routerra.ai` | ¥0.2162 | $0.2162 / $0.8648 | 1 | default | Minimax-M2.5 |
 | 17 | `crowllm.com` | ¥0.25 | $0.25 / $1.19 | 1 | pro | minimax-m2.5 |
-| 18 | `xiaoqie.xyz` | ¥0.27 | $0.27 / $1.08 | 1 | OpenRouter官方线路 | minimax/minimax-m2.5 |
+| 18 | `xiaoqie.xyz` | ¥0.27 | $0.27 / $1.08 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m2.5 |
 | 19 | `api.amux.ai` | ¥0.3 | $0.3 / $1.2 | 1 | premium | MiniMax-M2.5 |
 | 20 | `api.tokenreply.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m2.5 |
 | 21 | `dev.api.dimleap.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M2.5 |
@@ -36,7 +36,7 @@
 | 24 | `feiniu-ai.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M2.5 |
 | 25 | `gptapi.app` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m2.5 |
 | 26 | `www.mrouter.com` | ¥0.3 | $0.3 / $1.2 | 1 | cn | MiniMax-M2.5 |
-| 27 | `ai.38yun.cn` | ¥0.315 | $0.315 / $1.26 | 1 | 官方全系稳定渠道 | minimax/minimax-m2.5 |
+| 27 | `ai.38yun.cn` | ¥0.315 | $0.315 / $1.26 | 1 | 官方全系稳定渠道 (官转) | minimax/minimax-m2.5 |
 | 28 | `api1.link-ai.cc` | ¥0.4 | $0.4 / $1.6 | 1 | 国产2折 | MiniMax-M2.5 |
 | 29 | `e-flowcode.cc` | ¥0.42 | $0.42 / $1.68 | 1 | 1_vip_china | MiniMax-M2.5 |
 | 30 | `ihonghu.com.cn` | ¥0.5475 | $0.075 / $0.3 | 7.3 | yuanli | MiniMax-M2.5 |
@@ -65,14 +65,14 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m2.5 |
 | 2 | `api.hy88.my` | $0.24 / $0.96 | minimax | 0.8 | MiniMax-M2.5 |
 | 3 | `ent.mmkg.cloud` | $0.3 / $1.2 | MiniMax | 1 | minimax-m2.5 |
 | 4 | `inferaichat.com` | $0.3 / $1.2 | auto分组 | 1 | minimax-m2.5 |
 | 5 | `pro.fan142.top` | $0.3 / $1.2 | coding api | 1 | MiniMaxAI/MiniMax-M2.5 |
-| 6 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 | 1.06 | minimax/minimax-m2.5 |
+| 6 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 (官转) | 1.06 | minimax/minimax-m2.5 |
 | 7 | `kukuai.ai` | $0.347427 / $1.38971 | 线路1 | 1 | minimax-m2.5 |
 | 8 | `sub.skypoem.top` | $0.378 / $1.512 | minimax | 0.18 | MiniMax-M2.5 |
 | 9 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:minimax-m2.5 |
@@ -83,7 +83,7 @@
 | 14 | `api.jiguang.me` | $1.47 / $5.88 | MiniMax | 0.7 | MiniMax-M2.5 |
 | 15 | `openclawroot.com` | $1.5 / $8 | default | 1 | MiniMax-M2.5 |
 | 16 | `api.lmuai.ai` | $1.575 / $6.3 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.5 |
-| 17 | `api.jucode.cn` | $1.995 / $7.98 | 国产模型 · 官方 | 0.95 | MiniMax-M2.5 |
+| 17 | `api.jucode.cn` | $1.995 / $7.98 | 国产模型 · 官方 (官转) | 0.95 | MiniMax-M2.5 |
 | 18 | `aiapihub.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
 | 19 | `aiyiwei.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
 | 20 | `anyaigc.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |

@@ -1,6 +1,6 @@
 # grok-4.6
 
-> 1323 站提供 · 正常价 869 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（599 站公开充值价） · 推算，未对账
+> 1327 站提供 · 正常价 872 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（601 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `origin.novai.su` | ¥0.03 | $0.03 / $0.03 | 1 | Auto | [次]grok-4.6 |
 | 2 | `allaitoken.com` | ¥0.06 | $0.06 / $0.18 | 1 | Grok | grok-4.6 |
@@ -25,9 +25,9 @@
 | 13 | `api.unorouter.com` | ¥0.1 | $0.1 / $0.3 | 1 | Grok-Build-duck-grok-4.6 | grok-4.6 |
 | 14 | `factory.pub` | ¥0.1 | $0.1 / $0.3 | 1 | Grok | grok-4.6 |
 | 15 | `linkapi.ai` | ¥0.1 | $0.1 / $0.3 | 1 | GrokBuild | grok-4.6 |
-| 16 | `rivoapi.com` | ¥0.1 | $0.1 / $0.3 | 1 | Grok 官方 | grok-4.6 |
+| 16 | `rivoapi.com` | ¥0.1 | $0.1 / $0.3 | 1 | Grok 官方 (官转) | grok-4.6 |
 | 17 | `1yapi.com` | ¥0.12 | $0.12 / $0.36 | 1 | grok-super | grok-4.6 |
-| 18 | `www.dogapi.cc` | ¥0.12 | $0.12 / $0.375 | 1 | cursor | grok-4.6 |
+| 18 | `www.dogapi.cc` | ¥0.12 | $0.12 / $0.375 | 1 | cursor (逆向) | grok-4.6 |
 | 19 | `api.banban.plus` | ¥0.1205 | $0.120548 / $0.361644 | 1 | D grok-super-heavy | grok-4.6 |
 | 20 | `moliapi.cloud` | ¥0.14 | $0.14 / $0.42 | 1 | grok | grok-4.6 |
 | 21 | `api9.bjhuiqu.net` | ¥0.15 | $0.15 / $0.75 | 1 | grok4.5 | grok-4.6 |
@@ -45,7 +45,7 @@
 | 33 | `ai.furry.vg` | ¥0.2 | $0.2 / $0.6 | 1 | Go Plan | go/grok-4.6 |
 | 34 | `ai.lgdfort.com` | ¥0.2 | $0.2 / $0.6 | 1 | Grok-Buid | grok-4.6 |
 | 35 | `aipaiai.cn` | ¥0.2 | $0.2 / $0.6 | 1 | Grok | grok-4.6 |
-| 36 | `api.68886868.xyz` | ¥0.2 | $0.2 / $0.6 | 1 | aws | grok-4.6 |
+| 36 | `api.68886868.xyz` | ¥0.2 | $0.2 / $0.6 | 1 | aws (AWS) | grok-4.6 |
 | 37 | `api.duckcoding.ai` | ¥0.2 | $0.2 / $0.6 | 1 | Grok Build | grok-4.6 |
 | 38 | `api.hk.toumingx.fun` | ¥0.2 | $0.2 / $0.6 | 1 | XAI-P1 | grok-4.6 |
 | 39 | `api.right.codes` | ¥0.2 | $0.2 / $0.6 | 1 | grok | grok-4.6 |
@@ -53,7 +53,7 @@
 | 41 | `api.zq4i.com` | ¥0.2 | $0.2 / $0.6 | 1 | grok-0.1倍率-官接号池 | grok-4.6 |
 | 42 | `api.zzswitch.com` | ¥0.2 | $0.2 / $0.6 | 1 | grok-heavy | grok-4.6 |
 | 43 | `apiddt.com` | ¥0.2 | $0.2 / $0.6 | 1 | Grok | grok-4.6 |
-| 44 | `ckff.dev` | ¥0.2 | $0.2 / $0.6 | 1 | aws | grok-4.6 |
+| 44 | `ckff.dev` | ¥0.2 | $0.2 / $0.6 | 1 | aws (AWS) | grok-4.6 |
 | 45 | `cn.jbbt.cc` | ¥0.2 | $0.2 / $0.6 | 1 | 专用grok | grok-4.6 |
 | 46 | `hk.getelucid.com` | ¥0.2 | $0.2 / $0.6 | 1 | 【X】grok-heavy | grok-4.6 |
 | 47 | `jbbtoken.cn` | ¥0.2 | $0.2 / $0.6 | 1 | 专用grok | grok-4.6 |
@@ -61,11 +61,11 @@
 | 49 | `nexaxis.ai` | ¥0.2 | $0.2 / $0.6 | 1 | Grok | grok-4.6 |
 | 50 | `reverix.ai` | ¥0.2 | $0.2 / $0.6 | 1 | default | grok-4.6 |
 
-> 另有 549 站未列出。
+> 另有 551 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kukuai.ai` | $0.021177 / $0.063531 | 线路20 | 1 | grok-4.6 |
 | 2 | `api.relaycore.cn` | $0.04 / $0.12 | grok-极速 | 0.02 | grok-4.6 |
@@ -80,7 +80,7 @@
 | 11 | `ai.mzlone.top` | $0.12 / $0.36 | Grok - 基础 | 0.06 | grok-4.6 |
 | 12 | `api.8888.name` | $0.12 / $0.36 | Grok | 0.06 | grok-4.6 |
 | 13 | `api.168box.xyz` | $0.16 / $0.48 | grok | 0.08 | grok-4.6 |
-| 14 | `api.socode.cc` | $0.16 / $0.48 | Grok-[Havry]  | 0.08 | grok-4.6 |
+| 14 | `api.socode.cc` | $0.16 / $0.48 | Grok-[Havry] | 0.08 | grok-4.6 |
 | 15 | `aipixapi.art` | $0.17 / $0.51 | grok-heavy | 0.085 | grok-4.6 |
 | 16 | `api.wopally.cn` | $0.18 / $0.54 | grok｜0.09x | 0.09 | grok-4.6 |
 | 17 | `newapi.relayport17.asia` | $0.18 / $0.54 | 不降智分组 | 0.09 | grok-4.6 |
@@ -89,7 +89,7 @@
 | 20 | `api.khaix.net` | $0.2 / $0.6 | Grok | 0.1 | grok-4.6 |
 | 21 | `api.robinsonai.shop` | $0.2 / $0.6 | Grok | 0.1 | grok-4.6 |
 | 22 | `api.text168.com` | $0.2 / $0.6 | Grok-heavy | 0.1 | grok-4.6 |
-| 23 | `api.zayuapi.com` | $0.2 / $0.6 | Grok-Cursor自营 | 0.1 | grok-4.6 |
+| 23 | `api.zayuapi.com` | $0.2 / $0.6 | Grok-Cursor自营 (逆向) | 0.1 | grok-4.6 |
 | 24 | `app.yylx.io` | $0.2 / $0.6 | X.AI Grok - 标准 | 0.1 | grok-4.6 |
 | 25 | `hhw1231.com` | $0.2 / $0.6 | Grok-heavy | 0.1 | grok-4.6 |
 | 26 | `kuai.dmxcode.com` | $0.2 / $0.6 | 按量-grok | 0.1 | grok-4.6 |
@@ -99,8 +99,8 @@
 | 30 | `salcara.top` | $0.22 / $0.66 | grok | 0.11 | grok-4.6 |
 | 31 | `api.biuapi.com` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.6 |
 | 32 | `api.opens.chat` | $0.24 / $0.72 | Grok-不降智 | 0.12 | grok-4.6 |
-| 33 | `api.relaylink.cloud` | $0.24 / $0.72 | claude kiro组 | 0.12 | grok-4.6 |
-| 34 | `hetune.top` | $0.24 / $0.72 | Grok-官方 | 0.12 | grok-4.6 |
+| 33 | `api.relaylink.cloud` | $0.24 / $0.72 | claude kiro组 (逆向) | 0.12 | grok-4.6 |
+| 34 | `hetune.top` | $0.24 / $0.72 | Grok-官方 (官转) | 0.12 | grok-4.6 |
 | 35 | `ican-gpt.com` | $0.24 / $0.72 | Super Grok Heavy Grok 4.7 | 0.12 | grok-4.6 |
 | 36 | `kedaya.ai` | $0.24 / $0.72 | Grok「Ultra」 | 0.12 | grok-4.6 |
 | 37 | `o10.top` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.6 |
@@ -118,6 +118,6 @@
 | 49 | `aus.aivra.lat` | $0.26 / $0.78 | Grok 会员 | 0.13 | grok-4.6 |
 | 50 | `sub.callai.one` | $0.26 / $0.78 | grok heavy | 0.13 | grok-4.6 |
 
-> 另有 220 站未列出。
+> 另有 221 站未列出。
 
-> 454 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 455 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

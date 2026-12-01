@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `aizzz.vip` | ¥0.84 | $2.1 / $4.2 | 0.4 | default | gpt-4-0613 |
 | 2 | `kuaipao.ai` | ¥0.84 | $2.1 / $4.2 | 0.4 | default | gpt-4-0613 |
@@ -19,25 +19,25 @@
 | 7 | `comput.chat` | ¥3 | $3 / $6 | 1 | default | gpt-4-0613 |
 | 8 | `opus.v1api.cc` | ¥4 | $5 / $20 | 0.8 | default | gpt-4 |
 | 9 | `xh.v1api.cc` | ¥4 | $5 / $20 | 0.8 | default | gpt-4 |
-| 10 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure | gpt-4-32k |
+| 10 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure (AZ) | gpt-4-32k |
 | 11 | `paw.v1chat.cc` | ¥5 | $5 / $20 | 1 | default | gpt-4 |
 | 12 | `vg.v1api.cc` | ¥5 | $5 / $20 | 1 | default | gpt-4 |
 | 13 | `webapi.xjai.cc` | ¥7.5 | $2.5 / $5 | 3 | default | gpt-4-all |
 | 14 | `api.ifopen.ai` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-4-all |
 | 15 | `api2.aigcbest.top` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-4-all |
-| 16 | `api.hoxkai.top` | ¥10 | $10 / $40 | 1 | openai-az | gpt-4-32k |
+| 16 | `api.hoxkai.top` | ¥10 | $10 / $40 | 1 | openai-az (AZ) | gpt-4-32k |
 | 17 | `dn.v1api.cc` | ¥10 | $10 / $10 | 1 | default | net-gpt-4 |
 | 18 | `i-sh.v1api.cc` | ¥10 | $10 / $20 | 1 | gpt | gpt-4-0613 |
 | 19 | `i.v1api.cc` | ¥10 | $10 / $20 | 1 | default | gpt-4-0613 |
 | 20 | `monking.ai` | ¥10.5 | $10.5 / $21 | 1 | codex-Pro | gpt-4 |
-| 21 | `open.xiaojingai.com` | ¥12 | $12 / $24 | 1 | Reverse | gpt-4 |
-| 22 | `big.sbgpt.site` | ¥14.4 | $14.4 / $28.8 | 1 | az-0.4 | gpt-4 |
+| 21 | `open.xiaojingai.com` | ¥12 | $12 / $24 | 1 | Reverse (逆向) | gpt-4 |
+| 22 | `big.sbgpt.site` | ¥14.4 | $14.4 / $28.8 | 1 | az-0.4 (AZ) | gpt-4 |
 | 23 | `getgoapi.com` | ¥14.4 | $2 / $8 | 7.2 | default | gpt-4-32k |
-| 24 | `go.sbgpt.site` | ¥14.4 | $14.4 / $28.8 | 1 | az-3 | gpt-4 |
+| 24 | `go.sbgpt.site` | ¥14.4 | $14.4 / $28.8 | 1 | az-3 (AZ) | gpt-4 |
 | 25 | `api.aliyunfuwu.top` | ¥15 | $15 / $30 | 1 | relay | gpt-4 |
 | 26 | `api.xhuoai.com` | ¥15 | $10 / $10 | 1.5 | default | net-gpt-4 |
 | 27 | `api.zyai.online` | ¥15 | $15 / $30 | 1 | mini | gpt-4 |
-| 28 | `new.gateway.icu` | ¥15 | $15 / $30 | 1 | reverse | gpt-4 |
+| 28 | `new.gateway.icu` | ¥15 | $15 / $30 | 1 | reverse (逆向) | gpt-4 |
 | 29 | `newapi.link` | ¥15 | $15 / $30 | 1 | default | gpt-4 |
 | 30 | `yun.v1api.cc` | ¥15 | $10 / $10 | 1.5 | default | net-gpt-4 |
 | 31 | `api.camel-hub.com` | ¥18 | $22.5 / $45 | 0.8 | default | gpt-4 |
@@ -50,14 +50,14 @@
 | 38 | `kfcv50.link` | ¥24 | $24 / $48 | 1 | pure_az | gpt-4 |
 | 39 | `test-ssl.bltcy.ai` | ¥24 | $24 / $48 | 1 | vip | gpt-4 |
 | 40 | `xinsuanai.com` | ¥24 | $24 / $48 | 1 | default | gpt-4-all |
-| 41 | `ai.soruxgpt.com` | ¥27 | $27 / $54 | 1 | azure-low | gpt-4 |
+| 41 | `ai.soruxgpt.com` | ¥27 | $27 / $54 | 1 | azure-low (AZ) | gpt-4 |
 | 42 | `cnapi.kksj.org` | ¥27 | $27 / $54 | 1 | default | gpt-4 |
 | 43 | `ai.comfly.org` | ¥28.8 | $24 / $48 | 1.2 | vip | gpt-4-0314 |
-| 44 | `layso.ai` | ¥29.25 | $29.25 / $58.5 | 1 | Azure-Gpt-1 | gpt-4 |
+| 44 | `layso.ai` | ¥29.25 | $29.25 / $58.5 | 1 | Azure-Gpt-1 (AZ) | gpt-4 |
 | 45 | `123api.co` | ¥30 | $30 / $60 | 1 | default | gpt-4-0613 |
 | 46 | `aizex.top` | ¥30 | $30 / $60 | 1 | default | gpt-4 |
 | 47 | `api.132999.xyz` | ¥30 | $15 / $30 | 2 | default | gpt-4 |
-| 48 | `api.aiskt.com` | ¥30 | $30 / $60 | 1 | azure1 | gpt-4-0613 |
+| 48 | `api.aiskt.com` | ¥30 | $30 / $60 | 1 | azure1 (AZ) | gpt-4-0613 |
 | 49 | `api.chatgptid.net` | ¥30 | $60 / $120 | 0.5 | default | gpt-4 |
 | 50 | `api.eido.top` | ¥30 | $30 / $60 | 1 | default | gpt-4 |
 
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `s169.bjhuiqu.net` | $1.8 / $3.6 | pro | 0.06 | gpt-4 |
 | 2 | `happyapi.org` | $2.5 / $8 | default | 1 | gpt-4 |
@@ -74,7 +74,7 @@
 | 5 | `test-sub2.sjapi.top` | $4.5 / $9 | plus | 0.15 | gpt-4 |
 | 6 | `aixhub.shop` | $5.1 / $10.2 | Codex 混合池子 | 0.17 | gpt-4 |
 | 7 | `saletoken.org` | $6 / $12 | CODEX-pro | 0.2 | gpt-4 |
-| 8 | `sub2api.hyl2api.com` | $6 / $12 | GPT  | 0.2 | gpt-4 |
+| 8 | `sub2api.hyl2api.com` | $6 / $12 | GPT | 0.2 | gpt-4 |
 | 9 | `api.geniuscoder.net` | $7.5 / $15 | gpt优惠 | 0.25 | gpt-4 |
 | 10 | `supersubscribe689.com` | $15 / $30 | chatgpt美区版 | 0.5 | gpt-4 |
 | 11 | `api.zhimigy.cn` | $21 / $42 | pro | 0.7 | gpt-4 |

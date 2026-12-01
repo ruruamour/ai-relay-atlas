@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.09 | 1 | SiliconFlow | FunAudioLLM/SenseVoiceSmall |
 | 2 | `api.luoqianyi.qzz.io` | ¥0.5 | $1 / $1 | 0.5 | default | FunAudioLLM/SenseVoiceSmall |

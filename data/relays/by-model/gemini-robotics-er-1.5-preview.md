@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.yuboar.com` | ¥0.3 | $0.3 / $2.5 | 1 | Gemini | gemini-robotics-er-1.5-preview |
 | 2 | `cf-api.o1key.com` | ¥0.3 | $0.3 / - | 1 | - | gemini-robotics-er-1.5-preview |
@@ -17,13 +17,13 @@
 | 5 | `www.micuapi.ai` | ¥0.3 | $0.3 / $3 | 1 | - | gemini-robotics-er-1.5-preview |
 | 6 | `8s.hk` | ¥0.6 | $0.6 / $5.004 | 1 | 全模型自动 | gemini-robotics-er-1.5-preview |
 | 7 | `zen-ai.top` | ¥0.6 | $0.6 / $4.99998 | 1 | 优质gemini | gemini-robotics-er-1.5-preview |
-| 8 | `test-api.apiqik.online` | ¥0.714 | $0.102 / $0.85 | 7 | vertex/sp/gemini | gemini-robotics-er-1.5-preview |
+| 8 | `test-api.apiqik.online` | ¥0.714 | $0.102 / $0.85 | 7 | vertex/sp/gemini (GCP) | gemini-robotics-er-1.5-preview |
 | 9 | `kelaiapi.cc` | ¥0.75 | $0.75 / $6.25 | 1 | Gemini | gemini-robotics-er-1.5-preview |
 | 10 | `mgrouter.com` | ¥0.816 | $0.12 / $1 | 6.8 | Gemini-原厂标准版-4折 | gemini-robotics-er-1.5-preview |
 | 11 | `api.4xapi.com` | ¥1.533 | $0.21 / $2.1 | 7.3 | gemini-官转 | gemini-robotics-er-1.5-preview |
 | 12 | `ai2.qiqiai.top` | ¥1.643 | $0.225 / $1.875 | 7.3 | gemini画图 | gemini-robotics-er-1.5-preview |
 | 13 | `airouter.org` | ¥2.04 | $2.04 / $17 | 1 | svip | gemini-robotics-er-1.5-preview |
-| 14 | `console.qqqrouter.ai` | ¥2.1 | $0.3 / $3 | 7 | Gemini_Vertex直连 | gemini-robotics-er-1.5-preview |
+| 14 | `console.qqqrouter.ai` | ¥2.1 | $0.3 / $3 | 7 | Gemini_Vertex直连 (GCP) | gemini-robotics-er-1.5-preview |
 | 15 | `api.bianxie.ai` | ¥2.19 | $0.3 / $2.502 | 7.3 | default | gemini-robotics-er-1.5-preview |
 | 16 | `api.bianxieai.com` | ¥2.19 | $0.3 / $2.502 | 7.3 | default | gemini-robotics-er-1.5-preview |
 | 17 | `api.qhhengxin.top` | ¥2.19 | $0.3 / $2.5 | 7.3 | default | gemini-robotics-er-1.5-preview |
@@ -33,12 +33,12 @@
 | 21 | `seedrouter.net` | ¥2.19 | $0.3 / $2.5 | 7.3 | default | gemini-robotics-er-1.5-preview |
 | 22 | `xytoken.top` | ¥2.19 | $0.3 / $2.5 | 7.3 | default | gemini-robotics-er-1.5-preview |
 | 23 | `us.pomoai.xyz` | ¥4.38 | $0.6 / $5 | 7.3 | gemini-官转-stable | gemini-robotics-er-1.5-preview |
-| 24 | `m78.newapi.botcf.com` | ¥4.77 | $0.6534 / $6.534 | 7.3 | 😡Gemini-Vertex | gemini-robotics-er-1.5-preview |
+| 24 | `m78.newapi.botcf.com` | ¥4.77 | $0.6534 / $6.534 | 7.3 | 😡Gemini-Vertex (GCP) | gemini-robotics-er-1.5-preview |
 | 25 | `api2.4xapi.com` | ¥8.76 | $1.2 / $12 | 7.3 | Gemini-官转 | gemini-robotics-er-1.5-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $8.4 / $84 | Image绘图 4K | 1 | gemini-robotics-er-1.5-preview |
 | 2 | `api.rcouyi.com` | $60 / $240 | default | 1 | gemini-robotics-er-1.5-preview |

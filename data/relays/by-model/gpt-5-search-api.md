@@ -8,18 +8,18 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `aizzz.vip` | ¥0.25 | $0.625 / $5 | 0.4 | default | gpt-5-search-api |
 | 2 | `kuaipao.ai` | ¥0.25 | $0.625 / $5 | 0.4 | default | gpt-5-search-api |
 | 3 | `ai-one.vip` | ¥0.3125 | $0.625 / $5 | 0.5 | default | gpt-5-search-api |
 | 4 | `kfcv50.link` | ¥1 | $1 / $8 | 1 | pure_az | gpt-5-search-api |
 | 5 | `xinsuanai.com` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5-search-api |
-| 6 | `api.aiskt.com` | ¥1.875 | $1.875 / $15 | 1 | azureqy | gpt-5-search-api |
+| 6 | `api.aiskt.com` | ¥1.875 | $1.875 / $15 | 1 | azureqy (AZ) | gpt-5-search-api |
 | 7 | `api.34ku.com` | ¥1.95 | $1.95 / $15.6 | 1 | default | gpt-5-search-api |
 | 8 | `147ai.online` | ¥2 | $2.5 / $20 | 0.8 | default | gpt-5-search-api |
-| 9 | `deepkey.top` | ¥2.25 | $2.25 / $11.25 | 1 | gpt-azure-18 | gpt-5-search-api |
-| 10 | `gpt777.top` | ¥2.5 | $2.5 / $20 | 1 | Azure | gpt-5-search-api |
+| 9 | `deepkey.top` | ¥2.25 | $2.25 / $11.25 | 1 | gpt-azure-18 (AZ) | gpt-5-search-api |
+| 10 | `gpt777.top` | ¥2.5 | $2.5 / $20 | 1 | Azure (AZ) | gpt-5-search-api |
 | 11 | `api.bltcy.ai` | ¥3.75 | $3.75 / $30 | 1 | ssvip | gpt-5-search-api |
 | 12 | `apilio.ai` | ¥3.75 | $3.75 / $30 | 1 | ssvip | gpt-5-search-api |
 | 13 | `test-ssl.bltcy.ai` | ¥3.75 | $3.75 / $30 | 1 | ssvip | gpt-5-search-api |
@@ -30,7 +30,7 @@
 | 18 | `api.openlux.ai` | ¥4.917 | $0.7353 / $5.8824 | 6.68752 | Openai-Gpt-1 | gpt-5-search-api |
 | 19 | `api.relayrouter.ai` | ¥4.917 | $0.7353 / $5.8824 | 6.68752 | Openai-Gpt-1 | gpt-5-search-api |
 | 20 | `openlux.zhongzhuan.chat` | ¥4.917 | $0.7353 / $5.8824 | 6.68752 | Openai-Gpt-1 | gpt-5-search-api |
-| 21 | `api.qiqiai.top` | ¥5 | $2.5 / $20 | 2 | Claude / OpenAI 官方 | gpt-5-search-api |
+| 21 | `api.qiqiai.top` | ¥5 | $2.5 / $20 | 2 | Claude / OpenAI 官方 (官转) | gpt-5-search-api |
 | 22 | `i-sh.v1api.cc` | ¥5 | $5 / $40 | 1 | gpt官 | gpt-5-search-api |
 | 23 | `i.v1api.cc` | ¥5 | $5 / $40 | 1 | gpt官 | gpt-5-search-api |
 | 24 | `ai.t8star.org` | ¥5.062 | $3.75 / $30 | 1.35 | ssvip | gpt-5-search-api |
@@ -65,20 +65,20 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.125 / $1 | Nvidia | 0.1 | gpt-5-search-api |
 | 2 | `api.socode.cc` | $0.125 / $1 | GPT[Main] | 0.1 | gpt-5-search-api |
 | 3 | `test-sub2.sjapi.top` | $0.1875 / $1.5 | plus | 0.15 | gpt-5-search-api |
 | 4 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5-search-api |
 | 5 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5-search-api |
-| 6 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT  | 0.2 | gpt-5-search-api |
+| 6 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5-search-api |
 | 7 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5-search-api |
 | 8 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5-search-api |
 | 9 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5-search-api |
 | 10 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5-search-api |
 | 11 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5-search-api |
-| 12 | `api.akko.space` | $3.125 / $25 | Codex Azure | 2.5 | gpt-5-search-api |
+| 12 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5-search-api |
 | 13 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5-search-api |
 | 14 | `aiapihub.cloud` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
 | 15 | `aiyiwei.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |

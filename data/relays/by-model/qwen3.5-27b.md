@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | Qwen3.5-27B |
 | 2 | `tokenflowsolution.com` | ¥0.09 | $0.09 / $0.72 | 1 | 国模通用 | qwen3.5-27b |
@@ -17,16 +17,16 @@
 | 5 | `newapi.prorisehub.com` | ¥0.15 | $0.15 / $1.2 | 1 | 海外国产编程模 | qwen3.5-27b |
 | 6 | `apijing.com` | ¥0.195 | $0.195 / $1.56 | 1 | default | qwen/qwen3.5-27b |
 | 7 | `rockapi.ai` | ¥0.21 | $0.21 / $1.68 | 1 | 0.7x | qwen3.5-27b |
-| 8 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $2.6 | 1 | OpenRouter官方线路 | qwen/qwen3.5-27b |
+| 8 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $2.6 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.5-27b |
 | 9 | `llm.kagu.one` | ¥0.3139 | $0.043 / $0.344 | 7.3 | 大杂烩 | qwen/qwen3.5-27b |
 | 10 | `aifast.site` | ¥0.36 | $0.36 / $2.88 | 1 | 国产文本 | qwen3.5-27b |
-| 11 | `platform.anyrouter.ai` | ¥0.36 | $0.36 / $2.88 | 1 | official_cn | qwen3.5-27b |
+| 11 | `platform.anyrouter.ai` | ¥0.36 | $0.36 / $2.88 | 1 | official_cn (官转) | qwen3.5-27b |
 | 12 | `gpt777.top` | ¥0.48 | $0.48 / $1.44 | 1 | opensource | Qwen/Qwen3.5-27B |
 | 13 | `open.xiaojingai.com` | ¥0.54 | $0.54 / $4.32 | 1 | Ali_Advanced | qwen3.5-27b |
 | 14 | `open.cherryin.ai` | ¥0.5811 | $0.085714 / $0.685712 | 6.78 | default | qwen/qwen3.5-27b |
 | 15 | `hk.moleapi.com` | ¥0.5848 | $0.086 / $0.688 | 6.8 | default | qwen3.5-27b |
-| 16 | `coneverse.com` | ¥0.6 | $0.6 / $4.8 | 1 | qwen-official | qwen3.5-27b |
-| 17 | `infistar.ai` | ¥0.6 | $0.6 / $4.8 | 1 | qwen-official | qwen3.5-27b |
+| 16 | `coneverse.com` | ¥0.6 | $0.6 / $4.8 | 1 | qwen-official (官转) | qwen3.5-27b |
+| 17 | `infistar.ai` | ¥0.6 | $0.6 / $4.8 | 1 | qwen-official (官转) | qwen3.5-27b |
 | 18 | `keypool.space` | ¥0.6 | $0.6 / $4.8 | 1 | vip | qwen3.5-27b |
 | 19 | `new.foxi-api.cn` | ¥0.6 | $0.6 / $4.8 | 1 | default | qwen3.5-27b |
 | 20 | `www.nuwaflux.com` | ¥0.6 | $0.6 / $4.8 | 1 | 国产模型专线 | qwen3.5-27b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.6 / $4.8 | default | 1 | qwen3.5-27b |
 | 2 | `aiyiwei.vip` | $0.6 / $4.8 | default | 1 | qwen3.5-27b |

@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.2 | $0.2 / $0.88 | 1 | default | qwen/qwen3-vl-235b-a22b-instruct |
-| 2 | `xiaoqie.xyz` | ¥0.21 | $0.21 / $1.9 | 1 | OpenRouter官方线路 | qwen/qwen3-vl-235b-a22b-instruct |
+| 2 | `xiaoqie.xyz` | ¥0.21 | $0.21 / $1.9 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-vl-235b-a22b-instruct |
 | 3 | `laysoai.com` | ¥0.28 | $0.28 / $1.12 | 1 | Alibaba-1 | qwen3-vl-235b-a22b-instruct |
 | 4 | `api.zyai.online` | ¥1 | $1 / $4 | 1 | mini | qwen3-vl-235b-a22b-instruct |
 | 5 | `ai.mowen.vip` | ¥1.003 | $0.15 / $0.75 | 6.68494 | default | Qwen3-VL-235B-A22B-Instruct |
 | 6 | `llm.kagu.one` | ¥1.048 | $0.1435 / $0.5735 | 7.3 | 大杂烩 | qwen/qwen3-vl-235b-a22b-instruct |
 | 7 | `runapi.co` | ¥1.096 | $0.1624 / $0.6496 | 6.75 | default | qwen3-vl-235b-a22b-instruct |
 | 8 | `aifast.site` | ¥1.2 | $1.2 / $4.8 | 1 | 国产文本 | qwen3-vl-235b-a22b-instruct |
-| 9 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn | qwen3-vl-235b-a22b-instruct |
+| 9 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn (官转) | qwen3-vl-235b-a22b-instruct |
 | 10 | `api.camel-hub.cn` | ¥1.2 | $1.5 / $6 | 0.8 | default | qwen3-vl-235b-a22b-instruct |
 | 11 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | qwen3-vl-235b-a22b-instruct |
 | 12 | `api.kr777.top` | ¥1.2 | $1.5 / $6 | 0.8 | default | qwen3-vl-235b-a22b-instruct |
@@ -40,7 +40,7 @@
 | 28 | `hk.moleapi.com` | ¥2.04 | $0.3 / $1.2 | 6.8 | default | qwen3-vl-235b-a22b-instruct |
 | 29 | `ai.191800.xyz` | ¥2.19 | $0.3 / $1.5 | 7.3 | 魔搭 | Qwen/Qwen3-VL-235B-A22B-Instruct |
 | 30 | `api.tacklekey.com` | ¥2.358 | $0.323077 / $2.92308 | 7.3 | default | qwen/qwen3-vl-235b-a22b-instruct |
-| 31 | `ai2.qiqiai.top` | ¥2.628 | $0.36 / $1.584 | 7.3 | 官方合作渠道 | qwen/qwen3-vl-235b-a22b-instruct |
+| 31 | `ai2.qiqiai.top` | ¥2.628 | $0.36 / $1.584 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-vl-235b-a22b-instruct |
 | 32 | `api.orcarouter.ai` | ¥2.92 | $0.4 / $1.6 | 7.3 | vip | qwen/qwen3-vl-235b-a22b-instruct |
 | 33 | `www.hohoapi.com` | ¥3.12 | $1.04 / $4.16 | 3 | qwen | qwen3-vl-235b-a22b-instruct |
 | 34 | `open-test.xiaojingai.com` | ¥4.106 | $0.5625 / $2.25 | 7.3 | codex2 | qwen3-vl-235b-a22b-instruct |
@@ -48,14 +48,14 @@
 | 36 | `api.ai-gaochao.cn` | ¥7.3 | $1 / $4 | 7.3 | guo_chan | qwen3-vl-235b-a22b-instruct |
 | 37 | `apius.shubiaobiao.cn` | ¥7.3 | $1 / $4 | 7.3 | guo_chan | qwen3-vl-235b-a22b-instruct |
 | 38 | `hy88.my` | ¥8.76 | $1.2 / $4.8 | 7.3 | qwen | qwen3-vl-235b-a22b-instruct |
-| 39 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise | qwen3-vl-235b-a22b-instruct |
-| 40 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise | qwen3-vl-235b-a22b-instruct |
+| 39 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-vl-235b-a22b-instruct |
+| 40 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-vl-235b-a22b-instruct |
 | 41 | `api.wapq.cn` | ¥14.6 | $2 / $2 | 7.3 | 华为glm | qwen3_vl_235b_a22b_instruct |
 | 42 | `1sapi.com` | ¥16.43 | $2.25 / $9 | 7.3 | qwen | qwen3-vl-235b-a22b-instruct |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $8 | default | 1 | qwen3-vl-235b-a22b-instruct |
 | 2 | `aiyiwei.vip` | $2 / $8 | default | 1 | qwen3-vl-235b-a22b-instruct |

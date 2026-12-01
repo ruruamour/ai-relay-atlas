@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.15 | $0.15 / $0.6 | 1 | relay | meta/muse-glimmer-30b |
-| 2 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 | meta/muse-glimmer-30b |
+| 2 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 (官转) | meta/muse-glimmer-30b |
 | 3 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | meta/muse-glimmer-30b |
 | 4 | `api.pie-xian.com` | ¥0.73 | $0.1 / $0.3 | 7.3 | 无限制 | muse-glimmer-30b |
 | 5 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | meta/muse-glimmer-30b |

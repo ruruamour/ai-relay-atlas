@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `wcnbai.com` | ¥0.1 | $0.1 / $0.4 | 1 | - | gemini-2.5-flash-preview-09-2025 |
 | 2 | `api.eido.top` | ¥0.15 | $0.15 / $1.26 | 1 | default | gemini-2.5-flash-preview-09-2025 |
@@ -32,8 +32,8 @@
 | 20 | `api.hoxkai.top` | ¥1.2 | $1.2 / $10 | 1 | gemini-svip | gemini-2.5-flash-preview-09-2025 |
 | 21 | `getgoapi.com` | ¥1.728 | $0.24 / $2 | 7.2 | default | gemini-2.5-flash-preview-09-2025 |
 | 22 | `api.apib.ai` | ¥2.1 | $0.3 / $2.499 | 7 | - | gemini-2.5-flash-preview-09-2025 |
-| 23 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $17.535 | 1 | enterprise | gemini-2.5-flash-preview-09-2025 |
-| 24 | `yutoapi.com` | ¥2.1 | $2.1 / $17.535 | 1 | enterprise | gemini-2.5-flash-preview-09-2025 |
+| 23 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $17.535 | 1 | enterprise (官转) | gemini-2.5-flash-preview-09-2025 |
+| 24 | `yutoapi.com` | ¥2.1 | $2.1 / $17.535 | 1 | enterprise (官转) | gemini-2.5-flash-preview-09-2025 |
 | 25 | `api.bianxie.ai` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-09-2025 |
 | 26 | `api.bianxieai.com` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-09-2025 |
 | 27 | `api.ysaikeji.cn` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-09-2025 |
@@ -44,7 +44,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $0.15 / $1.2 | - | - | gemini-2.5-flash-preview-09-2025 |
 | 2 | `api.rcouyi.com` | $0.3 / $2.5 | default | 1 | gemini-2.5-flash-preview-09-2025 |

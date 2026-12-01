@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.wanapis.com` | ¥0.1 | $0.1 / $0.4 | 1 | default | gemini-embedding-2-preview |
 | 2 | `rockapi.ai` | ¥0.14 | $0.14 / $0.0000007 | 1 | 0.7x | gemini-embedding-2-preview |
@@ -38,7 +38,7 @@
 | 26 | `api.qiqiai.top` | ¥0.54 | $0.27 / $0.81 | 2 | as | gemini-embedding-2-preview |
 | 27 | `hboom.ai` | ¥0.544 | $0.08 / $0.32 | 6.8 | Gemini-Mid | gemini-embedding-2-preview |
 | 28 | `hk.hbapis.com` | ¥0.544 | $0.08 / $0.32 | 6.8 | Gemini-Mid | gemini-embedding-2-preview |
-| 29 | `api.yourapi.cn` | ¥0.57 | $0.57 / $1.71 | 1 | 企业池-gemini-官key | gemini-embedding-2-preview |
+| 29 | `api.yourapi.cn` | ¥0.57 | $0.57 / $1.71 | 1 | 企业池-gemini-官key (官转) | gemini-embedding-2-preview |
 | 30 | `api.openlux.ai` | ¥0.5901 | $0.088236 / $0.352944 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
 | 31 | `api.relayrouter.ai` | ¥0.5901 | $0.088236 / $0.352944 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
 | 32 | `openlux.zhongzhuan.chat` | ¥0.5901 | $0.088236 / $0.352944 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
@@ -59,13 +59,13 @@
 | 47 | `www.xiaoruiera.top` | ¥0.6491 | $0.0970596 / $0.388238 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
 | 48 | `yunwu.org` | ¥0.6609 | $0.0988243 / $0.395297 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
 | 49 | `v2.cloudmist.cloud` | ¥0.6786 | $0.101471 / $0.405886 | 6.68752 | Aistudio-Gemini-3 | gemini-embedding-2-preview |
-| 50 | `ocean-way.top` | ¥0.69 | $0.69 / $2.07 | 1 | Gemini_Vertex | gemini-embedding-2-preview |
+| 50 | `ocean-way.top` | ¥0.69 | $0.69 / $2.07 | 1 | Gemini_Vertex (GCP) | gemini-embedding-2-preview |
 
 > 另有 65 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `levelup.mom` | $0.05 / $0 | Gemini 满血号池 | 0.25 | gemini-embedding-2-preview |
 | 2 | `lobe.zen-ai.top` | $0.2 / $0.8 | qy | 1 | gemini-embedding-2-preview |
@@ -81,7 +81,7 @@
 | 12 | `yuli.host` | $0.48 / $1.92 | 优质gemini | 2.4 | gemini-embedding-2-preview |
 | 13 | `vip.zen-ai.top` | $4 / $16 | studio | 20 | gemini-embedding-2-preview |
 | 14 | `officesai.top` | $8.4 / $25.2 | Image绘图 4K | 1 | gemini-embedding-2-preview |
-| 15 | `wish.sillydream.top` | $24 / $24 | Vertex | 3 | gemini-embedding-2-preview |
+| 15 | `wish.sillydream.top` | $24 / $24 | Vertex (GCP) | 3 | gemini-embedding-2-preview |
 | 16 | `api.rcouyi.com` | $60 / $60 | default | 1 | gemini-embedding-2-preview |
 
 > 42 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

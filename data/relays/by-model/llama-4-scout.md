@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.yunai.link` | ¥0.056 | $0.056 / $0.1764 | 1 | mix | llama-4-scout |
 | 2 | `apijing.com` | ¥0.1 | $0.1 / $0.3 | 1 | default | meta-llama/llama-4-scout |
-| 3 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.3 | 1 | OpenRouter官方线路 | meta-llama/llama-4-scout |
+| 3 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.3 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-4-scout |
 | 4 | `jiugx.com` | ¥0.11 | $0.11 / $0.33 | 1 | vip | meta-llama/llama-4-scout |
 | 5 | `api.bltcy.ai` | ¥0.3 | $0.3 / $0.945 | 1 | default | llama-4-scout |
 | 6 | `api.34ku.com` | ¥0.39 | $0.39 / $1.2285 | 1 | default | llama-4-scout |
@@ -22,7 +22,7 @@
 | 10 | `api.openai-labs.com` | ¥0.75 | $0.75 / $3 | 1 | geminicli | llama-4-scout |
 | 11 | `www.hohoapi.com` | ¥0.78 | $0.26 / $0.819 | 3 | default | llama-4-scout |
 | 12 | `runapi.co` | ¥0.81 | $0.12 / $0.45 | 6.75 | default | meta-llama/llama-4-scout |
-| 13 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.54 | 7.3 | 官方合作渠道 | meta-llama/llama-4-scout |
+| 13 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.54 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-4-scout |
 | 14 | `api.apipro.ai` | ¥1.4 | $0.2 / $0.8 | 7 | default | llama-4-scout |
 | 15 | `keypool.space` | ¥2.5 | $2.5 / $10 | 1 | default | meta-llama/llama-4-scout |
 | 16 | `xinsuanai.com` | ¥2.5 | $2.5 / $10 | 1 | default | meta-llama/llama-4-scout |
@@ -36,7 +36,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2.5 / $10 | default | 1 | llama-4-scout |
 

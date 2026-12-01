@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.hopeplay.online` | ¥0.8 | $0.8 / $4.8 | 1 | Gemini | gemini-pro-latest |
 | 2 | `new.gateway.icu` | ¥1 | $1 / $3 | 1 | default | gemini-pro |
@@ -28,24 +28,24 @@
 | 16 | `i.v1api.cc` | ¥2 | $2 / $8 | 1 | default | gemini-pro |
 | 17 | `newapi.tu-zi.com` | ¥2 | $2 / $6 | 1 | default | gemini-pro |
 | 18 | `www.micuapi.ai` | ¥2 | $2 / $6 | 1 | - | gemini-pro |
-| 19 | `xiaoqie.xyz` | ¥2 | $2 / $10 | 1 | OpenRouter官方线路 | ~google/gemini-pro-latest |
+| 19 | `xiaoqie.xyz` | ¥2 | $2 / $10 | 1 | OpenRouter官方线路 (官转) | ~google/gemini-pro-latest |
 | 20 | `8s.hk` | ¥2.5 | $2.5 / $20 | 1 | 全模型自动 | gemini-pro |
 | 21 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $20 | 0.5 | default | gemini-pro |
 | 22 | `zen-ai.top` | ¥2.5 | $2.5 / $20 | 1 | 优质gemini | gemini-pro-latest |
 | 23 | `api.34ku.com` | ¥2.6 | $2.6 / $10.4 | 1 | default | gemini-pro |
-| 24 | `test-api.apiqik.online` | ¥2.975 | $0.425 / $3.4 | 7 | vertex/sp/gemini | gemini-pro-latest |
+| 24 | `test-api.apiqik.online` | ¥2.975 | $0.425 / $3.4 | 7 | vertex/sp/gemini (GCP) | gemini-pro-latest |
 | 25 | `hboom.ai` | ¥3.4 | $0.5 / $4 | 6.8 | Gemini-Mid | gemini-pro-latest |
 | 26 | `hk.hbapis.com` | ¥3.4 | $0.5 / $4 | 6.8 | Gemini-Mid | gemini-pro-latest |
 | 27 | `layso.ai` | ¥3.413 | $3.4125 / $27.3 | 1 | Aistudio-Gemini-2 | gemini-pro-latest |
 | 28 | `gpt-api.soruxgpt.com` | ¥3.8 | $1.9 / $7.6 | 2 | vip | gemini-pro |
 | 29 | `api.xi-ai.cn` | ¥4 | $4 / $24 | 1 | 优惠模型 | gemini-pro-latest |
 | 30 | `api.cloudpass.space` | ¥4.08 | $4 / $24 | 1.02 | gemini官转 | gemini-pro-latest |
-| 31 | `botcf.com` | ¥4.4 | $4.4 / $26.4 | 1 | 💎gemini-official | gemini-pro-latest |
-| 32 | `xn--15q04w3tg4kio0a.com` | ¥4.4 | $4.4 / $26.4 | 1 | 💎gemini-official | gemini-pro-latest |
+| 31 | `botcf.com` | ¥4.4 | $4.4 / $26.4 | 1 | 💎gemini-official (官转) | gemini-pro-latest |
+| 32 | `xn--15q04w3tg4kio0a.com` | ¥4.4 | $4.4 / $26.4 | 1 | 💎gemini-official (官转) | gemini-pro-latest |
 | 33 | `new.foxi-api.cn` | ¥4.5 | $4.5 / $36 | 1 | 官转gemini | gemini-pro-latest |
 | 34 | `www.hohoapi.com` | ¥4.875 | $1.625 / $13 | 3 | default | gemini-pro-latest |
 | 35 | `api.novaris.com.cn` | ¥5 | $5 / $30 | 1 | Gemini 官转 | gemini-pro-latest |
-| 36 | `claude360.xyz` | ¥5 | $5 / $30 | 1 | Gemini-Vertex | gemini-pro-latest |
+| 36 | `claude360.xyz` | ¥5 | $5 / $30 | 1 | Gemini-Vertex (GCP) | gemini-pro-latest |
 | 37 | `mgrouter.com` | ¥5.44 | $0.8 / $4.8 | 6.8 | Gemini-原厂标准版-4折 | gemini-pro-latest |
 | 38 | `api.xpluse.plus` | ¥5.8 | $5.8 / $34.8 | 1 | gemini-T3 | gemini-pro-latest-thinking |
 | 39 | `webapi.xjai.cc` | ¥6 | $2 / $8 | 3 | default | gemini-pro |
@@ -58,14 +58,14 @@
 | 46 | `api.4xapi.com` | ¥12.78 | $1.75 / $17.5 | 7.3 | gemini-官转 | gemini-pro-latest |
 | 47 | `pianyitoken.com` | ¥12.85 | $1.76 / $10.56 | 7.3 | deep官key | gemini-pro-latest |
 | 48 | `abc.cykjzz.cn` | ¥13.69 | $1.875 / $15 | 7.3 | gemini官转 | gemini-pro-latest |
-| 49 | `console.qqqrouter.ai` | ¥14 | $2 / $12 | 7 | Gemini_Vertex直连 | gemini-pro-latest |
+| 49 | `console.qqqrouter.ai` | ¥14 | $2 / $12 | 7 | Gemini_Vertex直连 (GCP) | gemini-pro-latest |
 | 50 | `api.xistree.hk` | ¥14.6 | $2 / $8 | 7.3 | default | gemini-pro |
 
 > 另有 11 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.3 / $1.8 | Gemini | 0.15 | gemini-pro-latest |
 | 2 | `ai.qystart.top` | $0.4 / $2.4 | Gemini⛰️0.2 | 0.2 | gemini-pro-latest |

@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `jiugx.com` | ¥0.33 | $0.33 / $1.1 | 1 | vip | qwen/qwen3-coder |
 | 2 | `gptapi.app` | ¥0.45 | $0.45 / $1.8 | 1 | default | qwen3-coder |
-| 3 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn | qwen3-coder |
+| 3 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn (官转) | qwen3-coder |
 | 4 | `aifast.site` | ¥3.6 | $3.6 / $14.4 | 1 | 国产文本 | qwen3-coder |
 | 5 | `api.tacklekey.com` | ¥3.931 | $0.538462 / $2.30769 | 7.3 | default | qwen/qwen3-coder |
 | 6 | `keypool.space` | ¥6 | $6 / $24 | 1 | default | qwen3-coder |
@@ -27,7 +27,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $6 / $24 | default | 1 | qwen3-coder |
 | 2 | `aiyiwei.vip` | $6 / $24 | default | 1 | qwen3-coder |

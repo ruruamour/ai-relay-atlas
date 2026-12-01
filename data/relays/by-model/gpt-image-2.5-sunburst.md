@@ -1,6 +1,6 @@
 # gpt-image-2.5-sunburst
 
-> 1392 站提供 · 正常价 777 站 · 名义中位价 **$0.08325**/次 · 实付中位价 **¥0.1**/次（615 站公开充值价） · 推算，未对账
+> 1401 站提供 · 正常价 786 站 · 名义中位价 **$0.081825**/次 · 实付中位价 **¥0.1**/次（624 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `coderelay.cn` | ¥0.004 | $0.004 | 1 | Codex-image | gpt-image-2.5-sunburst |
 | 2 | `us.neuracraft.org` | ¥0.005 | $0.0142857 | 0.35 | codex-image | gpt-image-2.5-sunburst |
@@ -61,11 +61,11 @@
 | 49 | `api.zoowyoo.dpdns.org` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-sunburst |
 | 50 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | gpt生图 | gpt-image-2.5-sunburst |
 
-> 另有 565 站未列出。
+> 另有 574 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `www.starapi.cc` | $0.00425 | OpenAI Neo | 0.05 | gpt-image-2.5-sunburst |
 | 2 | `api.999555999.com` | $0.005 | gpt-绘画 | 1 | gpt-image-2.5-sunburst |
@@ -91,8 +91,8 @@
 | 22 | `aiapihub.cc` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-sunburst |
 | 23 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-sunburst |
 | 24 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-sunburst |
-| 25 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） | 0.2 | gpt-image-2.5-sunburst |
-| 26 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 | 1 | gpt-image-2.5-sunburst |
+| 25 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2.5-sunburst |
+| 26 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2.5-sunburst |
 | 27 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.5-sunburst |
 | 28 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-sunburst |
 | 29 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2.5-sunburst |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `big.sbgpt.site` | ¥0.625 | $0.625 / $2.5 | 1 | gemini | gemini-2.5-pro-exp-03-25 |
 | 2 | `newapi.link` | ¥0.625 | $0.625 / $2.5 | 1 | default | gemini-2.5-pro-exp-03-25 |
@@ -19,7 +19,7 @@
 | 7 | `fluxlane.cn` | ¥1.25 | $1.25 / - | 1 | - | gemini-2.5-pro-exp-03-25 |
 | 8 | `i-sh.v1api.cc` | ¥1.25 | $1.25 / $10 | 1 | G25专23 | gemini-2.5-pro-exp-03-25 |
 | 9 | `i.v1api.cc` | ¥1.25 | $1.25 / $10 | 1 | default | gemini-2.5-pro-exp-03-25 |
-| 10 | `new.gateway.icu` | ¥1.25 | $1.25 / $5 | 1 | reverse | gemini-2.5-pro-exp-03-25 |
+| 10 | `new.gateway.icu` | ¥1.25 | $1.25 / $5 | 1 | reverse (逆向) | gemini-2.5-pro-exp-03-25 |
 | 11 | `yun.v1api.cc` | ¥1.875 | $1.25 / $10 | 1.5 | default | gemini-2.5-pro-exp-03-25 |
 | 12 | `api.annyun.cn` | ¥2 | $2 / $16 | 1 | default | gemini-2.5-pro-exp-03-25 |
 | 13 | `xiaoma.best` | ¥2 | $2 / $12 | 1 | gemini | gemini-2.5-pro-exp-03-25 |
@@ -30,7 +30,7 @@
 | 18 | `opus.v1api.cc` | ¥3.2 | $4 / $8 | 0.8 | default | gemini-2.5-pro-exp-03-25 |
 | 19 | `xh.v1api.cc` | ¥3.2 | $4 / $8 | 0.8 | default | gemini-2.5-pro-exp-03-25 |
 | 20 | `api.ocoolai.com` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-exp-03-25 |
-| 21 | `api.wukong.support` | ¥3.75 | $3.75 / $30 | 1 | gemini官渠 | gemini-2.5-pro-exp-03-25 |
+| 21 | `api.wukong.support` | ¥3.75 | $3.75 / $30 | 1 | gemini官渠 (官转) | gemini-2.5-pro-exp-03-25 |
 | 22 | `api.xhuoai.com` | ¥3.75 | $2.5 / $20 | 1.5 | gemini2 | gemini-2.5-pro-exp-03-25 |
 | 23 | `ocool.cn` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-exp-03-25 |
 | 24 | `one.ooo.cool` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-exp-03-25 |
@@ -48,7 +48,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $1.25 / $10 | - | - | gemini-2.5-pro-exp-03-25 |
 | 2 | `gemini.sillydream.top` | $1.25 / $10 | default | 1 | gemini-2.5-pro-exp-03-25 |

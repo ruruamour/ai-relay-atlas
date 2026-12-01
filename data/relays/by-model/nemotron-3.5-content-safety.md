@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.05 | 1 | relay | nvidia/nemotron-3.5-content-safety |
-| 2 | `xiaoqie.xyz` | ¥0.2 | $0.2 / $0.2 | 1 | OpenRouter官方线路 | nvidia/nemotron-3.5-content-safety |
+| 2 | `xiaoqie.xyz` | ¥0.2 | $0.2 / $0.2 | 1 | OpenRouter官方线路 (官转) | nvidia/nemotron-3.5-content-safety |
 | 3 | `newapi.gancmcs.top` | ¥0.365 | $0.05 / $0.15 | 7.3 | 英伟达模型 | nvidia/nemotron-3.5-content-safety |
 | 4 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | nvidia/nemotron-3.5-content-safety |
 | 5 | `ai.mowen.vip` | ¥0.6685 | $0.1 / $0.1 | 6.68494 | default | nemotron-3.5-content-safety |

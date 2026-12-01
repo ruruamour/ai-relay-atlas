@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥1 | $1 / $1 | 1 | default | perplexity/sonar |
 | 2 | `newapi.prorisehub.com` | ¥1 | $1 / $1 | 1 | default | sonar |
-| 3 | `xiaoqie.xyz` | ¥1 | $1 / $1 | 1 | OpenRouter官方线路 | perplexity/sonar |
-| 4 | `ai2.qiqiai.top` | ¥3.285 | $0.45 / $4.5 | 7.3 | 官方合作渠道 | perplexity/sonar |
+| 3 | `xiaoqie.xyz` | ¥1 | $1 / $1 | 1 | OpenRouter官方线路 (官转) | perplexity/sonar |
+| 4 | `ai2.qiqiai.top` | ¥3.285 | $0.45 / $4.5 | 7.3 | 官方合作渠道 (官转) | perplexity/sonar |
 | 5 | `2api.me` | ¥5.475 | $0.75 / $0.75 | 7.3 | default | perplexity/sonar |
 | 6 | `www.hohoapi.com` | ¥5.85 | $1.95 / $1.95 | 3 | default | sonar |
 | 7 | `chat.cloudapi.vip` | ¥6.6 | $3.3 / $3.3 | 2 | ppt | sonar |

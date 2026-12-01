@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `llmai.freebird2913.tech` | ¥0.081 | $0.27 / $1.1 | 0.3 | 其他渠道 | minimax-m2.1 |
 | 2 | `cheapapi.site` | ¥0.0864 | $0.288 / $1.44 | 0.3 | lit_open | minimax-m2.1 |
@@ -31,7 +31,7 @@
 | 19 | `botcf.com` | ¥1.26 | $1.26 / $5.04 | 1 | 🧠minimax-mix | minimax-m2.1 |
 | 20 | `i-sh.v1api.cc` | ¥1.26 | $1.26 / $5.04 | 1 | china | minimax-m2.1 |
 | 21 | `i.v1api.cc` | ¥1.26 | $1.26 / $5.04 | 1 | china | minimax-m2.1 |
-| 22 | `platform.anyrouter.ai` | ¥1.26 | $1.26 / $5.04 | 1 | official_cn | minimax-m2.1 |
+| 22 | `platform.anyrouter.ai` | ¥1.26 | $1.26 / $5.04 | 1 | official_cn (官转) | minimax-m2.1 |
 | 23 | `xn--15q04w3tg4kio0a.com` | ¥1.26 | $1.26 / $5.04 | 1 | 🧠minimax-mix | minimax-m2.1 |
 | 24 | `hboom.ai` | ¥1.47 | $0.216177 / $0.864707 | 6.8 | MiniMax-Ali | MiniMax-M2.1 |
 | 25 | `hk.hbapis.com` | ¥1.47 | $0.216177 / $0.864707 | 6.8 | MiniMax-Ali | MiniMax-M2.1 |
@@ -56,7 +56,7 @@
 | 44 | `api.solov.cc` | ¥2.1 | $2.1 / $8.4 | 1 | MiniMax | MiniMax-M2.1 |
 | 45 | `api.tokenrouter.com` | ¥2.1 | $0.3 / $1.2 | 7 | default | minimax/minimax-m2.1 |
 | 46 | `api.yuboar.com` | ¥2.1 | $2.1 / $8.4 | 1 | domestic | MiniMax-M2.1 |
-| 47 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise | MiniMax-M2.1 |
+| 47 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise (官转) | MiniMax-M2.1 |
 | 48 | `keypool.space` | ¥2.1 | $2.1 / $8.4 | 1 | default | MiniMax-M2.1 |
 | 49 | `mb.dmxapi.cn` | ¥2.1 | $0.42 / $1.68 | 5 | default | MiniMax-M2.1 |
 | 50 | `new.foxi-api.cn` | ¥2.1 | $2.1 / $8.4 | 1 | default | MiniMax-M2.1 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.jiguang.me` | $1.47 / $5.88 | MiniMax | 0.7 | MiniMax-M2.1 |
 | 2 | `aiapihub.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.1 |

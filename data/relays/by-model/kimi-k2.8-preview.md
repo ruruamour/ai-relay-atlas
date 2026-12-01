@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `cortexlane.cloud` | ¥0.24 | $0.24 / $0.96 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | kimi-k2.8-preview |
 | 2 | `api.886365.xyz` | ¥0.3185 | $0.3185 / $1.323 | 1 | 国模C3 | kimi-k2.8-preview |
@@ -36,12 +36,12 @@
 | 24 | `jiujiuapi.com` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
 | 25 | `moeapi.cloud` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
 | 26 | `wrduai.com` | ¥47.45 | $6.5 / $27 | 7.3 | 官转正价 | kimi-k2.8-preview |
-| 27 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 | kimi-k2.8-preview |
+| 27 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 (官转) | kimi-k2.8-preview |
 | 28 | `callxyq.xyz` | ¥220.1 | $30.15 / $121.5 | 7.3 | tokenroter | kimi-k2.8-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.056 / $0.224 | deepseek | 0.1 | kimi-k2.8-preview |
 | 2 | `kedaya.ai` | $0.0784 / $0.3136 | GLM | 0.14 | kimi-k2.8-preview |
@@ -49,7 +49,7 @@
 | 4 | `token.54421666.xyz` | $0.112 / $0.448 | Kimi | 0.2 | kimi-k2.8-preview |
 | 5 | `hongai.co` | $0.26 / $1.08 | 国模 牛逼渠道【超级源头】 | 0.04 | kimi-k2.8-preview |
 | 6 | `api.inktandwkx.top` | $0.325 / $1.35 | 国模 | 0.05 | kimi-k2.8-preview |
-| 7 | `dabai.one` | $0.325 / $1.35 | 国模-企业级稳定 | 0.05 | kimi-k2.8-preview |
+| 7 | `dabai.one` | $0.325 / $1.35 | 国模-企业级稳定 (官转) | 0.05 | kimi-k2.8-preview |
 | 8 | `api.chuangxiangai.asia` | $0.392 / $1.568 | kimi 0.07x | 0.7 | kimi-k2.8-preview |
 | 9 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:kimi-k2.8-preview |
 | 10 | `ai.saigou.work` | $0.4 / $2 | workbuddy | 0.2 | cn:kimi-k2.8-preview |

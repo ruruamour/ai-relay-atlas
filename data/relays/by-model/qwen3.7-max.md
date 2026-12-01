@@ -1,6 +1,6 @@
 # qwen3.7-max
 
-> 626 站提供 · 正常价 449 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.48**/1M 输入（373 站公开充值价） · 推算，未对账
+> 632 站提供 · 正常价 453 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.433**/1M 输入（376 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.2 | $0.2 / $0.6 | 1 | relay | qwen3.7-max |
 | 2 | `router.hctopup.com` | ¥0.45 | $0.45 / $1.35 | 1 | Default | qwen3.7-max |
@@ -21,7 +21,7 @@
 | 9 | `momoapi.xin` | ¥0.96 | $0.96 / $2.88 | 1 | 自部署国模合集 | qwen3.7-max |
 | 10 | `newapi.ailyyzdk.xyz` | ¥0.96 | $0.96 / $2.88 | 1 | 国模0.08 | qwen3.7-max |
 | 11 | `www.xpivot.top` | ¥0.96 | $0.96 / $2.88 | 1 | 其他国模 | qwen3.7-max |
-| 12 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | qwen3.7-max |
+| 12 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | qwen-3-7-max |
 | 13 | `cn.jbbt.cc` | ¥1 | $1 / $3 | 1 | 国产模型 | qwen3.7-max |
 | 14 | `jbbtoken.cn` | ¥1 | $1 / $3 | 1 | 国产模型 | qwen3.7-max |
 | 15 | `zen-ai.top` | ¥1 | $1 / $3 | 1 | 开源 | qwen3.7-max |
@@ -32,9 +32,9 @@
 | 20 | `routerra.ai` | ¥1.235 | $1.2353 / $3.7059 | 1 | default | qwen3.7-max |
 | 21 | `api.996444.cn` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen3.7-max |
 | 22 | `apijing.com` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen/qwen3.7-max |
-| 23 | `ai.38yun.cn` | ¥1.312 | $1.3125 / $3.9375 | 1 | 官方全系稳定渠道 | qwen/qwen3.7-max |
+| 23 | `ai.38yun.cn` | ¥1.312 | $1.3125 / $3.9375 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.7-max |
 | 24 | `status.xcode.best` | ¥1.475 | $1.475 / $4.425 | 1 | qwen | qwen3.7-max |
-| 25 | `xiaoqie.xyz` | ¥1.475 | $1.475 / $4.425 | 1 | OpenRouter官方线路 | qwen/qwen3.7-max |
+| 25 | `xiaoqie.xyz` | ¥1.475 | $1.475 / $4.425 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-max |
 | 26 | `api.qfgapi.com` | ¥1.5 | $1.5 / $4.5 | 1 | China | qwen3.7-max |
 | 27 | `api.aoenan.com` | ¥1.56 | $1.56 / $4.68 | 1 | 国模合集分组 | qwen3.7-max |
 | 28 | `api1.link-ai.cc` | ¥1.6 | $1.6 / $2.4 | 1 | 国产2折 | qwen3.7-max |
@@ -61,11 +61,11 @@
 | 49 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
 | 50 | `api.nbility.ai` | ¥2.4 | $2.4 / $7.2 | 1 | china | qwen3.7-max |
 
-> 另有 323 站未列出。
+> 另有 326 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.2 / $0.6 | Nvidia | 0.1 | qwen3.7-max |
 | 2 | `nb.deepsb.com` | $0.2 / $0.75 | 一折国模大杂烩 | 0.1 | qwen3.7-max |
@@ -85,7 +85,7 @@
 | 16 | `sub.pikaqiu.shop` | $1.2 / $3.6 | 国模大杂烩 | 0.1 | qwen3.7-max |
 | 17 | `sub.rkshadow.com` | $1.2 / $3.6 | 国模-高质量 | 0.2 | qwen3.7-max |
 | 18 | `tuzkiapi.tuzki.online` | $1.2 / $3.6 | 国模兜底 | 0.1 | qwen3.7-max |
-| 19 | `tken.lol` | $1.325 / $3.975 | 官方全系稳定渠道 | 1.06 | qwen/qwen3.7-max |
+| 19 | `tken.lol` | $1.325 / $3.975 | 官方全系稳定渠道 (官转) | 1.06 | qwen/qwen3.7-max |
 | 20 | `api.zayuapi.com` | $1.44 / $4.32 | Qwen-自部署 | 0.12 | qwen3.7-max |
 | 21 | `sub.flashcode.cc` | $1.44 / $4.32 | GPT Plus | 0.12 | qwen3.7-max |
 | 22 | `88.scxai.top` | $1.8 / $5.4 | 创世の鑫元 | 0.15 | qwen3.7-max |
@@ -118,6 +118,6 @@
 | 49 | `www.nmoon.cc` | $3.5 / $10.5 | Qwen | 0.2 | qwen3.7-max |
 | 50 | `api.bestai.chat` | $3.6 / $10.8 | 国产模型（Anthropic协议） | 0.6 | qwen3.7-max |
 
-> 另有 26 站未列出。
+> 另有 27 站未列出。
 
-> 177 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 179 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

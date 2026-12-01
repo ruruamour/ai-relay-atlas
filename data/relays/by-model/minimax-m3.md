@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.gptzzz.xyz` | ¥0.0525 | $0.0525 / $0.21 | 1 | GPT | MiniMax-M3 |
 | 2 | `gpt.gptzzz.xyz` | ¥0.0525 | $0.0525 / $0.21 | 1 | GPT | MiniMax-M3 |
@@ -58,14 +58,14 @@
 | 46 | `tok.sonetto.top` | ¥0.3 | $0.3 / $1.26 | 1 | 国模按量计费分组 | MiniMax-M3 |
 | 47 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
 | 48 | `tokensupply.ai` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 49 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 | minimax/minimax-m3 |
+| 49 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3 |
 | 50 | `aipipe.link` | ¥0.314 | $0.314 / $1.254 | 1 | MiniMax | MiniMax-M3 |
 
 > 另有 294 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `newapi.relayport17.asia` | $0.03 / $0.12 | 国产模型 | 0.1 | minimax-m3 |
 | 2 | `kukuai.ai` | $0.032758 / $0.131362 | 线路14 | 1 | minimax-m3 |
@@ -78,7 +78,7 @@
 | 9 | `kedaya.ai` | $0.084 / $0.336 | GLM | 0.14 | minimax-m3 |
 | 10 | `sub.jui87.com` | $0.09 / $0.36 | 国模分组 | 0.15 | minimax-m3 |
 | 11 | `api.hyhawang.com` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
-| 12 | `dabai.one` | $0.105 / $0.42 | 国模-企业级稳定 | 0.05 | minimax-m3 |
+| 12 | `dabai.one` | $0.105 / $0.42 | 国模-企业级稳定 (官转) | 0.05 | minimax-m3 |
 | 13 | `www.qianweikeji.fun` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
 | 14 | `www.starapi.cc` | $0.108 / $0.432 | MiniMax Cheap | 0.18 | minimax-m3 |
 | 15 | `api.inktandwkx.top` | $0.11 / $0.42 | 国模 | 0.05 | minimax-m3 |
@@ -116,7 +116,7 @@
 | 47 | `hahacode.com` | $0.315 / $1.26 | Minimax | 0.15 | minimax-m3 |
 | 48 | `kuai.dmxcode.com` | $0.315 / $1.26 | 国模-c | 0.15 | MiniMax-M3 |
 | 49 | `zhiyuanapis.top` | $0.315 / $1.26 | 国内模型 | 0.15 | MiniMax-M3 |
-| 50 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 | 1.06 | minimax/minimax-m3 |
+| 50 | `tken.lol` | $0.318 / $1.272 | 官方全系稳定渠道 (官转) | 1.06 | minimax/minimax-m3 |
 
 > 另有 117 站未列出。
 

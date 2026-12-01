@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `test-api.apiqik.online` | ¥0.3701 | $0.0528696 | 7 | aliyun/official | wan2.6-t2v |
+| 1 | `test-api.apiqik.online` | ¥0.3701 | $0.0528696 | 7 | aliyun/official (官转) | wan2.6-t2v |
 | 2 | `ai.mowen.vip` | ¥0.4579 | $0.0684932 | 6.68494 | default | Wan2.6-T2V |
 | 3 | `api.lingyaai.cn` | ¥0.6 | $0.6 | 1 | default | wan2.6-t2v |
 | 4 | `supertoken.pro` | ¥0.6001 | $0.0822 | 7.3 | 万象 | wan2.6-t2v |

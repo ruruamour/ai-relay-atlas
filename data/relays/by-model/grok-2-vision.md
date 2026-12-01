@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.yihubang.top` | ¥0.6 | $0.6 / $3 | 1 | gork 4.5 | grok-2-vision-1212 |
 | 2 | `api.eido.top` | ¥2 | $2 / $2 | 1 | default | grok-2-vision |
@@ -24,14 +24,14 @@
 | 12 | `getgoapi.com` | ¥11.52 | $1.6 / $8 | 7.2 | default | grok-2-vision-1212 |
 | 13 | `api.bianxie.ai` | ¥14.6 | $2 / $10 | 7.3 | default | grok-2-vision |
 | 14 | `api.bianxieai.com` | ¥14.6 | $2 / $10 | 7.3 | default | grok-2-vision |
-| 15 | `hy88.my` | ¥14.6 | $2 / $10 | 7.3 | grok_official | grok-2-vision |
+| 15 | `hy88.my` | ¥14.6 | $2 / $10 | 7.3 | grok_official (官转) | grok-2-vision |
 | 16 | `aio-api-ssvip.aiearth.dev` | ¥21.9 | $3 / $15 | 7.3 | default | grok-2-vision-1212 |
 | 17 | `api.ysaikeji.cn` | ¥43.8 | $6 / $30 | 7.3 | grok官转 | grok-2-vision-1212 |
 | 18 | `wrduai.com` | ¥102.2 | $14 / $70 | 7.3 | 官转正价 | grok-2-vision |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $50 / $50 | grok | 25 | grok-2-vision |
 

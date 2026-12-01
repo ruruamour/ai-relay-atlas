@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.youzi11.com` | ¥0.175 | $0.175 / $1.05 | 1 | gemini | gemini-3.1-flash |
-| 2 | `liangxinapi.top` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini-cli | gemini-3.1-flash |
-| 3 | `cc.anyroute.io` | ¥0.5 | $0.5 / $3 | 1 | Gemini 企业渠道 | gemini-3.1-flash |
-| 4 | `api.zhengmi.org` | ¥1.46 | $0.2 / $1.2 | 7.3 | Gemini-cli | gemini-3.1-flash |
+| 2 | `liangxinapi.top` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini-cli (逆向) | gemini-3.1-flash |
+| 3 | `cc.anyroute.io` | ¥0.5 | $0.5 / $3 | 1 | Gemini 企业渠道 (官转) | gemini-3.1-flash |
+| 4 | `api.zhengmi.org` | ¥1.46 | $0.2 / $1.2 | 7.3 | Gemini-cli (逆向) | gemini-3.1-flash |
 | 5 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.1-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.llmgo.net` | $0.125 / $0.75 | 逆向Gemini | 0.5 | gemini-3.1-flash |
 

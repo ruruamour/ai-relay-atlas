@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.1143 | $0.114286 / $0.285714 | 1 | default | qwen-plus-2025-01-25 |
 | 2 | `api.aliyunfuwu.top` | ¥0.2 | $0.2 / $0.6 | 1 | relay | qwen-plus |
 | 3 | `apijing.com` | ¥0.26 | $0.26 / $0.78 | 1 | default | qwen/qwen-plus |
-| 4 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $0.78 | 1 | OpenRouter官方线路 | qwen/qwen-plus |
+| 4 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $0.78 | 1 | OpenRouter官方线路 (官转) | qwen/qwen-plus |
 | 5 | `poloai.top` | ¥0.32 | $0.32 / $3.2 | 1 | qwen千问 | qwen-plus-2025-04-28 |
 | 6 | `poloapi.top` | ¥0.32 | $0.32 / $3.2 | 1 | qwen千问 | qwen-plus-2025-04-28 |
 | 7 | `ai.mowen.vip` | ¥0.3995 | $0.059766 / $0.149415 | 6.68494 | default | qwen-plus-2025-01-25 |
@@ -27,10 +27,10 @@
 | 15 | `api.camel-hub.cn` | ¥0.48 | $0.6 / $1.5 | 0.8 | default | qwen-plus-latest |
 | 16 | `api.camel-hub.com` | ¥0.48 | $0.6 / $1.5 | 0.8 | default | qwen-plus-latest |
 | 17 | `api.kr777.top` | ¥0.48 | $0.6 / $1.5 | 0.8 | default | qwen-plus-latest |
-| 18 | `goapi.gptnb.ai` | ¥0.48 | $0.48 / $1.2 | 1 | cn_official | qwen-plus |
-| 19 | `gptnb.ai` | ¥0.48 | $0.48 / $1.2 | 1 | cn_official | qwen-plus |
+| 18 | `goapi.gptnb.ai` | ¥0.48 | $0.48 / $1.2 | 1 | cn_official (官转) | qwen-plus |
+| 19 | `gptnb.ai` | ¥0.48 | $0.48 / $1.2 | 1 | cn_official (官转) | qwen-plus |
 | 20 | `oneapi.gptnb.ai` | ¥0.48 | $0.48 / $1.2 | 1 | CN_discount | qwen-plus |
-| 21 | `platform.anyrouter.ai` | ¥0.48 | $0.48 / $4.8 | 1 | official_cn | qwen-plus |
+| 21 | `platform.anyrouter.ai` | ¥0.48 | $0.48 / $4.8 | 1 | official_cn (官转) | qwen-plus |
 | 22 | `deeptranx.apiqik.com` | ¥0.55 | $0.55 / $1.375 | 1 | default | qwen-plus |
 | 23 | `magic666.top` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型 | qwen-plus |
 | 24 | `gpt777.top` | ¥0.64 | $0.64 / $6.4 | 1 | opensource | qwen-plus |
@@ -41,12 +41,12 @@
 | 29 | `api.solov.cc` | ¥0.8 | $0.8 / $8 | 1 | Qwen-通义千问 | qwen-plus |
 | 30 | `api.xgapi.top` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
 | 31 | `azapi.com.cn` | ¥0.8 | $0.8 / $8 | 1 | default | qwen-plus |
-| 32 | `coneverse.com` | ¥0.8 | $0.8 / $2 | 1 | qwen-official | qwen-plus |
-| 33 | `infistar.ai` | ¥0.8 | $0.8 / $2 | 1 | qwen-official | qwen-plus |
+| 32 | `coneverse.com` | ¥0.8 | $0.8 / $2 | 1 | qwen-official (官转) | qwen-plus |
+| 33 | `infistar.ai` | ¥0.8 | $0.8 / $2 | 1 | qwen-official (官转) | qwen-plus |
 | 34 | `keypool.space` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
 | 35 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | qwen-plus |
 | 36 | `new.foxi-api.cn` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus-2025-12-01 |
-| 37 | `onetoken.one` | ¥0.8 | $0.8 / $2 | 1 | 官方原生通道 | qwen-plus |
+| 37 | `onetoken.one` | ¥0.8 | $0.8 / $2 | 1 | 官方原生通道 (官转) | qwen-plus |
 | 38 | `xiaoma.best` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
 | 39 | `xinsuanai.com` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
 | 40 | `api.laozhang.ai` | ¥0.8 | $0.114286 / $0.285715 | 7 | default | qwen-plus |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.8 / $2 | default | 1 | qwen-plus-2025-12-01 |
 | 2 | `aiyiwei.vip` | $0.8 / $2 | default | 1 | qwen-plus-2025-12-01 |

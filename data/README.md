@@ -37,8 +37,9 @@
 | `n_models` / `families` | 仓库保留的报价行数和由报价归类出的模型家族。`n_models=0` 表示仓库没有该站的报价行，不表示站点不提供模型 |
 | `aliases` / `backend_group` | 合并的别名数和疑似同后端组。组号来自跨品牌相同的模型名及输入、输出价，可能随构建变化，不意味着合并或同一运营方 |
 | `http_status` / `latency_ms` | 首页访问的 HTTP 状态和耗时（毫秒），未测则留空 |
+| `fail_streak` / `tls_ok` | 连续非 2xx/3xx 探活次数（`2xx/3xx` 清零）与 HTTPS 证书校验结果（`Y`/`N`，未测留空） |
 | `last_checked` | 最近一次入库核验或已记录观察的日期。具体报价日期看报价行 |
-| `tags` / `notes` | 来自人工标注的标签，以及站点核验、标注或泛解析清理的备注 |
+| `tags` / `notes` | 来自人工标注或站方停运/迁移公告的标签，以及站点核验、标注或泛解析清理的备注（自动剥离个人联系方式） |
 
 ### aliases.csv
 
@@ -55,6 +56,9 @@
 | `group` / `group_ratio` / `model_ratio` | 取价分组及分组倍率、模型倍率 |
 | `source` | 常见为 `newapi:/api/pricing` 和 `sub2api:/api/v1/model-plaza`。现有数据也保留 `browser-render` 和 `scan:model-list` |
 | `flag` / `last_checked` | 报价标记和快照日期。多个标记用 `+` 连接 |
+| `cache_read_usd_m` | 公开缓存读取价（USD / 百万 token，来自 New-API `cache_ratio` 或 Sub2API `cache_read_price`），缺则留空 |
+| `channel_type` | 由分组名/模型标签自动归类的渠道类型（`官转`/`逆向`/`号池`/`AZ`/`AWS`/`GCP`/`特价`），不明留空 |
+| `n_groups` / `max_input_usd_m` | 同一模型在站内可用分组数及最高非免费分组输入价（用于观察不同渠道价差），缺则留空 |
 
 | 标记 | 含义 |
 |---|---|

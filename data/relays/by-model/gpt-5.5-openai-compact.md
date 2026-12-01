@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.zhongygod.com` | ¥0.2 | $0.2 / $1.2 | 1 | GPT-全绿不降智 | gpt-5.5-openai-compact |
 | 2 | `ai.zyyun.xyz` | ¥0.2 | $0.2 / $1.2 | 1 | GPT-全绿不降智 | gpt-5.5-openai-compact |
 | 3 | `api.tccxy.top` | ¥0.3 | $0.3 / $1.8 | 1 | Plus | gpt-5.5-openai-compact |
 | 4 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.5-openai-compact |
 | 5 | `www.kamiapi.top` | ¥0.325 | $0.325 / $1.95 | 1 | GPT Standard 标准号池 | gpt-5.5-openai-compact |
-| 6 | `ai.sofurry.cloud` | ¥0.4 | $0.4 / $2.4 | 1 | GPT 独立池+混合池  | gpt-5.5-openai-compact |
+| 6 | `ai.sofurry.cloud` | ¥0.4 | $0.4 / $2.4 | 1 | GPT 独立池+混合池 | gpt-5.5-openai-compact |
 | 7 | `freegiand.com` | ¥0.4 | $0.4 / $2.4 | 1 | GPTPlus | gpt-5.5-openai-compact |
 | 8 | `www.apiqd.com` | ¥0.4 | $0.4 / $2.4 | 1 | codex备用 | gpt-5.5-openai-compact |
 | 9 | `yinziapi.top` | ¥0.4 | $0.4 / $2.4 | 1 | gpt稳定备用分组-plus5 | gpt-5.5-openai-compact |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `jinglin.cc` | $0.1 / $0.6 | image-2｜生图 | 0.02 | gpt-5.5-openai-compact |
 | 2 | `www.largechestnut.com` | $0.6 / $3.6 | gpt-plus | 0.12 | gpt-5.5-openai-compact |

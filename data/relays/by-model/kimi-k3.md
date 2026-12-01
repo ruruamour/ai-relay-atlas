@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `cheapapi.site` | ¥0.1728 | $0.576 / $2.4 | 0.3 | lit_open | kimi-k3-thinking |
 | 2 | `claudeaihub.cloud` | ¥0.24 | $0.24 / $0.96 | 1 | Deepseek | kimi-k3 |
@@ -35,7 +35,7 @@
 | 23 | `hk.chenmoai.cn` | ¥1 | $1 / $5 | 1 | default | [量4]kimi-k3 |
 | 24 | `momoapi.xin` | ¥1 | $1 / $5 | 1 | kimi反代 | kimi-k3 |
 | 25 | `sub.sablequay.cc` | ¥1 | $1 / $2 | 1 | default | kimi-k3 |
-| 26 | `www.dogapi.cc` | ¥1 | $1 / $4.57143 | 1 | claude_kiro | kimi-k3 |
+| 26 | `www.dogapi.cc` | ¥1 | $1 / $4.57143 | 1 | claude_kiro (逆向) | kimi-k3 |
 | 27 | `www.xyusec.com` | ¥1 | $2 / $6 | 0.5 | default | kimi-k3 |
 | 28 | `api.ludies.best` | ¥1.2 | $1.2 / $6 | 1 | default | kimi-k3 |
 | 29 | `fanrenapi.com` | ¥1.2 | $1.2 / $6 | 1 | 国模 | kimi-k3 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `www.deponia.me` | $0.206365 / $1.03182 | 国模分组 | 0.07 | kimi-k3 |
 | 2 | `2btocken.xyz` | $0.25 / $1.25 | Kimi | 0.25 | kimi-k3 |
@@ -91,7 +91,7 @@
 | 22 | `www.bb-api.com` | $0.6 / $3 | 【K/003】kimi-k3 | 0.03 | kimi-k3 |
 | 23 | `xiaoxin8.com` | $0.6 / $3 | Kimi | 0.2 | kimi-k3 |
 | 24 | `api.akko.space` | $0.6678 / $2.7727 | 国产 Kimi | 0.7 | kimi-k3 |
-| 25 | `api.relaylink.cloud` | $0.72 / $3.6 | claude kiro组 | 0.12 | kimi-k3 |
+| 25 | `api.relaylink.cloud` | $0.72 / $3.6 | claude kiro组 (逆向) | 0.12 | kimi-k3 |
 | 26 | `ican-gpt.com` | $0.737017 / $3.68509 | Kimi | 0.25 | kimi-k3 |
 | 27 | `corealgos.com` | $0.83916 / $4.1958 | kimi 计量分组（余额消费） | 0.3 | kimi-k3 |
 | 28 | `ai.mggoo.com` | $0.884421 / $4.4221 | Kimi | 0.3 | kimi-k3 |

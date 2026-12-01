@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen3.5-122b-a10b |
 | 2 | `kelaiapi.cc` | ¥0.16 | $0.16 / $1.28 | 1 | vip_ch | qwen3.5-122b-a10b |
@@ -16,7 +16,7 @@
 | 4 | `tokenflowsolution.com` | ¥0.18 | $0.18 / $1.44 | 1 | 国模通用 | qwen3.5-122b-a10b |
 | 5 | `newapi.prorisehub.com` | ¥0.2 | $0.2 / $1.6 | 1 | 海外国产编程模 | qwen3.5-122b-a10b |
 | 6 | `apijing.com` | ¥0.26 | $0.26 / $2.08 | 1 | default | qwen/qwen3.5-122b-a10b |
-| 7 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $2.08 | 1 | OpenRouter官方线路 | qwen/qwen3.5-122b-a10b |
+| 7 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $2.08 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.5-122b-a10b |
 | 8 | `rockapi.ai` | ¥0.3108 | $0.3108 / $2.1742 | 1 | 0.7x | qwen3.5-122b-a10b |
 | 9 | `llm.kagu.one` | ¥0.4198 | $0.0575 / $0.4585 | 7.3 | 大杂烩 | qwen/qwen3.5-122b-a10b |
 | 10 | `aifast.site` | ¥0.48 | $0.48 / $3.84 | 1 | 国产文本 | qwen3.5-122b-a10b |
@@ -28,8 +28,8 @@
 | 16 | `open.cherryin.ai` | ¥0.7729 | $0.114 / $0.912 | 6.78 | default | qwen/qwen3.5-122b-a10b |
 | 17 | `hk.moleapi.com` | ¥0.7888 | $0.116 / $0.928 | 6.8 | default | qwen3.5-122b-a10b |
 | 18 | `api.yuboar.com` | ¥0.8 | $0.8 / $6.4 | 1 | domestic | qwen3.5-122b-a10b |
-| 19 | `coneverse.com` | ¥0.8 | $0.8 / $6.4 | 1 | qwen-official | qwen3.5-122b-a10b |
-| 20 | `infistar.ai` | ¥0.8 | $0.8 / $6.4 | 1 | qwen-official | qwen3.5-122b-a10b |
+| 19 | `coneverse.com` | ¥0.8 | $0.8 / $6.4 | 1 | qwen-official (官转) | qwen3.5-122b-a10b |
+| 20 | `infistar.ai` | ¥0.8 | $0.8 / $6.4 | 1 | qwen-official (官转) | qwen3.5-122b-a10b |
 | 21 | `keypool.space` | ¥0.8 | $0.8 / $6.4 | 1 | vip | qwen3.5-122b-a10b |
 | 22 | `mb.dmxapi.cn` | ¥0.8 | $0.16 / $1.28 | 5 | default | qwen3.5-122b-a10b |
 | 23 | `new.foxi-api.cn` | ¥0.8 | $0.8 / $6.4 | 1 | default | qwen3.5-122b-a10b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $0.225 / $1.5 | 基础普及通道 | 0.15 | qwen/qwen3.5-122b-a10b |
 | 2 | `aiapihub.cloud` | $0.8 / $6.4 | default | 1 | qwen3.5-122b-a10b |

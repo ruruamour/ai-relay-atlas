@@ -8,24 +8,24 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | Qwen/Qwen3-14B |
 | 2 | `apijing.com` | ¥0.1 | $0.1 / $0.24 | 1 | default | qwen/qwen3-14b |
-| 3 | `xiaoqie.xyz` | ¥0.12 | $0.12 / $0.24 | 1 | OpenRouter官方线路 | qwen/qwen3-14b |
+| 3 | `xiaoqie.xyz` | ¥0.12 | $0.12 / $0.24 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-14b |
 | 4 | `kelaiapi.cc` | ¥0.14 | $0.14 / $0.56 | 1 | vip_ch | qwen3-14b |
 | 5 | `api.zyai.online` | ¥0.5 | $0.5 / $5 | 1 | mini | qwen3-14b |
 | 6 | `new.gateway.icu` | ¥0.5 | $0.5 / $5 | 1 | default | qwen3-14b |
 | 7 | `ai.191800.xyz` | ¥0.511 | $0.07 / $0.28 | 7.3 | 魔搭 | Qwen/Qwen3-14B |
 | 8 | `llm.kagu.one` | ¥0.5256 | $0.072 / $0.717 | 7.3 | 大杂烩 | qwen/qwen3-14b |
 | 9 | `aifast.site` | ¥0.6 | $0.6 / $2.4 | 1 | 国产文本 | qwen3-14b |
-| 10 | `platform.anyrouter.ai` | ¥0.6 | $0.6 / $6 | 1 | official_cn | qwen3-14b |
+| 10 | `platform.anyrouter.ai` | ¥0.6 | $0.6 / $6 | 1 | official_cn (官转) | qwen3-14b |
 | 11 | `runapi.co` | ¥0.6075 | $0.09 / $0.36 | 6.75 | default | qwen3-14b |
 | 12 | `ai.lgdfort.com` | ¥0.65 | $0.65 / $2.6 | 1 | default | Qwen/Qwen3-14B |
 | 13 | `go.sbgpt.site` | ¥0.7 | $0.7 / $0.7 | 1 | openai逆向 | qwen3-14b |
 | 14 | `rockapi.ai` | ¥0.7 | $0.7 / $7 | 1 | 0.7x | qwen3-14b |
 | 15 | `kfcv50.link` | ¥0.75 | $0.75 / $7.5 | 1 | cn_discount_0407_075 | qwen3-14b |
-| 16 | `ai2.qiqiai.top` | ¥0.7884 | $0.108 / $0.432 | 7.3 | 官方合作渠道 | qwen/qwen3-14b |
+| 16 | `ai2.qiqiai.top` | ¥0.7884 | $0.108 / $0.432 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-14b |
 | 17 | `or.mux.la` | ¥0.876 | $0.12 / $0.24 | 7.3 | default | qwen/qwen3-14b |
 | 18 | `hk.moleapi.com` | ¥0.952 | $0.14 / $1.4 | 6.8 | default | qwen3-14b |
 | 19 | `ai.soruxgpt.com` | ¥1 | $1 / $4 | 1 | default | qwen3-14b |
@@ -53,15 +53,15 @@
 | 41 | `ai.tiantoken.com` | ¥4.745 | $0.65 / $2.6 | 7.3 | 鹏宇国内模型1 | qwen3-14b |
 | 42 | `api.ifopen.ai` | ¥7 | $2 / $20 | 3.5 | default | Qwen/Qwen3-14B |
 | 43 | `api2.aigcbest.top` | ¥7 | $2 / $20 | 3.5 | default | Qwen/Qwen3-14B |
-| 44 | `cn.gptapi.asia` | ¥7 | $7 / $28 | 1 | enterprise | qwen3-14b |
-| 45 | `yutoapi.com` | ¥7 | $7 / $28 | 1 | enterprise | qwen3-14b |
+| 44 | `cn.gptapi.asia` | ¥7 | $7 / $28 | 1 | enterprise (官转) | qwen3-14b |
+| 45 | `yutoapi.com` | ¥7 | $7 / $28 | 1 | enterprise (官转) | qwen3-14b |
 | 46 | `codeyy.top` | ¥7.3 | $1 / $4 | 7.3 | default | qwen3-14b |
 | 47 | `one.zhihuiapi.top` | ¥7.3 | $1 / $4 | 7.3 | qwen3 | qwen3-14b |
 | 48 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-14b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1 / $4 | default | 1 | qwen3-14b |
 | 2 | `aiyiwei.vip` | $1 / $4 | default | 1 | qwen3-14b |

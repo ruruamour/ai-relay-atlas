@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `hk.chenmoai.cn` | ¥0.01 | $0.01 | 1 | default | [openai兼容]nai-diffusion-4-5-curated |
 | 2 | `boai.iisbo.com` | ¥0.013 | $0.013 | 1 | default | nai-diffusion-4-5-curated |

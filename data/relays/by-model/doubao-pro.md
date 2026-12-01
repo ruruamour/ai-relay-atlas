@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `dn.v1api.cc` | ¥0.8 | $0.8 / $2 | 1 | default | doubao-pro-32k |
 | 2 | `api.xi-ai.cn` | ¥1 | $1 / $4 | 1 | 国产模型 | Doubao-pro-32k |
@@ -19,8 +19,8 @@
 | 7 | `api.eido.top` | ¥5 | $5 / $15 | 1 | default | doubao-pro-128k |
 | 8 | `i-sh.v1api.cc` | ¥5 | $5 / $20 | 1 | default | doubao-pro-256k-241115 |
 | 9 | `i.v1api.cc` | ¥5 | $5 / $20 | 1 | default | doubao-pro-256k-241115 |
-| 10 | `cn.gptapi.asia` | ¥5.6 | $5.6 / $14 | 1 | enterprise | Doubao-pro-32k |
-| 11 | `yutoapi.com` | ¥5.6 | $5.6 / $14 | 1 | enterprise | Doubao-pro-32k |
+| 10 | `cn.gptapi.asia` | ¥5.6 | $5.6 / $14 | 1 | enterprise (官转) | Doubao-pro-32k |
+| 11 | `yutoapi.com` | ¥5.6 | $5.6 / $14 | 1 | enterprise (官转) | Doubao-pro-32k |
 | 12 | `api.ai-gaochao.cn` | ¥5.84 | $0.8 / $2 | 7.3 | Premium | doubao-pro-32k-241215 |
 | 13 | `apius.shubiaobiao.cn` | ¥5.84 | $0.8 / $2 | 7.3 | Premium | doubao-pro-32k-241215 |
 | 14 | `paw.v1chat.cc` | ¥6 | $6 / $24 | 1 | default | doubao-pro-256k-241115 |

@@ -8,18 +8,18 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.yihubang.top` | ¥0.06 | $0.06 / $0.15 | 1 | gork 4.5 | grok-4-fast-non-reasoning |
-| 2 | `new.yunai.link` | ¥0.06 | $0.06 / $0.15 | 1 | azure03-0 | grok-4-fast-non-reasoning |
+| 2 | `new.yunai.link` | ¥0.06 | $0.06 / $0.15 | 1 | azure03-0 (AZ) | grok-4-fast-non-reasoning |
 | 3 | `api9.bjhuiqu.net` | ¥0.0625 | $0.0625 / $0.125 | 1 | grok4.5 | grok-4-fast-non-reasoning-latest |
 | 4 | `cpa057.meta-api.vip` | ¥0.075 | $0.075 / $0.15 | 1 | 4.1-grok-Super | grok-4-fast-non-reasoning-latest |
 | 5 | `aifast.site` | ¥0.08 | $0.08 / $0.2 | 1 | default | grok-4-fast-non-reasoning |
-| 6 | `azapi.com.cn` | ¥0.12 | $0.12 / $0.3 | 1 | Azure | grok-4-fast-non-reasoning |
-| 7 | `api.aiskt.com` | ¥0.2 | $0.2 / $0.5 | 1 | azure1 | grok-4-fast-non-reasoning |
+| 6 | `azapi.com.cn` | ¥0.12 | $0.12 / $0.3 | 1 | Azure (AZ) | grok-4-fast-non-reasoning |
+| 7 | `api.aiskt.com` | ¥0.2 | $0.2 / $0.5 | 1 | azure1 (AZ) | grok-4-fast-non-reasoning |
 | 8 | `api.eido.top` | ¥0.2 | $0.2 / $0.5 | 1 | default | grok-4-fast-non-reasoning |
 | 9 | `dn.v1api.cc` | ¥0.2 | $0.2 / $0.5 | 1 | default | grok-4-fast-non-reasoning |
-| 10 | `gptimgaz.aiearth.dev` | ¥0.2 | $0.2 / $0.5 | 1 | AzureOpenAI | grok-4-fast-non-reasoning |
+| 10 | `gptimgaz.aiearth.dev` | ¥0.2 | $0.2 / $0.5 | 1 | AzureOpenAI (AZ) | grok-4-fast-non-reasoning |
 | 11 | `keypool.space` | ¥0.2 | $0.2 / $0.5 | 1 | default | grok-4-fast-non-reasoning |
 | 12 | `xinsuanai.com` | ¥0.2 | $0.2 / $0.5 | 1 | default | grok-4-fast-non-reasoning |
 | 13 | `zen-ai.top` | ¥0.2 | $0.2 / $0.5 | 1 | default | grok-4-fast-non-reasoning |
@@ -35,13 +35,13 @@
 | 23 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4-fast-non-reasoning |
 | 24 | `x.one-origin.ai` | ¥1.022 | $0.14 / $0.35 | 7.3 | Whale-ALL-7折 | grok-4-fast-non-reasoning |
 | 25 | `getgoapi.com` | ¥1.037 | $0.144 / $0.36 | 7.2 | default | grok-4-fast-non-reasoning |
-| 26 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.36 | 7.3 | azure | grok-4-fast-non-reasoning |
+| 26 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.36 | 7.3 | azure (AZ) | grok-4-fast-non-reasoning |
 | 27 | `airouter.org` | ¥1.224 | $1.224 / $3.06 | 1 | svip | grok-4-fast-non-reasoning |
-| 28 | `api.yuboar.com` | ¥1.25 | $1.25 / $2.5 | 1 | AzureOpenAI | grok-4-fast-non-reasoning |
+| 28 | `api.yuboar.com` | ¥1.25 | $1.25 / $2.5 | 1 | AzureOpenAI (AZ) | grok-4-fast-non-reasoning |
 | 29 | `api.appintheloop.com` | ¥1.314 | $0.18 / $0.45 | 7.3 | grok-maas-stable-m | grok-4-fast-non-reasoning |
-| 30 | `hy88.my` | ¥1.314 | $0.18 / $0.45 | 7.3 | grok_official | grok-4-fast-non-reasoning |
-| 31 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $3.5 | 1 | enterprise | grok-4-fast-non-reasoning |
-| 32 | `yutoapi.com` | ¥1.4 | $1.4 / $3.5 | 1 | enterprise | grok-4-fast-non-reasoning |
+| 30 | `hy88.my` | ¥1.314 | $0.18 / $0.45 | 7.3 | grok_official (官转) | grok-4-fast-non-reasoning |
+| 31 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $3.5 | 1 | enterprise (官转) | grok-4-fast-non-reasoning |
+| 32 | `yutoapi.com` | ¥1.4 | $1.4 / $3.5 | 1 | enterprise (官转) | grok-4-fast-non-reasoning |
 | 33 | `api.apipro.ai` | ¥1.4 | $0.2 / $0.5 | 7 | grok | grok-4-fast-non-reasoning |
 | 34 | `api.laozhang.ai` | ¥1.4 | $0.2 / $0.5 | 7 | default | grok-4-fast-non-reasoning |
 | 35 | `ai.yuboar.com` | ¥1.46 | $0.2 / $0.5 | 7.3 | default | grok-4-fast-non-reasoning |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zhiyikeji.cn` | $0.2 / $0.5 | default | 1 | grok-4-fast-non-reasoning |
 

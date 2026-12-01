@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `123ai.ai-wx.cn` | ¥0.042 | $0.042 / $0 | 1 | default | jev-1.13.0 |
 | 2 | `cgapi.top` | ¥0.042 | $0.042 / $0.042 | 1 | Jev-官key | jev-1.13.0 |
@@ -18,7 +18,7 @@
 | 6 | `minuapi.duoyuanx.net` | ¥0.042 | $0.042 / $0 | 1 | default | jev-1.13.0 |
 | 7 | `zz.ai-wx.cn` | ¥0.042 | $0.042 / $0 | 1 | default | jev-1.13.0 |
 | 8 | `api.everyapi.ai` | ¥0.07665 | $0.0105 / $0 | 7.3 | grp_M3K-NEhOUc | jev-1.13.0 |
-| 9 | `slb-v1.api.fan` | ¥0.126 | $0.126 / $0 | 1 | typesafe-officially | jev-1.13.0 |
+| 9 | `slb-v1.api.fan` | ¥0.126 | $0.126 / $0 | 1 | typesafe-officially (官转) | jev-1.13.0 |
 | 10 | `zx1.deepwl.net` | ¥0.168 | $0.168 / $0 | 1 | Jev | jev-1.13.0 |
 | 11 | `us.pomoai.xyz` | ¥0.184 | $0.0252 / $0.0252 | 7.3 | jev | jev-1.13.0 |
 | 12 | `hboom.ai` | ¥0.1999 | $0.0294 / $0 | 6.8 | TypeSafe-Mid | jev-1.13.0 |
@@ -28,7 +28,7 @@
 | 16 | `apicdn.xyc.ai` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.13.0 |
 | 17 | `apicdn.xycai.us` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.13.0 |
 | 18 | `api.zyai.online` | ¥0.294 | $0.294 / $0.294 | 1 | default | jev-1.13.0 |
-| 19 | `www.packyapi.com` | ¥0.294 | $0.294 / $0 | 1 | typesafe-officially | jev-1.13.0 |
+| 19 | `www.packyapi.com` | ¥0.294 | $0.294 / $0 | 1 | typesafe-officially (官转) | jev-1.13.0 |
 | 20 | `agent.tokensea.ai` | ¥0.3066 | $0.042 / $0 | 7.3 | default | jev-1.13.0 |
 | 21 | `api.new.bi` | ¥0.35 | $0.35 / $0 | 1 | default | jev-1.13.0 |
 | 22 | `www.nexotoken.net` | ¥0.3675 | $0.3675 / $0 | 1 | Jev | jev-1.13.0 |
@@ -39,7 +39,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.nionio2026.xyz` | $6 / $6 | if | 1 | jev-1.13.0 |
 

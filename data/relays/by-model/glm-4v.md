@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥3.425 | $3.42466 / $3.42466 | 1 | 海外国产编程模 | glm-4v |
 | 2 | `big.sbgpt.site` | ¥4.11 | $4.10959 / $4.10959 | 1 | openai逆向 | glm-4v |
@@ -16,8 +16,8 @@
 | 4 | `ai.soruxgpt.com` | ¥5 | $5 / $5 | 1 | default | glm-4v |
 | 5 | `newapi.link` | ¥6.849 | $6.84932 / $6.84932 | 1 | 备用 | glm-4v |
 | 6 | `new.gateway.icu` | ¥7.1 | $7.1 / $7.1 | 1 | default | glm-4v |
-| 7 | `goapi.gptnb.ai` | ¥9 | $9 / $9 | 1 | cn_official | glm-4v |
-| 8 | `gptnb.ai` | ¥9 | $9 / $9 | 1 | cn_official | glm-4v |
+| 7 | `goapi.gptnb.ai` | ¥9 | $9 / $9 | 1 | cn_official (官转) | glm-4v |
+| 8 | `gptnb.ai` | ¥9 | $9 / $9 | 1 | cn_official (官转) | glm-4v |
 | 9 | `oneapi.gptnb.ai` | ¥9 | $9 / $9 | 1 | CN_discount | glm-4v |
 | 10 | `api.ocoolai.com` | ¥10.65 | $10.65 / $5.325 | 1 | default | glm-4v |
 | 11 | `ocool.cn` | ¥10.65 | $10.65 / $5.325 | 1 | default | glm-4v |
@@ -26,7 +26,7 @@
 | 14 | `api.xi-ai.cn` | ¥14.2 | $14.2 / $14.2 | 1 | 国产模型 | glm-4v |
 | 15 | `kfcv50.link` | ¥14.2 | $14.2 / $14.2 | 1 | Domestic | glm-4v |
 | 16 | `newapi.tu-zi.com` | ¥14.2 | $14.2 / $14.2 | 1 | default | glm-4v |
-| 17 | `api.wukong.support` | ¥20.55 | $20.5479 / $20.5479 | 1 | gemini官渠 | glm-4v |
+| 17 | `api.wukong.support` | ¥20.55 | $20.5479 / $20.5479 | 1 | gemini官渠 (官转) | glm-4v |
 | 18 | `webapi.xjai.cc` | ¥20.55 | $6.84932 / $6.84932 | 3 | default | glm-4v |
 | 19 | `gpt777.top` | ¥24 | $24 / $24 | 1 | opensource | glm-4v |
 | 20 | `api.ifopen.ai` | ¥27.3 | $7.8 / $7.8 | 3.5 | 通用大模型 | glm-4v |

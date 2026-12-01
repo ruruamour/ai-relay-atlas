@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.ggwk1.online` | ¥0.4 | $0.4 | 1 | a全模型综合组-1倍率 | veo3.1 |
 | 2 | `open.xiaojingai.com` | ¥0.48 | $0.48 | 1 | default | veo3.1 |
@@ -38,7 +38,7 @@
 | 26 | `kfcv50.link` | ¥2 | $2 | 1 | default | veo3.1 |
 | 27 | `www.dayueai.fun` | ¥2.2 | $2.2 | 1 | vip | veo3.1 |
 | 28 | `api.annyun.cn` | ¥2.5 | $2.5 | 1 | default | veo3.1 |
-| 29 | `api.wukong.support` | ¥3 | $3 | 1 | gemini官渠 | veo3.1-4k |
+| 29 | `api.wukong.support` | ¥3 | $3 | 1 | gemini官渠 (官转) | veo3.1-4k |
 | 30 | `runapi.co` | ¥3.038 | $0.45 | 6.75 | default | veo3.1 |
 | 31 | `api.llms.best` | ¥3.6 | $0.5 | 7.2 | default | veo3.1 |
 | 32 | `nbapi.net` | ¥5.11 | $0.7 | 7.3 | default | veo3.1 |

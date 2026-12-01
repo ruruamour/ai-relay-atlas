@@ -9,15 +9,20 @@
 在仓库根目录运行。`query.py` 读取本地 CSV，无需联网或安装额外依赖。
 
 ```bash
-python3 tools/query.py model gemini-4-argon --token --cny --n 10
+python3 tools/query.py model gemini-4-argon --token --cny --alive --n 10
 python3 tools/query.py group cursor --field any --model claude --call
+python3 tools/query.py model claude-opus-5 --channel 官转 --max-age 30 --json
+python3 tools/query.py shop claude --in-stock --n 10
 ```
 
 - `model` 优先精确匹配表中的基础模型名，找不到时才在基础模型名和原始模型名中查找子串。默认展示匹配行数最多的计价方式。
 - `group` 在已收录的参考报价中查渠道。默认在分组名和原始模型名中查找关键词。可用 `--field group` 或 `--field model` 限定字段，用 `--model` 按基础模型名或原始模型名进一步筛选。
-- 两个命令都可以用 `--token`（每百万输入 token）或 `--call`（每次调用）选定单位，两者互斥。`group` 默认优先显示按量报价，仅匹配到按次报价时显示按次价。
+- `shop` 在已收录发卡店铺与商品表中按关键词搜索，支持 `--category`（品类）与 `--in-stock`（仅在售）。
+- 两个比价命令都可以用 `--token`（每百万输入 token）或 `--call`（每次调用）选定单位，两者互斥。`group` 默认优先显示按量报价，仅匹配到按次报价时显示按次价。
+- 支持 `--alive`（仅最近探活为 2xx/3xx）、`--max-age N`（仅最近 N 天内采价）、`--channel`（按 `channel_type` 如 `官转`/`逆向`/`号池`/`AZ` 筛选）以及 `--json` / `--csv` 结构化输出。
 - 默认排除 `promo`、`default`、`low` 和零价，带 `high` 标记的报价仍可参与。`--all` 纳入有标记的报价和零价，沿用当前计价单位。
-- 每站保留最低符合条件的报价。`--cny` 仅纳入有有效公开充值价的站点，按名义价 × 充值价排序。`--n` 限制输出条数，默认 30。
+- 每站保留最低符合条件的报价。`--cny` 仅纳入有有效公开充值价的站点，按名义价 × 充值价排序，并提示未公开充值价而跳过的站数。`--n` 限制输出条数，默认 30。
+- 如需高频查询，可运行 `python3 tools/export_sqlite.py` 在本地生成 `data/.cache/atlas.sqlite`（已忽略，不入库），`query.py` 会自动走 SQLite 索引加速。
 
 查询本身只需标准库。完整回归命令为 `python3 -m unittest discover -s tests`，依赖见下方。
 
@@ -41,13 +46,13 @@ python3 -m unittest discover -s tests
 
 | 用途 | 文件 |
 |---|---|
-| 查站和查价 | [query.py](query.py) |
+| 查站、查价与查店铺 | [query.py](query.py)、[export_sqlite.py](export_sqlite.py)（本地 SQLite 加速/分发打包） |
 | 重建当前快照 | [build.sh](build.sh) |
 | 生成读者页面 | [build_reports.py](build_reports.py)、[build_readme.py](build_readme.py)、[build_readme_en.py](build_readme_en.py)、[build_stats.py](build_stats.py)、[generate_by_model.py](generate_by_model.py) |
-| 整理中转站 | [merge.py](merge.py) 导入公开报价快照。[dedupe.py](dedupe.py) 合并别名、归一和标记价格 |
+| 整理中转站 | [merge.py](merge.py) 导入公开报价快照并追加按月价格变更历史。[dedupe.py](dedupe.py) 合并别名、清洗站名/隐私、归一和标记价格 |
 | 整理卡网 | [normalize_shops.py](normalize_shops.py) 生成公开店铺表和商品表。[build_shop_review.py](discover/build_shop_review.py) 生成候选审核表 |
-| 整理候选证据 | [index_candidates.py](discover/index_candidates.py) 汇总来源、核实结果和入库状态 |
-| 检查 | [check_links.py](check_links.py) 验证本地 Markdown 链接。[check_secrets.sh](check_secrets.sh) 检查疑似密钥 |
+| 整理与预核候选 | [index_candidates.py](discover/index_candidates.py)、[daily_pr_notes.py](discover/daily_pr_notes.py)、[prereview_candidates.py](discover/prereview_candidates.py) |
+| 检查 | [validate_data.py](validate_data.py) 校验 CSV/JSONL 结构、引用与联系方式。[check_links.py](check_links.py) 验证本地 Markdown 链接。[check_secrets.sh](check_secrets.sh) 检查疑似密钥 |
 | 监控和异常分析 | [monitor.py](monitor.py)、[detect_substitution.py](detect_substitution.py) |
 | 来源采集 | [discover/](discover/README.md)、[scan.py](scan.py)、[probe.py](probe.py)、[gen_candidates.py](gen_candidates.py) |
 | 共用格式和规则 | [common.py](common.py) |

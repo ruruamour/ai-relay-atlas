@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥1 | $1 / $1 | 1 | default | gemma-7b-it |
 | 2 | `ai.soruxgpt.com` | ¥2 | $2 / $2 | 1 | default | gemma-7b-it |
@@ -18,12 +18,12 @@
 | 6 | `newapi.tu-zi.com` | ¥2 | $2 / $2 | 1 | default | gemma-7b-it |
 | 7 | `xinsuanai.com` | ¥2 | $2 / $2 | 1 | default | gemma-7b-it |
 | 8 | `api.34ku.com` | ¥2.6 | $2.6 / $2.6 | 1 | default | gemma-7b-it |
-| 9 | `api.wukong.support` | ¥6 | $6 / $6 | 1 | gemini官渠 | gemma-7b-it |
+| 9 | `api.wukong.support` | ¥6 | $6 / $6 | 1 | gemini官渠 (官转) | gemma-7b-it |
 | 10 | `nbapi.net` | ¥14.6 | $2 / $2 | 7.3 | default | gemma-7b-it |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $2 | default | 1 | gemma-7b-it |
 | 2 | `aiyiwei.vip` | $2 / $2 | default | 1 | gemma-7b-it |

@@ -8,24 +8,24 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `rockapi.ai` | ¥0.2009 | $0.2009 / $0.6027 | 1 | 0.7x | qwen-math-turbo |
 | 2 | `e.fishxcode.com` | ¥0.2857 | $0.285714 / $0.857143 | 1 | default | qwen-math-turbo |
 | 3 | `api.zyai.online` | ¥1 | $1 / $3 | 1 | mini | qwen-math-turbo |
-| 4 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn | qwen-math-turbo |
+| 4 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn (官转) | qwen-math-turbo |
 | 5 | `pay.magic666.top` | ¥1.429 | $1.4286 / $1.4286 | 1 | 国产 | qwen-math-turbo |
 | 6 | `gpt777.top` | ¥1.6 | $1.6 / $4.8 | 1 | opensource | qwen-math-turbo |
 | 7 | `poloai.top` | ¥1.6 | $1.6 / $4.8 | 1 | qwen千问 | qwen-math-turbo |
 | 8 | `poloapi.top` | ¥1.6 | $1.6 / $4.8 | 1 | qwen千问 | qwen-math-turbo |
-| 9 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-math-turbo |
-| 10 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-math-turbo |
+| 9 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-math-turbo |
+| 10 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-math-turbo |
 | 11 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-math-turbo |
 | 12 | `api.aiskt.com` | ¥2 | $2 / $6 | 1 | default | qwen-math-turbo-0919 |
 | 13 | `kfcv50.link` | ¥2 | $2 / $6 | 1 | Domestic | qwen-math-turbo |
 | 14 | `magic666.top` | ¥2 | $2.00004 / $2.00004 | 1 | 国产模型 | qwen-math-turbo |
-| 15 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $6.3 | 1 | enterprise | qwen-math-turbo |
-| 16 | `yutoapi.com` | ¥2.1 | $2.1 / $6.3 | 1 | enterprise | qwen-math-turbo |
+| 15 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $6.3 | 1 | enterprise (官转) | qwen-math-turbo |
+| 16 | `yutoapi.com` | ¥2.1 | $2.1 / $6.3 | 1 | enterprise (官转) | qwen-math-turbo |
 | 17 | `api.xi-ai.cn` | ¥2.857 | $2.8572 / $2.8572 | 1 | 国产模型 | qwen-math-turbo-latest |
 | 18 | `www.hohoapi.com` | ¥3.12 | $1.04 / $3.12 | 3 | qwen | qwen-math-turbo |
 | 19 | `wrduai.com` | ¥7.3 | $1 / $3 | 7.3 | 官转 | qwen-math-turbo |

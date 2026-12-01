@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.1 | $0.1 / $0.32 | 1 | default | meta-llama/llama-3.3-70b-instruct |
 | 2 | `jiugx.com` | ¥0.11 | $0.11 / $0.352 | 1 | vip | meta-llama/llama-3.3-70b-instruct |
 | 3 | `api.kkdmx.com` | ¥0.18 | $0.18 / $0.9 | 1 | default | meta/llama-3.3-70b-instruct |
-| 4 | `new.yunai.link` | ¥0.216 | $0.216 / $0.216 | 1 | azure03-0 | llama-3.3-70b-instruct |
-| 5 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.414 | 7.3 | 官方合作渠道 | meta-llama/llama-3.3-70b-instruct |
-| 6 | `xiaoqie.xyz` | ¥0.71 | $0.71 / $0.71 | 1 | OpenRouter官方线路 | meta-llama/llama-3.3-70b-instruct |
+| 4 | `new.yunai.link` | ¥0.216 | $0.216 / $0.216 | 1 | azure03-0 (AZ) | llama-3.3-70b-instruct |
+| 5 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.414 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-3.3-70b-instruct |
+| 6 | `xiaoqie.xyz` | ¥0.71 | $0.71 / $0.71 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-3.3-70b-instruct |
 | 7 | `keypool.space` | ¥0.72 | $0.72 / $0.72 | 1 | default | llama-3.3-70b-instruct |
 | 8 | `proaiapi.tech` | ¥0.72 | $0.72 / $0.72 | 1 | default | llama-3.3-70b-instruct |
 | 9 | `xinsuanai.com` | ¥0.72 | $0.72 / $0.72 | 1 | default | llama-3.3-70b-instruct |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1.08 / $1.08 | 纯AZ | 1.5 | llama-3.3-70b-instruct |
 | 2 | `aiyiwei.vip` | $1.08 / $1.08 | 纯AZ | 1.5 | llama-3.3-70b-instruct |

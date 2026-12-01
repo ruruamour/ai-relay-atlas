@@ -1,6 +1,6 @@
 # doubao-seed-2-0-code-preview
 
-> 180 站提供 · 正常价 146 站 · 名义中位价 **$1.54**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（93 站公开充值价） · 推算，未对账
+> 182 站提供 · 正常价 147 站 · 名义中位价 **$1.28**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（93 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.arithcore.com` | ¥0.1567 | $0.156747 / $0.78373 | 1 | 国模分组全有 | doubao-seed-2-0-code-preview-260215 |
 | 2 | `api.aliyunfuwu.top` | ¥0.252 | $0.252 / $1.008 | 1 | 火山 | doubao-seed-2-0-code-preview-260215 |
@@ -17,7 +17,7 @@
 | 5 | `fishxcode.com` | ¥0.6256 | $0.6256 / $3.1144 | 1 | china | doubao-seed-2-0-code-preview-260215 |
 | 6 | `platform.anyrouter.ai` | ¥1.28 | $1.28 / $6.4 | 1 | Doubao | doubao-seed-2-0-code-preview-260215 |
 | 7 | `ai.mowen.vip` | ¥1.588 | $0.237495 / $1.18747 | 6.68494 | default | doubao-seed-2-0-code-preview-260215 |
-| 8 | `goapi.gptnb.ai` | ¥1.92 | $1.92 / $9.6 | 1 | cn_official | doubao-seed-2-0-code-preview-260215 |
+| 8 | `goapi.gptnb.ai` | ¥1.92 | $1.92 / $9.6 | 1 | cn_official (官转) | doubao-seed-2-0-code-preview-260215 |
 | 9 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | doubao-seed-2-0-code-preview-260215 |
 | 10 | `api.openlux.ai` | ¥2.408 | $0.36 / $1.8 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 11 | `api.relayrouter.ai` | ¥2.408 | $0.36 / $1.8 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
@@ -65,59 +65,59 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `rapidapi.cc` | $0.80625 / $2.9625 | 国模二组（官key） | 0.15 | doubao-seed-2-0-code-preview-260215 |
-| 2 | `api.gpt666claude.top` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 3 | `api.token173.net` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 4 | `api.vectorengine.ai` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 5 | `api.zhiyikeji.cn` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 6 | `api.zhongzhuan.vip` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 7 | `juhe.34ku.com` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 8 | `one.chatshare.one` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 9 | `ruishiglobal.com` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 10 | `yuli.host` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
-| 11 | `aiapihub.cloud` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 12 | `aiyiwei.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 13 | `anyaigc.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 14 | `api-hub.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 15 | `api.aibh.site` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 16 | `api.aicso.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 17 | `api.antmoo.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 18 | `api.apiplus.org` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 19 | `api.bitidea.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 20 | `api.clai.click` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 21 | `api.cloudmist.cloud` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 22 | `api.mumuverse.space` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 23 | `api.qingyuntop.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 24 | `api.winfull.cloud-ip.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 25 | `api.wlai.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 26 | `api.xueai.me` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 27 | `api.zhongzhuan.chat` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 28 | `api123.eu.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 29 | `apilink.shop` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 30 | `apixin.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 31 | `juapi.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 32 | `lemonapi.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 33 | `linxingran.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 34 | `minitoken.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 35 | `new.xhuoai.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 36 | `next.aigc2d.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 37 | `qianfufu.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 38 | `s.qweapi.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 39 | `solidapi.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 40 | `sparkapi.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 41 | `startapi.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 42 | `uouo.fun` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 43 | `vipapi.online` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 44 | `www.aifast.club` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 45 | `www.aigeek.life` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 46 | `www.shiyunapi.net` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 47 | `xiaohumini.site` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 48 | `xinyuanai666.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 49 | `yansd666.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
-| 50 | `yunai.chat` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 1 | `sub.pikaqiu.shop` | $0.32 / $1.6 | 国模大杂烩 | 0.1 | doubao-seed-2.0-code-preview-260215 |
+| 2 | `rapidapi.cc` | $0.80625 / $2.9625 | 国模二组（官key） | 0.15 | doubao-seed-2-0-code-preview-260215 |
+| 3 | `api.gpt666claude.top` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 4 | `api.token173.net` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 5 | `api.vectorengine.ai` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 6 | `api.zhiyikeji.cn` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 7 | `api.zhongzhuan.vip` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 8 | `juhe.34ku.com` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 9 | `one.chatshare.one` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 10 | `ruishiglobal.com` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 11 | `yuli.host` | $3.2 / $16 | default | 1 | doubao-seed-2-0-code-preview-260215 |
+| 12 | `aiapihub.cloud` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 13 | `aiyiwei.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 14 | `anyaigc.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 15 | `api-hub.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 16 | `api.aibh.site` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 17 | `api.aicso.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 18 | `api.antmoo.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 19 | `api.apiplus.org` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 20 | `api.bitidea.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 21 | `api.clai.click` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 22 | `api.cloudmist.cloud` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 23 | `api.mumuverse.space` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 24 | `api.qingyuntop.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 25 | `api.winfull.cloud-ip.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 26 | `api.wlai.vip` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 27 | `api.xueai.me` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 28 | `api.zhongzhuan.chat` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 29 | `api123.eu.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 30 | `apilink.shop` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 31 | `apixin.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 32 | `juapi.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 33 | `lemonapi.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 34 | `linxingran.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 35 | `minitoken.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 36 | `new.xhuoai.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 37 | `next.aigc2d.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 38 | `qianfufu.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 39 | `s.qweapi.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 40 | `solidapi.cc` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 41 | `sparkapi.cn` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 42 | `startapi.top` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 43 | `uouo.fun` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 44 | `vipapi.online` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 45 | `www.aifast.club` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 46 | `www.aigeek.life` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 47 | `www.shiyunapi.net` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 48 | `xiaohumini.site` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 49 | `xinyuanai666.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
+| 50 | `yansd666.com` | $4.8 / $24 | 纯AZ | 1.5 | doubao-seed-2-0-code-preview-260215 |
 
-> 另有 3 站未列出。
+> 另有 4 站未列出。
 
-> 34 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 35 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

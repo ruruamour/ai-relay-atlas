@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `catapi.catcard.uk` | ¥0.1125 | $0.1125 / $0.5625 | 1 | 【自营按量】Gemini | gemini-3.5-flash-extra-low |
 | 2 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-extra-low |
@@ -26,13 +26,13 @@
 | 14 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3.5-flash-extra-low |
 | 15 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3.5-flash-extra-low |
 | 16 | `api.zhengmi.org` | ¥10.95 | $1.5 / $9 | 7.3 | Gemini-逆-openai | gemini-3.5-flash-extra-low |
-| 17 | `zz.xcwang.cn` | ¥10.95 | $1.5 / $0.5 | 7.3 | Antigravity | gemini-3.5-flash-extra-low |
+| 17 | `zz.xcwang.cn` | ¥10.95 | $1.5 / $0.5 | 7.3 | Antigravity (逆向) | gemini-3.5-flash-extra-low |
 | 18 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.5-flash-extra-low |
 | 19 | `aizhongzhuan.com` | ¥21.9 | $3 / $27 | 7.3 | 反重力Gemini | gemini-3.5-flash-extra-low |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `supersubscribe689.com` | $0.045 / $0.375 | Gemini | 0.15 | gemini-3.5-flash-extra-low |
 | 2 | `aiapibank.com` | $0.2625 / $1.3125 | Gemini Ultra分组 | 0.35 | gemini-3.5-flash-extra-low |

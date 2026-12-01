@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.2857 | $0.285714 / $0.714286 | 1 | default | qvq-plus |
 | 2 | `api.zyai.online` | ¥1 | $1 / $2.5 | 1 | mini | qvq-plus |
-| 3 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3 | 1 | official_cn | qvq-plus |
+| 3 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3 | 1 | official_cn (官转) | qvq-plus |
 | 4 | `gpt777.top` | ¥1.6 | $1.6 / $4 | 1 | opensource | qvq-plus |
 | 5 | `api.aiskt.com` | ¥2 | $2 / $5 | 1 | default | qvq-plus |
 | 6 | `kfcv50.link` | ¥2 | $2 / $5 | 1 | Domestic | qvq-plus |
 | 7 | `ssvip.dmxapi.com` | ¥2.044 | $0.28 / $0.7 | 7.3 | default | qvq-plus |
-| 8 | `cn.gptapi.asia` | ¥14 | $14 / $35 | 1 | enterprise | qvq-plus |
-| 9 | `yutoapi.com` | ¥14 | $14 / $35 | 1 | enterprise | qvq-plus |
+| 8 | `cn.gptapi.asia` | ¥14 | $14 / $35 | 1 | enterprise (官转) | qvq-plus |
+| 9 | `yutoapi.com` | ¥14 | $14 / $35 | 1 | enterprise (官转) | qvq-plus |
 | 10 | `codeyy.top` | ¥14.6 | $2 / $5 | 7.3 | default | qvq-plus |
 
 > 14 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

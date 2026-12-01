@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `orange-ai.online` | ¥0.15 | $0.15 / $0.9 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.4-openai-compact |
 | 2 | `www.kamiapi.top` | ¥0.1625 | $0.1625 / $0.975 | 1 | GPT Standard 标准号池 | gpt-5.4-openai-compact |
@@ -19,7 +19,7 @@
 | 7 | `newapi.ailyyzdk.xyz` | ¥0.3125 | $0.3125 / $1.875 | 1 | 官转codex | gpt-5.4-openai-compact |
 | 8 | `to-relay.com` | ¥0.365 | $0.05 / $0.3 | 7.3 | GPT-PLUS | gpt-5.4-openai-compact |
 | 9 | `ai.luminai.cc` | ¥0.375 | $0.375 / $2.25 | 1 | A-Codex-Sale | gpt-5.4-openai-compact |
-| 10 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | GPT-PRO正价 | gpt-5.4-openai-compact |
+| 10 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | GPT-PRO正价 (官转) | gpt-5.4-openai-compact |
 | 11 | `apiqd.com` | ¥0.375 | $0.375 / $2.25 | 1 | codex备用 | gpt-5.4-openai-compact |
 | 12 | `freegiand.com` | ¥0.375 | $0.375 / $2.25 | 1 | GPTPro | gpt-5.4-openai-compact |
 | 13 | `ggniao.com` | ¥0.375 | $0.375 / $2.25 | 1 | OpenAI Pro1 | gpt-5.4-openai-compact |
@@ -44,7 +44,7 @@
 | 32 | `www.sjapi.top` | ¥0.95 | $0.95 / $5.7 | 1 | GPT Pro | gpt-5.4-openai-compact |
 | 33 | `222650156.xyz` | ¥1 | $1 / $6 | 1 | Codex Pro | gpt-5.4-openai-compact |
 | 34 | `api.camel-hub.com` | ¥1.2 | $1.5 / $9 | 0.8 | CC2GPT | gpt-5.4-openai-compact |
-| 35 | `claudeaihub.cloud` | ¥1.25 | $1.25 / $7.5 | 1 | Cursor | gpt-5.4-openai-compact |
+| 35 | `claudeaihub.cloud` | ¥1.25 | $1.25 / $7.5 | 1 | Cursor (逆向) | gpt-5.4-openai-compact |
 | 36 | `xiaoma.best` | ¥1.25 | $1.25 / $7.5 | 1 | gpt | gpt-5.4-openai-compact |
 | 37 | `api.llms.best` | ¥1.62 | $0.225 / $1.35 | 7.2 | Codex | gpt-5.4-openai-compact |
 | 38 | `00ccc.cn` | ¥1.825 | $0.25 / $1.5 | 7.3 | gpt | gpt-5.4-openai-compact |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `www.largechestnut.com` | $0.3 / $1.8 | gpt-plus | 0.12 | gpt-5.4-openai-compact |
 | 2 | `yyds.chybenzun.top` | $0.3 / $1.8 | 【文本模型】GPT 速刷/拥挤分组 | 0.12 | gpt-5.4-openai-compact |

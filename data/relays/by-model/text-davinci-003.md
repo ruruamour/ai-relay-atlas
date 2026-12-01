@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥10 | $10 / $10 | 1 | default | text-davinci-003 |
 | 2 | `api.xty.app` | ¥16 | $20 / $20 | 0.8 | default | text-davinci-003 |
@@ -23,7 +23,7 @@
 | 11 | `api.xi-ai.cn` | ¥40 | $40 / $40 | 1 | 优惠模型 | text-davinci-003 |
 | 12 | `big.sbgpt.site` | ¥45 | $45 / $45 | 1 | openai逆向 | text-davinci-003 |
 | 13 | `go.sbgpt.site` | ¥52.5 | $52.5 / $52.5 | 1 | openai逆向 | text-davinci-003 |
-| 14 | `cn.gptapi.asia` | ¥140 | $140 / $140 | 1 | enterprise | text-davinci-003 |
-| 15 | `yutoapi.com` | ¥140 | $140 / $140 | 1 | enterprise | text-davinci-003 |
+| 14 | `cn.gptapi.asia` | ¥140 | $140 / $140 | 1 | enterprise (官转) | text-davinci-003 |
+| 15 | `yutoapi.com` | ¥140 | $140 / $140 | 1 | enterprise (官转) | text-davinci-003 |
 
 > 15 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

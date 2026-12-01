@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.08 | $0.08 / $0.28 | 1 | default | qwen/qwen3-32b |
-| 2 | `xiaoqie.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | OpenRouter官方线路 | qwen/qwen3-32b |
+| 2 | `xiaoqie.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-32b |
 | 3 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | Qwen/Qwen3-32B |
 | 4 | `laysoai.com` | ¥0.112 | $0.112 / $0.448 | 1 | Alibaba-1 | qwen3-32b |
 | 5 | `kelaiapi.cc` | ¥0.28 | $0.28 / $1.12 | 1 | vip_ch | qwen3-32b |
@@ -21,8 +21,8 @@
 | 9 | `llm.kagu.one` | ¥0.5475 | $0.075 / $0.3 | 7.3 | 大杂烩 | qwen/qwen3-32b |
 | 10 | `aiapi.world` | ¥0.5503 | $0.08092 / $0.24276 | 6.8 | cmodels | qwen3-32b |
 | 11 | `or.mux.la` | ¥0.584 | $0.08 / $0.28 | 7.3 | default | qwen/qwen3-32b |
-| 12 | `goapi.gptnb.ai` | ¥0.6 | $0.6 / $2.4 | 1 | cn_official | qwen3-32b |
-| 13 | `gptnb.ai` | ¥0.6 | $0.6 / $2.4 | 1 | cn_official | qwen3-32b |
+| 12 | `goapi.gptnb.ai` | ¥0.6 | $0.6 / $2.4 | 1 | cn_official (官转) | qwen3-32b |
+| 13 | `gptnb.ai` | ¥0.6 | $0.6 / $2.4 | 1 | cn_official (官转) | qwen3-32b |
 | 14 | `oneapi.gptnb.ai` | ¥0.6 | $0.6 / $2.4 | 1 | CN_discount | qwen3-32b |
 | 15 | `zen-ai.top` | ¥0.8 | $0.8 / $3.2 | 1 | 开源 | qwen3-32b |
 | 16 | `openflare.ai` | ¥0.9086 | $0.136 / $0.544 | 6.68078 | default | qwen3-32b |
@@ -30,10 +30,10 @@
 | 18 | `hk.moleapi.com` | ¥0.9792 | $0.144 / $0.576 | 6.8 | default | qwen3-32b |
 | 19 | `api.zyai.online` | ¥1 | $1 / $10 | 1 | mini | qwen3-32b |
 | 20 | `new.gateway.icu` | ¥1 | $1 / $10 | 1 | default | qwen3-32b |
-| 21 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.432 | 7.3 | 官方合作渠道 | qwen/qwen3-32b |
+| 21 | `ai2.qiqiai.top` | ¥1.051 | $0.144 / $0.432 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-32b |
 | 22 | `runapi.co` | ¥1.096 | $0.1624 / $0.6496 | 6.75 | default | qwen3-32b |
 | 23 | `aifast.site` | ¥1.2 | $1.2 / $4.8 | 1 | 国产文本 | qwen3-32b |
-| 24 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $12 | 1 | official_cn | qwen3-32b |
+| 24 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $12 | 1 | official_cn (官转) | qwen3-32b |
 | 25 | `gpt-api.cc` | ¥1.35 | $1.35 / $5.4 | 1 | vip | qwen3-32b-think |
 | 26 | `api.xgapi.top` | ¥1.4 | $1.4 / $5.6 | 1 | default | qwen3-32b |
 | 27 | `rockapi.ai` | ¥1.4 | $1.4 / $14 | 1 | 0.7x | qwen3-32b |
@@ -54,7 +54,7 @@
 | 42 | `xinsuanai.com` | ¥2 | $2 / $8 | 1 | default | qwen3-32b |
 | 43 | `api.qinzhiai.com` | ¥2.044 | $0.28 / $0.98 | 7.3 | openrouter | qwen/qwen3-32b |
 | 44 | `ssvip.dmxapi.com` | ¥2.044 | $0.28 / $1.12 | 7.3 | default | qwen3-32b |
-| 45 | `ai.38yun.cn` | ¥2.1 | $2.1 / $21 | 1 | 官方全系稳定渠道 | qwen3-32b |
+| 45 | `ai.38yun.cn` | ¥2.1 | $2.1 / $21 | 1 | 官方全系稳定渠道 (官转) | qwen3-32b |
 | 46 | `apiai.shop` | ¥2.4 | $2 / $20 | 1.2 | default | qwen3-32b |
 | 47 | `yibuapi.cn` | ¥3 | $2 / $8 | 1.5 | claude-code | qwen3-32b |
 | 48 | `www.hohoapi.com` | ¥3.12 | $1.04 / $4.16 | 3 | qwen | qwen3-32b |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | qwen3-32b |
-| 2 | `tken.lol` | $2.12 / $21.2 | 官方全系稳定渠道 | 1.06 | qwen3-32b |
+| 2 | `tken.lol` | $2.12 / $21.2 | 官方全系稳定渠道 (官转) | 1.06 | qwen3-32b |
 | 3 | `liangjiewis.com` | $4.5625 / $15.9688 | self-hosted | 1 | Qwen/Qwen3-32B |
 | 4 | `vip.zen-ai.top` | $8 / $32 | deepseek | 4 | qwen3-32b |
 

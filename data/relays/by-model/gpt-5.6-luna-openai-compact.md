@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `allrouter.cc` | ¥0.0106 | $0.0106 / $0.0636 | 1 | gpt | gpt-5.6-luna-openai-compact |
 | 2 | `api.duckcoding.ai` | ¥0.06 | $0.06 / $0.36 | 1 | CodeX-Sale | gpt-5.6-luna-openai-compact |
 | 3 | `www.kamiapi.top` | ¥0.065 | $0.065 / $0.39 | 1 | GPT Standard 标准号池 | gpt-5.6-luna-openai-compact |
-| 4 | `claudeaihub.cloud` | ¥0.1 | $0.1 / $0.6 | 1 | Cursor | gpt-5.6-luna-openai-compact |
+| 4 | `claudeaihub.cloud` | ¥0.1 | $0.1 / $0.6 | 1 | Cursor (逆向) | gpt-5.6-luna-openai-compact |
 | 5 | `00ccc.cn` | ¥0.292 | $0.04 / $0.32 | 7.3 | gpt-pro | gpt-5.6-luna-openai-compact |
 | 6 | `222650156.xyz` | ¥0.4 | $0.4 / $2.4 | 1 | Codex Pro | gpt-5.6-luna-openai-compact |
 | 7 | `api.78code.cc` | ¥0.7 | $0.7 / $5.6 | 1 | vip-1-codex-a | gpt-5.6-luna-openai-compact |

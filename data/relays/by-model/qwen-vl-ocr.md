@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.yuaiapi.com` | ¥0.09 | $0.09 / $0.15 | 1 | 中国模型稳定 | qwen-vl-ocr |
 | 2 | `newapi.prorisehub.com` | ¥0.15 | $0.15 / $0.25 | 1 | 海外国产编程模 | qwen-vl-ocr-2025-11-20 |
@@ -17,10 +17,10 @@
 | 5 | `www.dayueai.fun` | ¥0.5 | $0.5 / $0.5 | 1 | vip | qwen-vl-ocr |
 | 6 | `rockapi.ai` | ¥0.504 | $0.504 / $0.504 | 1 | 0.7x | qwen-vl-ocr |
 | 7 | `wrduai.com` | ¥1.095 | $0.15 / $0.25 | 7.3 | 官转 | qwen-vl-ocr |
-| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-vl-ocr |
-| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen-vl-ocr |
+| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-vl-ocr |
+| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen-vl-ocr |
 | 10 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen-vl-ocr |
-| 11 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn | qwen-vl-ocr-latest |
+| 11 | `platform.anyrouter.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | official_cn (官转) | qwen-vl-ocr-latest |
 | 12 | `codeyy.top` | ¥2.19 | $0.3 / $0.5 | 7.3 | default | qwen-vl-ocr |
 | 13 | `api.xi-ai.cn` | ¥2.857 | $2.8572 / $2.8572 | 1 | 国产模型 | qwen-vl-ocr-latest |
 | 14 | `kfcv50.link` | ¥2.857 | $2.8572 / $2.8572 | 1 | Domestic | qwen-vl-ocr-latest |

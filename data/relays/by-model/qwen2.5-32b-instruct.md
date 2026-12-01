@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.mrouter.com` | ¥0.286 | $0.286 / $0.858 | 1 | sp1 | Qwen2.5-32B-Instruct |
 | 2 | `api.zyai.online` | ¥1 | $1 / $3 | 1 | mini | qwen2.5-32b-instruct |
 | 3 | `aifast.site` | ¥1.2 | $1.2 / $3.6 | 1 | 国产文本 | qwen2.5-32b-instruct |
-| 4 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn | qwen2.5-32b-instruct |
+| 4 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $3.6 | 1 | official_cn (官转) | qwen2.5-32b-instruct |
 | 5 | `kfcv50.link` | ¥1.5 | $1.5 / $4.5 | 1 | cn_discount_0407_075 | qwen2.5-32b-instruct |
 | 6 | `gpt777.top` | ¥1.6 | $1.6 / $4.8 | 1 | opensource | LoRA/Qwen/Qwen2.5-32B-Instruct |
 | 7 | `ai.lgdfort.com` | ¥1.638 | $1.638 / $1.638 | 1 | default | LoRA/Qwen/Qwen2.5-32B-Instruct |
-| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen2.5-32b-instruct |
-| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official | qwen2.5-32b-instruct |
+| 8 | `goapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen2.5-32b-instruct |
+| 9 | `gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | cn_official (官转) | qwen2.5-32b-instruct |
 | 10 | `oneapi.gptnb.ai` | ¥1.714 | $1.71432 / $1.71432 | 1 | CN_discount | qwen2.5-32b-instruct |
 | 11 | `api.eido.top` | ¥2 | $2 / $8 | 1 | default | qwen2.5-32b-instruct |
 | 12 | `gptapi.app` | ¥2 | $2 / $6 | 1 | default | qwen2.5-32b-instruct |
@@ -41,7 +41,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $2 / $6 | default | 1 | qwen2.5-32b-instruct |
 | 2 | `api.token173.net` | $2 / $6 | default | 1 | qwen2.5-32b-instruct |

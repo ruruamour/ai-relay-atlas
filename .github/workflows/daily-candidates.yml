@@ -105,10 +105,13 @@ jobs:
         run: |
           set -euo pipefail
           py="$RUNNER_TEMP/daily-venv/bin/python3"
+          git show "HEAD:$QUEUE" > "$RUNNER_TEMP/base-queue.jsonl"
           "$py" tools/discover/index_candidates.py
           "$py" tools/build_readme.py
           "$py" tools/build_readme_en.py
+          "$py" tools/discover/daily_pr_notes.py --base "$RUNNER_TEMP/base-queue.jsonl" --current "$QUEUE" --out "$RUNNER_TEMP/pr-body.md"
           "$py" -m unittest discover -s tests
+          "$py" tools/validate_data.py --quick
           "$py" tools/check_links.py
           bash tools/check_secrets.sh
           git diff --check HEAD
@@ -126,6 +129,16 @@ jobs:
             README.md
             README.en.md
           if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+      - name: Save offline PR cross-reference notes
+        if: steps.collect.outputs.changed == 'true'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: daily-pr-body
+          path: ${{ runner.temp }}/pr-body.md
+          if-no-files-found: warn
           retention-days: 7
           overwrite: true
 
@@ -150,6 +163,14 @@ jobs:
         with:
           name: daily-candidates
           path: ${{ runner.temp }}/daily-results
+
+      - name: Download offline PR notes
+        if: needs.collect.outputs.changed == 'true'
+        continue-on-error: true
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: daily-pr-body
+          path: ${{ runner.temp }}/daily-pr-body
 
       - name: Publish the review PR or clean up an absorbed branch
         env:
@@ -202,11 +223,23 @@ jobs:
           git_auth -c 'user.name=github-actions[bot]' -c 'user.email=41898282+github-actions[bot]@users.noreply.github.com' \
             commit --only -m 'data: 更新每日待核验候选' -- "${paths[@]}"
           git_auth push "$lease" origin "HEAD:$ref"
+          body_file="$RUNNER_TEMP/daily-pr-body/pr-body.md"
           if [[ -z "$PENDING_OID" ]]; then
-            gh pr create --repo "$GITHUB_REPOSITORY" --base "$BASE_BRANCH" --head "$BOT_BRANCH" \
-              --title '更新每日待核验候选' \
-              --body '本次仅更新公开目录中的候选域名、候选索引和中英文首页计数。请复核域名及来源后再合并；这些线索未经站点验证，不会自动加入中转站主表或更新报价。' || {
-                echo '::error::Branch preserved. Check Actions PR permissions, then open a PR from automation/daily-candidates to the default branch.' >&2
-                exit 1
-              }
+            if [[ -f "$body_file" && -s "$body_file" ]]; then
+              gh pr create --repo "$GITHUB_REPOSITORY" --base "$BASE_BRANCH" --head "$BOT_BRANCH" \
+                --title '更新每日待核验候选' \
+                --body-file "$body_file" || {
+                  echo '::error::Branch preserved. Check Actions PR permissions, then open a PR from automation/daily-candidates to the default branch.' >&2
+                  exit 1
+                }
+            else
+              gh pr create --repo "$GITHUB_REPOSITORY" --base "$BASE_BRANCH" --head "$BOT_BRANCH" \
+                --title '更新每日待核验候选' \
+                --body '本次仅更新公开目录中的候选域名、候选索引和中英文首页计数。请复核域名及来源后再合并；这些线索未经站点验证，不会自动加入中转站主表或更新报价。' || {
+                  echo '::error::Branch preserved. Check Actions PR permissions, then open a PR from automation/daily-candidates to the default branch.' >&2
+                  exit 1
+                }
+            fi
+          elif [[ -n "$body_file" && -s "$body_file" ]]; then
+            gh pr edit --repo "$GITHUB_REPOSITORY" "$BOT_BRANCH" --body-file "$body_file" || true
           fi

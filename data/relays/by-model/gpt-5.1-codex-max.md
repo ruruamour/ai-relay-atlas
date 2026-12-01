@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥0.125 | $0.125 / $1 | 1 | default | gpt-5.1-codex-max |
 | 2 | `new.gateway.icu` | ¥0.375 | $0.375 / $3 | 1 | codex | gpt-5.1-codex-max |
@@ -16,35 +16,35 @@
 | 4 | `kuaipao.ai` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5.1-codex-max |
 | 5 | `ai-one.vip` | ¥0.625 | $1.25 / $10 | 0.5 | default | gpt-5.1-codex-max |
 | 6 | `api.xingnian.vip` | ¥0.625 | $0.625 / $5 | 1 | default | gpt-5.1-codex-max |
-| 7 | `new.yunai.link` | ¥0.625 | $0.625 / $5 | 1 | Azure | gpt-5.1-codex-max |
+| 7 | `new.yunai.link` | ¥0.625 | $0.625 / $5 | 1 | Azure (AZ) | gpt-5.1-codex-max |
 | 8 | `code.147ai.com` | ¥0.75 | $0.75 / $6 | 1 | openclaw龙虾 | gpt-5.1-codex-max |
 | 9 | `api.camel-hub.com` | ¥1 | $1.25 / $10 | 0.8 | default | gpt-5.1-codex-max |
 | 10 | `kfcv50.link` | ¥1 | $1 / $8 | 1 | pure_az | gpt-5.1-codex-max-2025-12-04 |
 | 11 | `cn.gptapi.asia` | ¥1.008 | $1.008 / $8.064 | 1 | default | gpt-5.1-codex-max |
 | 12 | `yutoapi.com` | ¥1.008 | $1.008 / $8.064 | 1 | default | gpt-5.1-codex-max |
-| 13 | `ai.soruxgpt.com` | ¥1.125 | $1.125 / $9 | 1 | azure-low | gpt-5.1-codex-max |
+| 13 | `ai.soruxgpt.com` | ¥1.125 | $1.125 / $9 | 1 | azure-low (AZ) | gpt-5.1-codex-max |
 | 14 | `123api.co` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
-| 15 | `api.aiskt.com` | ¥1.25 | $1.25 / $10 | 1 | azure1 | gpt-5.1-codex-max-2025-12-04 |
+| 15 | `api.aiskt.com` | ¥1.25 | $1.25 / $10 | 1 | azure1 (AZ) | gpt-5.1-codex-max-2025-12-04 |
 | 16 | `api.easyart.cc` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 17 | `api.eido.top` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 18 | `api.routeeasy.ai` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max-2025-12-04 |
-| 19 | `api.yourapi.cn` | ¥1.25 | $1.25 / $10 | 1 | az-special | gpt-5.1-codex-max |
-| 20 | `api.yuboar.com` | ¥1.25 | $1.25 / $10 | 1 | AzureOpenAI | gpt-5.1-codex-max |
+| 19 | `api.yourapi.cn` | ¥1.25 | $1.25 / $10 | 1 | az-special (AZ) | gpt-5.1-codex-max |
+| 20 | `api.yuboar.com` | ¥1.25 | $1.25 / $10 | 1 | AzureOpenAI (AZ) | gpt-5.1-codex-max |
 | 21 | `apijing.com` | ¥1.25 | $1.25 / $10 | 1 | default | openai/gpt-5.1-codex-max |
 | 22 | `dev.novaapi.ai` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 23 | `easyrouter.io` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 24 | `ff.zwenooo.link` | ¥1.25 | $1.25 / $10 | 1 | ds4 | gpt-5.1-codex-max |
-| 25 | `goapi.gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure | gpt-5.1-codex-max |
-| 26 | `gptimgaz.aiearth.dev` | ¥1.25 | $1.25 / $10 | 1 | AzureOpenAI | gpt-5.1-codex-max |
-| 27 | `gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure | gpt-5.1-codex-max |
+| 25 | `goapi.gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure (AZ) | gpt-5.1-codex-max |
+| 26 | `gptimgaz.aiearth.dev` | ¥1.25 | $1.25 / $10 | 1 | AzureOpenAI (AZ) | gpt-5.1-codex-max |
+| 27 | `gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure (AZ) | gpt-5.1-codex-max |
 | 28 | `i-sh.v1api.cc` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 29 | `i.v1api.cc` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 30 | `keypool.space` | ¥1.25 | $1.25 / $10 | 1 | vip | gpt-5.1-codex-max |
 | 31 | `new.yihubang.top` | ¥1.25 | $1.25 / $10 | 1 | GPT 中转 | gpt-5.1-codex-max |
 | 32 | `novaapi.ai` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
-| 33 | `oneapi.gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure | gpt-5.1-codex-max |
+| 33 | `oneapi.gptnb.ai` | ¥1.25 | $1.25 / $10 | 1 | Azure (AZ) | gpt-5.1-codex-max |
 | 34 | `rockapi.ai` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
-| 35 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $10 | 1 | OpenRouter官方线路 | openai/gpt-5.1-codex-max |
+| 35 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $10 | 1 | OpenRouter官方线路 (官转) | openai/gpt-5.1-codex-max |
 | 36 | `zen-ai.top` | ¥1.25 | $1.25 / $10 | 1 | default | gpt-5.1-codex-max |
 | 37 | `www.haoshuangapi.com` | ¥1.5 | $1.5 / $12 | 1 | 高质量 | gpt-5.1-codex-max |
 | 38 | `xrok.dev` | ¥1.5 | $1.5 / $12 | 1 | GPT | gpt-5.1-codex-max |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `s169.bjhuiqu.net` | $0.075 / $0.6 | pro | 0.06 | gpt-5.1-codex-max |
 | 2 | `api.clawhud.com` | $0.125 / $1 | Nvidia | 0.1 | gpt-5.1-codex-max |
@@ -73,7 +73,7 @@
 | 4 | `test-sub2.sjapi.top` | $0.1875 / $1.5 | plus | 0.15 | gpt-5.1-codex-max |
 | 5 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5.1-codex-max |
 | 6 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5.1-codex-max |
-| 7 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT  | 0.2 | gpt-5.1-codex-max |
+| 7 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5.1-codex-max |
 | 8 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5.1-codex-max |
 | 9 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5.1-codex-max |
 | 10 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5.1-codex-max |
@@ -83,10 +83,10 @@
 | 14 | `api.zhiyikeji.cn` | $1.25 / $10 | default | 1 | gpt-5.1-codex-max |
 | 15 | `lobe.zen-ai.top` | $1.25 / $10 | momo | 1 | gpt-5.1-codex-max |
 | 16 | `fugui.im` | $1.75 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5.1-codex-max |
-| 17 | `api.akko.space` | $3.125 / $25 | Codex Azure | 2.5 | gpt-5.1-codex-max |
+| 17 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5.1-codex-max |
 | 18 | `vip.zen-ai.top` | $3.75 / $30 | default | 3 | gpt-5.1-codex-max |
 | 19 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5.1-codex-max |
 | 20 | `liangjiewis.com` | $35.15 / $281.2 | default | 1 | gpt-5.1-codex-max |
-| 21 | `meta-api.vip` | $41.25 / $330 | 企业级 | 1 | gpt-5.1-codex-max |
+| 21 | `meta-api.vip` | $41.25 / $330 | 企业级 (官转) | 1 | gpt-5.1-codex-max |
 
 > 92 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

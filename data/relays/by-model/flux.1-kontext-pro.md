@@ -8,23 +8,23 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `new.yunai.link` | ¥0.012 | $0.012 | 1 | azure03-0 | flux.1-kontext-pro |
-| 2 | `api.openai-labs.com` | ¥0.036 | $0.036 | 1 | azure | flux.1-kontext-pro |
+| 1 | `new.yunai.link` | ¥0.012 | $0.012 | 1 | azure03-0 (AZ) | flux.1-kontext-pro |
+| 2 | `api.openai-labs.com` | ¥0.036 | $0.036 | 1 | azure (AZ) | flux.1-kontext-pro |
 | 3 | `api.camel-hub.com` | ¥0.04 | $0.05 | 0.8 | default | flux.1-kontext-pro |
 | 4 | `keypool.space` | ¥0.12 | $0.12 | 1 | default | flux.1-kontext-pro |
 | 5 | `xinsuanai.com` | ¥0.12 | $0.12 | 1 | default | flux.1-kontext-pro |
 | 6 | `proaiapi.tech` | ¥0.15 | $0.15 | 1 | default | flux.1-kontext-pro |
 | 7 | `new.foxi-api.cn` | ¥0.18 | $0.18 | 1 | 纯AZ | flux.1-kontext-pro |
-| 8 | `layso.ai` | ¥0.39 | $0.39 | 1 | Azure-Gpt-3 | flux.1-kontext-pro |
+| 8 | `layso.ai` | ¥0.39 | $0.39 | 1 | Azure-Gpt-3 (AZ) | flux.1-kontext-pro |
 | 9 | `api.xistree.hk` | ¥0.876 | $0.12 | 7.3 | default | flux.1-kontext-pro |
 | 10 | `nbapi.net` | ¥0.876 | $0.12 | 7.3 | default | flux.1-kontext-pro |
-| 11 | `plusx.nyxos.shop` | ¥1.927 | $0.264 | 7.3 | Azure-GPT-3 | flux.1-kontext-pro |
+| 11 | `plusx.nyxos.shop` | ¥1.927 | $0.264 | 7.3 | Azure-GPT-3 (AZ) | flux.1-kontext-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.18 | 纯AZ | 1.5 | flux.1-kontext-pro |
 | 2 | `aiyiwei.vip` | $0.18 | 纯AZ | 1.5 | flux.1-kontext-pro |

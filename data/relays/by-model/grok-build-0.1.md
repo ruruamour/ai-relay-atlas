@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.apiqd.com` | ¥0.04 | $0.04 / $0.08 | 1 | grok | grok-build-0.1 |
 | 2 | `api9.bjhuiqu.net` | ¥0.05 | $0.05 / $0.1 | 1 | grok4.5 | grok-build-0.1 |
@@ -43,35 +43,35 @@
 | 31 | `anticode.cn` | ¥0.35 | $0.05 / $0.1 | 7 | Grok | grok-build-0.1 |
 | 32 | `windapi.cc` | ¥0.4 | $0.4 / $0.8 | 1 | grok | grok-build-0.1 |
 | 33 | `image.cjyyswq.com` | ¥0.438 | $0.06 / $0.12 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-build-0.1 |
-| 34 | `api.openlux.ai` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 35 | `api.relayrouter.ai` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 36 | `openlux.zhongzhuan.chat` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
+| 34 | `api.openlux.ai` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 35 | `api.relayrouter.ai` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 36 | `openlux.zhongzhuan.chat` | ¥0.4917 | $0.07353 / $0.14706 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
 | 37 | `api.yhlxj.ai` | ¥0.5 | $0.5 / $1 | 1 | Grok | grok-build-0.1 |
 | 38 | `apinebula.ai` | ¥0.5 | $0.5 / $1 | 1 | Grok | grok-build-0.1 |
 | 39 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-build-0.1 |
 | 40 | `suanlitaikong.com` | ¥0.5 | $0.5 / $2.5 | 1 | grok-额度计费 | grok-build-0.1 |
 | 41 | `tokenflux.cloud` | ¥0.5 | $0.5 / $1 | 1 | Gork | grok-build-0.1 |
-| 42 | `4zapi.com` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 43 | `aiopus.top` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 44 | `aipipe.site` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 45 | `api.anthropicricardo.club` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 46 | `api.modelyard.cc` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 47 | `api.tidewhisper-ai.xyz` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 48 | `apistudio.vip` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 49 | `dawnnode.com` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
-| 50 | `tiantoken.cn` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 | grok-build-0.1 |
+| 42 | `4zapi.com` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 43 | `aiopus.top` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 44 | `aipipe.site` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 45 | `api.anthropicricardo.club` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 46 | `api.modelyard.cc` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 47 | `api.tidewhisper-ai.xyz` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 48 | `apistudio.vip` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 49 | `dawnnode.com` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
+| 50 | `tiantoken.cn` | ¥0.5409 | $0.080883 / $0.161766 | 6.68752 | Cli-Grok-1 (逆向) | grok-build-0.1 |
 
 > 另有 127 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `nodeai.cc` | $0.03 / $0.06 | Grok | 0.03 | grok-build-0.1 |
 | 2 | `api.kcne.top` | $0.04 / $0.08 | Grok | 0.04 | grok-build-0.1 |
 | 3 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-build-0.1 |
 | 4 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-build-0.1 |
-| 5 | `api.socode.cc` | $0.08 / $0.16 | Grok-[Havry]  | 0.08 | grok-build-0.1 |
+| 5 | `api.socode.cc` | $0.08 / $0.16 | Grok-[Havry] | 0.08 | grok-build-0.1 |
 | 6 | `api.wopally.cn` | $0.09 / $0.18 | grok｜0.09x | 0.09 | grok-build-0.1 |
 | 7 | `newapi.relayport17.asia` | $0.09 / $0.18 | 不降智分组 | 0.09 | grok-build-0.1 |
 | 8 | `api.9m8m.com` | $0.1 / $0.2 | Grok heavy 分组 | 0.1 | grok-build-0.1 |
@@ -96,13 +96,13 @@
 | 27 | `jinglin.cc` | $0.16 / $0.32 | grok ultra | 0.16 | grok-build-0.1 |
 | 28 | `api.luciferai.cc` | $0.17 / $0.34 | grok-heavy | 0.17 | grok-build-0.1 |
 | 29 | `poolai.chat` | $0.17 / $0.34 | grok heavy | 0.17 | grok-build-0.1 |
-| 30 | `ai.bayunzi.shop` | $0.18 / $0.36 | Grok-Ultra【企业】 | 0.18 | grok-build-0.1 |
+| 30 | `ai.bayunzi.shop` | $0.18 / $0.36 | Grok-Ultra【企业】 (官转) | 0.18 | grok-build-0.1 |
 | 31 | `api.apikl.ai` | $0.18 / $0.36 | Grok-Heavy | 0.18 | grok-build-0.1 |
 | 32 | `apiai.fun` | $0.18 / $0.36 | Grok-Heavy | 0.18 | grok-build-0.1 |
 | 33 | `gptcodex.top` | $0.18 / $0.36 | Grok-Heavy | 0.18 | grok-build-0.1 |
 | 34 | `worldcodes.online` | $0.18 / $0.36 | Grok Ultra | 0.18 | grok-build-0.1 |
 | 35 | `loveapi.top` | $0.19 / $0.38 | Grok 0.19 super heavy | 0.19 | grok-build-0.1 |
-| 36 | `88.scxai.top` | $0.2 / $0.4 | Grok-Heavy  | 0.2 | grok-build-0.1 |
+| 36 | `88.scxai.top` | $0.2 / $0.4 | Grok-Heavy | 0.2 | grok-build-0.1 |
 | 37 | `api-ap.onemini.top` | $0.2 / $0.4 | Grok-Heavy[满血不降智] | 0.2 | grok-build-0.1 |
 | 38 | `api.bingoapi.top` | $0.2 / $0.4 | grok （heavy）稳定可用 | 0.2 | grok-build-0.1 |
 | 39 | `api.hpeak.net` | $0.2 / $0.4 | Grok - heavy | 0.2 | grok-build-0.1 |

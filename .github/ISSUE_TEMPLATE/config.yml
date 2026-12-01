@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 贡献指南（CONTRIBUTING.md）
+    url: https://github.com/ruruamour/ai-relay-atlas/blob/master/CONTRIBUTING.md
+    about: 提交站点、别名、纠错或构建前请先查看收录口径与数据规范

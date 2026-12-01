@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.kamiapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 国模分组 | mimo-v2-pro |
 | 2 | `feiniu-ai.xyz` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2-pro |
@@ -16,7 +16,7 @@
 | 4 | `botcf.com` | ¥1.8 | $1.8 / $3.6 | 1 | 🚄openweight-fast | mimo-v2-pro |
 | 5 | `xn--15q04w3tg4kio0a.com` | ¥1.8 | $1.8 / $3.6 | 1 | 📱xiaomi-mix | mimo-v2-pro |
 | 6 | `new.foxi-api.cn` | ¥3 | $3 / $6 | 1 | default | mimo-v2-pro |
-| 7 | `ai.38yun.cn` | ¥3.15 | $3.15 / $6.3 | 1 | 官方全系稳定渠道 | mimo-v2-pro |
+| 7 | `ai.38yun.cn` | ¥3.15 | $3.15 / $6.3 | 1 | 官方全系稳定渠道 (官转) | mimo-v2-pro |
 | 8 | `api.camel-hub.cn` | ¥4.2 | $5.25 / $15.75 | 0.8 | default | mimo-v2-pro |
 | 9 | `api.camel-hub.com` | ¥4.2 | $5.25 / $15.75 | 0.8 | default | mimo-v2-pro |
 | 10 | `api.kr777.top` | ¥4.2 | $5.25 / $15.75 | 0.8 | default | mimo-v2-pro |
@@ -32,13 +32,13 @@
 | 20 | `apius.shubiaobiao.cn` | ¥20.44 | $2.8 / $14 | 7.3 | SSVIP | mimo-v2-pro |
 | 21 | `api.zaowuyun.com` | ¥21 | $3 / - | 7 | default | mimo-v2-pro |
 | 22 | `api.qinzhiai.com` | ¥25.55 | $3.5 / $10.5 | 7.3 | openrouter | xiaomi/mimo-v2-pro |
-| 23 | `cn.gptapi.asia` | ¥49 | $49 / $147 | 1 | enterprise | mimo-v2-pro |
-| 24 | `yutoapi.com` | ¥49 | $49 / $147 | 1 | enterprise | mimo-v2-pro |
+| 23 | `cn.gptapi.asia` | ¥49 | $49 / $147 | 1 | enterprise (官转) | mimo-v2-pro |
+| 24 | `yutoapi.com` | ¥49 | $49 / $147 | 1 | enterprise (官转) | mimo-v2-pro |
 | 25 | `nbapi.net` | ¥73 | $10 / $10 | 7.3 | default | mimo-v2-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `levelup.mom` | $2.436 / $4.872 | OpenCode Go满血号池 | 0.2 | mimo-v2-pro |
 | 2 | `aiapihub.cloud` | $3 / $6 | default | 1 | mimo-v2-pro |

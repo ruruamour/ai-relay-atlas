@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ymeng.cc` | ¥11.25 | $11.25 / $11.25 | 1 | 图像-Web | z-image |
-| 2 | `api.ocoolai.com` | ¥189 | $189 / $189 | 1 | claude_official | z-image |
-| 3 | `ocool.cn` | ¥189 | $189 / $189 | 1 | claude_official | z-image |
-| 4 | `one.ooo.cool` | ¥189 | $189 / $189 | 1 | claude_official | z-image |
+| 2 | `api.ocoolai.com` | ¥189 | $189 / $189 | 1 | claude_official (官转) | z-image |
+| 3 | `ocool.cn` | ¥189 | $189 / $189 | 1 | claude_official (官转) | z-image |
+| 4 | `one.ooo.cool` | ¥189 | $189 / $189 | 1 | claude_official (官转) | z-image |
 | 5 | `api.qhhengxin.top` | ¥547.5 | $75 / $75 | 7.3 | default | Tongyi-MAI/Z-Image |
 | 6 | `api.wang9005.top` | ¥547.5 | $75 / $75 | 7.3 | default | Tongyi-MAI/Z-Image |
 | 7 | `newapi.paycomhelp.com` | ¥547.5 | $75 / $75 | 7.3 | default | Tongyi-MAI/Z-Image |

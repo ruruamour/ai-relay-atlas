@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.yuboar.com` | ¥1.25 | $1.25 / $2.5 | 1 | Grok | grok-4.20-beta-0309-non-reasoning |
 | 2 | `chrisapivip.com` | ¥2.5 | $2.5 / $5 | 1 | grok | grok-4.20-beta-0309-non-reasoning |
@@ -27,13 +27,13 @@
 | 15 | `api.ai-gaochao.cn` | ¥14.6 | $2 / $6 | 7.3 | Evan | grok-4.20-beta-0309-non-reasoning |
 | 16 | `apius.shubiaobiao.cn` | ¥14.6 | $2 / $6 | 7.3 | Evan | grok-4.20-beta-0309-non-reasoning |
 | 17 | `hk.apitoken.ai` | ¥14.6 | $2 / $6 | 7.3 | default | grok-4.20-beta-0309-non-reasoning |
-| 18 | `hy88.my` | ¥14.6 | $2 / $6 | 7.3 | grok_official | grok-4.20-beta-0309-non-reasoning |
+| 18 | `hy88.my` | ¥14.6 | $2 / $6 | 7.3 | grok_official (官转) | grok-4.20-beta-0309-non-reasoning |
 | 19 | `aiapi.world` | ¥20.32 | $2.98826 / $14.9413 | 6.8 | default | grok-4.20-beta-0309-non-reasoning |
 | 20 | `wrduai.com` | ¥102.2 | $14 / $42 | 7.3 | 官转正价 | grok-4.20-beta-0309-non-reasoning |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $37.5 / $75 | grok | 25 | grok-4.20-beta-0309-non-reasoning |
 

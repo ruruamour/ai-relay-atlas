@@ -1,6 +1,6 @@
 # gpt-image-2
 
-> 1867 站提供 · 正常价 1147 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（940 站公开充值价） · 推算，未对账
+> 1869 站提供 · 正常价 1149 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（941 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `weason.cn` | ¥0.004 | $0.004 | 1 | image生图（1K） | gpt-image-2 |
 | 2 | `wyh.apijing.com` | ¥0.00468 | $0.00468 | 1 | gptimage稳定 | img特惠/gpt-image-2 |
@@ -58,14 +58,14 @@
 | 46 | `newapi.schyler.top` | ¥0.016 | $0.016 | 1 | CodexPro混池 | gpt-image-2 |
 | 47 | `topapi.link` | ¥0.0165 | $0.0165 | 1 | 生图专用 | gpt-image-2 |
 | 48 | `api.200t.cn` | ¥0.0168 | $0.0168 | 1 | gpt pro号池 | gpt-image-2 |
-| 49 | `shendun.vip` | ¥0.0168 | $0.0168 | 1 | 1k-企业级稳定 | gpt-image-2-4k |
+| 49 | `shendun.vip` | ¥0.0168 | $0.0168 | 1 | 1k-企业级稳定 (官转) | gpt-image-2-4k |
 | 50 | `ai.cangyuansuanli.cn` | ¥0.017 | $0.017 | 1 | IMAGE | gpt-image-2 |
 
-> 另有 890 站未列出。
+> 另有 891 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `www.starapi.cc` | $0.00425 | OpenAI Neo | 0.05 | gpt-image-2 |
 | 2 | `sub.pikaqiu.shop` | $0.0048 | team | 0.06 | gpt-image-2 |
@@ -96,8 +96,8 @@
 | 27 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2 |
 | 28 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
 | 29 | `hanhegufei.online` | $0.02 | codex生图 | 1 | gpt-image-2-1k |
-| 30 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） | 0.2 | gpt-image-2 |
-| 31 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 | 1 | gpt-image-2 |
+| 30 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2 |
+| 31 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2 |
 | 32 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2 |
 | 33 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
 | 34 | `api.jiangxinmao.com` | $0.0216 | GPT img2.5+2.6生图【原生 4k超清 】 | 0.18 | gpt-image-2 |
@@ -118,6 +118,6 @@
 | 49 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2 |
 | 50 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2 |
 
-> 另有 157 站未列出。
+> 另有 158 站未列出。
 
 > 720 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

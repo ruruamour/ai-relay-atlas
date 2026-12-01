@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `keypool.space` | ¥0.016 | $0.016 | 1 | default | MiniMax-Hailuo-02 |
 | 2 | `new.foxi-api.cn` | ¥0.016 | $0.016 | 1 | default | MiniMax-Hailuo-02 |
@@ -33,13 +33,13 @@
 | 21 | `api.ilaien.com` | ¥2.832 | $0.388 | 7.3 | default | MiniMax-Hailuo-02 |
 | 22 | `api.ifopen.ai` | ¥3.185 | $0.91 | 3.5 | 通用大模型 | MiniMax-Hailuo-02 |
 | 23 | `api2.aigcbest.top` | ¥3.185 | $0.91 | 3.5 | 通用大模型 | MiniMax-Hailuo-02 |
-| 24 | `cn.gptapi.asia` | ¥4.34 | $4.34 | 1 | enterprise | MiniMax-Hailuo-02 |
-| 25 | `yutoapi.com` | ¥4.34 | $4.34 | 1 | enterprise | MiniMax-Hailuo-02 |
+| 24 | `cn.gptapi.asia` | ¥4.34 | $4.34 | 1 | enterprise (官转) | MiniMax-Hailuo-02 |
+| 25 | `yutoapi.com` | ¥4.34 | $4.34 | 1 | enterprise (官转) | MiniMax-Hailuo-02 |
 | 26 | `ai.mowen.vip` | ¥4.393 | $0.657143 | 6.68494 | default | MiniMax-Hailuo-02 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.016 | default | 1 | MiniMax-Hailuo-02 |
 | 2 | `aiyiwei.vip` | $0.016 | default | 1 | MiniMax-Hailuo-02 |

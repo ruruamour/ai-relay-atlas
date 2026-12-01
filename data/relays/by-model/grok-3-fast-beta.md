@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.eido.top` | ¥5 | $5 / $25 | 1 | default | grok-3-fast-beta |
 | 2 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-fast-beta |
@@ -23,19 +23,19 @@
 | 11 | `modelsell.com` | ¥22.44 | $3.3 / $16.5 | 6.8 | xAI | grok-3-fast-beta |
 | 12 | `ai.comfly.org` | ¥24 | $20 / $100 | 1.2 | openai官-优质 | grok-3-fast-beta |
 | 13 | `ai.t8star.org` | ¥27 | $20 / $100 | 1.35 | openai官-优质 | grok-3-fast-beta |
-| 14 | `api.ocoolai.com` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official | grok-3-fast-beta |
-| 15 | `ocool.cn` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official | grok-3-fast-beta |
-| 16 | `one.ooo.cool` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official | grok-3-fast-beta |
+| 14 | `api.ocoolai.com` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official (官转) | grok-3-fast-beta |
+| 15 | `ocool.cn` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official (官转) | grok-3-fast-beta |
+| 16 | `one.ooo.cool` | ¥31.5 | $31.5 / $157.5 | 1 | claude_official (官转) | grok-3-fast-beta |
 | 17 | `api.ai-gaochao.cn` | ¥36.5 | $5 / $25 | 7.3 | Evan | grok-3-fast-beta |
 | 18 | `api.xistree.hk` | ¥36.5 | $5 / $25 | 7.3 | default | grok-3-fast-beta |
 | 19 | `apius.shubiaobiao.cn` | ¥36.5 | $5 / $25 | 7.3 | Evan | grok-3-fast-beta |
-| 20 | `hy88.my` | ¥36.5 | $5 / $25 | 7.3 | grok_official | grok-3-fast-beta |
+| 20 | `hy88.my` | ¥36.5 | $5 / $25 | 7.3 | grok_official (官转) | grok-3-fast-beta |
 | 21 | `api.ysaikeji.cn` | ¥65.7 | $9 / $45 | 7.3 | grok官转 | grok-3-fast-beta |
 | 22 | `wrduai.com` | ¥255.5 | $35 / $175 | 7.3 | 官转正价 | grok-3-fast-beta |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $125 / $625 | grok | 25 | grok-3-fast-beta |
 

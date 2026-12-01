@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `keypool.space` | ¥0.01 | $0.01 / $0.01 | 1 | default | netease-youdao/bce-reranker-base_v1 |
 | 2 | `new.foxi-api.cn` | ¥0.01 | $0.01 / $0.01 | 1 | default | netease-youdao/bce-reranker-base_v1 |
@@ -24,7 +24,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.01 / $0.01 | default | 1 | netease-youdao/bce-reranker-base_v1 |
 | 2 | `aiyiwei.vip` | $0.01 / $0.01 | default | 1 | netease-youdao/bce-reranker-base_v1 |

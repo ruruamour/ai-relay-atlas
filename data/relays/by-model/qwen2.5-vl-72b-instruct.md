@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.8 | $0.8 / $1 | 1 | default | qwen/qwen2.5-vl-72b-instruct |
-| 2 | `xiaoqie.xyz` | ¥0.8 | $0.8 / $1 | 1 | OpenRouter官方线路 | qwen/qwen2.5-vl-72b-instruct |
-| 3 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn | qwen2.5-vl-72b-instruct |
+| 2 | `xiaoqie.xyz` | ¥0.8 | $0.8 / $1 | 1 | OpenRouter官方线路 (官转) | qwen/qwen2.5-vl-72b-instruct |
+| 3 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn (官转) | qwen2.5-vl-72b-instruct |
 | 4 | `www.mrouter.com` | ¥2.286 | $2.286 / $6.858 | 1 | sp1 | Qwen2.5-VL-72B-Instruct |
 | 5 | `api.eido.top` | ¥3 | $3 / $12 | 1 | default | qwen2.5-vl-72b-instruct |
 | 6 | `ai.mowen.vip` | ¥3.376 | $0.505 / $0.505 | 6.68494 | default | qwen2.5-vl-72b-instruct |
@@ -22,7 +22,7 @@
 | 10 | `api.zyai.online` | ¥8 | $8 / $24 | 1 | mini | qwen2.5-vl-72b-instruct |
 | 11 | `api.tacklekey.com` | ¥8.985 | $1.23077 / $1.53846 | 7.3 | default | qwen/qwen2.5-vl-72b-instruct |
 | 12 | `aifast.site` | ¥9.6 | $9.6 / $28.8 | 1 | 国产文本 | qwen2.5-vl-72b-instruct |
-| 13 | `ai2.qiqiai.top` | ¥10.51 | $1.44 / $1.44 | 7.3 | 官方合作渠道 | qwen/qwen2.5-vl-72b-instruct |
+| 13 | `ai2.qiqiai.top` | ¥10.51 | $1.44 / $1.44 | 7.3 | 官方合作渠道 (官转) | qwen/qwen2.5-vl-72b-instruct |
 | 14 | `kfcv50.link` | ¥12 | $12 / $36 | 1 | cn_discount_0407_075 | qwen2.5-vl-72b-instruct |
 | 15 | `gpt777.top` | ¥12.8 | $12.8 / $38.4 | 1 | opensource | qwen2.5-vl-72b-instruct |
 | 16 | `api.xhuoai.com` | ¥14.4 | $9.6 / $28.8 | 1.5 | deepseek | Qwen/Qwen2.5-VL-72B-Instruct |
@@ -33,22 +33,22 @@
 | 21 | `keypool.space` | ¥16 | $16 / $48 | 1 | default | qwen2.5-vl-72b-instruct |
 | 22 | `mb.dmxapi.cn` | ¥16 | $3.2 / $9.6 | 5 | default | qwen2.5-vl-72b-instruct |
 | 23 | `xinsuanai.com` | ¥16 | $16 / $48 | 1 | default | qwen2.5-vl-72b-instruct |
-| 24 | `ai.38yun.cn` | ¥16.8 | $16.8 / $50.4 | 1 | 官方全系稳定渠道 | qwen2.5-vl-72b-instruct |
+| 24 | `ai.38yun.cn` | ¥16.8 | $16.8 / $50.4 | 1 | 官方全系稳定渠道 (官转) | qwen2.5-vl-72b-instruct |
 | 25 | `api.qinzhiai.com` | ¥20.44 | $2.8 / $3.5 | 7.3 | openrouter | qwen/qwen2.5-vl-72b-instruct |
 | 26 | `www.hohoapi.com` | ¥24.96 | $8.32 / $24.96 | 3 | qwen | qwen2.5-vl-72b-instruct |
 | 27 | `api.qiqiai.top` | ¥37.5 | $18.75 / $18.75 | 2 | 国产模型系列 | Qwen2.5-VL-72B-Instruct |
 | 28 | `api.ai-gaochao.cn` | ¥58.4 | $8 / $24 | 7.3 | guo_chan | qwen2.5-vl-72b-instruct |
 | 29 | `apius.shubiaobiao.cn` | ¥58.4 | $8 / $24 | 7.3 | guo_chan | qwen2.5-vl-72b-instruct |
 | 30 | `hy88.my` | ¥70.08 | $9.6 / $28.8 | 7.3 | qwen | qwen2.5-vl-72b-instruct |
-| 31 | `cn.gptapi.asia` | ¥112 | $112 / $336 | 1 | enterprise | qwen2.5-vl-72b-instruct |
-| 32 | `yutoapi.com` | ¥112 | $112 / $336 | 1 | enterprise | qwen2.5-vl-72b-instruct |
+| 31 | `cn.gptapi.asia` | ¥112 | $112 / $336 | 1 | enterprise (官转) | qwen2.5-vl-72b-instruct |
+| 32 | `yutoapi.com` | ¥112 | $112 / $336 | 1 | enterprise (官转) | qwen2.5-vl-72b-instruct |
 | 33 | `kaopuapi.com` | ¥116.8 | $16 / $48 | 7.3 | cn1 | Qwen2.5-VL-72B-Instruct |
 | 34 | `mrouter.cn` | ¥116.8 | $16 / $48 | 7.3 | cn1 | Qwen2.5-VL-72B-Instruct |
 | 35 | `one.zhihuiapi.top` | ¥116.8 | $16 / $48 | 7.3 | qwen3 | qwen2.5-vl-72b-instruct |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $1 / $8 | default | 1 | qwen2.5-vl-72b-instruct |
 | 2 | `api.yescale.io` | $3.75 / $11.25 | plus | 1.25 | qwen2.5-vl-72b-instruct |
@@ -61,6 +61,6 @@
 | 9 | `one.chatshare.one` | $16 / $48 | default | 1 | qwen2.5-vl-72b-instruct |
 | 10 | `ruishiglobal.com` | $16 / $48 | default | 1 | qwen2.5-vl-72b-instruct |
 | 11 | `yuli.host` | $16 / $48 | default | 1 | qwen2.5-vl-72b-instruct |
-| 12 | `tken.lol` | $16.96 / $50.88 | 官方全系稳定渠道 | 1.06 | qwen2.5-vl-72b-instruct |
+| 12 | `tken.lol` | $16.96 / $50.88 | 官方全系稳定渠道 (官转) | 1.06 | qwen2.5-vl-72b-instruct |
 
 > 25 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

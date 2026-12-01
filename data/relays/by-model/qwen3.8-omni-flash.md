@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.075 | $0.075 / $0.234997 | 1 | 海外国产编程模 | qwen3.8-omni-flash |
 | 2 | `⚠️codelypixverse.com` | ¥0.07692 | $0.0769231 / $0.0769231 | 1 | default | qwen3.8-omni-flash |
@@ -16,7 +16,7 @@
 | 4 | `coneverse.com` | ¥0.1191 | $0.119057 / $0.401816 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.8-omni-flash |
 | 5 | `infistar.ai` | ¥0.1191 | $0.119057 / $0.401816 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.8-omni-flash |
 | 6 | `crowllm.com` | ¥0.15 | $0.15 / $0.32 | 1 | pro | qwen3.8-omni-flash |
-| 7 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 | qwen/qwen3.8-omni-flash |
+| 7 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.8-omni-flash |
 | 8 | `api9.bjhuiqu.net` | ¥0.16 | $0.16 / $0.54 | 1 | 国模特供 | qwen3.8-omni-flash |
 | 9 | `www.nexotoken.net` | ¥0.24 | $0.24 / $0.81 | 1 | 国产优选 | qwen3.8-omni-flash |
 | 10 | `chrisapivip.com` | ¥0.28 | $0.28 / $0.945 | 1 | HS火山引擎 | qwen3.8-omni-flash |
@@ -65,8 +65,8 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `nodeai.cc` | $0.4 / $1.35 |  Qwen | 0.5 | Qwen3.8-Omni-Flash |
+| 1 | `nodeai.cc` | $0.4 / $1.35 | Qwen | 0.5 | Qwen3.8-Omni-Flash |
 
 > 32 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

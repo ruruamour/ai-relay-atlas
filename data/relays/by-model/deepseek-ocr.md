@@ -8,16 +8,16 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.03086 | $0.0308571 / $0.0308571 | 1 | default | vanchin/deepseek-ocr |
 | 2 | `ai.mowen.vip` | ¥0.1003 | $0.015 / $0.015 | 6.68494 | default | DeepSeek-OCR |
 | 3 | `zen-ai.top` | ¥0.16 | $0.16 / $0.72 | 1 | 开源 | deepseek-ocr |
 | 4 | `pro.gemai.cc` | ¥0.2 | $0.2 / $0.9 | 1 | Chinese Model | deepseek-ocr |
 | 5 | `ai.hwdrama.com` | ¥0.216 | $0.216 / $0.216 | 1 | default | vanchin/deepseek-ocr |
-| 6 | `goapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official | deepseek-ocr |
+| 6 | `goapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
 | 7 | `gpt777.top` | ¥0.24 | $0.24 / $0.8016 | 1 | opensource | deepseek-ai/DeepSeek-OCR |
-| 8 | `gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official | deepseek-ocr |
+| 8 | `gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
 | 9 | `oneapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | CN_discount | deepseek-ocr |
 | 10 | `open.xiaojingai.com` | ¥0.24 | $0.24 / $1.08 | 1 | default | deepseek-ocr |
 | 11 | `api.34ku.com` | ¥0.2808 | $0.2808 / $0.2808 | 1 | default | deepseek-ocr |
@@ -33,7 +33,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kedaya.ai` | $0.066 / $0.198 | Kimi 官key | 0.3 | deepseek-ocr |
 | 2 | `api.qiuming-ai.com` | $0.0704 / $0.2112 | Kimi | 0.32 | deepseek-ocr |

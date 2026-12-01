@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.15 | $0.15 / $0.6 | 1 | relay | gemini-2.0-pro-exp-02-05 |
-| 2 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | cursor | gemini-2.0-pro-exp |
+| 2 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | cursor (逆向) | gemini-2.0-pro-exp |
 | 3 | `api.eido.top` | ¥1.25 | $1.25 / $5 | 1 | default | gemini-2.0-pro-exp |
 | 4 | `i-sh.v1api.cc` | ¥1.25 | $1.25 / $5 | 1 | default | gemini-2.0-pro-exp-02-05 |
 | 5 | `i.v1api.cc` | ¥1.25 | $1.25 / $5 | 1 | default | gemini-2.0-pro-exp-02-05 |
@@ -26,7 +26,7 @@
 | 14 | `one.ooo.cool` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.0-pro-exp |
 | 15 | `8s.hk` | ¥3.978 | $3.978 / $15.912 | 1 | 全模型自动 | gemini-2.0-pro-exp-02-05 |
 | 16 | `paw.v1chat.cc` | ¥4 | $4 / $16 | 1 | default | gemini-2.0-pro-exp-02-05 |
-| 17 | `hightpm.aiearth.dev` | ¥4.562 | $0.625 / $2.5 | 7.3 | 官方直连-Azure-Claude-Gemini | gemini-2.0-pro-exp |
+| 17 | `hightpm.aiearth.dev` | ¥4.562 | $0.625 / $2.5 | 7.3 | 官方直连-Azure-Claude-Gemini (AZ) | gemini-2.0-pro-exp |
 | 18 | `ai.soruxgpt.com` | ¥5 | $5 / $20 | 1 | default | gemini-2.0-pro-exp-02-05 |
 | 19 | `api.hopeai.cc` | ¥5 | $5 / $20 | 1 | default | gemini-2.0-pro-exp-02-05 |
 | 20 | `www.micuapi.ai` | ¥5 | $5 / $20 | 1 | - | gemini-2.0-pro-exp-02-05 |
@@ -41,7 +41,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $1.25 / $6.25 | - | - | gemini-2.0-pro-exp |
 | 2 | `g.openai365.top` | $2.5 / $10 | default | 1 | gemini-2.0-pro-exp-02-05 |

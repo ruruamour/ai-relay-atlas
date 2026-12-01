@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen3.6-35b-a3b |
 | 2 | `kelaiapi.cc` | ¥0.0992 | $0.0992 / $0.594 | 1 | vip_ch | qwen3.6-35b-a3b |
-| 3 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.9 | 1 | OpenRouter官方线路 | qwen/qwen3.6-35b-a3b |
+| 3 | `xiaoqie.xyz` | ¥0.1 | $0.1 / $0.9 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.6-35b-a3b |
 | 4 | `newapi.prorisehub.com` | ¥0.124 | $0.124 / $0.7425 | 1 | 海外国产编程模 | qwen3.6-35b-a3b |
 | 5 | `apijing.com` | ¥0.14 | $0.14 / $1 | 1 | default | qwen/qwen3.6-35b-a3b |
 | 6 | `rockapi.ai` | ¥0.175 | $0.175 / $1.05 | 1 | 0.7x | qwen3.6-35b-a3b |
@@ -42,14 +42,14 @@
 | 30 | `api2.aigcbest.top` | ¥1.638 | $0.468 / $2.808 | 3.5 | 通用大模型 | qwen3.6-35b-a3b |
 | 31 | `modelsell.com` | ¥1.727 | $0.254 / $1.524 | 6.8 | Alibaba | qwen3.6-35b-a3b |
 | 32 | `api.yuboar.com` | ¥1.8 | $1.8 / $10.8 | 1 | domestic | qwen3.6-35b-a3b |
-| 33 | `coneverse.com` | ¥1.8 | $1.8 / $10.8 | 1 | qwen-official | qwen3.6-35b-a3b |
-| 34 | `infistar.ai` | ¥1.8 | $1.8 / $10.8 | 1 | qwen-official | qwen3.6-35b-a3b |
+| 33 | `coneverse.com` | ¥1.8 | $1.8 / $10.8 | 1 | qwen-official (官转) | qwen3.6-35b-a3b |
+| 34 | `infistar.ai` | ¥1.8 | $1.8 / $10.8 | 1 | qwen-official (官转) | qwen3.6-35b-a3b |
 | 35 | `new.foxi-api.cn` | ¥1.8 | $1.8 / $10.8 | 1 | default | qwen3.6-35b-a3b |
 | 36 | `api.apipro.ai` | ¥1.8 | $0.257143 / $1.54286 | 7 | bailian | qwen3.6-35b-a3b |
 | 37 | `api.laozhang.ai` | ¥1.8 | $0.257143 / $1.54286 | 7 | default | qwen3.6-35b-a3b |
 | 38 | `api.orcarouter.ai` | ¥1.81 | $0.248 / $1.485 | 7.3 | default | qwen/qwen3.6-35b-a3b |
 | 39 | `api.apiyi.com` | ¥1.82 | $0.26 / $1.56 | 7 | default | qwen3.6-35b-a3b |
-| 40 | `ai2.qiqiai.top` | ¥1.84 | $0.252 / $1.8 | 7.3 | 官方合作渠道 | qwen/qwen3.6-35b-a3b |
+| 40 | `ai2.qiqiai.top` | ¥1.84 | $0.252 / $1.8 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3.6-35b-a3b |
 | 41 | `api.openlux.ai` | ¥1.881 | $0.28125 / $1.6875 | 6.68752 | Alibaba-2 | qwen3.6-35b-a3b |
 | 42 | `api.relayrouter.ai` | ¥1.881 | $0.28125 / $1.6875 | 6.68752 | Alibaba-2 | qwen3.6-35b-a3b |
 | 43 | `openlux.zhongzhuan.chat` | ¥1.881 | $0.28125 / $1.6875 | 6.68752 | Alibaba-2 | qwen3.6-35b-a3b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `tuzkiapi.tuzki.online` | $0.5375 / $1.975 | 国模兜底 | 0.1 | qwen3.6-35b-a3b |
 | 2 | `rapidapi.cc` | $0.80625 / $2.9625 | 国模二组（官key） | 0.15 | qwen3.6-35b-a3b |

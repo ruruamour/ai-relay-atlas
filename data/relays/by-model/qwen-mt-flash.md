@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.1 | $0.1 / $0.278571 | 1 | default | qwen-mt-flash |
 | 2 | `ai.mowen.vip` | ¥0.3496 | $0.052295 / $0.145679 | 6.68494 | default | qwen-mt-flash |
@@ -24,8 +24,8 @@
 | 12 | `apishop.ai` | ¥0.7 | $0.1 / $0.278571 | 7 | default | qwen-mt-flash |
 | 13 | `www.dayueai.fun` | ¥0.9 | $0.9 / $2.5 | 1 | vip | qwen-mt-flash |
 | 14 | `wrduai.com` | ¥2.555 | $0.35 / $0.975 | 7.3 | 官转 | qwen-mt-flash |
-| 15 | `cn.gptapi.asia` | ¥4.9 | $4.9 / $13.671 | 1 | enterprise | qwen-mt-flash |
-| 16 | `yutoapi.com` | ¥4.9 | $4.9 / $13.671 | 1 | enterprise | qwen-mt-flash |
+| 15 | `cn.gptapi.asia` | ¥4.9 | $4.9 / $13.671 | 1 | enterprise (官转) | qwen-mt-flash |
+| 16 | `yutoapi.com` | ¥4.9 | $4.9 / $13.671 | 1 | enterprise (官转) | qwen-mt-flash |
 | 17 | `elysiver.h-e.top` | ¥5 | $1 / $1 | 5 | unattended-jungling | fm/qwen-mt-flash(fingerprint≈k79) |
 | 18 | `codeyy.top` | ¥5.11 | $0.7 / $1.95 | 7.3 | default | qwen-mt-flash |
 | 19 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-mt-flash |

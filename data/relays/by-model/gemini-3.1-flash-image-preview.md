@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.xkj666.top` | ¥0.0072 | $0.0072 | 1 | gemini 生图 | gemini-3.1-flash-image-preview |
 | 2 | `wyh.apijing.com` | ¥0.01092 | $0.01092 | 1 | gptimage稳定 | img特惠/gemini-3.1-flash-image-preview |
@@ -31,7 +31,7 @@
 | 19 | `byteclaude.io` | ¥0.06 | $0.06 | 1 | gemeni-image | gemini-3.1-flash-image-preview |
 | 20 | `direct-api.cangyuansuanli.cn` | ¥0.06 | $0.06 | 1 | 全模型-无claude/gpt | gemini-3.1-flash-image-preview |
 | 21 | `kittyapi.com` | ¥0.06 | $0.06 | 1 | NanoBanana AS渠道 | gemini-3.1-flash-image-preview |
-| 22 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex | gemini-3.1-flash-image-preview |
+| 22 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex (GCP) | gemini-3.1-flash-image-preview |
 | 23 | `momoapi.xin` | ¥0.065 | $0.065 | 1 | img | gemini-3.1-flash-image-preview |
 | 24 | `lsapi.cloud` | ¥0.0672 | $0.0672 | 1 | 香蕉专用 | gemini-3.1-flash-image-preview |
 | 25 | `e.fishxcode.com` | ¥0.075 | $0.075 | 1 | default | gemini-3.1-flash-image-preview |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `app.yylx.io` | $0.02 | Gemini Nano Banana | 1 | gemini-3.1-flash-image-preview |
 | 2 | `gptcodex.top` | $0.022176 | Gemini-反重力 | 0.33 | gemini-3.1-flash-image-preview |
@@ -97,7 +97,7 @@
 | 28 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-3.1-flash-image-preview |
 | 29 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3.1-flash-image-preview |
 | 30 | `us.vbcoding.cc` | $0.09 | gemin-banna2 | 1 | gemini-3.1-flash-image-preview |
-| 31 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana -  4k | 1 | gemini-3.1-flash-image-preview |
+| 31 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana - 4k | 1 | gemini-3.1-flash-image-preview |
 | 32 | `jizhiapi.site` | $0.1 | nano banana | 1 | gemini-3.1-flash-image-preview |
 | 33 | `tokenshengsheng.com` | $0.1 | Nanobanana画图独享 | 1 | gemini-3.1-flash-image-preview |
 | 34 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-3.1-flash-image-preview |

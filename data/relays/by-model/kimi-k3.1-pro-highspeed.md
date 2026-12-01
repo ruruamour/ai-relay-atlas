@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `codex-relay.codes` | ¥2.2 | $2.2 / $11 | 1 | default | kimi-k3.1-pro-highspeed |
 | 2 | `faroapi.com` | ¥3 | $3 / $16 | 1 | default | kimi-k3.1-pro-highspeed |
@@ -22,7 +22,7 @@
 | 10 | `newapi.prorisehub.com` | ¥7.8 | $7.8 / $40.8 | 1 | kimi-claw-中转 | kimi-k3.1-pro-highspeed |
 | 11 | `api.shuaiapi.com` | ¥9.1 | $9.1 / $47.6 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k3.1-pro-highspeed |
 | 12 | `cdn.hlool.top` | ¥9.1 | $9.1 / $47.6 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k3.1-pro-highspeed |
-| 13 | `deepkey.top` | ¥9.1 | $9.1 / $47.6 | 1 | kimi-aws | kimi-k3.1-pro-highspeed |
+| 13 | `deepkey.top` | ¥9.1 | $9.1 / $47.6 | 1 | kimi-aws (AWS) | kimi-k3.1-pro-highspeed |
 | 14 | `oai.sb` | ¥9.1 | $9.1 / $47.6 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k3.1-pro-highspeed |
 | 15 | `8yes.cc` | ¥10.4 | $10.4 / $54.4 | 1 | kimi官key | kimi-k3.1-pro-highspeed |
 | 16 | `liangxinapi.top` | ¥10.4 | $10.4 / $54.4 | 1 | 国产旗舰模型 | kimi-k3.1-pro-highspeed |
@@ -33,7 +33,7 @@
 | 21 | `keuapi.com` | ¥11.7 | $11.7 / $61.2 | 1 | 国产模型线路 | kimi-k3.1-pro-highspeed |
 | 22 | `keutoken.com` | ¥11.7 | $11.7 / $61.2 | 1 | 国产模型线路 | kimi-k3.1-pro-highspeed |
 | 23 | `ucenter.beehears.com` | ¥11.7 | $11.7 / $61.2 | 1 | 🌙 月之暗面 Kimi | kimi-k3.1-pro-highspeed |
-| 24 | `api.goodapi.click` | ¥13 | $13 / $68 | 1 | 国模官key | kimi-k3.1-pro-highspeed[官转] |
+| 24 | `api.goodapi.click` | ¥13 | $13 / $68 | 1 | 国模官key (官转) | kimi-k3.1-pro-highspeed[官转] |
 | 25 | `cn.jbbt.cc` | ¥13 | $13 / $68 | 1 | 国产模型 | kimi-k3.1-pro-highspeed |
 | 26 | `jbbtoken.cn` | ¥13 | $13 / $68 | 1 | 国产模型 | kimi-k3.1-pro-highspeed |
 | 27 | `nanshusuanli.com` | ¥13 | $13 / $68 | 1 | Kimi推荐（适配K3.1 highspeed模型） | kimi-k3.1-pro-highspeed |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.dyc.im` | $1.3 / $6.8 | Kimi | 0.1 | kimi-k3.1-pro-highspeed |
 | 2 | `ai.websee.top` | $1.3 / $6.8 | Kimi | 0.1 | kimi-k3.1-pro-highspeed |
@@ -84,7 +84,7 @@
 | 15 | `worldcodes.online` | $10.4 / $54.4 | Kimi 官Key | 0.4 | kimi-k3.1-pro-highspeed |
 | 16 | `sub.vcnovb.cn` | $11.7 / $61.2 | 国模官key分组 | 0.45 | kimi-k3.1-pro-highspeed |
 | 17 | `znbcode.com` | $13 / $68 | znb-kimi-官key | 0.5 | kimi-k3.1-pro-highspeed |
-| 18 | `api.sanbailab.com` | $15.6 / $81.6 | Kimi Official 分组 | 0.6 | kimi-k3.1-pro-highspeed |
+| 18 | `api.sanbailab.com` | $15.6 / $81.6 | Kimi Official 分组 (官转) | 0.6 | kimi-k3.1-pro-highspeed |
 | 19 | `ciyuan.fast` | $16 / $80 | Kimi专线 | 4 | kimi-k3.1-pro-highspeed |
 | 20 | `tokenshengsheng.com` | $20.8 / $108.8 | kimi-k3 | 0.8 | kimi-k3.1-pro-highspeed |
 | 21 | `levelup.mom` | $24.7 / $129.2 | Kimi 满血官转 | 0.95 | kimi-k3.1-pro-highspeed |

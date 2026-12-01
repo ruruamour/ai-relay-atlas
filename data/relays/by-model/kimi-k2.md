@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `gptapi.app` | ¥0.4 | $0.4 / $2.5 | 1 | default | kimi-k2 |
-| 2 | `ai.38yun.cn` | ¥0.42 | $0.42 / $2.625 | 1 | 官方全系稳定渠道 | kimi-k2 |
+| 2 | `ai.38yun.cn` | ¥0.42 | $0.42 / $2.625 | 1 | 官方全系稳定渠道 (官转) | kimi-k2 |
 | 3 | `api.78code.cc` | ¥0.42 | $0.42 / $1.75 | 1 | kimi | kimi-k2-thinking |
 | 4 | `token101.site` | ¥0.55 | $0.55 / $2.25 | 1 | cn_model | moonshotai/Kimi-K2-Thinking |
 | 5 | `apijing.com` | ¥0.57 | $0.57 / $2.3 | 1 | default | moonshotai/kimi-k2 |
-| 6 | `xiaoqie.xyz` | ¥0.57 | $0.57 / $2.3 | 1 | OpenRouter官方线路 | moonshotai/kimi-k2 |
+| 6 | `xiaoqie.xyz` | ¥0.57 | $0.57 / $2.3 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2 |
 | 7 | `e.fishxcode.com` | ¥0.5714 | $0.571429 / $2.28571 | 1 | default | kimi-k2-thinking |
 | 8 | `chrisapivip.com` | ¥1 | $1 / $4 | 1 | default | kimi-k2 |
 | 9 | `ai.mowen.vip` | ¥1.337 | $0.2 / $1.25 | 6.68494 | default | Kimi-K2-Thinking |
@@ -26,8 +26,8 @@
 | 14 | `layso.ai` | ¥1.95 | $1.95 / $7.8 | 1 | kimi-1 | kimi-k2 |
 | 15 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | kimi-k2 |
 | 16 | `api.zyai.online` | ¥2.4 | $2.4 / $9.6 | 1 | Guochan6 | kimi-k2 |
-| 17 | `gptnb.ai` | ¥2.4 | $2.4 / $9.6 | 1 | cn_official | kimi-k2 |
-| 18 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn | kimi-k2 |
+| 17 | `gptnb.ai` | ¥2.4 | $2.4 / $9.6 | 1 | cn_official (官转) | kimi-k2 |
+| 18 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn (官转) | kimi-k2 |
 | 19 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | default | kimi-k2-250905 |
 | 20 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | kimi-k2-250905 |
 | 21 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | kimi-k2-250905 |
@@ -44,12 +44,12 @@
 | 32 | `poloai.top` | ¥3.2 | $3.2 / $12.8 | 1 | kimi | kimi-k2-thinking |
 | 33 | `poloapi.top` | ¥3.2 | $3.2 / $12.8 | 1 | kimi | kimi-k2-thinking |
 | 34 | `laysoai.com` | ¥3.4 | $3.4 / $13.6 | 1 | kimi-1 | kimi-k2-thinking |
-| 35 | `ai2.qiqiai.top` | ¥3.942 | $0.54 / $2.16 | 7.3 | 官方合作渠道 | moonshotai/kimi-k2-thinking |
+| 35 | `ai2.qiqiai.top` | ¥3.942 | $0.54 / $2.16 | 7.3 | 官方合作渠道 (官转) | moonshotai/kimi-k2-thinking |
 | 36 | `hk.moleapi.com` | ¥3.944 | $0.58 / $2.32 | 6.8 | default | kimi-k2-thinking |
 | 37 | `api.apipro.ai` | ¥4 | $0.571426 / $2.2857 | 7 | bailian | kimi-k2-thinking |
 | 38 | `ai.hwdrama.com` | ¥4 | $4 / $16 | 1 | default | kimi-k2-thinking |
 | 39 | `ainb.space` | ¥4 | $4 / $16 | 1 | China | kimi-k2-thinking |
-| 40 | `api.aiskt.com` | ¥4 | $4 / $16.6667 | 1 | azure1 | kimi-k2-thinking |
+| 40 | `api.aiskt.com` | ¥4 | $4 / $16.6667 | 1 | azure1 (AZ) | kimi-k2-thinking |
 | 41 | `api.eido.top` | ¥4 | $4 / $16 | 1 | default | kimi-k2-250711 |
 | 42 | `api.openai-hub.net` | ¥4 | $4 / $16 | 1 | cheap | kimi-k2-thinking |
 | 43 | `azapi.com.cn` | ¥4 | $4 / $16 | 1 | default | kimi-k2 |
@@ -65,11 +65,11 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `ai.kunkun.chat` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2-thinking |
 | 2 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2-thinking |
-| 3 | `tken.lol` | $0.424 / $2.65 | 官方全系稳定渠道 | 1.06 | kimi-k2 |
+| 3 | `tken.lol` | $0.424 / $2.65 | 官方全系稳定渠道 (官转) | 1.06 | kimi-k2 |
 | 4 | `rapidapi.cc` | $0.825 / $3.3 | 国模二组（官key） | 0.15 | kimi-k2-thinking |
 | 5 | `happyapi.org` | $2.5 / $10 | default | 1 | kimi-k2-250905 |
 | 6 | `aiapihub.cloud` | $4 / $16 | default | 1 | kimi-k2 |

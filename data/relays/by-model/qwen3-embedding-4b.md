@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.luoqianyi.qzz.io` | ¥0.005 | $0.01 / $0 | 0.5 | default | Qwen/Qwen3-Embedding-4B |
 | 2 | `api.aliyunfuwu.top` | ¥0.009 | $0.009 / $0 | 1 | SiliconFlow | Qwen/Qwen3-Embedding-4B |
@@ -35,7 +35,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.akko.space` | $0.1 / - | Embedding | 1 | embed-Qwen/Qwen3-Embedding-4B |
 | 2 | `vip.zen-ai.top` | $240 / $960 | deepseek | 4 | qwen3-embedding-4b |

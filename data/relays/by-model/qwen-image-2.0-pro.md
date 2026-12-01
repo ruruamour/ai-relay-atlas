@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `gpt-api.cc` | ¥0.15 | $0.15 | 1 | vip | qwen-image-2.0-pro |
 | 2 | `n.lconai.com` | ¥0.2 | $0.2 | 1 | B1 | qwen-image-2.0-pro-2026-03-03 |
 | 3 | `ai.mowen.vip` | ¥0.2289 | $0.0342466 | 6.68494 | default | Qwen-Image-2.0-Pro |
 | 4 | `modelsell.com` | ¥0.238 | $0.035 | 6.8 | Alibaba | qwen-image-2.0-pro |
 | 5 | `kubernetes-apiqik-3006-api.apiqik.online` | ¥0.3 | $0.3 | 1 | aliyun | qwen-image-2.0-pro |
-| 6 | `test-api.apiqik.online` | ¥0.3149 | $0.044982 | 7 | aliyun/official | qwen-image-2.0-pro-2026-04-22 |
+| 6 | `test-api.apiqik.online` | ¥0.3149 | $0.044982 | 7 | aliyun/official (官转) | qwen-image-2.0-pro-2026-04-22 |
 | 7 | `aizzz.vip` | ¥0.36 | $0.9 | 0.4 | China | qwen-image-2.0-pro |
 | 8 | `kuaipao.ai` | ¥0.36 | $0.9 | 0.4 | China | qwen-image-2.0-pro |
 | 9 | `api.lingyaai.cn` | ¥0.395 | $0.395 | 1 | 国产普惠·源力计划 | qwen-image-2.0-pro |
@@ -51,7 +51,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aichronos.xyz` | $0.18 | 国模 | 0.6 | qwen-image-2.0-pro |
 | 2 | `api.lmuai.ai` | $0.4 | 阿里Qwen(Openai协议) | 0.8 | qwen-image-2.0-pro |

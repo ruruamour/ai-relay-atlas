@@ -1,6 +1,6 @@
 # deepseek-v4.1-flash
 
-> 1484 站提供 · 正常价 957 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7584**/1M 输入（661 站公开充值价） · 推算，未对账
+> 1503 站提供 · 正常价 967 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7624**/1M 输入（668 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `llmai.freebird2913.tech` | ¥0.0072 | $0.024 / $0.096 | 0.3 | DeepSeek官方 | deepseek-v4.1-flash |
+| 1 | `llmai.freebird2913.tech` | ¥0.0072 | $0.024 / $0.096 | 0.3 | DeepSeek官方 (官转) | deepseek-v4.1-flash |
 | 2 | `op.aancn.cn` | ¥0.015 | $0.015 / $0.06 | 1 | 满血国模2 | deepseek-ai/deepseek-v4.1-flash |
-| 3 | `xmtoken.top` | ¥0.015 | $0.015 / $0.06 | 1 | DeepSeek  0.10 | deepseek-v4.1-flash |
+| 3 | `xmtoken.top` | ¥0.015 | $0.015 / $0.06 | 1 | DeepSeek 0.10 | deepseek-v4.1-flash |
 | 4 | `routerra.ai` | ¥0.016 | $0.016 / $0.48 | 1 | default | deepseek-v4.1-flash |
-| 5 | `synapse-ai.uk` | ¥0.018 | $0.018 / $0.072 | 1 | 国产模型企业分组 | deepseek-v4.1-flash |
+| 5 | `synapse-ai.uk` | ¥0.018 | $0.018 / $0.072 | 1 | 国产模型企业分组 (官转) | deepseek-v4.1-flash |
 | 6 | `laysoai.com` | ¥0.0195 | $0.0195 / $0.078 | 1 | DeepSeek-1 | deepseek-v4.1-flash |
 | 7 | `zfj.ai` | ¥0.022 | $0.022 / $0.044 | 1 | deepseek专用 | deepseek-v4.1-flash-1017 |
 | 8 | `www.omniroute.cc` | ¥0.024 | $0.024 / $0.096 | 1 | 国模【全家桶】 | deepseek-v4.1-flash |
@@ -61,11 +61,11 @@
 | 49 | `api.ethancode.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | 各种国模 | deepseek-v4.1-flash |
 | 50 | `api.hlool.top` | ¥0.12 | $0.04 / $0.08 | 3 | default | deepseek-v4.1-flash |
 
-> 另有 611 站未列出。
+> 另有 618 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `huanyuf.top` | $0.015 / $0.06 | 「国模」ds-glm-minimax | 0.1 | deepseek-v4.1-flash-1017 |
 | 2 | `kukuai.ai` | $0.015586 / $0.062539 | 线路14 | 1 | deepseek-v4.1-flash-1017 |
@@ -118,6 +118,6 @@
 | 49 | `api.cnvip.com.cn` | $0.1 / $0.4 | 质量国模（官转不降智） | 0.05 | deepseek-v4.1-flash |
 | 50 | `api.deepspacecode.chat` | $0.1 / $0.4 | 国模 | 0.1 | deepseek-v4.1-flash |
 
-> 另有 246 站未列出。
+> 另有 249 站未列出。
 
-> 527 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 536 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

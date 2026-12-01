@@ -8,21 +8,21 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `gpt777.top` | ¥1.2 | $1.2 / $40.008 | 1 | opensource | qwen-omni-turbo |
 | 2 | `codeyy.top` | ¥2.92 | $0.4 / $25 | 7.3 | default | qwen-omni-turbo |
 | 3 | `rockapi.ai` | ¥3.108 | $3.108 / $6.223 | 1 | 0.7x | qwen-omni-turbo |
 | 4 | `api.zyai.online` | ¥12.5 | $12.5 / $25 | 1 | mini | qwen-omni-turbo |
 | 5 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-omni-turbo |
-| 6 | `platform.anyrouter.ai` | ¥15 | $15 / $30 | 1 | official_cn | qwen-omni-turbo |
+| 6 | `platform.anyrouter.ai` | ¥15 | $15 / $30 | 1 | official_cn (官转) | qwen-omni-turbo |
 | 7 | `api.aiskt.com` | ¥25 | $25 / $50 | 1 | default | qwen-omni-turbo |
 | 8 | `kfcv50.link` | ¥25 | $25 / $50 | 1 | Domestic | qwen-omni-turbo |
 | 9 | `hy88.my` | ¥109.5 | $15 / $30 | 7.3 | qwen | qwen-omni-turbo |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $1.6 / $4.5008 | default | 1 | qwen-omni-turbo |
 | 2 | `api.token173.net` | $1.6 / $4.5008 | default | 1 | qwen-omni-turbo |

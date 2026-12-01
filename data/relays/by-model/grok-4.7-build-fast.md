@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `daoxe.com` | ¥0.0515 | $0.05 / $0.1 | 1.03 | Grok | grok-4.7-build-fast |
 | 2 | `ainzy.net` | ¥0.085 | $0.085 / $0.255 | 1 | grok | grok-4.7-build-fast |
 | 3 | `hk.getelucid.com` | ¥0.2 | $0.2 / $0.6 | 1 | 【X】grok-heavy | grok-4.7-build-fast |
 | 4 | `kucodeapi.com` | ¥0.2 | $0.2 / $0.6 | 1 | SuperGrok | grok-4.7-build-fast |
-| 5 | `pay.magic666.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok-cli | grok-4.7-build-fast |
+| 5 | `pay.magic666.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok-cli (逆向) | grok-4.7-build-fast |
 | 6 | `api.yanai.it.com` | ¥0.36 | $0.36 / $1.08 | 1 | grok | grok-4.7-build-fast |
 | 7 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.375 | 1 | room-115 | grok-4.7-build-fast |
 | 8 | `api.slomerex.xyz` | ¥0.4 | $0.4 / $1.2 | 1 | Grok Heavy | grok-4.7-build-fast |
@@ -58,7 +58,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aipixapi.art` | $0.17 / $0.51 | grok-heavy | 0.085 | grok-4.7-build-fast |
 | 2 | `api.robinsonai.shop` | $0.2 / $0.6 | Grok | 0.1 | grok-4.7-build-fast |

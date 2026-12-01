@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.eido.top` | ¥0.3 | $0.3 / $0.501 | 1 | default | grok-3-mini-beta |
 | 2 | `8s.hk` | ¥0.6 | $0.6 / $1.002 | 1 | 全模型自动 | grok-3-mini-beta |
@@ -18,13 +18,13 @@
 | 6 | `test-ssl.bltcy.ai` | ¥1.2 | $1.2 / $2.004 | 1 | openai官-优质 | grok-3-mini-beta |
 | 7 | `ai.comfly.org` | ¥1.44 | $1.2 / $2.004 | 1.2 | openai官-优质 | grok-3-mini-beta |
 | 8 | `ai.t8star.org` | ¥1.62 | $1.2 / $2.004 | 1.35 | openai官-优质 | grok-3-mini-beta |
-| 9 | `api.ocoolai.com` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini-beta |
-| 10 | `ocool.cn` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini-beta |
-| 11 | `one.ooo.cool` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official | grok-3-mini-beta |
+| 9 | `api.ocoolai.com` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini-beta |
+| 10 | `ocool.cn` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini-beta |
+| 11 | `one.ooo.cool` | ¥1.89 | $1.89 / $3.1563 | 1 | claude_official (官转) | grok-3-mini-beta |
 | 12 | `api.ai-gaochao.cn` | ¥2.19 | $0.3 / $0.498 | 7.3 | Evan | grok-3-mini-beta |
 | 13 | `api.xistree.hk` | ¥2.19 | $0.3 / $0.501 | 7.3 | default | grok-3-mini-beta |
 | 14 | `apius.shubiaobiao.cn` | ¥2.19 | $0.3 / $0.498 | 7.3 | Evan | grok-3-mini-beta |
-| 15 | `hy88.my` | ¥2.19 | $0.3 / $0.5 | 7.3 | grok_official | grok-3-mini-beta |
+| 15 | `hy88.my` | ¥2.19 | $0.3 / $0.5 | 7.3 | grok_official (官转) | grok-3-mini-beta |
 | 16 | `newapi.floatai.cn` | ¥2.19 | $0.3 / $0.3 | 7.3 | default | grok-3-mini-beta |
 | 17 | `api.ysaikeji.cn` | ¥6.57 | $0.9 / $1.5012 | 7.3 | grok官转 | grok-3-mini-beta |
 | 18 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-mini-beta |
@@ -34,7 +34,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.yescale.io` | $0.3 / $0.501 | starter | 1 | grok-3-mini-beta |
 | 2 | `vip.zen-ai.top` | $15 / $24.99 | grok | 25 | grok-3-mini-beta |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥0.05 | $0.05 / $0.3 | 1 | default | Qwen/Qwen3.6-Plus |
 | 2 | `tokenflowsolution.com` | ¥0.135 | $0.135 / $0.81 | 1 | 国模通用 | qwen3.6-plus |
@@ -23,11 +23,11 @@
 | 11 | `infistar.ai` | ¥0.274 | $0.273973 / $1.64384 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.6-plus |
 | 12 | `api.67.si` | ¥0.28 | $0.28 / $1.69 | 1 | default | qwen3.6-plus |
 | 13 | `feiniu-ai.cn` | ¥0.28 | $0.28 / $1.69 | 1 | default | qwen3.6-plus |
-| 14 | `zhouyang168.top` | ¥0.28 | $0.28 / $1.69 | 1 | 官方原价 | qwen3.6-plus |
+| 14 | `zhouyang168.top` | ¥0.28 | $0.28 / $1.69 | 1 | 官方原价 (官转) | qwen3.6-plus |
 | 15 | `routerra.ai` | ¥0.2925 | $0.2925 / $1.755 | 1 | default | qwen3.6-plus |
 | 16 | `apijing.com` | ¥0.325 | $0.325 / $1.95 | 1 | default | qwen/qwen3.6-plus |
-| 17 | `xiaoqie.xyz` | ¥0.325 | $0.325 / $1.95 | 1 | OpenRouter官方线路 | qwen/qwen3.6-plus |
-| 18 | `ai.38yun.cn` | ¥0.3412 | $0.34125 / $2.0475 | 1 | 官方全系稳定渠道 | qwen/qwen3.6-plus |
+| 17 | `xiaoqie.xyz` | ¥0.325 | $0.325 / $1.95 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.6-plus |
+| 18 | `ai.38yun.cn` | ¥0.3412 | $0.34125 / $2.0475 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.6-plus |
 | 19 | `rockapi.ai` | ¥0.35 | $0.35 / $2.1 | 1 | 0.7x | qwen3.6-plus |
 | 20 | `agentapi.xyz` | ¥0.365 | $0.05 / $0.3 | 7.3 | default | qwen3.6-plus |
 | 21 | `api.nbility.ai` | ¥0.4 | $0.4 / $2.4 | 1 | china | qwen3.6-plus |
@@ -65,12 +65,12 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `newapi.relayport17.asia` | $0.05 / $0.3 | 国产模型 | 0.1 | qwen3.6-plus |
 | 2 | `kukuai.ai` | $0.264707 / $1.58824 | 线路1 | 1 | qwen3.6-plus |
 | 3 | `api.hy88.my` | $0.294 / $1.764 | qwen | 1 | qwen3.6-plus |
-| 4 | `tken.lol` | $0.3445 / $2.067 | 官方全系稳定渠道 | 1.06 | qwen/qwen3.6-plus |
+| 4 | `tken.lol` | $0.3445 / $2.067 | 官方全系稳定渠道 (官转) | 1.06 | qwen/qwen3.6-plus |
 | 5 | `sub.skypoem.top` | $0.36 / $2.16 | qwen-自部署 | 0.18 | qwen3.6-plus |
 | 6 | `mzeapi.top` | $0.4 / $2.4 | 国模-【QWEN】 | 0.2 | qwen3.6-plus |
 | 7 | `nuoapi.net` | $0.4 / $2.4 | 国模 (Chinese LLMs) | 0.2 | qwen3.6-plus |
@@ -80,7 +80,7 @@
 | 11 | `levelup.mom` | $0.7 / $4.2 | OpenCode Go满血号池 | 0.2 | qwen3.6-plus |
 | 12 | `goforai.top` | $0.8 / $4.8 | Kimi K3 | 0.4 | qwen3.6-plus |
 | 13 | `www.likeai520.cc` | $0.8 / $4.8 | 国模分组 | 0.4 | qwen3.6-plus |
-| 14 | `nodeai.cc` | $1 / $6 |  Qwen | 0.5 | Qwen3.6-Plus |
+| 14 | `nodeai.cc` | $1 / $6 | Qwen | 0.5 | Qwen3.6-Plus |
 | 15 | `xmapi.me` | $1.15 / $6.9 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | qwen3.6-plus |
 | 16 | `api.bestai.chat` | $1.2 / $7.2 | 国产模型（Anthropic协议） | 0.6 | qwen3.6-plus |
 | 17 | `api.lmuai.ai` | $1.6 / $9.6 | 阿里Qwen(Anthropic协议) | 0.8 | qwen3.6-plus |

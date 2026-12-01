@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.onetopai.com` | ¥0.009 | $0.009 | 1 | Grok-Heavy | grok-imagine-video |
 | 2 | `yinziapi.top` | ¥0.015 | $0.015 | 1 | grok稳定备用分组4 | grok-imagine-video |
@@ -65,11 +65,11 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.wopally.cn` | $0.0063 | grok｜0.09x | 0.09 | grok-imagine-video |
 | 2 | `sub.hotapi.top` | $0.007 | grok heavy | 0.14 | grok-imagine-video |
-| 3 | `api.123uq.com` | $0.009 | grok  heavy | 0.18 | grok-imagine-video |
+| 3 | `api.123uq.com` | $0.009 | grok heavy | 0.18 | grok-imagine-video |
 | 4 | `api.maixun.icu` | $0.0144 | Grok-heavy | 0.18 | grok-imagine-video |
 | 5 | `api.apiz.vn` | $0.0153462 | Video | 1 | grok-imagine-video |
 | 6 | `catapi.chat` | $0.018 | Grok Ultra (0.18一刀) | 0.18 | grok-imagine-video |
@@ -84,7 +84,7 @@
 | 15 | `aiyiwei.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
 | 16 | `anyaigc.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
 | 17 | `api-hub.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 18 | `api.aabao.ai` | $0.06 | Grok直连 | 3 | grok-imagine-video |
+| 18 | `api.aabao.ai` | $0.06 | Grok直连 (官转) | 3 | grok-imagine-video |
 | 19 | `api.aibh.site` | $0.06 | 优质grok | 6 | grok-imagine-video |
 | 20 | `api.aicso.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
 | 21 | `api.antmoo.com` | $0.06 | 优质grok | 6 | grok-imagine-video |

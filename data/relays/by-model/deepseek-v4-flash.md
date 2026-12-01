@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ikun.love` | ¥0.025 | $0.025 / $0.05 | 1 | 国模 | deepseek-v4-flash |
 | 2 | `gpt.venlacy.com` | ¥0.028 | $0.028 / $0.056 | 1 | 逆向分组 | DeepSeek-V4-Flash |
 | 3 | `xckjj.com` | ¥0.035 | $0.035 / $0.07 | 1 | 国模 | deepseek-v4-flash |
 | 4 | `yunshuapi.wiki` | ¥0.0375 | $0.0375 / $0.075 | 1 | 国模 | deepseek-v4-flash |
-| 5 | `xiaoqie.xyz` | ¥0.0434 | $0.0434 / $0.3 | 1 | OpenRouter官方线路 | deepseek/deepseek-v4-flash-0731 |
+| 5 | `xiaoqie.xyz` | ¥0.0434 | $0.0434 / $0.3 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-v4-flash-0731 |
 | 6 | `api.banyane.top` | ¥0.045 | $0.045 / $0.09 | 1 | default | deepseek-v4-flash-0731 |
 | 7 | `api.yjs.im` | ¥0.05 | $0.05 / $0.2 | 1 | Rice | deepseek-v4-flash |
 | 8 | `allrouter.cc` | ¥0.056 | $0.056 / $0.112 | 1 | deepseek | deepseek-v4-flash |
@@ -52,20 +52,20 @@
 | 40 | `feiniu-ai.cn` | ¥0.12 | $0.12 / $0.21 | 1 | default | deepseek-v4-flash |
 | 41 | `new.ainat.qzz.io` | ¥0.13 | $0.13 / $0.52 | 1 | 国模 | deepseek-v4-flash |
 | 42 | `feiniu-ai.xyz` | ¥0.133 | $0.133 / $0.266 | 1 | default | deepseek-v4-flash |
-| 43 | `ai.ppaet.top` | ¥0.14 | $0.14 / $0.28 | 1 | DeepSeek官方 | deepseek-v4-flash |
+| 43 | `ai.ppaet.top` | ¥0.14 | $0.14 / $0.28 | 1 | DeepSeek官方 (官转) | deepseek-v4-flash |
 | 44 | `gptapi.app` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
 | 45 | `otoken.pro` | ¥0.14 | $0.14 / $0.28 | 1 | default | DeepSeek-V4-Flash-0731 |
 | 46 | `tokenflux.cloud` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
 | 47 | `tokensupply.ai` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
 | 48 | `tuokeapi.com` | ¥0.14 | $0.14 / $0.56 | 1 | deep seek | deepseek-v4-flash |
 | 49 | `e.fishxcode.com` | ¥0.1429 | $0.142857 / $0.285714 | 1 | default | deepseek-v4-flash-0731 |
-| 50 | `ai.38yun.cn` | ¥0.147 | $0.147 / $0.294 | 1 | 官方全系稳定渠道 | deepseek/deepseek-v4-flash |
+| 50 | `ai.38yun.cn` | ¥0.147 | $0.147 / $0.294 | 1 | 官方全系稳定渠道 (官转) | deepseek/deepseek-v4-flash |
 
 > 另有 611 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub2api.yunquedev.online` | $0.0225 / $0.09 | DeepSeek V4 | 0.15 | deepseek-v4-flash |
 | 2 | `kuafushe.cc` | $0.03 / $0.09 | 国模-王炸组 | 0.02 | deepseek-v4-flash |
@@ -109,7 +109,7 @@
 | 40 | `codexauv.com` | $0.14 / $0.56 | Workbuddy渠道-满血国模聚合【严禁破甲】 | 0.14 | deepseek-v4-flash |
 | 41 | `sub2.molytea.ccwu.cc` | $0.1408 / $0.4224 | Deepseek 分组 | 0.32 | DeepSeek-V4-Flash-0731 |
 | 42 | `www.alaiapi.top` | $0.143 / $0.429 | DeepSeek全能按量组 | 0.65 | deepseek-v4-flash |
-| 43 | `tken.lol` | $0.1484 / $0.2968 | 官方全系稳定渠道 | 1.06 | deepseek/deepseek-v4-flash |
+| 43 | `tken.lol` | $0.1484 / $0.2968 | 官方全系稳定渠道 (官转) | 1.06 | deepseek/deepseek-v4-flash |
 | 44 | `api.nornless.com` | $0.15 / $0.6 | 国产模型 按量 | 1 | deepseek-v4-flash-0731 |
 | 45 | `api.xiaojue.cloud` | $0.15 / $0.6 | 国模 | 0.15 | deepseek-v4-flash |
 | 46 | `business.starway.lol` | $0.15 / $0.6 | 国模大杂烩-P1组 | 0.15 | deepseek-v4-flash-0731 |

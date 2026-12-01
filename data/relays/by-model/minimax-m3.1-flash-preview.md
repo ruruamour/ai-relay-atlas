@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.1 | $0.1 / $0.1 | 1 | default | MiniMax-M3.1-Flash-Preview |
 | 2 | `relay.fast` | ¥0.6 | $0.6 / $2.4 | 1 | default | minimax-m3.1-flash-preview |
@@ -21,7 +21,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.chuangxiangai.asia` | $1.5 / $6 | 国模官key 0.25x | 2.5 | MiniMax-M3.1-Flash-Preview |
 | 2 | `openai.sharkmagic.top` | $141.75 / $567 | tier_3 | 0.9 | [hm]u\|minimax-m3.1-flash-preview |

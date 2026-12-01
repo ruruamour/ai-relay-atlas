@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.zhongygod.com` | ¥0.03 | $0.03 / $0.09 | 1 | 国模-按次 | deepseek-v4-flash-vision-exp |
 | 2 | `ai.zyyun.xyz` | ¥0.03 | $0.03 / $0.09 | 1 | 国模-按次 | deepseek-v4-flash-vision-exp |
@@ -31,7 +31,7 @@
 | 19 | `www.baitumax.com` | ¥0.3 | $0.3 / $1.2 | 1 | deepseek | deepseek-v4-flash-vision-exp |
 | 20 | `tokenspace.cloud` | ¥0.336 | $0.336 / $1.008 | 1 | default_special_2 | deepseek-v4-flash-vision-exp |
 | 21 | `api.shayugpt.top` | ¥0.375 | $0.375 / $1.125 | 1 | 官转-deepseek | deepseek-v4-flash-vision-exp |
-| 22 | `xiaoqie.xyz` | ¥0.44 | $0.44 / $1.32 | 1 | OpenRouter官方线路 | deepseek/deepseek-v4-flash-vision-exp |
+| 22 | `xiaoqie.xyz` | ¥0.44 | $0.44 / $1.32 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-v4-flash-vision-exp |
 | 23 | `newapi.akiyo.fun` | ¥0.45 | $0.45 / $1.35 | 1 | 浅夜-DS-官key | deepseek-v4-flash-vision-exp |
 | 24 | `api.buzzgw.com` | ¥0.5 | $0.5 / $1.5 | 1 | DeepSeek | deepseek-v4-flash-vision-exp |
 | 25 | `api.wanapis.com` | ¥0.5 | $0.5 / $6 | 1 | default | deepseek-v4-flash-vision-exp |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kuafushe.cc` | $0.03 / $0.09 | 国模-王炸组 | 0.02 | deepseek-v4-flash-vision-exp |
 | 2 | `newapi.relayport17.asia` | $0.0396 / $0.1188 | 不降智分组 | 0.09 | deepseek-v4-flash-vision-exp |

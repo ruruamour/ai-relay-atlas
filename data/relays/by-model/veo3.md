@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥0.5 | $0.5 | 1 | default | veo3 |
 | 2 | `newapi.link` | ¥0.5 | $0.5 | 1 | default | veo3 |
@@ -25,7 +25,7 @@
 | 13 | `api.routeeasy.ai` | ¥2 | $2 | 1 | default | veo3 |
 | 14 | `kfcv50.link` | ¥2 | $2 | 1 | default | veo3 |
 | 15 | `www.dayueai.fun` | ¥2.2 | $2.2 | 1 | vip | veo3 |
-| 16 | `api.wukong.support` | ¥2.7 | $2.7 | 1 | gemini官渠 | veo3 |
+| 16 | `api.wukong.support` | ¥2.7 | $2.7 | 1 | gemini官渠 (官转) | veo3 |
 | 17 | `api.annyun.cn` | ¥4 | $4 | 1 | default | veo3 |
 | 18 | `nbapi.net` | ¥6.57 | $0.9 | 7.3 | default | veo3 |
 | 19 | `max.openai365.top` | ¥1460 | $200 | 7.3 | default | veo3 |

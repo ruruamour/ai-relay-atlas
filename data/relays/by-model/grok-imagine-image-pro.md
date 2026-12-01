@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `yinziapi.top` | ¥0.0075 | $0.0075 | 1 | grok稳定备用分组4 | grok-imagine-image-pro |
 | 2 | `api.zygtoken.com` | ¥0.05 | $0.05 | 1 | nano | grok-imagine-image-pro |
@@ -21,8 +21,8 @@
 | 9 | `a6api.com` | ¥0.3365 | $0.05 | 6.73 | default | grok-imagine-image-pro |
 | 10 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | grok-imagine-image-pro |
 | 11 | `getgoapi.com` | ¥0.576 | $0.08 | 7.2 | default | grok-imagine-image-pro |
-| 12 | `cn.gptapi.asia` | ¥0.616 | $0.616 | 1 | enterprise | grok-imagine-image-pro |
-| 13 | `yutoapi.com` | ¥0.616 | $0.616 | 1 | enterprise | grok-imagine-image-pro |
+| 12 | `cn.gptapi.asia` | ¥0.616 | $0.616 | 1 | enterprise (官转) | grok-imagine-image-pro |
+| 13 | `yutoapi.com` | ¥0.616 | $0.616 | 1 | enterprise (官转) | grok-imagine-image-pro |
 | 14 | `keypool.space` | ¥0.728 | $0.728 | 1 | default | grok-imagine-image-pro |
 | 15 | `xinsuanai.com` | ¥0.728 | $0.728 | 1 | default | grok-imagine-image-pro |
 | 16 | `api.34ku.com` | ¥1.04 | $1.04 | 1 | default | grok-imagine-image-pro |
@@ -31,7 +31,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image-pro |
 | 2 | `api.1route.dev` | $0.01 | GPT Image 🎨 | 1 | grok-imagine-image-pro |

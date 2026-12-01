@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 | nvidia/nemotron-3.5-super-vl |
+| 1 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 (官转) | nvidia/nemotron-3.5-super-vl |
 | 2 | `ai.mowen.vip` | ¥1.003 | $0.15 / $0.5 | 6.68494 | default | nemotron-3.5-super-vl |
 | 3 | `api.pie-xian.com` | ¥2.19 | $0.3 / $0.65 | 7.3 | 无限制 | nemotron-3.5-super-vl |
 | 4 | `elysiver.h-e.top` | ¥5 | $1 / $4 | 5 | unattended-jungling | nvidia/nemotron-3.5-super-vl(fingerprint≈k64) |

@@ -1,6 +1,6 @@
 # qwen3-235b-a22b-instruct
 
-> 121 站提供 · 正常价 98 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥2**/1M 输入（43 站公开充值价） · 推算，未对账
+> 122 站提供 · 正常价 98 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥2**/1M 输入（43 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.2857 | $0.285714 / $0.285714 | 1 | default | qwen3-235b-a22b-instruct-2507 |
 | 2 | `na.wanxiaot.com` | ¥0.6 | $0.6 / $0.6 | 1 | default | Qwen/Qwen3-235B-A22B-Instruct-2507 |
@@ -17,13 +17,13 @@
 | 5 | `llm.kagu.one` | ¥0.803 | $0.11 / $0.44 | 7.3 | 大杂烩 | qwen/qwen3-235b-a22b-instruct-2507 |
 | 6 | `api.zyai.online` | ¥1 | $1 / $4 | 1 | mini | qwen3-235b-a22b-instruct-2507 |
 | 7 | `aifast.site` | ¥1.2 | $1.2 / $4.8 | 1 | 国产文本 | qwen3-235b-a22b-instruct-2507 |
-| 8 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn | qwen3-235b-a22b-instruct-2507 |
+| 8 | `platform.anyrouter.ai` | ¥1.2 | $1.2 / $4.8 | 1 | official_cn (官转) | qwen3-235b-a22b-instruct-2507 |
 | 9 | `aiapi.world` | ¥1.356 | $0.19941 / $0.877404 | 6.8 | cmodels | qwen3-235b-a22b-instruct-2507 |
 | 10 | `rockapi.ai` | ¥1.4 | $1.4 / $5.6 | 1 | 0.7x | qwen3-235b-a22b-instruct-2507 |
 | 11 | `kfcv50.link` | ¥1.5 | $1.5 / $6 | 1 | cn_discount_0407_075 | qwen3-235b-a22b-instruct-2507 |
 | 12 | `goapi.gptnb.ai` | ¥1.6 | $1.6 / $6.4 | 1 | cn_claude | qwen3-235b-a22b-instruct-2507 |
 | 13 | `gpt777.top` | ¥1.6 | $1.6 / $6.4 | 1 | opensource | Qwen/Qwen3-235B-A22B-Instruct-2507 |
-| 14 | `api.wukong.support` | ¥1.8 | $1.8 / $1.8 | 1 | gemini官渠 | Qwen/Qwen3-235B-A22B-Instruct-2507 |
+| 14 | `api.wukong.support` | ¥1.8 | $1.8 / $1.8 | 1 | gemini官渠 (官转) | Qwen/Qwen3-235B-A22B-Instruct-2507 |
 | 15 | `hk.moleapi.com` | ¥1.972 | $0.29 / $1.16 | 6.8 | default | qwen3-235b-a22b-instruct-2507 |
 | 16 | `api.aiskt.com` | ¥2 | $2 / $20 | 1 | default | qwen3-235b-a22b-instruct-2507 |
 | 17 | `api.eido.top` | ¥2 | $2 / $8 | 1 | default | qwen3-235b-a22b-instruct-2507 |
@@ -32,7 +32,7 @@
 | 20 | `keypool.space` | ¥2 | $2 / $8 | 1 | vip | qwen3-235b-a22b-instruct-2507 |
 | 21 | `new.foxi-api.cn` | ¥2 | $2 / $8 | 1 | default | qwen3-235b-a22b-instruct-2507 |
 | 22 | `xinsuanai.com` | ¥2 | $2 / $8 | 1 | default | qwen3-235b-a22b-instruct-2507 |
-| 23 | `ai.38yun.cn` | ¥2.1 | $2.1 / $8.4 | 1 | 官方全系稳定渠道 | qwen3-235b-a22b-instruct-2507 |
+| 23 | `ai.38yun.cn` | ¥2.1 | $2.1 / $8.4 | 1 | 官方全系稳定渠道 (官转) | qwen3-235b-a22b-instruct-2507 |
 | 24 | `tokensmind.ai` | ¥2.117 | $0.29 / $1.15 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
 | 25 | `mb.dmxapi.cn` | ¥2.519 | $0.5037 / $2.0148 | 5 | vip | qwen3-235b-a22b-instruct-2507 |
 | 26 | `yibuapi.cn` | ¥3 | $2 / $8 | 1.5 | claude-code | qwen3-235b-a22b-instruct-2507 |
@@ -47,8 +47,8 @@
 | 35 | `fs.dmxapi.cn` | ¥8.03 | $1.1 / $4.4 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
 | 36 | `hy88.my` | ¥8.76 | $1.2 / $4.8 | 7.3 | qwen | qwen3-235b-a22b-instruct-2507 |
 | 37 | `ai.tiantoken.com` | ¥9.49 | $1.3 / $5.2 | 7.3 | 鹏宇国内模型1 | qwen3-235b-a22b-instruct-2507 |
-| 38 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise | qwen3-235b-a22b-instruct-2507 |
-| 39 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise | qwen3-235b-a22b-instruct-2507 |
+| 38 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
+| 39 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
 | 40 | `1sapi.com` | ¥14.6 | $2 / $8 | 7.3 | 国产全模型 | qwen3-235b-a22b-instruct-2507 |
 | 41 | `api.xistree.hk` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
 | 42 | `codeyy.top` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
@@ -56,7 +56,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $2 / $8 | default | 1 | qwen3-235b-a22b-instruct-2507 |
 | 2 | `aiyiwei.vip` | $2 / $8 | default | 1 | qwen3-235b-a22b-instruct-2507 |
@@ -111,4 +111,4 @@
 
 > 另有 5 站未列出。
 
-> 23 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 24 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

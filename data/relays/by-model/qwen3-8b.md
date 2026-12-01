@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.07143 | $0.0714286 / $0.714286 | 1 | default | qwen3-8b |
 | 2 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | Qwen/Qwen3-8B |
@@ -17,7 +17,7 @@
 | 5 | `new.gateway.icu` | ¥0.25 | $0.25 / $2.5 | 1 | default | qwen3-8b |
 | 6 | `llm.kagu.one` | ¥0.2628 | $0.036 / $0.1435 | 7.3 | 大杂烩 | qwen/qwen3-8b |
 | 7 | `aifast.site` | ¥0.3 | $0.3 / $1.2 | 1 | 国产文本 | qwen3-8b |
-| 8 | `platform.anyrouter.ai` | ¥0.3 | $0.3 / $3 | 1 | official_cn | qwen3-8b |
+| 8 | `platform.anyrouter.ai` | ¥0.3 | $0.3 / $3 | 1 | official_cn (官转) | qwen3-8b |
 | 9 | `aiapi.world` | ¥0.3341 | $0.04913 / $0.39304 | 6.8 | cmodels | qwen3-8b |
 | 10 | `go.sbgpt.site` | ¥0.35 | $0.35 / $0.35 | 1 | openai逆向 | qwen3-8b |
 | 11 | `rockapi.ai` | ¥0.35 | $0.35 / $3.5 | 1 | 0.7x | qwen3-8b |
@@ -36,7 +36,7 @@
 | 24 | `api.pie-xian.com` | ¥0.5256 | $0.072 / $0.287 | 7.3 | 无限制 | qwen3-8b |
 | 25 | `yibuapi.com` | ¥0.6 | $0.4 / $1.6 | 1.5 | default | qwen3-8b |
 | 26 | `api.34ku.com` | ¥0.65 | $0.65 / $1.3 | 1 | default | Qwen3-8B |
-| 27 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.72 | 7.3 | 官方合作渠道 | qwen/qwen3-8b |
+| 27 | `ai2.qiqiai.top` | ¥0.657 | $0.09 / $0.72 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-8b |
 | 28 | `www.yibuapi.cn` | ¥0.75 | $0.5 / $2 | 1.5 | default | qwen3-8b |
 | 29 | `yibuapi.cn` | ¥0.75 | $0.5 / $2 | 1.5 | default | qwen3-8b |
 | 30 | `layso.ai` | ¥0.7605 | $0.7605 / $3.042 | 1 | Alibaba-1 | qwen3-8b |
@@ -55,8 +55,8 @@
 | 43 | `naapi.cc` | ¥2 | $2 / $2 | 1 | default | Qwen/Qwen3-8B |
 | 44 | `hy88.my` | ¥2.19 | $0.3 / $3 | 7.3 | qwen | qwen3-8b |
 | 45 | `ai.tiantoken.com` | ¥2.373 | $0.325 / $1.3 | 7.3 | 鹏宇国内模型1 | qwen3-8b |
-| 46 | `cn.gptapi.asia` | ¥3.5 | $3.5 / $14 | 1 | enterprise | qwen3-8b |
-| 47 | `yutoapi.com` | ¥3.5 | $3.5 / $14 | 1 | enterprise | qwen3-8b |
+| 46 | `cn.gptapi.asia` | ¥3.5 | $3.5 / $14 | 1 | enterprise (官转) | qwen3-8b |
+| 47 | `yutoapi.com` | ¥3.5 | $3.5 / $14 | 1 | enterprise (官转) | qwen3-8b |
 | 48 | `1sapi.com` | ¥3.65 | $0.5 / $2 | 7.3 | qwen | qwen3-8b |
 | 49 | `api.xistree.hk` | ¥3.65 | $0.5 / $2 | 7.3 | default | qwen3-8b |
 | 50 | `codeyy.top` | ¥3.65 | $0.5 / $2 | 7.3 | default | qwen3-8b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `chat-api4.087654.xyz` | $0.12 / $0.12 | default | 2 | Qwen/Qwen3-8B |
 | 2 | `aiapihub.cloud` | $0.5 / $2 | default | 1 | qwen3-8b |

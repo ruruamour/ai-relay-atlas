@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `wyh.apijing.com` | ¥0.0156 | $0.0156 | 1 | gptimage稳定 | img特惠/gpt-image-2-adobe |
 | 2 | `nihao.dog` | ¥0.045 | $0.045 | 1 | 生图 | gpt-image-2-adobe |
@@ -23,7 +23,7 @@
 | 11 | `cf.a-piko.top` | ¥0.126 | $0.126 | 1 | image生图（adobe原生4k） | gpt-image-2-adobe |
 | 12 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/gpt-image-2-adobe |
 | 13 | `closedai.kylenqaq.com` | ¥0.13 | $0.13 | 1 | Adobe生图 | gpt-image-2-adobe |
-| 14 | `www.dayueai.fun` | ¥0.144 | $0.144 | 1 | GPT 企业30w 低价deep | gpt-image-2-adobe |
+| 14 | `www.dayueai.fun` | ¥0.144 | $0.144 | 1 | GPT 企业30w 低价deep (官转) | gpt-image-2-adobe |
 | 15 | `api.gapi.cc` | ¥0.15 | $0.15 | 1 | 绘图专用分组 | gpt-image-2-adobe |
 | 16 | `yunshuapi.wiki` | ¥0.15 | $0.15 | 1 | 图片、视频 | gpt-image-2-adobe |
 | 17 | `api.nekoapi.com` | ¥0.16 | $0.08 | 2 | default | gpt-image-2-adobe |
@@ -49,7 +49,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `hanhegufei.online` | $0.05 | codex生图 | 1 | gpt-image-2-adobe |
 | 2 | `api.zayuapi.com` | $0.1 | 图片生成-默认分组 | 1 | gpt-image-2-adobe |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.xkj666.top` | ¥0.0072 | $0.0072 | 1 | gemini 生图 | gemini-3.1-flash-image |
 | 2 | `wyh.apijing.com` | ¥0.01092 | $0.01092 | 1 | gptimage稳定 | img特惠/gemini-3.1-flash-image |
@@ -32,8 +32,8 @@
 | 20 | `meinianda.top` | ¥0.05 | $0.05 | 1 | 画图分组 | gemini-3.1-flash-image |
 | 21 | `tk.8t.chat` | ¥0.05 | $0.05 | 1 | nanobanana | gemini-3.1-flash-image |
 | 22 | `vakv.cn` | ¥0.05 | $0.05 | 1 | 生图专用 | gemini-3.1-flash-image |
-| 23 | `botcf.com` | ¥0.051 | $0.051 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-image |
-| 24 | `xn--15q04w3tg4kio0a.com` | ¥0.051 | $0.051 | 1 | 🪐gemini-antigravity | gemini-3.1-flash-image |
+| 23 | `botcf.com` | ¥0.051 | $0.051 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-flash-image |
+| 24 | `xn--15q04w3tg4kio0a.com` | ¥0.051 | $0.051 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-flash-image |
 | 25 | `catapi.catcard.uk` | ¥0.0525 | $0.0525 | 1 | 【自营按次】Gemini生图分组 | gemini-3.1-flash-image-1K |
 | 26 | `ai.furry.vg` | ¥0.055 | $0.055 | 1 | default | gemini-3.1-flash-image |
 | 27 | `kfcv50.link` | ¥0.05738 | $0.05738 | 1 | gemini_cli_0401_038 | gemini-3.1-flash-image |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `apiai.fun` | $0.015 | Gemini【反重力】 | 0.25 | gemini-3.1-flash-image |
 | 2 | `ai.lazymo.qzz.io` | $0.018 | Gemini-pro-反重力 | 0.18 | gemini-3.1-flash-image |
@@ -94,7 +94,7 @@
 | 25 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-3.1-flash-image |
 | 26 | `ai.beimo.cc` | $0.084 | 【按量】【支持生图】Gemini | 0.3 | gemini-3.1-flash-image |
 | 27 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3.1-flash-image |
-| 28 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana -  4k | 1 | gemini-3.1-flash-image |
+| 28 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana - 4k | 1 | gemini-3.1-flash-image |
 | 29 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-3.1-flash-image |
 | 30 | `emooo.cc` | $0.1056 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3.1-flash-image |
 | 31 | `codexauv.com` | $0.12 | Gemini-VT | 1 | gemini-3.1-flash-image |

@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gpt-daybreak-blue-latest |
 | 2 | `aiapi.world` | ¥19.46 | $2.8611 / $17.1666 | 6.8 | default | gpt-daybreak-blue-latest |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.4 / $2 | Nvidia | 0.1 | gpt-daybreak-blue-latest |
 | 2 | `api.socode.cc` | $0.4 / $2 | GPT[Main] | 0.1 | gpt-daybreak-blue-latest |
@@ -23,7 +23,7 @@
 | 4 | `api.geniuscoder.net` | $1 / $5 | gpt优惠 | 0.25 | gpt-daybreak-blue-latest |
 | 5 | `supersubscribe689.com` | $2 / $10 | chatgpt美区版 | 0.5 | gpt-daybreak-blue-latest |
 | 6 | `momoai.asia` | $3.2 / $16 | codex余额分组 | 0.8 | gpt-daybreak-blue-latest |
-| 7 | `api.akko.space` | $10 / $50 | Codex Azure | 2.5 | gpt-daybreak-blue-latest |
+| 7 | `api.akko.space` | $10 / $50 | Codex Azure (AZ) | 2.5 | gpt-daybreak-blue-latest |
 | 8 | `sub.hongyun.chat` | $30 / $150 | gpt | 7.5 | gpt-daybreak-blue-latest |
 
 > 13 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-image-2.6-flare
 
-> 879 站提供 · 正常价 235 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（186 站公开充值价） · 推算，未对账
+> 884 站提供 · 正常价 235 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（186 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.nexotoken.net` | ¥0.27 | $0.27 / $0 | 1 | 高性价比生图 | gpt-image-2.6-flare-2k |
 | 2 | `beehears.com` | ¥0.5 | $0.5 / $3 | 1 | 🆙 GPT - Codex | gpt-image-2.6-flare |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.relaycore.cn` | $0.275 / - | 生图 | 0.055 | gpt-image-2.6-flare |
 | 2 | `sub.geiliapi.com` | $0.3125 / - | GPT 高智商🤙 | 0.25 | gpt-image-2.6-flare |
@@ -75,17 +75,17 @@
 | 6 | `gptcodex.top` | $0.6 / - | Codex-PLUS | 0.12 | gpt-image-2.6-flare |
 | 7 | `xai.740414025.xyz` | $0.625 / - | ALL IN ONE | 0.125 | gpt-image-2.6-flare |
 | 8 | `www.likeai520.cc` | $0.75 / $1.5 | gpt-image2.5 原生 | 0.15 | gpt-image-2.6-flare |
-| 9 | `llmp.cc` | $0.8 / - | gpt  pro号池  不降智 0.16 | 0.16 | gpt-image-2.6-flare |
+| 9 | `llmp.cc` | $0.8 / - | gpt pro号池 不降智 0.16 | 0.16 | gpt-image-2.6-flare |
 | 10 | `aixhub.shop` | $0.85 / - | Codex 混合池子 | 0.17 | gpt-image-2.6-flare |
 | 11 | `api.luciferai.cc` | $0.85 / - | plus和pro混池【动态0.15x-0.2x】 | 0.17 | gpt-image-2.6-flare |
-| 12 | `fengchao-api.com` | $0.85 / - | Chatgpt企业稳定分组(严禁蒸馏丨封号，不退余额) | 0.17 | gpt-image-2.6-flare |
+| 12 | `fengchao-api.com` | $0.85 / - | Chatgpt企业稳定分组(严禁蒸馏丨封号，不退余额) (官转) | 0.17 | gpt-image-2.6-flare |
 | 13 | `sub2api.luchikey.com` | $0.9 / - | GPT-Pro(不降智包括gpt-6-astra和gpt-6.1-sol和gpt-6.1-terra)88%缓存左右 | 0.18 | gpt-image-2.6-flare |
 | 14 | `www.digitalcats.cc` | $0.9 / - | GPT ultrafast | 0.18 | gpt-image-2.6-flare |
-| 15 | `chain888.vip` | $1 / - | Pro 官方充值 【最稳、最快、最强】推荐！ | 0.2 | gpt-image-2.6-flare |
-| 16 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x | 0.35 | gpt-image-2.6-flare |
+| 15 | `chain888.vip` | $1 / - | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-image-2.6-flare |
+| 16 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-image-2.6-flare |
 | 17 | `www.appkaola.com` | $2.5 / $0 | GPT-官Key渠道（99%缓存-不降智） | 0.5 | gpt-image-2.6-flare |
 | 18 | `luckyapi.online` | $2.8 / $16.8 | LuckyAPI | 0.8 | gpt-image-2.6-flare-token |
-| 19 | `api.www-cx-api.cn.mt` | $3 / $0 | image-2.6 官方 | 0.6 | gpt-image-2.6-flare |
+| 19 | `api.www-cx-api.cn.mt` | $3 / $0 | image-2.6 官方 (官转) | 0.6 | gpt-image-2.6-flare |
 | 20 | `api.hy88.my` | $3.175 / $19.05 | gpt_image_26 | 0.635 | gpt-image-2.6-flare |
 | 21 | `momoai.asia` | $4 / - | codex余额分组 | 0.8 | gpt-image-2.6-flare |
 | 22 | `niceapi.ai` | $4.75 / - | GPT 独立线路 | 0.95 | gpt-image-2.6-flare |
@@ -110,11 +110,11 @@
 | 41 | `uuapi.io` | $5 / $0 | GPT生图 -Adobe渠道 | 1 | gpt-image-2.6-flare |
 | 42 | `www.xmapi.cc` | $5 / $0 | GPT-Image2 | 1 | gpt-image-2.6-flare |
 | 43 | `hanhegufei.online` | $10 / $0 | GPT生图 | 2 | gpt-image-2.6-flare |
-| 44 | `pigcode.ai` | $10 / $60 | 官渠 \|  Azure GPT  | 2 | gpt-image-2.6-flare |
+| 44 | `pigcode.ai` | $10 / $60 | 官渠 \| Azure GPT (AZ) | 2 | gpt-image-2.6-flare |
 | 45 | `ciyuan.fast` | $12.5 / - | GPT-生图专用 | 2.5 | gpt-image-2.6-flare |
 | 46 | `vip.zen-ai.top` | $15 / $90 | codex | 3 | gpt-image-2.6-flare |
 | 47 | `relaybases.com` | $16.6667 / $100 | image-cheap | 0.666667 | gpt-image-2.6-flare |
-| 48 | `wish.sillydream.top` | $1000 / $6000 | default | 1 | 「YS」gpt-image-2.6-flare-official |
-| 49 | `windhub.online` | $4000 / $24000 | Fenghe 桌面统一路由 | 1 | gpt-image-2.6-flare-official |
+| 48 | `wish.sillydream.top` | $1000 / $6000 | default (官转) | 1 | 「YS」gpt-image-2.6-flare-official |
+| 49 | `windhub.online` | $4000 / $24000 | Fenghe 桌面统一路由 (官转) | 1 | gpt-image-2.6-flare-official |
 
-> 644 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 649 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

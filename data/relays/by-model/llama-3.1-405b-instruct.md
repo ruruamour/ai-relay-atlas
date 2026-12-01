@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `chrisapivip.com` | ¥0.8 | $0.8 / $3.2 | 1 | default | llama-3.1-405b-instruct |
-| 2 | `new.yunai.link` | ¥1.5 | $1.5 / $4.8 | 1 | azure03-0 | llama-3.1-405b-instruct |
+| 2 | `new.yunai.link` | ¥1.5 | $1.5 / $4.8 | 1 | azure03-0 (AZ) | llama-3.1-405b-instruct |
 | 3 | `api.camel-hub.com` | ¥3.6 | $4.5 / $9 | 0.8 | default | llama-3.1-405b-instruct |
 | 4 | `keypool.space` | ¥6 | $6 / $12 | 1 | default | llama-3.1-405b-instruct |
 | 5 | `xinsuanai.com` | ¥6 | $6 / $12 | 1 | default | llama-3.1-405b-instruct |
@@ -27,7 +27,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2 / $8 | default | 1 | llama-3.1-405b-instruct |
 | 2 | `aiapihub.cloud` | $9 / $18 | 纯AZ | 1.5 | llama-3.1-405b-instruct |

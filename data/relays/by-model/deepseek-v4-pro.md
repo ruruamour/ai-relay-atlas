@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `xbenefitapi.xyz` | ¥0.087 | $0.087 / $0.174 | 1 | deepseek | deepseek-v4-pro |
 | 2 | `www.zzshu.cc` | ¥0.105 | $0.105 / $0.24 | 1 | 国模聚合 | deepseek-v4-pro-0813 |
 | 3 | `fast.qianxing.pro` | ¥0.108 | $0.108 / $0.216 | 1 | Deepseek | deepseek-v4-pro |
 | 4 | `op.aancn.cn` | ¥0.1087 | $0.10875 / $0.2175 | 1 | 满血国模3 | deepseek-v4-pro |
 | 5 | `xckjj.com` | ¥0.1087 | $0.10875 / $0.2175 | 1 | 国模 | deepseek-v4-pro |
-| 6 | `xiaoqie.xyz` | ¥0.111 | $0.111 / $4.44 | 1 | OpenRouter官方线路 | deepseek/deepseek-v4-pro-0813 |
+| 6 | `xiaoqie.xyz` | ¥0.111 | $0.111 / $4.44 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-v4-pro-0813 |
 | 7 | `ikun.love` | ¥0.1392 | $0.1392 / $0.2784 | 1 | 国模 | deepseek-v4-pro |
 | 8 | `www.vibeapi.cn` | ¥0.1392 | $0.1392 / $0.2784 | 1 | grp_j1tedb7jcfqb | deepseek-v4-pro |
 | 9 | `gpt.venlacy.com` | ¥0.14 | $0.14 / $0.32 | 1 | 国模 | deepseek-v4-pro-0813 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `staging-sub.geiliapi.com` | $0.0825 / $0.2475 | 国模 Flex | 0.25 | deepseek-v4-pro |
 | 2 | `sub.geiliapi.com` | $0.0825 / $0.2475 | 国模 Flex | 0.25 | deepseek-v4-pro-0813 |

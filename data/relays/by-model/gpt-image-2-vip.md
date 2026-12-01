@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `nihao.dog` | ¥0.01 | $0.01 | 1 | 生图 | gpt-image-2-vip |
 | 2 | `api.aiskt.com` | ¥0.05 | $0.05 | 1 | default | gpt-image-2-vip |
-| 3 | `new.gateway.icu` | ¥0.05 | $0.05 | 1 | reverse | gpt-image-2-vip |
+| 3 | `new.gateway.icu` | ¥0.05 | $0.05 | 1 | reverse (逆向) | gpt-image-2-vip |
 | 4 | `api.xi-ai.cn` | ¥0.08 | $0.08 | 1 | image_video | gpt-image-2-vip |
 | 5 | `api.bltcy.ai` | ¥0.1 | $0.1 | 1 | default | gpt-image-2-vip |
 | 6 | `apilio.ai` | ¥0.1 | $0.1 | 1 | default | gpt-image-2-vip |
@@ -47,7 +47,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `windhub.online` | $32.68 | Fenghe 桌面统一路由 | 1 | t-gpt-image-2-vip |
 

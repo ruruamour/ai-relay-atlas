@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `o-ai.me` | ¥0.03 | $0.03 / $0.15 | 1 | grok-001 | grok-composer-2.5-fast |
 | 2 | `grok101.site` | ¥0.09 | $0.09 / $0.45 | 1 | grok-001 | grok-composer-2.5-fast |
@@ -51,7 +51,7 @@
 | 39 | `clawrouter.com` | ¥6.57 | $0.9 / $1.8 | 7.3 | multipurpose | grok-composer-2.5-fast |
 | 40 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-composer-2.5-fast |
 | 41 | `ai.vale.xin` | ¥7.117 | $0.975 / $4.875 | 7.3 | vale-text | grok-composer-2.5-fast |
-| 42 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli | grok-composer-2.5-fast |
+| 42 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-composer-2.5-fast |
 | 43 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-composer-2.5-fast |
 | 44 | `api.ifopen.ai` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
 | 45 | `api2.aigcbest.top` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-composer-2.5-fast |
 | 2 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-composer-2.5-fast |
@@ -99,7 +99,7 @@
 | 30 | `maoapis.com` | $0.3 / $0.6 | Gork | 0.3 | grok-composer-2.5-fast |
 | 31 | `api.akko.space` | $0.4 / $1.2 | SuperGrok | 0.2 | grok-composer-2.5-fast |
 | 32 | `api.jucode.cn` | $0.6 / $3 | Grok · 标准 | 0.2 | grok-composer-2.5-fast |
-| 33 | `supersubscribe689.com` | $0.6 / $3 | Grok  | 0.2 | grok-composer-2.5-fast |
+| 33 | `supersubscribe689.com` | $0.6 / $3 | Grok | 0.2 | grok-composer-2.5-fast |
 | 34 | `ent.mmkg.cloud` | $1 / $2 | Grok | 1 | grok-composer-2.5-fast |
 | 35 | `nodeai.click` | $1 / $2 | grok | 1 | grok-composer-2.5-fast |
 | 36 | `primerelay.online` | $1.6 / $3.2 | Grok-0.16x 官方订阅号一手号池，纯血 | 1.6 | grok-composer-2.5-fast |

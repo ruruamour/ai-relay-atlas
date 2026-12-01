@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `nihao.dog` | ¥0.01 | $0.01 | 1 | 生图 | gpt-image-1-vip |
 | 2 | `new.gateway.icu` | ¥0.05 | $0.05 | 1 | default | gpt-image-1-vip |
@@ -16,7 +16,7 @@
 | 4 | `ai.soruxgpt.com` | ¥0.1 | $0.1 | 1 | default | gpt-image-1-vip |
 | 5 | `api.hopeai.cc` | ¥0.1 | $0.1 | 1 | default | gpt-image-1-vip |
 | 6 | `go.sbgpt.site` | ¥0.14 | $0.14 | 1 | openai逆向 | gpt-image-1-vip |
-| 7 | `gpt777.top` | ¥0.2 | $0.2 | 1 | Azure | gpt-image-1-vip |
+| 7 | `gpt777.top` | ¥0.2 | $0.2 | 1 | Azure (AZ) | gpt-image-1-vip |
 | 8 | `api.ccodezh.com` | ¥0.3 | $0.3 | 1 | default | gpt-image-1-vip |
 | 9 | `api.xbai.top` | ¥0.3 | $0.3 | 1 | default | gpt-image-1-vip |
 | 10 | `api.ifopen.ai` | ¥0.35 | $0.1 | 3.5 | default | gpt-image-1-vip |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `b.kr777.top` | ¥0.09 | $0.09 / $0.75 | 1 | Gemini | gemini-flash-latest |
 | 2 | `api.hopeplay.online` | ¥0.12 | $0.12 / $1 | 1 | Gemini | gemini-flash-latest |
@@ -20,14 +20,14 @@
 | 8 | `xinsuanai.com` | ¥0.3 | $0.3 / $2.505 | 1 | default | gemini-flash-latest |
 | 9 | `gpt777.top` | ¥0.45 | $0.45 / $3.753 | 1 | Gemini-VIP | gemini-flash-latest |
 | 10 | `new.yunai.link` | ¥0.45 | $0.45 / $3.78 | 1 | gemini | gemini-flash-latest-nothinking |
-| 11 | `beehears.com` | ¥0.48 | $0.48 / $1.92 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-flash-latest |
-| 12 | `ucenter.beehears.com` | ¥0.48 | $0.48 / $1.92 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-flash-latest |
+| 11 | `beehears.com` | ¥0.48 | $0.48 / $1.92 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-latest |
+| 12 | `ucenter.beehears.com` | ¥0.48 | $0.48 / $1.92 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-latest |
 | 13 | `8s.hk` | ¥0.6 | $0.6 / $5.004 | 1 | 全模型自动 | gemini-flash-latest-nothinking |
 | 14 | `api.xi-ai.cn` | ¥0.6 | $0.6 / $5 | 1 | 优惠模型 | gemini-flash-latest |
 | 15 | `zen-ai.top` | ¥0.6 | $0.6 / $5.004 | 1 | 优质gemini | gemini-flash-latest |
 | 16 | `api.cloudpass.space` | ¥0.612 | $0.6 / $5 | 1.02 | gemini官转 | gemini-flash-latest |
 | 17 | `rockapi.ai` | ¥0.7 | $0.7 / $1.75 | 1 | 0.7x | gemini-flash-latest |
-| 18 | `test-api.apiqik.online` | ¥0.714 | $0.102 / $0.85 | 7 | vertex/sp/gemini | gemini-flash-latest |
+| 18 | `test-api.apiqik.online` | ¥0.714 | $0.102 / $0.85 | 7 | vertex/sp/gemini (GCP) | gemini-flash-latest |
 | 19 | `kelaiapi.cc` | ¥0.75 | $0.75 / $3 | 1 | Gemini | gemini-flash-latest |
 | 20 | `hboom.ai` | ¥0.816 | $0.12 / $1.002 | 6.8 | Gemini-Mid | gemini-flash-latest |
 | 21 | `hk.hbapis.com` | ¥0.816 | $0.12 / $1.002 | 6.8 | Gemini-Mid | gemini-flash-latest |
@@ -40,7 +40,7 @@
 | 28 | `www.hohoapi.com` | ¥1.17 | $0.39 / $3.25 | 3 | default | gemini-flash-latest |
 | 29 | `apijing.com` | ¥1.5 | $1.5 / $9 | 1 | default | ~google/gemini-flash-latest |
 | 30 | `www.micuapi.ai` | ¥1.5 | $1.5 / $9 | 1 | - | gemini-flash-latest |
-| 31 | `xiaoqie.xyz` | ¥1.5 | $1.5 / $7.5 | 1 | OpenRouter官方线路 | ~google/gemini-flash-latest |
+| 31 | `xiaoqie.xyz` | ¥1.5 | $1.5 / $7.5 | 1 | OpenRouter官方线路 (官转) | ~google/gemini-flash-latest |
 | 32 | `ai2.qiqiai.top` | ¥1.643 | $0.225 / $1.875 | 7.3 | gemini画图 | gemini-flash-latest |
 | 33 | `x.one-origin.ai` | ¥1.825 | $0.25 / $1.5 | 7.3 | Lynx-ALL | ~google/gemini-flash-latest |
 | 34 | `pianyitoken.com` | ¥1.927 | $0.264 / $2.2 | 7.3 | deep官key | gemini-flash-latest |
@@ -50,12 +50,12 @@
 | 38 | `api.34ku.com` | ¥2.34 | $2.34 / $19.5 | 1 | default | gemini-flash-latest |
 | 39 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $20 | 0.5 | default | gemini-flash |
 | 40 | `abc.cykjzz.cn` | ¥3.285 | $0.45 / $3.753 | 7.3 | gemini官转 | gemini-flash-latest |
-| 41 | `botcf.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official | gemini-flash-latest |
-| 42 | `xn--15q04w3tg4kio0a.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official | gemini-flash-latest |
-| 43 | `usimage.beehears.com` | ¥3.504 | $0.48 / $1.92 | 7.3 | 🐱 Gemini AiStudio/Vertex Mix | gemini-flash-latest |
+| 41 | `botcf.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official (官转) | gemini-flash-latest |
+| 42 | `xn--15q04w3tg4kio0a.com` | ¥3.3 | $3.3 / $19.8 | 1 | 💎gemini-official (官转) | gemini-flash-latest |
+| 43 | `usimage.beehears.com` | ¥3.504 | $0.48 / $1.92 | 7.3 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-latest |
 | 44 | `api.orcarouter.ai` | ¥3.65 | $0.5 / $3 | 7.3 | vip | google/gemini-flash-latest |
 | 45 | `api.novaris.com.cn` | ¥3.75 | $3.75 / $22.5 | 1 | Gemini 官转 | gemini-flash-latest-thinking |
-| 46 | `claude360.xyz` | ¥3.75 | $3.75 / $22.5 | 1 | Gemini-Vertex | gemini-flash-latest |
+| 46 | `claude360.xyz` | ¥3.75 | $3.75 / $22.5 | 1 | Gemini-Vertex (GCP) | gemini-flash-latest |
 | 47 | `getgoapi.com` | ¥4.32 | $0.6 / $3 | 7.2 | default | gemini-flash-latest |
 | 48 | `api.chatfire.cn` | ¥4.5 | $4.5 / $27 | 1 | global | gemini-flash-latest |
 | 49 | `api.bita-api.com` | ¥5.256 | $0.72 / $4.32 | 7.3 | gemini-蒸馏 | gemini-flash-latest |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.1125 / $0.5625 | Gemini | 0.15 | gemini-flash-latest |
 | 2 | `api.wopally.cn` | $0.12 / $1 | Gemini 官号｜0.3x | 0.4 | gemini-flash-latest |

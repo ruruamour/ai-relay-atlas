@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `comput.chat` | ¥0.02 | $0.02 / $0.02 | 1 | default | text-moderation-stable |
 | 2 | `aizzz.vip` | ¥0.04 | $0.1 / $0.1 | 0.4 | default | text-moderation-stable |
@@ -34,9 +34,9 @@
 | 22 | `api.annyun.cn` | ¥0.4 | $0.4 / $0.4 | 1 | default | text-moderation-stable |
 | 23 | `api.xi-ai.cn` | ¥0.4 | $0.4 / $0.4 | 1 | 优惠模型 | text-moderation-stable |
 | 24 | `api.ysaikeji.cn` | ¥0.438 | $0.06 / $0.06 | 7.3 | Gpt官转(3倍消耗) | text-moderation-stable |
-| 25 | `vakv.cn` | ¥0.44 | $0.44 / $0.44 | 1 | az-gpt-企业专供 | text-moderation-stable |
-| 26 | `closedai.kylenqaq.com` | ¥0.46 | $0.46 / $0.46 | 1 | AzureGPT T5 | text-moderation-stable |
-| 27 | `api.wukong.support` | ¥0.6 | $0.6 / $0.6 | 1 | gemini官渠 | text-moderation-stable |
+| 25 | `vakv.cn` | ¥0.44 | $0.44 / $0.44 | 1 | az-gpt-企业专供 (AZ) | text-moderation-stable |
+| 26 | `closedai.kylenqaq.com` | ¥0.46 | $0.46 / $0.46 | 1 | AzureGPT T5 (AZ) | text-moderation-stable |
+| 27 | `api.wukong.support` | ¥0.6 | $0.6 / $0.6 | 1 | gemini官渠 (官转) | text-moderation-stable |
 | 28 | `webapi.xjai.cc` | ¥0.6 | $0.2 / $0.2 | 3 | default | text-moderation-stable |
 | 29 | `new.gateway.icu` | ¥0.7 | $0.7 / $0.7 | 1 | openai | text-moderation-stable |
 | 30 | `api.bltcy.ai` | ¥0.8 | $0.8 / $0.8 | 1 | openai官-优质 | text-moderation-stable |
@@ -45,8 +45,8 @@
 | 33 | `www.ggwk1.online` | ¥0.8 | $0.8 / $0.8 | 1 | 官转无审高智商 | text-moderation-stable |
 | 34 | `ai.comfly.org` | ¥0.96 | $0.8 / $0.8 | 1.2 | openai官-优质 | text-moderation-stable |
 | 35 | `ai.t8star.org` | ¥1.08 | $0.8 / $0.8 | 1.35 | openai官-优质 | text-moderation-stable |
-| 36 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $1.4 | 1 | enterprise | text-moderation-stable |
-| 37 | `yutoapi.com` | ¥1.4 | $1.4 / $1.4 | 1 | enterprise | text-moderation-stable |
+| 36 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $1.4 | 1 | enterprise (官转) | text-moderation-stable |
+| 37 | `yutoapi.com` | ¥1.4 | $1.4 / $1.4 | 1 | enterprise (官转) | text-moderation-stable |
 | 38 | `ai2.qiqiai.top` | ¥1.46 | $0.2 / $0.2 | 7.3 | default | text-moderation-stable |
 | 39 | `api.bianxie.ai` | ¥1.46 | $0.2 / $0.2 | 7.3 | default | text-moderation-stable |
 | 40 | `api.bianxieai.com` | ¥1.46 | $0.2 / $0.2 | 7.3 | default | text-moderation-stable |
@@ -57,7 +57,7 @@
 | 45 | `newapi.ailingnan.top` | ¥1.46 | $0.2 / $0.2 | 7.3 | default | text-moderation-stable |
 | 46 | `tenzen.ai` | ¥1.46 | $0.2 / $0.2 | 7.3 | default | text-moderation-stable |
 | 47 | `kfcv50.link` | ¥1.5 | $1.5 / $1.5 | 1 | pure_new75_fast | text-moderation-stable |
-| 48 | `yinli.pro` | ¥4.38 | $0.6 / $0.6 | 7.3 | GPT-Azure-低价-90%稳定性 | text-moderation-stable |
+| 48 | `yinli.pro` | ¥4.38 | $0.6 / $0.6 | 7.3 | GPT-Azure-低价-90%稳定性 (AZ) | text-moderation-stable |
 | 49 | `ai.ydcloud.org` | ¥4.672 | $0.64 / $0.64 | 7.3 | openai 官转 | text-moderation-stable |
 | 50 | `api.chatgptid.net` | ¥30 | $60 / $60 | 0.5 | default | text-moderation-stable |
 

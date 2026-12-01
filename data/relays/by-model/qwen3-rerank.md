@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.mrouter.com` | ¥0.072 | $0.072 / $0 | 1 | cn | qwen3-rerank |
 | 2 | `e-flowcode.cc` | ¥0.25 | $0.25 / $0 | 1 | 0_Tools_Knowledge_Base | qwen3-rerank |
@@ -47,8 +47,8 @@
 | 35 | `sheepaiplus.top` | ¥0.4681 | $0.07 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
 | 36 | `xiguapi.icu` | ¥0.4681 | $0.07 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
 | 37 | `fluxapi.top` | ¥0.4683 | $0.07 / $0 | 6.68934 | Alibaba-1 | qwen3-rerank |
-| 38 | `coneverse.com` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official | qwen3-rerank |
-| 39 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official | qwen3-rerank |
+| 38 | `coneverse.com` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3-rerank |
+| 39 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3-rerank |
 | 40 | `keypool.space` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
 | 41 | `proaiapi.tech` | ¥0.5 | $0.5 / $0.5 | 1 | default | qwen3-rerank |
 | 42 | `xinsuanai.com` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.7 / $0 | default | 1 | qwen3-rerank |
 | 2 | `aiyiwei.vip` | $0.7 / $0 | default | 1 | qwen3-rerank |

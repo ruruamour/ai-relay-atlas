@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.zyai.online` | ¥0.1 | $0.1 | 1 | mini | qwen-image-edit-plus |
 | 2 | `deeptranx.apiqik.com` | ¥0.1375 | $0.1375 | 1 | default | qwen-image-edit-plus |
@@ -20,8 +20,8 @@
 | 8 | `ai.hwdrama.com` | ¥0.2 | $0.2 | 1 | default | qwen-image-edit-plus |
 | 9 | `api.xi-ai.cn` | ¥0.2 | $0.2 | 1 | 国产模型 | qwen-image-edit-plus |
 | 10 | `kfcv50.link` | ¥0.2 | $0.2 | 1 | Domestic | qwen-image-edit-plus |
-| 11 | `cn.gptapi.asia` | ¥0.2002 | $0.2002 | 1 | enterprise | qwen-image-edit-plus |
-| 12 | `yutoapi.com` | ¥0.2002 | $0.2002 | 1 | enterprise | qwen-image-edit-plus |
+| 11 | `cn.gptapi.asia` | ¥0.2002 | $0.2002 | 1 | enterprise (官转) | qwen-image-edit-plus |
+| 12 | `yutoapi.com` | ¥0.2002 | $0.2002 | 1 | enterprise (官转) | qwen-image-edit-plus |
 | 13 | `tokenflux.ai` | ¥0.21 | $0.03 | 7 | default | image/qwen/qwen-image-edit-plus |
 | 14 | `tokensmind.ai` | ¥0.2117 | $0.029 | 7.3 | default | qwen-image-edit-plus |
 | 15 | `api.bianxie.ai` | ¥0.219 | $0.03 | 7.3 | default | qwen-image-edit-plus |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `cdn.juaiapi.com` | $4.99975 | Qwen | 175 | qwen-image-edit-plus-2025-10-30 |
 | 2 | `www.juapi.net` | $4.99975 | Qwen | 175 | qwen-image-edit-plus-2025-10-30 |

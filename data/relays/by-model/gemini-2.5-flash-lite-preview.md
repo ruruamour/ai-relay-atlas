@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `go.sbgpt.site` | ¥0.048 | $0.048 / $0.192 | 1 | az-3 | gemini-2.5-flash-lite-preview-06-17 |
+| 1 | `go.sbgpt.site` | ¥0.048 | $0.048 / $0.192 | 1 | az-3 (AZ) | gemini-2.5-flash-lite-preview-06-17 |
 | 2 | `big.sbgpt.site` | ¥0.05 | $0.05 / $0.2 | 1 | gemini | gemini-2.5-flash-lite-preview-06-17 |
 | 3 | `new.gateway.icu` | ¥0.05 | $0.05 / $0.2 | 1 | gemini-aistudio-o | gemini-2.5-flash-lite-preview-06-17-thinking |
 | 4 | `rockapi.ai` | ¥0.063 | $0.063 / $0.252 | 1 | 0.7x | gemini-2.5-flash-lite-preview-06-17 |
@@ -41,7 +41,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $0.15 / $0.01125 | - | - | gemini-2.5-flash-lite-preview-06-17 |
 

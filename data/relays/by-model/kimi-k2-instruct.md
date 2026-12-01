@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.ggwk1.online` | ¥0.25 | $0.25 / $1 | 1 | 国产模型组 | kimi-k2-instruct-0905 |
 | 2 | `ioll.pp.ua` | ¥0.8265 | $0.2755 / $1.323 | 3 | 聊天专属喵 | kimi-k2-instruct |
@@ -26,8 +26,8 @@
 | 14 | `keypool.space` | ¥4 | $4 / $16 | 1 | default | Kimi-K2-Instruct |
 | 15 | `new.foxi-api.cn` | ¥4 | $4 / $16 | 1 | default | kimi-k2-instruct |
 | 16 | `xinsuanai.com` | ¥4 | $4 / $16 | 1 | default | Kimi-K2-Instruct |
-| 17 | `cn.gptapi.asia` | ¥4.2 | $4.2 / $17.514 | 1 | enterprise | kimi-k2-instruct-0905 |
-| 18 | `yutoapi.com` | ¥4.2 | $4.2 / $17.514 | 1 | enterprise | kimi-k2-instruct-0905 |
+| 17 | `cn.gptapi.asia` | ¥4.2 | $4.2 / $17.514 | 1 | enterprise (官转) | kimi-k2-instruct-0905 |
+| 18 | `yutoapi.com` | ¥4.2 | $4.2 / $17.514 | 1 | enterprise (官转) | kimi-k2-instruct-0905 |
 | 19 | `www.dayueai.fun` | ¥4.5 | $4.5 / $16.7 | 1 | vip | Kimi-K2-Instruct |
 | 20 | `apiai.shop` | ¥4.8 | $4 / $16 | 1.2 | default | moonshotai/Kimi-K2-Instruct-0905 |
 | 21 | `api.34ku.com` | ¥5.2 | $5.2 / $20.8 | 1 | default | moonshotai/kimi-k2-instruct |
@@ -40,7 +40,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $0.9 / $4.5 | 基础普及通道 | 0.15 | kimi-k2-instruct |
 | 2 | `happyapi.org` | $2.5 / $10 | default | 1 | kimi-k2-instruct-0905 |

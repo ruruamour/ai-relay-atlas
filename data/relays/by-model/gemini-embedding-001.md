@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `yunwu.live` | ¥0.045 | $0.045 / $0 | 1 | gemini-only-schema | gemini-embedding-001 |
 | 2 | `b.kr777.top` | ¥0.05063 | $0.050625 / $0.2025 | 1 | Gemini | gemini-embedding-001 |
@@ -31,14 +31,14 @@
 | 19 | `xinsuanai.com` | ¥0.15 | $0.15 / $0.6 | 1 | default | gemini-embedding-001 |
 | 20 | `xn--15q04w3tg4kio0a.com` | ¥0.15 | $0.15 / $0.6 | 1 | 🧬embedding | gemini-embedding-001 |
 | 21 | `gpt777.top` | ¥0.225 | $0.225 / $0.225 | 1 | Gemini-VIP | gemini-embedding-001 |
-| 22 | `beehears.com` | ¥0.24 | $0.24 / $0.96 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-embedding-001 |
-| 23 | `ucenter.beehears.com` | ¥0.24 | $0.24 / $0.96 | 1 | 🐱 Gemini AiStudio/Vertex Mix | gemini-embedding-001 |
+| 22 | `beehears.com` | ¥0.24 | $0.24 / $0.96 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-embedding-001 |
+| 23 | `ucenter.beehears.com` | ¥0.24 | $0.24 / $0.96 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-embedding-001 |
 | 24 | `www.xpivot.top` | ¥0.24 | $0.24 / $0 | 1 | Gemini | gemini-embedding-001 |
-| 25 | `deeprouter.top` | ¥0.25 | $0.25 / $0.25 | 1 | Vertex | gemini-embedding-001 |
+| 25 | `deeprouter.top` | ¥0.25 | $0.25 / $0.25 | 1 | Vertex (GCP) | gemini-embedding-001 |
 | 26 | `api.lyyueqian.tech` | ¥0.255 | $0.255 / $1.02 | 1 | asgemini | gemini-embedding-001 |
 | 27 | `api.routeeasy.ai` | ¥0.255 | $0.255 / $1.02 | 1 | Gemini-纯v-1102-1.7 | gemini-embedding-001 |
 | 28 | `api.qiqiai.top` | ¥0.27 | $0.135 / $0 | 2 | as | gemini-embedding-001 |
-| 29 | `api.yourapi.cn` | ¥0.285 | $0.285 / $0 | 1 | 企业池-gemini-官key | gemini-embedding-001 |
+| 29 | `api.yourapi.cn` | ¥0.285 | $0.285 / $0 | 1 | 企业池-gemini-官key (官转) | gemini-embedding-001 |
 | 30 | `dawnnode.com` | ¥0.2921 | $0.0436772 / $0.174709 | 6.68752 | Aistudio-Gemini-2 | gemini-embedding-001 |
 | 31 | `ai.kalehui.cn` | ¥0.2922 | $0.0436772 / $0.174709 | 6.68934 | Aistudio-Gemini-2 | gemini-embedding-001 |
 | 32 | `gzxbykj.com` | ¥0.2922 | $0.0436772 / $0.174709 | 6.68934 | Aistudio-Gemini-2 | gemini-embedding-001 |
@@ -50,22 +50,22 @@
 | 38 | `code28.ccwu.cc` | ¥0.315 | $0.315 / $1.26 | 1 | AiStudio Gemini | gemini-embedding-001 |
 | 39 | `makerend.com` | ¥0.3319 | $0.0496331 / $0.198533 | 6.68752 | Aistudio-Gemini-2 | gemini-embedding-001 |
 | 40 | `gptapi.top` | ¥0.332 | $0.0496331 / $0.198533 | 6.68934 | Aistudio-Gemini-2 | gemini-embedding-001 |
-| 41 | `ocean-way.top` | ¥0.345 | $0.345 / $0 | 1 | Gemini_Vertex | gemini-embedding-001 |
+| 41 | `ocean-way.top` | ¥0.345 | $0.345 / $0 | 1 | Gemini_Vertex (GCP) | gemini-embedding-001 |
 | 42 | `nodapi.com` | ¥0.3506 | $0.0524126 / $0.20965 | 6.68934 | Aistudio-Gemini-2 | gemini-embedding-001 |
-| 43 | `test-api.apiqik.online` | ¥0.357 | $0.051 / $0.204 | 7 | vertex/sp/gemini | gemini-embedding-001 |
+| 43 | `test-api.apiqik.online` | ¥0.357 | $0.051 / $0.204 | 7 | vertex/sp/gemini (GCP) | gemini-embedding-001 |
 | 44 | `hk.chenmoai.cn` | ¥0.36 | $0.36 / $0.36 | 1 | default | gemini-embedding-001 |
 | 45 | `api.pie-xian.com` | ¥0.365 | $0.05 / $0.2 | 7.3 | model | gemini-embedding-001 |
 | 46 | `fluxapi.top` | ¥0.3719 | $0.0555891 / $0.222356 | 6.68934 | Aistudio-Gemini-2 | gemini-embedding-001 |
 | 47 | `api.novaris.com.cn` | ¥0.375 | $0.375 / $1.5 | 1 | Gemini 官转 | gemini-embedding-001 |
 | 48 | `kelaiapi.cc` | ¥0.375 | $0.375 / $1.5 | 1 | Gemini | gemini-embedding-001 |
-| 49 | `pro.gemai.cc` | ¥0.375 | $0.375 / $1.5 | 1 | Gemini Vertex | gemini-embedding-001 |
+| 49 | `pro.gemai.cc` | ¥0.375 | $0.375 / $1.5 | 1 | Gemini Vertex (GCP) | gemini-embedding-001 |
 | 50 | `new.aigc2d.com` | ¥0.3983 | $0.0595597 / $0.238239 | 6.68752 | Aistudio-Gemini-2 | gemini-embedding-001 |
 
 > 另有 115 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.rcouyi.com` | $0.15 / $0.15 | default | 1 | gemini-embedding-001 |
 | 2 | `lobe.zen-ai.top` | $0.15 / $0.15 | qy | 1 | gemini-embedding-001 |

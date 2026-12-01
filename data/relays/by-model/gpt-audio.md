@@ -8,33 +8,33 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `aizzz.vip` | ¥0.5 | $1.25 / $5 | 0.4 | default | gpt-audio |
 | 2 | `kuaipao.ai` | ¥0.5 | $1.25 / $5 | 0.4 | default | gpt-audio |
 | 3 | `ai-one.vip` | ¥0.625 | $1.25 / $5 | 0.5 | default | gpt-audio |
-| 4 | `new.yunai.link` | ¥0.75 | $0.75 / $3 | 1 | azure03-0 | gpt-audio-2025-08-28 |
+| 4 | `new.yunai.link` | ¥0.75 | $0.75 / $3 | 1 | azure03-0 (AZ) | gpt-audio-2025-08-28 |
 | 5 | `api.zyai.online` | ¥1.25 | $1.25 / $5 | 1 | mini | gpt-audio-2025-08-28 |
 | 6 | `kfcv50.link` | ¥1.25 | $1.25 / $5 | 1 | az_act05 | gpt-audio |
 | 7 | `cn.gptapi.asia` | ¥2 | $2 / $8 | 1 | default | gpt-audio |
 | 8 | `yutoapi.com` | ¥2 | $2 / $8 | 1 | default | gpt-audio |
-| 9 | `layso.ai` | ¥2.438 | $2.4375 / $4.875 | 1 | Azure-Gpt-1 | gpt-audio-2025-08-28 |
+| 9 | `layso.ai` | ¥2.438 | $2.4375 / $4.875 | 1 | Azure-Gpt-1 (AZ) | gpt-audio-2025-08-28 |
 | 10 | `api.bltcy.ai` | ¥2.5 | $2.5 / $10 | 1 | svip | gpt-audio |
 | 11 | `api.routeeasy.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
-| 12 | `api.yourapi.cn` | ¥2.5 | $2.5 / $10 | 1 | az-special | gpt-audio |
-| 13 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI | gpt-audio |
+| 12 | `api.yourapi.cn` | ¥2.5 | $2.5 / $10 | 1 | az-special (AZ) | gpt-audio |
+| 13 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-audio |
 | 14 | `apijing.com` | ¥2.5 | $2.5 / $10 | 1 | default | openai/gpt-audio |
 | 15 | `apilio.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
 | 16 | `coneverse.com` | ¥2.5 | $2.5 / $10 | 1 | supply-317595f7a35b74ade9fd8f13 | gpt-audio |
 | 17 | `dev.novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
 | 18 | `dn.v1api.cc` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
-| 19 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI | gpt-audio |
+| 19 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-audio |
 | 20 | `infistar.ai` | ¥2.5 | $2.5 / $10 | 1 | supply-317595f7a35b74ade9fd8f13 | gpt-audio |
 | 21 | `keypool.space` | ¥2.5 | $2.5 / $5 | 1 | vip | gpt-audio-2025-08-28 |
 | 22 | `novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
 | 23 | `proaiapi.tech` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
 | 24 | `test-ssl.bltcy.ai` | ¥2.5 | $2.5 / $10 | 1 | svip | gpt-audio |
-| 25 | `xiaoqie.xyz` | ¥2.5 | $2.5 / $10 | 1 | OpenRouter官方线路 | openai/gpt-audio |
+| 25 | `xiaoqie.xyz` | ¥2.5 | $2.5 / $10 | 1 | OpenRouter官方线路 (官转) | openai/gpt-audio |
 | 26 | `xinsuanai.com` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
 | 27 | `zen-ai.top` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio |
 | 28 | `ai.comfly.org` | ¥3 | $2.5 / $10 | 1.2 | default | gpt-audio |
@@ -43,10 +43,10 @@
 | 31 | `ai.astrumflow.com` | ¥3.75 | $3.75 / $15 | 1 | 官转OpenAI | gpt-audio-2025-08-28 |
 | 32 | `api.xhuoai.com` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
 | 33 | `yun.v1api.cc` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
-| 34 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure | gpt-audio |
+| 34 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure (AZ) | gpt-audio |
 | 35 | `api.xi-ai.cn` | ¥7.5 | $7.5 / $30 | 1 | default | gpt-audio-2025-08-28 |
 | 36 | `comput.chat` | ¥7.5 | $7.5 / $15 | 1 | default | gpt-audio |
-| 37 | `plusx.nyxos.shop` | ¥8.03 | $1.1 / $2.2 | 7.3 | Azure-GPT-1 | gpt-audio-2025-08-28 |
+| 37 | `plusx.nyxos.shop` | ¥8.03 | $1.1 / $2.2 | 7.3 | Azure-GPT-1 (AZ) | gpt-audio-2025-08-28 |
 | 38 | `api.ifopen.ai` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
 | 39 | `api2.aigcbest.top` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
 | 40 | `www.cybersol.net` | ¥9 | $4.5 / $18 | 2 | GPT Advance | gpt-audio |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `s169.bjhuiqu.net` | $0.15 / $0.6 | pro | 0.06 | gpt-audio |
 | 2 | `api.clawhud.com` | $0.25 / $1 | Nvidia | 0.1 | gpt-audio |
@@ -73,7 +73,7 @@
 | 4 | `test-sub2.sjapi.top` | $0.375 / $1.5 | plus | 0.15 | gpt-audio |
 | 5 | `aixhub.shop` | $0.425 / $1.7 | Codex 混合池子 | 0.17 | gpt-audio |
 | 6 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-audio |
-| 7 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT  | 0.2 | gpt-audio |
+| 7 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-audio |
 | 8 | `new.984275579.xyz` | $0.575 / $2.3 | Codex-官KEY | 0.23 | gpt-audio |
 | 9 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-audio |
 | 10 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-audio |
@@ -82,7 +82,7 @@
 | 13 | `api.zhiyikeji.cn` | $2.5 / $5 | default | 1 | gpt-audio-2025-08-28 |
 | 14 | `lobe.zen-ai.top` | $2.5 / $5 | momo | 1 | gpt-audio |
 | 15 | `xclaude.cn` | $2.5 / $10 | 按量计费-OpenAI | 1 | gpt-audio |
-| 16 | `api.akko.space` | $6.25 / $25 | Codex Azure | 2.5 | gpt-audio |
+| 16 | `api.akko.space` | $6.25 / $25 | Codex Azure (AZ) | 2.5 | gpt-audio |
 | 17 | `vip.zen-ai.top` | $7.5 / $15 | default | 3 | gpt-audio |
 | 18 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-audio |
 

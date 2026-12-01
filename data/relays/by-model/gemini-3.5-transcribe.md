@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.yuboar.com` | ¥3.5 | $3.5 / $21 | 1 | Gemini | gemini-3.5-transcribe |
 | 2 | `gptimgaz.aiearth.dev` | ¥3.5 | $3.5 / $21 | 1 | Gemini | gemini-3.5-transcribe |
@@ -17,16 +17,16 @@
 | 5 | `aruhub.com` | ¥5.6 | $5.6 / $33.6 | 1 | Gemini-官转 全模型 | gemini-3.5-transcribe |
 | 6 | `test.yibuapi.com` | ¥6 | $4 / $24 | 1.5 | default | gemini-3.5-transcribe |
 | 7 | `ai.hwdrama.com` | ¥14 | $14 / $56 | 1 | default | gemini-3.5-transcribe |
-| 8 | `api.appintheloop.com` | ¥14.6 | $2 / $12 | 7.3 | googledev-official | gemini-3.5-transcribe |
+| 8 | `api.appintheloop.com` | ¥14.6 | $2 / $12 | 7.3 | googledev-official (官转) | gemini-3.5-transcribe |
 | 9 | `api.xingshu.site` | ¥14.6 | $2 / $12 | 7.3 | Gemini GCP | gemini-3.5-transcribe |
 | 10 | `yibuapi.com` | ¥19.95 | $13.3 / $79.8 | 1.5 | default | gemini-3.5-transcribe |
-| 11 | `usimage.beehears.com` | ¥23.36 | $3.2 / $19.2 | 7.3 | 🐱 Gemini AiStudio/Vertex Mix | gemini-3.5-transcribe |
+| 11 | `usimage.beehears.com` | ¥23.36 | $3.2 / $19.2 | 7.3 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-3.5-transcribe |
 | 12 | `www.amutes.com` | ¥32.12 | $4.4 / $26.4 | 7.3 | banana2 | gemini-3.5-transcribe |
-| 13 | `us1.beehears.com` | ¥87.6 | $12 / $72 | 7.3 | 🌐 企业专线-Gemini | gemini-3.5-transcribe |
+| 13 | `us1.beehears.com` | ¥87.6 | $12 / $72 | 7.3 | 🌐 企业专线-Gemini (官转) | gemini-3.5-transcribe |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $40 / $240 | 优质gemini2 | 20 | gemini-3.5-transcribe |
 | 2 | `api.rcouyi.com` | $60 / $360 | default | 1 | gemini-3.5-transcribe |

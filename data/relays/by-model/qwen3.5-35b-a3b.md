@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | Qwen3.5-35B-A3B |
 | 2 | `tokenflowsolution.com` | ¥0.081 | $0.081 / $0.648 | 1 | 国模通用 | qwen3.5-35b-a3b |
@@ -16,7 +16,7 @@
 | 4 | `zen-ai.top` | ¥0.1 | $0.1 / $0.8 | 1 | 开源 | qwen3.5-35b-a3b |
 | 5 | `newapi.prorisehub.com` | ¥0.125 | $0.125 / $1 | 1 | 海外国产编程模 | qwen3.5-35b-a3b |
 | 6 | `apijing.com` | ¥0.14 | $0.14 / $1 | 1 | default | qwen/qwen3.5-35b-a3b |
-| 7 | `xiaoqie.xyz` | ¥0.14 | $0.14 / $1 | 1 | OpenRouter官方线路 | qwen/qwen3.5-35b-a3b |
+| 7 | `xiaoqie.xyz` | ¥0.14 | $0.14 / $1 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.5-35b-a3b |
 | 8 | `rockapi.ai` | ¥0.175 | $0.175 / $1.4 | 1 | 0.7x | qwen3.5-35b-a3b |
 | 9 | `aifast.site` | ¥0.24 | $0.24 / $1.92 | 1 | 国产文本 | qwen3.5-35b-a3b |
 | 10 | `api.camel-hub.cn` | ¥0.24 | $0.3 / $2.4 | 0.8 | default | qwen3.5-35b-a3b |
@@ -28,12 +28,12 @@
 | 16 | `open.cherryin.ai` | ¥0.3874 | $0.057142 / $0.457136 | 6.78 | default | qwen/qwen3.5-35b-a3b |
 | 17 | `hk.moleapi.com` | ¥0.3944 | $0.058 / $0.464 | 6.8 | default | qwen3.5-35b-a3b |
 | 18 | `api.yuboar.com` | ¥0.4 | $0.4 / $3.2 | 1 | domestic | qwen3.5-35b-a3b |
-| 19 | `coneverse.com` | ¥0.4 | $0.4 / $3.2 | 1 | qwen-official | qwen3.5-35b-a3b |
-| 20 | `infistar.ai` | ¥0.4 | $0.4 / $3.2 | 1 | qwen-official | qwen3.5-35b-a3b |
+| 19 | `coneverse.com` | ¥0.4 | $0.4 / $3.2 | 1 | qwen-official (官转) | qwen3.5-35b-a3b |
+| 20 | `infistar.ai` | ¥0.4 | $0.4 / $3.2 | 1 | qwen-official (官转) | qwen3.5-35b-a3b |
 | 21 | `keypool.space` | ¥0.4 | $0.4 / $3.2 | 1 | vip | qwen3.5-35b-a3b |
 | 22 | `mb.dmxapi.cn` | ¥0.4 | $0.08 / $0.64 | 5 | default | qwen3.5-35b-a3b |
 | 23 | `new.foxi-api.cn` | ¥0.4 | $0.4 / $3.2 | 1 | default | qwen3.5-35b-a3b |
-| 24 | `onetoken.one` | ¥0.4 | $0.4 / $3.2 | 1 | 官方原生通道 | qwen3.5-35b-a3b |
+| 24 | `onetoken.one` | ¥0.4 | $0.4 / $3.2 | 1 | 官方原生通道 (官转) | qwen3.5-35b-a3b |
 | 25 | `xinsuanai.com` | ¥0.4 | $0.4 / $3.2 | 1 | default | qwen3.5-35b-a3b |
 | 26 | `express-ent-admin.cherryin.net` | ¥0.4114 | $0.057142 / $0.457136 | 7.2 | default | qwen/qwen3.5-35b-a3b |
 | 27 | `api.orcarouter.ai` | ¥0.4161 | $0.057 / $0.459 | 7.3 | vip | qwen/qwen3.5-35b-a3b |
@@ -48,7 +48,7 @@
 | 36 | `yibuapi.cn` | ¥0.6 | $0.4 / $3.2 | 1.5 | claude-code | qwen3.5-35b-a3b |
 | 37 | `www.hohoapi.com` | ¥0.624 | $0.208 / $1.664 | 3 | qwen | qwen3.5-35b-a3b |
 | 38 | `open-test.xiaojingai.com` | ¥0.73 | $0.1 / $0.8 | 7.3 | codex2 | qwen3.5-35b-a3b |
-| 39 | `ai2.qiqiai.top` | ¥0.749 | $0.1026 / $0.8262 | 7.3 | 官方合作渠道 | qwen/qwen3.5-35b-a3b |
+| 39 | `ai2.qiqiai.top` | ¥0.749 | $0.1026 / $0.8262 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3.5-35b-a3b |
 | 40 | `ai.mowen.vip` | ¥0.8356 | $0.125 / $1 | 6.68494 | default | Qwen3.5-35B-A3B |
 | 41 | `api.openlux.ai` | ¥0.8359 | $0.125 / $1 | 6.68752 | Alibaba-1 | qwen3.5-35b-a3b |
 | 42 | `api.relayrouter.ai` | ¥0.8359 | $0.125 / $1 | 6.68752 | Alibaba-1 | qwen3.5-35b-a3b |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.4 / $3.2 | default | 1 | qwen3.5-35b-a3b |
 | 2 | `aiyiwei.vip` | $0.4 / $3.2 | default | 1 | qwen3.5-35b-a3b |

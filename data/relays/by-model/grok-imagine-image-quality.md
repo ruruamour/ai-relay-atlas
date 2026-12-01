@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `daoxe.com` | ¥0.002832 | $0.00275 | 1.03 | Grok | grok-imagine-image-quality |
 | 2 | `windapi.cc` | ¥0.004 | $0.004 | 1 | grok | grok-imagine-image-quality |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.kcne.top` | $0.0036 | Grok | 0.04 | grok-imagine-image-quality |
 | 2 | `new.984275579.xyz` | $0.006 | grok heavy | 0.15 | grok-imagine-image-quality |
@@ -73,7 +73,7 @@
 | 4 | `sub.hotapi.top` | $0.007 | grok heavy | 0.14 | grok-imagine-image-quality |
 | 5 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image-quality |
 | 6 | `api.aabao.ai` | $0.008 | Grok官逆 | 0.4 | grok-imagine-image-quality |
-| 7 | `api.123uq.com` | $0.009 | grok  heavy | 0.18 | grok-imagine-image-quality |
+| 7 | `api.123uq.com` | $0.009 | grok heavy | 0.18 | grok-imagine-image-quality |
 | 8 | `api.apikl.ai` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image-quality |
 | 9 | `apiai.fun` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image-quality |
 | 10 | `api.1route.dev` | $0.01 | GPT Image 🎨 | 1 | grok-imagine-image-quality |
@@ -96,7 +96,7 @@
 | 27 | `99ai.club` | $0.16 | 图像与视频 | 1 | grok-imagine-image-quality |
 | 28 | `create.99ai.club` | $0.16 | 图像与视频 | 1 | grok-imagine-image-quality |
 | 29 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image-quality |
-| 30 | `ican-gpt.com` | $0.18 | 【生图】Super Grok Heavy  | 1 | grok-imagine-image-quality |
+| 30 | `ican-gpt.com` | $0.18 | 【生图】Super Grok Heavy | 1 | grok-imagine-image-quality |
 | 31 | `vip.zen-ai.top` | $0.21 | grok-build | 3 | grok-imagine-image-quality |
 | 32 | `aichronos.xyz` | $0.3 | grok | 0.2 | grok-imagine-image-quality |
 | 33 | `api.baosiai.com` | $0.7 | grok | 10 | grok-imagine-image-quality |

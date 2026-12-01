@@ -1,0 +1,47 @@
+name: Monitor snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      pattern:
+        description: 'Model regex pattern to monitor'
+        default: 'argon'
+        required: true
+      label:
+        description: 'Report label'
+        default: 'argon'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Run public read-only monitor snapshot
+        env:
+          PATTERN: ${{ inputs.pattern }}
+          LABEL: ${{ inputs.label }}
+        run: |
+          set -euo pipefail
+          python3 tools/monitor.py run --pattern "$PATTERN"
+          python3 tools/monitor.py report --label "$LABEL"
+          python3 tools/monitor.py drift --days 7
+          bash tools/check_secrets.sh
+
+      - name: Upload monitor artifacts
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: monitor-snapshot
+          path: |
+            data/monitor/history.csv
+            data/monitor/drift.md
+            data/monitor/report-*.md
+          retention-days: 14

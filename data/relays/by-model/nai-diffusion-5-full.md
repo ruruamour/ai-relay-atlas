@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `hk.chenmoai.cn` | ¥0.02 | $0.02 | 1 | default | [openai兼容]nai-diffusion-5-full |
 | 2 | `ai.furry.vg` | ¥0.04 | $0.04 | 1 | default | nai-diffusion-5-full |
@@ -28,7 +28,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.nionio2026.xyz` | $2.5 | default | 1 | nai-diffusion-5-full |
 | 2 | `www.wamwuai.com` | $4 | default | 1 | nai-diffusion-5-full |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok |
 | 2 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $0.9 | 1 | Grok | grok-search |
@@ -33,18 +33,18 @@
 | 21 | `u-ai.me` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
 | 22 | `abcrelay.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-latest |
 | 23 | `apijing.com` | ¥2 | $2 / $6 | 1 | default | ~x-ai/grok-latest |
-| 24 | `xiaoqie.xyz` | ¥2 | $2 / $6 | 1 | OpenRouter官方线路 | ~x-ai/grok-latest |
+| 24 | `xiaoqie.xyz` | ¥2 | $2 / $6 | 1 | OpenRouter官方线路 (官转) | ~x-ai/grok-latest |
 | 25 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-latest |
 | 26 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | x-ai/grok-latest |
 | 27 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-latest |
-| 28 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli | grok-latest |
+| 28 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli (逆向) | grok-latest |
 | 29 | `or.mux.la` | ¥14.6 | $2 / $6 | 7.3 | default | ~x-ai/grok-latest |
 | 30 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok |
 | 31 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-latest |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.1 / $0.3 | Grok分组0.05 | 0.05 | grok |
 | 2 | `api.168box.xyz` | $0.16 / $0.48 | grok | 0.08 | grok |

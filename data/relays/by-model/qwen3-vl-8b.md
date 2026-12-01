@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | Qwen/Qwen3-VL-8B-Thinking |
 | 2 | `token101.site` | ¥0.18 | $0.18 / $2 | 1 | cn_model | Qwen/Qwen3-VL-8B-Thinking |
@@ -24,14 +24,14 @@
 | 12 | `www.hohoapi.com` | ¥0.78 | $0.26 / $2.6 | 3 | qwen | qwen3-vl-8b-thinking |
 | 13 | `api.orcarouter.ai` | ¥1.314 | $0.18 / $2.1 | 7.3 | default | qwen/qwen3-vl-8b-thinking |
 | 14 | `or.mux.la` | ¥1.314 | $0.18 / $2.1 | 7.3 | default | qwen/qwen3-vl-8b-thinking |
-| 15 | `ai2.qiqiai.top` | ¥1.537 | $0.2106 / $2.457 | 7.3 | 官方合作渠道 | qwen/qwen3-vl-8b-thinking |
+| 15 | `ai2.qiqiai.top` | ¥1.537 | $0.2106 / $2.457 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-vl-8b-thinking |
 | 16 | `api.ifopen.ai` | ¥1.75 | $0.5 / $5 | 3.5 | default | Qwen/Qwen3-VL-8B-Thinking |
 | 17 | `api2.aigcbest.top` | ¥1.75 | $0.5 / $5 | 3.5 | default | Qwen/Qwen3-VL-8B-Thinking |
 | 18 | `api.qinzhiai.com` | ¥2.989 | $0.4095 / $4.7775 | 7.3 | openrouter | qwen/qwen3-vl-8b-thinking |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.5 / $5 | default | 1 | qwen3-vl-8b-thinking |
 | 2 | `aiyiwei.vip` | $0.5 / $5 | default | 1 | qwen3-vl-8b-thinking |

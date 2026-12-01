@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `pay.magic666.top` | ¥0.04 | $0.04 | 1 | default | sora-2 |
 | 2 | `magic666.top` | ¥0.05 | $0.05 | 1 | default | sora-2 |
 | 3 | `new.gateway.icu` | ¥0.05 | $0.05 | 1 | sora | sora-2 |
-| 4 | `azapi.com.cn` | ¥0.06 | $0.06 | 1 | Azure | sora-2 |
-| 5 | `api.openai-labs.com` | ¥0.09 | $0.09 | 1 | azure | sora-2 |
+| 4 | `azapi.com.cn` | ¥0.06 | $0.06 | 1 | Azure (AZ) | sora-2 |
+| 5 | `api.openai-labs.com` | ¥0.09 | $0.09 | 1 | azure (AZ) | sora-2 |
 | 6 | `cnapi.kksj.org` | ¥0.09 | $0.09 | 1 | default | sora-2 |
 | 7 | `www.aiu7.com` | ¥0.09 | $0.09 | 1 | 生图专用分组 | sora-2 |
 | 8 | `aifast.site` | ¥0.1 | $0.1 | 1 | sora_video官转 | sora-2 |
@@ -26,7 +26,7 @@
 | 14 | `newapi.prorisehub.com` | ¥0.17 | $0.17 | 1 | default | sora-2 |
 | 15 | `ai.soruxgpt.com` | ¥0.2 | $0.2 | 1 | default | sora-2 |
 | 16 | `api.routeeasy.ai` | ¥0.2 | $0.2 | 1 | default | sora-2 |
-| 17 | `gpt777.top` | ¥0.2 | $0.2 | 1 | Azure | sora-2 |
+| 17 | `gpt777.top` | ¥0.2 | $0.2 | 1 | Azure (AZ) | sora-2 |
 | 18 | `keypool.space` | ¥0.2 | $0.2 | 1 | default | sora-2-all |
 | 19 | `xinsuanai.com` | ¥0.2 | $0.2 | 1 | default | sora-2-all |
 | 20 | `test-api.apiqik.online` | ¥0.21 | $0.03 | 7 | openai | sora-2 |
@@ -40,9 +40,9 @@
 | 28 | `www.177911.com` | ¥0.3 | $0.3 | 1 | sup_4_7 | sora-2 |
 | 29 | `test.yibuapi.com` | ¥0.3 | $0.2 | 1.5 | default | sora-2 |
 | 30 | `api.bltcy.ai` | ¥0.4 | $0.4 | 1 | openai官-优质 | sora-2 |
-| 31 | `api.hoxkai.top` | ¥0.4 | $0.4 | 1 | openai-az | sora-2 |
+| 31 | `api.hoxkai.top` | ¥0.4 | $0.4 | 1 | openai-az (AZ) | sora-2 |
 | 32 | `api.easyart.cc` | ¥0.5 | $0.5 | 1 | default | sora-2 |
-| 33 | `oneapi.gptnb.ai` | ¥0.5 | $0.5 | 1 | official2 | sora-2 |
+| 33 | `oneapi.gptnb.ai` | ¥0.5 | $0.5 | 1 | official2 (官转) | sora-2 |
 | 34 | `origin.novai.su` | ¥0.5 | $0.5 | 1 | Auto | sora-2 |
 | 35 | `apijing.com` | ¥0.507 | $0.507 | 1 | veo-ci | lly-/sora-2 |
 | 36 | `wyh.apijing.com` | ¥0.507 | $0.507 | 1 | veo-ci | lly-/sora-2 |
@@ -53,11 +53,11 @@
 | 41 | `synthapi.asia` | ¥0.6716 | $0.092 | 7.3 | 视频模型聚合 | sora-2 |
 | 42 | `api.zyai.online` | ¥0.7 | $0.7 | 1 | default | sora-2 |
 | 43 | `api.apipro.ai` | ¥0.7 | $0.1 | 7 | openai | sora-2 |
-| 44 | `www.hohoapi.com` | ¥0.72 | $0.24 | 3 | video | sora-2-official |
+| 44 | `www.hohoapi.com` | ¥0.72 | $0.24 | 3 | video (官转) | sora-2-official |
 | 45 | `apilio.ai` | ¥0.73 | $0.73 | 1 | origin | sora-2 |
 | 46 | `qiye.kpzhu.com` | ¥0.73 | $0.1 | 7.3 | veo | sora-2 |
 | 47 | `test-ssl.bltcy.ai` | ¥0.73 | $0.73 | 1 | origin | sora-2 |
-| 48 | `gptnb.ai` | ¥0.85 | $0.85 | 1 | official | sora-2 |
+| 48 | `gptnb.ai` | ¥0.85 | $0.85 | 1 | official (官转) | sora-2 |
 | 49 | `ai.comfly.org` | ¥0.876 | $0.73 | 1.2 | origin | sora-2 |
 | 50 | `www.moxin.studio` | ¥0.9 | $0.9 | 1 | 视频模型 | sora-2 |
 
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `lobe.zen-ai.top` | $0.1 | momo | 1 | sora-2 |
 | 2 | `vip.zen-ai.top` | $0.3 | default | 3 | sora-2 |

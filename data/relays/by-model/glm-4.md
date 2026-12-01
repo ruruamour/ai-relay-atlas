@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ai.soruxgpt.com` | ¥5 | $5 / $5 | 1 | default | glm-4 |
 | 2 | `newapi.prorisehub.com` | ¥7.497 | $7.497 / $7.497 | 1 | 海外国产编程模 | glm-4 |
@@ -23,14 +23,14 @@
 | 11 | `new.gateway.icu` | ¥15 | $15 / $15 | 1 | default | glm-4 |
 | 12 | `ocool.cn` | ¥15 | $15 / $7.5 | 1 | default | glm-4 |
 | 13 | `one.ooo.cool` | ¥15 | $15 / $7.5 | 1 | default | glm-4 |
-| 14 | `goapi.gptnb.ai` | ¥18 | $18 / $18 | 1 | cn_official | glm-4-0520 |
-| 15 | `gptnb.ai` | ¥18 | $18 / $18 | 1 | cn_official | glm-4-0520 |
+| 14 | `goapi.gptnb.ai` | ¥18 | $18 / $18 | 1 | cn_official (官转) | glm-4-0520 |
+| 15 | `gptnb.ai` | ¥18 | $18 / $18 | 1 | cn_official (官转) | glm-4-0520 |
 | 16 | `oneapi.gptnb.ai` | ¥18 | $18 / $18 | 1 | CN_discount | glm-4-0520 |
 | 17 | `api.hopeai.cc` | ¥30 | $30 / $30 | 1 | default | glm-4 |
 | 18 | `api.xi-ai.cn` | ¥30 | $30 / $30 | 1 | 国产模型 | glm-4 |
 | 19 | `newapi.tu-zi.com` | ¥30 | $30 / $30 | 1 | default | glm-4 |
 | 20 | `webapi.xjai.cc` | ¥41.1 | $13.6986 / $13.6986 | 3 | vip | glm-4-0520 |
-| 21 | `api.wukong.support` | ¥42.86 | $42.858 / $42.858 | 1 | gemini官渠 | glm-4 |
+| 21 | `api.wukong.support` | ¥42.86 | $42.858 / $42.858 | 1 | gemini官渠 (官转) | glm-4 |
 | 22 | `mb.dmxapi.cn` | ¥71.43 | $14.286 / $14.286 | 5 | default | glm-4 |
 | 23 | `x.one-origin.ai` | ¥73 | $10.0002 / $10.0002 | 7.3 | Whale-ALL-7折 | glm-4 |
 | 24 | `api.34ku.com` | ¥78 | $78 / $312 | 1 | default | glm-4 |

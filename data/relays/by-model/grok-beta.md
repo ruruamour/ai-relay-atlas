@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.gateway.icu` | ¥1 | $1 / $1 | 1 | default | grok-beta |
 | 2 | `big.sbgpt.site` | ¥1.2 | $1.2 / $1.2 | 1 | openai逆向 | grok-beta |
@@ -23,7 +23,7 @@
 | 11 | `ocool.cn` | ¥7.5 | $7.5 / $22.5 | 1 | default | grok-beta |
 | 12 | `one.ooo.cool` | ¥7.5 | $7.5 / $22.5 | 1 | default | grok-beta |
 | 13 | `gpt-api.soruxgpt.com` | ¥8 | $4 / $4 | 2 | default | grok-beta |
-| 14 | `api.wukong.support` | ¥15 | $15 / $15 | 1 | gemini官渠 | grok-beta |
+| 14 | `api.wukong.support` | ¥15 | $15 / $15 | 1 | gemini官渠 (官转) | grok-beta |
 | 15 | `api.uiuihao.com` | ¥15.95 | $5 / $15 | 3.19 | default | grok-beta |
 | 16 | `sg.uiuiapi.com` | ¥15.95 | $5 / $15 | 3.19 | default | grok-beta |
 | 17 | `api1.uiuiapi.com` | ¥16.85 | $5 / $5 | 3.37 | default | grok-beta |
@@ -37,11 +37,11 @@
 | 25 | `api.bianxieai.com` | ¥36.5 | $5 / $15 | 7.3 | default | grok-beta |
 | 26 | `api.xistree.hk` | ¥36.5 | $5 / $15 | 7.3 | default | grok-beta |
 | 27 | `hk.apitoken.ai` | ¥36.5 | $5 / $5 | 7.3 | sandbox | grok-beta |
-| 28 | `hy88.my` | ¥36.5 | $5 / $15 | 7.3 | grok_official | grok-beta |
+| 28 | `hy88.my` | ¥36.5 | $5 / $15 | 7.3 | grok_official (官转) | grok-beta |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `vip.zen-ai.top` | $50 / $50 | 逆向 | 10 | grok-beta |
 

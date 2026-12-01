@@ -8,15 +8,15 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen3.6-27b |
 | 2 | `otoken.pro` | ¥0.2 | $0.2 / $1.5 | 1 | default | qwen3.6-27b |
 | 3 | `kelaiapi.cc` | ¥0.24 | $0.24 / $1.44 | 1 | vip_ch | qwen3.6-27b |
 | 4 | `apijing.com` | ¥0.285 | $0.285 / $2.4 | 1 | default | qwen/qwen3.6-27b |
 | 5 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $1.8 | 1 | 海外国产编程模 | qwen3.6-27b |
-| 6 | `ai.38yun.cn` | ¥0.3029 | $0.302925 / $3.3285 | 1 | 官方全系稳定渠道 | qwen/qwen3.6-27b |
-| 7 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $3.2 | 1 | OpenRouter官方线路 | qwen/qwen3.6-27b |
+| 6 | `ai.38yun.cn` | ¥0.3029 | $0.302925 / $3.3285 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.6-27b |
+| 7 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $3.2 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.6-27b |
 | 8 | `rockapi.ai` | ¥0.42 | $0.42 / $2.52 | 1 | 0.7x | qwen3.6-27b |
 | 9 | `e.fishxcode.com` | ¥0.4286 | $0.428571 / $2.57143 | 1 | default | qwen3.6-27b |
 | 10 | `crowllm.com` | ¥0.45 | $0.45 / $2.99 | 1 | pro | qwen3.6-27b |
@@ -35,8 +35,8 @@
 | 23 | `api.apiyi.com` | ¥2.94 | $0.42 / $2.52 | 7 | default | qwen3.6-27b |
 | 24 | `api.laozhang.ai` | ¥3 | $0.428571 / $2.57143 | 7 | default | qwen3.6-27b |
 | 25 | `api.yuboar.com` | ¥3 | $3 / $18 | 1 | domestic | qwen3.6-27b |
-| 26 | `coneverse.com` | ¥3 | $3 / $18 | 1 | qwen-official | qwen3.6-27b |
-| 27 | `infistar.ai` | ¥3 | $3 / $18 | 1 | qwen-official | qwen3.6-27b |
+| 26 | `coneverse.com` | ¥3 | $3 / $18 | 1 | qwen-official (官转) | qwen3.6-27b |
+| 27 | `infistar.ai` | ¥3 | $3 / $18 | 1 | qwen-official (官转) | qwen3.6-27b |
 | 28 | `new.foxi-api.cn` | ¥3 | $3 / $18 | 1 | default | qwen3.6-27b |
 | 29 | `api.openlux.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
 | 30 | `api.relayrouter.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
@@ -65,9 +65,9 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `tken.lol` | $0.30581 / $3.3602 | 官方全系稳定渠道 | 1.06 | qwen/qwen3.6-27b |
+| 1 | `tken.lol` | $0.30581 / $3.3602 | 官方全系稳定渠道 (官转) | 1.06 | qwen/qwen3.6-27b |
 | 2 | `supersubscribe689.com` | $1.8 / $10.2 | Qwen 3.8-max | 0.6 | qwen3.6-27b |
 | 3 | `aiapihub.cloud` | $3 / $18 | default | 1 | qwen3.6-27b |
 | 4 | `aiyiwei.vip` | $3 / $18 | default | 1 | qwen3.6-27b |

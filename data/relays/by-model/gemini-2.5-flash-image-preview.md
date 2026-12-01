@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `new.gateway.icu` | ¥0.016 | $0.016 | 1 | gemini-cli | gemini-2.5-flash-image-preview |
+| 1 | `new.gateway.icu` | ¥0.016 | $0.016 | 1 | gemini-cli (逆向) | gemini-2.5-flash-image-preview |
 | 2 | `go.sbgpt.site` | ¥0.0234 | $0.0234 | 1 | gemini全模型 | gemini-2.5-flash-image-preview |
 | 3 | `goapi.gptnb.ai` | ¥0.039 | $0.039 | 1 | API | gemini-2.5-flash-image-preview |
 | 4 | `gptnb.ai` | ¥0.039 | $0.039 | 1 | API | gemini-2.5-flash-image-preview |
@@ -65,11 +65,11 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub-lax.autorouter.io` | $0.076 | Gemini | 0.4 | gemini-2.5-flash-image-preview |
 | 2 | `chatapi.onechats.ai` | $0.08 | default | 1 | gemini-2.5-flash-image-preview |
-| 3 | `api.zhiyikeji.cn` | $0.15 | gemini-cli | 1 | gemini-2.5-flash-image-preview |
+| 3 | `api.zhiyikeji.cn` | $0.15 | gemini-cli (逆向) | 1 | gemini-2.5-flash-image-preview |
 | 4 | `vip.zen-ai.top` | $0.8 | studio | 20 | gemini-2.5-flash-image-preview |
 | 5 | `api.gemai.cc` | $14 | default | 1 | [官]gemini-2.5-flash-image-preview |
 | 6 | `api.gemapi.ai` | $14 | default | 1 | [官]gemini-2.5-flash-image-preview |

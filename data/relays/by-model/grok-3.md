@@ -8,21 +8,21 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `new.yihubang.top` | ¥0.9 | $0.9 / $4.5 | 1 | gork 4.5 | grok-3 |
-| 2 | `new.yunai.link` | ¥0.9 | $0.9 / $4.5 | 1 | azure03-0 | grok-3 |
+| 2 | `new.yunai.link` | ¥0.9 | $0.9 / $4.5 | 1 | azure03-0 (AZ) | grok-3 |
 | 3 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-3 |
 | 4 | `api.zyai.online` | ¥1 | $1 / $5 | 1 | mini | grok-3 |
-| 5 | `new.gateway.icu` | ¥1 | $1 / $5 | 1 | az-L1 | grok-3 |
+| 5 | `new.gateway.icu` | ¥1 | $1 / $5 | 1 | az-L1 (AZ) | grok-3 |
 | 6 | `newapi.link` | ¥1 | $1 / $5 | 1 | default | grok-3 |
 | 7 | `aifast.site` | ¥1.2 | $1.2 / $6 | 1 | default | grok-3 |
 | 8 | `i-sh.v1api.cc` | ¥1.2 | $1.2 / $6 | 1 | china | grok-3 |
 | 9 | `i.v1api.cc` | ¥1.2 | $1.2 / $6 | 1 | china | grok-3 |
 | 10 | `learn-ai.top` | ¥1.2 | $1.2 / $6 | 1 | grok-高质量逆向 | grok-3-reasoning |
-| 11 | `go.sbgpt.site` | ¥1.44 | $1.44 / $7.2 | 1 | az-3 | grok-3 |
+| 11 | `go.sbgpt.site` | ¥1.44 | $1.44 / $7.2 | 1 | az-3 (AZ) | grok-3 |
 | 12 | `kfcv50.link` | ¥1.5 | $1.5 / $7.5 | 1 | az_act05 | grok-3 |
-| 13 | `azapi.com.cn` | ¥1.8 | $1.8 / $9 | 1 | Azure | grok-3 |
+| 13 | `azapi.com.cn` | ¥1.8 | $1.8 / $9 | 1 | Azure (AZ) | grok-3 |
 | 14 | `big.sbgpt.site` | ¥1.8 | $1.8 / $9 | 1 | openai逆向 | grok-3 |
 | 15 | `gcp-proxy.proxy-ai.tech` | ¥1.8 | $1.8 / $9 | 1 | Grok | grok-3 |
 | 16 | `ai.soruxgpt.com` | ¥2 | $2 / $10 | 1 | default | grok-3 |
@@ -34,7 +34,7 @@
 | 22 | `api.34ku.com` | ¥2.6 | $2.6 / $13 | 1 | default | grok-3-reasoning |
 | 23 | `api.eido.top` | ¥3 | $3 / $15 | 1 | default | grok-3 |
 | 24 | `api.routeeasy.ai` | ¥3 | $3 / $15 | 1 | default | grok-3 |
-| 25 | `gptimgaz.aiearth.dev` | ¥3 | $3 / $15 | 1 | AzureOpenAI | grok-3 |
+| 25 | `gptimgaz.aiearth.dev` | ¥3 | $3 / $15 | 1 | AzureOpenAI (AZ) | grok-3 |
 | 26 | `n.lconai.com` | ¥3 | $3 / $15 | 1 | B1 | grok-3 |
 | 27 | `yun.v1api.cc` | ¥3 | $2 / $10 | 1.5 | default | grok-3 |
 | 28 | `zen-ai.top` | ¥3 | $3 / $15 | 1 | default | grok-3 |
@@ -54,7 +54,7 @@
 | 42 | `api2.aigcbest.top` | ¥7 | $2 / $10 | 3.5 | default | grok-3-think |
 | 43 | `api.ysaikeji.cn` | ¥7.3 | $1 / $5 | 7.3 | default | grok-3 |
 | 44 | `hk.apitoken.ai` | ¥7.3 | $1 / $4 | 7.3 | default | grok-3 |
-| 45 | `api.ccode.vip` | ¥8.4 | $8.4 / $43.5 | 1 | Grok Official | grok-3 |
+| 45 | `api.ccode.vip` | ¥8.4 | $8.4 / $43.5 | 1 | Grok Official (官转) | grok-3 |
 | 46 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3 |
 | 47 | `api.bianxieai.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3 |
 | 48 | `mgrouter.com` | ¥9.248 | $1.36 / $2.72 | 6.8 | Grok-原厂稳定版-6.8折 | grok-3 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $2 / $10 | vip | 1 | grok-3 |
 | 2 | `api.yescale.io` | $3 / $15 | grok | 1 | grok-3 |

@@ -1,0 +1,37 @@
+name: Export SQLite & static bundle
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_sites:
+        description: 'Minimum site count per model page in bundle'
+        default: '20'
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  bundle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Export indexed SQLite database
+        run: |
+          set -euo pipefail
+          python3 tools/export_sqlite.py --out dist/atlas.sqlite
+          python3 tools/generate_by_model.py --min-sites "${{ inputs.min_sites }}" --out dist/by-model
+
+      - name: Upload distribution artifacts
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: atlas-bundle
+          path: |
+            dist/atlas.sqlite
+            dist/by-model
+          retention-days: 14

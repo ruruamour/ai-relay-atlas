@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.banyane.top` | ¥1 | $1 / $5 | 1 | default | qwen3-coder-plus |
 | 2 | `wzw.pp.ua` | ¥1 | $1 / $5 | 1 | default | qwen3-coder-plus |
@@ -24,7 +24,7 @@
 | 12 | `api.xgapi.top` | ¥2.8 | $2.8 / $11.2 | 1 | default | qwen3-coder-plus |
 | 13 | `api.zyai.online` | ¥3 | $3 / $12 | 1 | mini | qwen3-coder-plus |
 | 14 | `mb.dmxapi.cn` | ¥3 | $0.6 / $2.4 | 5 | vip | qwen3-coder-plus |
-| 15 | `platform.anyrouter.ai` | ¥3.6 | $3.6 / $14.4 | 1 | official_cn | qwen3-coder-plus |
+| 15 | `platform.anyrouter.ai` | ¥3.6 | $3.6 / $14.4 | 1 | official_cn (官转) | qwen3-coder-plus |
 | 16 | `ai.soruxgpt.com` | ¥4 | $4 / $16 | 1 | default | qwen3-coder-plus-2025-07-22 |
 | 17 | `api.eido.top` | ¥4 | $4 / $16 | 1 | default | qwen3-coder-plus |
 | 18 | `api.solov.cc` | ¥4 | $4 / $16 | 1 | Qwen-通义千问 | qwen3-coder-plus |
@@ -39,7 +39,7 @@
 | 27 | `open-test.xiaojingai.com` | ¥7.3 | $1 / $4 | 7.3 | codex2 | qwen3-coder-plus |
 | 28 | `poloai.top` | ¥8 | $8 / $32 | 1 | qwen千问 | qwen3-coder-plus |
 | 29 | `poloapi.top` | ¥8 | $8 / $32 | 1 | qwen千问 | qwen3-coder-plus |
-| 30 | `ai2.qiqiai.top` | ¥8.541 | $1.17 / $5.85 | 7.3 | 官方合作渠道 | qwen/qwen3-coder-plus |
+| 30 | `ai2.qiqiai.top` | ¥8.541 | $1.17 / $5.85 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-coder-plus |
 | 31 | `apijing.com` | ¥9 | $9 / $9 | 1 | claudecode满级缓存过检测专属 | qwen3-coder-plus |
 | 32 | `tokensmind.ai` | ¥10.44 | $1.43 / $5.72 | 7.3 | default | qwen3-coder-plus |
 | 33 | `ai.nodeloc.com` | ¥10.64 | $1.4572 / $5.8288 | 7.3 | default | qwen3-coder-plus |
@@ -59,13 +59,13 @@
 | 47 | `hy88.my` | ¥26.28 | $3.6 / $14.4 | 7.3 | qwen | qwen3-coder-plus |
 | 48 | `codeyy.top` | ¥29.2 | $4 / $16 | 7.3 | default | qwen3-coder-plus |
 | 49 | `one.zhihuiapi.top` | ¥43.8 | $6 / $24 | 7.3 | qwen3 | qwen3-coder-plus-2025-07-22 |
-| 50 | `cn.gptapi.asia` | ¥140 | $140 / $1400 | 1 | enterprise | qwen3-coder-plus |
+| 50 | `cn.gptapi.asia` | ¥140 | $140 / $1400 | 1 | enterprise (官转) | qwen3-coder-plus |
 
 > 另有 1 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.hy88.my` | $0.88 / $3.52 | qwen | 1 | qwen3-coder-plus |
 | 2 | `happyapi.org` | $1.4572 / $5.8288 | default | 1 | qwen3-coder-plus |

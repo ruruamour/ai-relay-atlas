@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.063 | $0.063 / $0.21 | 1 | default | tencent/hy3-preview |
-| 2 | `ai.38yun.cn` | ¥0.0693 | $0.0693 / $0.273 | 1 | 官方全系稳定渠道 | tencent/hy3-preview |
+| 2 | `ai.38yun.cn` | ¥0.0693 | $0.0693 / $0.273 | 1 | 官方全系稳定渠道 (官转) | tencent/hy3-preview |
 | 3 | `api.xkj666.top` | ¥0.0765 | $0.0765 / $0.254997 | 1 | 国模分组 | hy3-preview |
 | 4 | `www.kamiapi.top` | ¥0.12 | $0.12 / $0.4 | 1 | 国模分组 | hy3-preview |
 | 5 | `agentapi.xyz` | ¥0.1241 | $0.017 / $0.0566661 | 7.3 | default | hy3-preview |
-| 6 | `xiaoqie.xyz` | ¥0.18 | $0.18 / $0.6 | 1 | OpenRouter官方线路 | tencent/hy3-preview |
+| 6 | `xiaoqie.xyz` | ¥0.18 | $0.18 / $0.6 | 1 | OpenRouter官方线路 (官转) | tencent/hy3-preview |
 | 7 | `or.mux.la` | ¥0.4599 | $0.063 / $0.21 | 7.3 | default | tencent/hy3-preview |
 | 8 | `api.tokenrouter.com` | ¥0.462 | $0.066 / $0.26 | 7 | default | tencent/hy3-preview |
-| 9 | `ai2.qiqiai.top` | ¥0.8278 | $0.1134 / $0.378 | 7.3 | 官方合作渠道 | tencent/hy3-preview |
+| 9 | `ai2.qiqiai.top` | ¥0.8278 | $0.1134 / $0.378 | 7.3 | 官方合作渠道 (官转) | tencent/hy3-preview |
 | 10 | `ai.mowen.vip` | ¥0.8832 | $0.132115 / $0.528461 | 6.68494 | default | Hy3-preview |
 | 11 | `api.paasai.cc` | ¥0.96 | $0.96 / $3.2 | 1 | 八折 国模 | hy3-preview |
 | 12 | `code4ai.top` | ¥1.051 | $0.144 / $0.48 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | hy3-preview |
@@ -34,9 +34,9 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `tken.lol` | $0.06996 / $0.2756 | 官方全系稳定渠道 | 1.06 | tencent/hy3-preview |
+| 1 | `tken.lol` | $0.06996 / $0.2756 | 官方全系稳定渠道 (官转) | 1.06 | tencent/hy3-preview |
 | 2 | `sub.pikaqiu.shop` | $0.1 / $0.4 | 国模大杂烩 | 0.1 | hy3-preview |
 | 3 | `pureai.ink` | $0.375 / $1.5 | Z-国产模型-破限专享 | 0.375 | hy3-preview |
 

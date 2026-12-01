@@ -8,17 +8,17 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.04286 | $0.0428571 / $0.428571 | 1 | default | qwen-turbo |
 | 2 | `api.aliyunfuwu.top` | ¥0.05 | $0.05 / $0.15 | 1 | relay | qwen-turbo |
 | 3 | `api.zyai.online` | ¥0.15 | $0.15 / $1.5 | 1 | mini | qwen-turbo |
 | 4 | `pay.magic666.top` | ¥0.15 | $0.15 / $1.5 | 1 | 国产 | qwen-turbo-2025-04-28 |
 | 5 | `aifast.site` | ¥0.18 | $0.18 / $0.36 | 1 | 国产文本 | qwen-turbo |
-| 6 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.36 | 1 | cn_official | qwen-turbo |
-| 7 | `gptnb.ai` | ¥0.18 | $0.18 / $0.36 | 1 | cn_official | qwen-turbo |
+| 6 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.36 | 1 | cn_official (官转) | qwen-turbo |
+| 7 | `gptnb.ai` | ¥0.18 | $0.18 / $0.36 | 1 | cn_official (官转) | qwen-turbo |
 | 8 | `oneapi.gptnb.ai` | ¥0.18 | $0.18 / $0.36 | 1 | CN_discount | qwen-turbo |
-| 9 | `platform.anyrouter.ai` | ¥0.18 | $0.18 / $1.8 | 1 | official_cn | qwen-turbo |
+| 9 | `platform.anyrouter.ai` | ¥0.18 | $0.18 / $1.8 | 1 | official_cn (官转) | qwen-turbo |
 | 10 | `mb.dmxapi.cn` | ¥0.2 | $0.04 / $0.08 | 5 | vip | qwen-turbo |
 | 11 | `magic666.top` | ¥0.21 | $0.21 / $2.1 | 1 | 国产模型 | qwen-turbo-2025-04-28 |
 | 12 | `rockapi.ai` | ¥0.21 | $0.21 / $2.1 | 1 | 0.7x | qwen-turbo |
@@ -38,7 +38,7 @@
 | 26 | `xinsuanai.com` | ¥0.3 | $0.3 / $0.6 | 1 | default | qwen-turbo |
 | 27 | `vke-api.gravitex.ai` | ¥0.3 | $0.041096 / $0.082192 | 7.3 | default | qwen-turbo |
 | 28 | `api.pezayo.com` | ¥0.3129 | $0.04286 / $0.0847459 | 7.3 | default | qwen-turbo |
-| 29 | `ai.38yun.cn` | ¥0.315 | $0.315 / $3.15 | 1 | 官方全系稳定渠道 | qwen-turbo |
+| 29 | `ai.38yun.cn` | ¥0.315 | $0.315 / $3.15 | 1 | 官方全系稳定渠道 (官转) | qwen-turbo |
 | 30 | `api.bianxie.ai` | ¥0.3212 | $0.044 / $0.088 | 7.3 | default | qwen-turbo |
 | 31 | `api.bianxieai.com` | ¥0.3212 | $0.044 / $0.088 | 7.3 | default | qwen-turbo |
 | 32 | `ai.mowen.vip` | ¥0.3342 | $0.05 / $0.2 | 6.68494 | default | qwen-turbo |
@@ -56,8 +56,8 @@
 | 44 | `api.eido.top` | ¥1.714 | $1.7144 / $1.7144 | 1 | default | qwen-turbo |
 | 45 | `www.dayueai.fun` | ¥1.714 | $1.7144 / $1.7144 | 1 | vip | qwen-turbo |
 | 46 | `hk.moleapi.com` | ¥2.04 | $0.3 / $3 | 6.8 | default | qwen-turbo |
-| 47 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise | qwen-turbo-0919 |
-| 48 | `yutoapi.com` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise | qwen-turbo-0919 |
+| 47 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
+| 48 | `yutoapi.com` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
 | 49 | `ai.nodeloc.com` | ¥2.19 | $0.3 / $0.6 | 7.3 | default | qwen-turbo |
 | 50 | `codeyy.top` | ¥2.19 | $0.3 / $0.6 | 7.3 | default | qwen-turbo |
 
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.3 / $0.6 | default | 1 | qwen-turbo-2025-07-15 |
 | 2 | `aiyiwei.vip` | $0.3 / $0.6 | default | 1 | qwen-turbo-2025-07-15 |

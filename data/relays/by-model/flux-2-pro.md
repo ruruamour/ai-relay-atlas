@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.camel-hub.com` | ¥0.048 | $0.06 | 0.8 | default | flux-2-pro |
 | 2 | `api.wanapis.com` | ¥0.05 | $0.05 | 1 | default | flux-2-pro |
@@ -32,14 +32,14 @@
 | 20 | `tidewhisper-ai.xyz` | ¥0.3285 | $0.045 | 7.3 | default | flux-2-pro |
 | 21 | `token.34ku.com` | ¥0.3285 | $0.045 | 7.3 | default | flux-2-pro |
 | 22 | `api.ilaien.com` | ¥0.365 | $0.05 | 7.3 | default | flux-2-pro |
-| 23 | `layso.ai` | ¥0.39 | $0.39 | 1 | Azure-Gpt-3 | flux-2-pro |
+| 23 | `layso.ai` | ¥0.39 | $0.39 | 1 | Azure-Gpt-3 (AZ) | flux-2-pro |
 | 24 | `api.ifopen.ai` | ¥0.875 | $0.25 | 3.5 | default | black-forest-labs/flux-2-pro |
 | 25 | `api2.aigcbest.top` | ¥0.875 | $0.25 | 3.5 | default | black-forest-labs/flux-2-pro |
 | 26 | `nbapi.net` | ¥0.876 | $0.12 | 7.3 | default | flux-2-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `hanhegufei.online` | $0.07 | gemini生图 | 1 | fal/flux-2-pro |
 | 2 | `windhub.online` | $46.5 | Fenghe 桌面统一路由 | 1 | flux-2-pro |

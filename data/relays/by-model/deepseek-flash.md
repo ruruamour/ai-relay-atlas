@@ -8,10 +8,10 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.lukyface.com` | ¥0.03 | $0.03 / $0.12 | 1 | deepseek | deepseek-flash |
-| 2 | `xiaoqie.xyz` | ¥0.038 | $0.038 / $0.5 | 1 | OpenRouter官方线路 | ~deepseek/deepseek-flash-latest |
+| 2 | `xiaoqie.xyz` | ¥0.038 | $0.038 / $0.5 | 1 | OpenRouter官方线路 (官转) | ~deepseek/deepseek-flash-latest |
 | 3 | `api.aliyunfuwu.top` | ¥0.15 | $0.15 / $0.6 | 1 | DeepSeek | deepseek-flash |
 | 4 | `ikun.love` | ¥0.15 | $0.15 / $0.6 | 1 | DeepSeek | deepseek-flash |
 | 5 | `ai.qunq.de` | ¥0.16 | $0.16 / $0.64 | 1 | DeepSeek-Coda | deepseek-flash |
@@ -35,8 +35,8 @@
 | 23 | `mv88.cn` | ¥0.4 | $0.4 / $1.6 | 1 | DeepSeek | deepseek-flash |
 | 24 | `ai.hebox.net` | ¥0.4161 | $0.057 / $0.228 | 7.3 | 订阅_专属 | deepseek-flash |
 | 25 | `tokens1688.cn` | ¥0.42 | $0.42 / $1.26 | 1 | default | deepseek/deepseek-flash |
-| 26 | `newapi.aiopus.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 | deepseek-flash |
-| 27 | `newapi.aisonnet.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 | deepseek-flash |
+| 26 | `newapi.aiopus.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 (官转) | deepseek-flash |
+| 27 | `newapi.aisonnet.org` | ¥0.5 | $0.5 / $2 | 1 | Deepseek非官方低缓存 (官转) | deepseek-flash |
 | 28 | `slb-v1.api.fan` | ¥0.5 | $0.5 / $2 | 1 | deepseek-sale | deepseek-flash |
 | 29 | `api.openai-labs.com` | ¥0.6 | $0.6 / $2.4 | 1 | gcBusiness | deepseek-flash |
 | 30 | `newapi.akiyo.fun` | ¥0.6 | $0.6 / $2.4 | 1 | 浅夜-DS-官key | deepseek-flash |
@@ -51,7 +51,7 @@
 | 39 | `beehears.com` | ¥0.8 | $0.8 / $3.2 | 1 | 🐳 Deepseek | deepseek-flash |
 | 40 | `cc.anyroute.io` | ¥0.8 | $0.8 / $3.2 | 1 | DeepSeek | deepseek-flash |
 | 41 | `cf.sheapi.cc` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-官key | deepseek-flash |
-| 42 | `guaihub.com` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-officially | deepseek-flash |
+| 42 | `guaihub.com` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-officially (官转) | deepseek-flash |
 | 43 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $3.2 | 1 | 🐳 Deepseek | deepseek-flash |
 | 44 | `vsoui.com` | ¥0.8 | $0.8 / $1.8 | 1 | default | deepseek-flash |
 | 45 | `ent.yzcld.com` | ¥0.808 | $0.8 / $3.2 | 1.01 | DeepSeek | deepseek-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.apigiare.vn` | $0.03 / $0.6 | default | 1 | deepseek-flash |
 | 2 | `newapi.relayport17.asia` | $0.0396 / $0.1188 | 不降智分组 | 0.09 | deepseek-flash |
@@ -116,7 +116,7 @@
 | 47 | `api.chuangxiangai.asia` | $0.375 / $1.5 | 国模官key 0.25x | 2.5 | deepseek-flash |
 | 48 | `ai.bayunzi.shop` | $0.4 / $1.6 | DeepSeek【官Key】 | 0.4 | deepseek-flash |
 | 49 | `ai.mggoo.com` | $0.4 / $1.6 | deepseek-共享官key | 0.4 | deepseek-flash |
-| 50 | `api.hzapi.vip` | $0.4 / $1.6 | DeepSeek 官Key 旗舰｜直连峰谷｜0.40x | 0.4 | deepseek-flash |
+| 50 | `api.hzapi.vip` | $0.4 / $1.6 | DeepSeek 官Key 旗舰｜直连峰谷｜0.40x (官转) | 0.4 | deepseek-flash |
 
 > 另有 45 站未列出。
 

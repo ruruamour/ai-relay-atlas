@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.rua.chat` | ¥0.05 | $0.05 | 1 | 生图 | qwen-image-plus |
 | 2 | `api.zyai.online` | ¥0.1 | $0.1 | 1 | mini | qwen-image-plus |
@@ -23,8 +23,8 @@
 | 11 | `express-ent-admin.cherryin.net` | ¥0.1973 | $0.0273973 | 7.2 | default | qwen/qwen-image-plus |
 | 12 | `kfcv50.link` | ¥0.2 | $0.2 | 1 | Domestic | qwen-image-plus |
 | 13 | `tokencross.cn` | ¥0.2 | $0.2 | 1 | default | qwen-image-plus |
-| 14 | `cn.gptapi.asia` | ¥0.2002 | $0.2002 | 1 | enterprise | qwen-image-plus-2026-01-09 |
-| 15 | `yutoapi.com` | ¥0.2002 | $0.2002 | 1 | enterprise | qwen-image-plus-2026-01-09 |
+| 14 | `cn.gptapi.asia` | ¥0.2002 | $0.2002 | 1 | enterprise (官转) | qwen-image-plus-2026-01-09 |
+| 15 | `yutoapi.com` | ¥0.2002 | $0.2002 | 1 | enterprise (官转) | qwen-image-plus-2026-01-09 |
 | 16 | `api.bianxie.ai` | ¥0.219 | $0.03 | 7.3 | default | qwen-image-plus |
 | 17 | `api.bianxieai.com` | ¥0.219 | $0.03 | 7.3 | default | qwen-image-plus |
 | 18 | `linksapi.cn` | ¥0.4615 | $0.5769 | 0.8 | 国产生图 | qwen-image-plus |

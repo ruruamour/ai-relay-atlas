@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `origin.novai.su` | ¥0.006 | $0.006 | 1 | Vertex | gemini-2.5-flash-image |
+| 1 | `origin.novai.su` | ¥0.006 | $0.006 | 1 | Vertex (GCP) | gemini-2.5-flash-image |
 | 2 | `kfcv50.link` | ¥0.0152 | $0.0152 | 1 | gemini_cli_0401_038 | gemini-2.5-flash-image |
-| 3 | `new.gateway.icu` | ¥0.016 | $0.016 | 1 | gemini-cli | gemini-2.5-flash-image |
+| 3 | `new.gateway.icu` | ¥0.016 | $0.016 | 1 | gemini-cli (逆向) | gemini-2.5-flash-image |
 | 4 | `api.amux.ai` | ¥0.02 | $0.02 | 1 | special/google | gemini-2.5-flash-image |
 | 5 | `newapi.link` | ¥0.02 | $0.02 | 1 | default | gemini-2.5-flash-image |
 | 6 | `cf.modelflare.dev` | ¥0.03295 | $0.032955 | 1 | Media | gemini-2.5-flash-image |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `gptcodex.top` | $0.01287 | Gemini-反重力 | 0.33 | gemini-2.5-flash-image |
 | 2 | `api.apiz.vn` | $0.0134615 | Image | 0.062 | gemini-2.5-flash-image |
@@ -79,7 +79,7 @@
 | 10 | `happyapi.org` | $0.1 | default | 1 | gemini-2.5-flash-image |
 | 11 | `api.bestai.chat` | $0.12 | Gemini | 0.6 | gemini-2.5-flash-image |
 | 12 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-2.5-flash-image |
-| 13 | `api.zhiyikeji.cn` | $0.15 | gemini-cli | 1 | gemini-2.5-flash-image |
+| 13 | `api.zhiyikeji.cn` | $0.15 | gemini-cli (逆向) | 1 | gemini-2.5-flash-image |
 | 14 | `api.apigiare.vn` | $0.3 | default | 1 | gemini-2.5-flash-image |
 | 15 | `aiapihub.cloud` | $0.36 | 优质gemini | 2.4 | gemini-2.5-flash-image |
 | 16 | `aiyiwei.vip` | $0.36 | 优质gemini | 2.4 | gemini-2.5-flash-image |

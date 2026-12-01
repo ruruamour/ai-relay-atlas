@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | tencent/Hy4-preview |
 | 2 | `ai.kdysite.cloud` | ¥0.18 | $0.18 / $0.51 | 1 | 数据处理 | hy4-preview |
@@ -41,7 +41,7 @@
 | 29 | `api.aoenan.com` | ¥0.78 | $0.78 / $2.34 | 1 | 国模合集分组 | hy4-preview |
 | 30 | `crowllm.com` | ¥0.83 | $0.83 / $1.99 | 1 | pro | hy4-preview |
 | 31 | `easyrouter.io` | ¥0.834 | $0.834 / $2.501 | 1 | default | hy4-preview |
-| 32 | `xiaoqie.xyz` | ¥0.834 | $0.834 / $2.501 | 1 | OpenRouter官方线路 | tencent/hy4-preview |
+| 32 | `xiaoqie.xyz` | ¥0.834 | $0.834 / $2.501 | 1 | OpenRouter官方线路 (官转) | tencent/hy4-preview |
 | 33 | `coneverse.com` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
 | 34 | `infistar.ai` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
 | 35 | `1.cnmz.de` | ¥0.9 | $0.9 / $2.7 | 1 | 国模精品极致速度分组 | hy4-preview |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kukuai.ai` | $0.248164 / $0.744487 | 线路14 | 1 | hy4-preview |
 | 2 | `api.inktandwkx.top` | $0.3 / $0.9 | 国模 | 0.05 | hy4-preview |

@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.xi-ai.cn` | ¥0.568 | $0.568 / $0.568 | 1 | 国产模型 | glm-4v-plus |
 | 2 | `kfcv50.link` | ¥0.568 | $0.568 / $0.568 | 1 | Domestic | glm-4v-plus |
 | 3 | `newapi.prorisehub.com` | ¥0.6849 | $0.684932 / $0.684932 | 1 | 海外国产编程模 | glm-4v-plus |
-| 4 | `goapi.gptnb.ai` | ¥1.8 | $1.8 / $1.8 | 1 | cn_official | glm-4v-plus |
-| 5 | `gptnb.ai` | ¥1.8 | $1.8 / $1.8 | 1 | cn_official | glm-4v-plus |
+| 4 | `goapi.gptnb.ai` | ¥1.8 | $1.8 / $1.8 | 1 | cn_official (官转) | glm-4v-plus |
+| 5 | `gptnb.ai` | ¥1.8 | $1.8 / $1.8 | 1 | cn_official (官转) | glm-4v-plus |
 | 6 | `oneapi.gptnb.ai` | ¥1.8 | $1.8 / $1.8 | 1 | CN_discount | glm-4v-plus |
 | 7 | `hk.moleapi.com` | ¥3.944 | $0.58 / $0.58 | 6.8 | default | glm-4v-plus |
 | 8 | `apicdn.xyc.ai` | ¥4.035 | $0.584795 / $0.584795 | 6.9 | glm-flow | glm-4v-plus |
@@ -30,7 +30,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.4 / $0.4 | deepseek | 0.1 | glm-4v-plus-0111 |
 

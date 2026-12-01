@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `monking.ai` | ¥0.0007 | $0.0007 / $0.0007 | 1 | codex-Pro | text-embedding-004 |
 | 2 | `easyrouter.io` | ¥0.002 | $0.002 / $0.002 | 1 | default | text-embedding-004 |
 | 3 | `newapi.link` | ¥0.002 | $0.002 / $0.002 | 1 | 备用 | text-embedding-004 |
-| 4 | `api.wukong.support` | ¥0.006 | $0.006 / $0.006 | 1 | gemini官渠 | text-embedding-004 |
-| 5 | `cn.gptapi.asia` | ¥0.014 | $0.014 / $0.014 | 1 | enterprise | text-embedding-004 |
-| 6 | `yutoapi.com` | ¥0.014 | $0.014 / $0.014 | 1 | enterprise | text-embedding-004 |
+| 4 | `api.wukong.support` | ¥0.006 | $0.006 / $0.006 | 1 | gemini官渠 (官转) | text-embedding-004 |
+| 5 | `cn.gptapi.asia` | ¥0.014 | $0.014 / $0.014 | 1 | enterprise (官转) | text-embedding-004 |
+| 6 | `yutoapi.com` | ¥0.014 | $0.014 / $0.014 | 1 | enterprise (官转) | text-embedding-004 |
 | 7 | `newapi.ailingnan.top` | ¥0.0146 | $0.002 / $0.002 | 7.3 | default | text-embedding-004 |
 | 8 | `sogoodsmart.online` | ¥0.0146 | $0.002 / $0.002 | 7.3 | default | text-embedding-004 |
 | 9 | `ai2.qiqiai.top` | ¥0.02555 | $0.0035 / $0.0035 | 7.3 | 纯官稳定分组 | text-embedding-004 |
@@ -24,7 +24,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `gemini.sillydream.top` | $0.002 / $0.002 | default | 1 | text-embedding-004 |
 | 2 | `chat-api4.087654.xyz` | $0.004 / $0.004 | default | 2 | text-embedding-004 |

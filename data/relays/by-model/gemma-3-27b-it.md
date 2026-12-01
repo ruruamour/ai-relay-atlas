@@ -8,15 +8,15 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.08 | $0.08 / $0.16 | 1 | default | google/gemma-3-27b-it |
-| 2 | `xiaoqie.xyz` | ¥0.08 | $0.08 / $0.35 | 1 | OpenRouter官方线路 | google/gemma-3-27b-it |
+| 2 | `xiaoqie.xyz` | ¥0.08 | $0.08 / $0.35 | 1 | OpenRouter官方线路 (官转) | google/gemma-3-27b-it |
 | 3 | `newapi.prorisehub.com` | ¥0.0875 | $0.0875 / $0.175 | 1 | Ant-Gemini | gemma-3-27b-it |
 | 4 | `api.openai-labs.com` | ¥0.22 | $0.22 / $0.22 | 1 | default | gemma-3-27b-it |
 | 5 | `botcf.com` | ¥0.3216 | $0.3216 / $1.809 | 1 | 💠google-openweight-mix | gemma-3-27b-it |
 | 6 | `xn--15q04w3tg4kio0a.com` | ¥0.3216 | $0.3216 / $1.809 | 1 | 💠google-openweight-mix | gemma-3-27b-it |
-| 7 | `ai2.qiqiai.top` | ¥0.3942 | $0.054 / $0.198 | 7.3 | 官方合作渠道 | google/gemma-3-27b-it |
+| 7 | `ai2.qiqiai.top` | ¥0.3942 | $0.054 / $0.198 | 7.3 | 官方合作渠道 (官转) | google/gemma-3-27b-it |
 | 8 | `or.mux.la` | ¥0.584 | $0.08 / $0.45 | 7.3 | default | google/gemma-3-27b-it |
 | 9 | `llm.kagu.one` | ¥0.8395 | $0.115 / $0.19 | 7.3 | 大杂烩 | gemma-3-27b-it |
 | 10 | `api.tacklekey.com` | ¥1.123 | $0.153846 / $0.692308 | 7.3 | default | google/gemma-3-27b-it |

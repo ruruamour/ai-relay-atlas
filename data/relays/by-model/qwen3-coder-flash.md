@@ -8,11 +8,11 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.072 | $0.072 / $0.287 | 1 | 海外国产编程模 | qwen3-coder-flash |
 | 2 | `apijing.com` | ¥0.195 | $0.195 / $0.975 | 1 | default | qwen/qwen3-coder-flash |
-| 3 | `xiaoqie.xyz` | ¥0.195 | $0.195 / $0.975 | 1 | OpenRouter官方线路 | qwen/qwen3-coder-flash |
+| 3 | `xiaoqie.xyz` | ¥0.195 | $0.195 / $0.975 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3-coder-flash |
 | 4 | `llm.kagu.one` | ¥0.5256 | $0.072 / $0.287 | 7.3 | 大杂烩 | qwen/qwen3-coder-flash |
 | 5 | `aifast.site` | ¥0.6 | $0.6 / $2.4 | 1 | 国产文本 | qwen3-coder-flash |
 | 6 | `deeptranx.apiqik.com` | ¥0.6875 | $0.6875 / $2.75 | 1 | default | qwen3-coder-flash |
@@ -20,8 +20,8 @@
 | 8 | `ai-model.chinaz.net` | ¥1 | $0.136986 / $0.547945 | 7.3 | default | qwen3-coder-flash-2025-07-28 |
 | 9 | `api.laozhang.ai` | ¥1 | $0.142857 / $0.571429 | 7 | default | qwen3-coder-flash |
 | 10 | `api.solov.cc` | ¥1 | $1 / $4 | 1 | Qwen-通义千问 | qwen3-coder-flash |
-| 11 | `coneverse.com` | ¥1 | $1 / $4 | 1 | qwen-official | qwen3-coder-flash |
-| 12 | `infistar.ai` | ¥1 | $1 / $4 | 1 | qwen-official | qwen3-coder-flash |
+| 11 | `coneverse.com` | ¥1 | $1 / $4 | 1 | qwen-official (官转) | qwen3-coder-flash |
+| 12 | `infistar.ai` | ¥1 | $1 / $4 | 1 | qwen-official (官转) | qwen3-coder-flash |
 | 13 | `keypool.space` | ¥1 | $1 / $4 | 1 | default | qwen3-coder-flash |
 | 14 | `new.foxi-api.cn` | ¥1 | $1 / $4 | 1 | default | qwen3-coder-flash |
 | 15 | `xinsuanai.com` | ¥1 | $1 / $4 | 1 | default | qwen3-coder-flash |
@@ -30,7 +30,7 @@
 | 18 | `api.34ku.com` | ¥1.95 | $1.95 / $9.75 | 1 | default | qwen3-coder-flash |
 | 19 | `ai.mowen.vip` | ¥2.005 | $0.3 / $1.5 | 6.68494 | default | Qwen3-Coder-Flash |
 | 20 | `onetoken.one` | ¥2.5 | $2.5 / $10 | 1 | default | qwen3-coder-flash |
-| 21 | `ai2.qiqiai.top` | ¥2.562 | $0.351 / $1.755 | 7.3 | 官方合作渠道 | qwen/qwen3-coder-flash |
+| 21 | `ai2.qiqiai.top` | ¥2.562 | $0.351 / $1.755 | 7.3 | 官方合作渠道 (官转) | qwen/qwen3-coder-flash |
 | 22 | `tokensmind.ai` | ¥2.628 | $0.36 / $1.43 | 7.3 | default | qwen3-coder-flash |
 | 23 | `myapi.creitingameplays.com` | ¥2.847 | $0.39 / $1.95 | 7.3 | alibaba | qwen3-coder-flash |
 | 24 | `api.apiyi.com` | ¥3.5 | $0.5 / $5 | 7 | default | qwen3-coder-flash |
@@ -43,12 +43,12 @@
 | 31 | `n.lconai.com` | ¥5 | $5 / $25 | 1 | A2 | qwen3-coder-flash |
 | 32 | `codeyy.top` | ¥7.3 | $1 / $4 | 7.3 | default | qwen3-coder-flash |
 | 33 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-coder-flash |
-| 34 | `cn.gptapi.asia` | ¥35 | $35 / $175 | 1 | enterprise | qwen3-coder-flash |
-| 35 | `yutoapi.com` | ¥35 | $35 / $175 | 1 | enterprise | qwen3-coder-flash |
+| 34 | `cn.gptapi.asia` | ¥35 | $35 / $175 | 1 | enterprise (官转) | qwen3-coder-flash |
+| 35 | `yutoapi.com` | ¥35 | $35 / $175 | 1 | enterprise (官转) | qwen3-coder-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $1 / $4 | default | 1 | qwen3-coder-flash |
 | 2 | `aiyiwei.vip` | $1 / $4 | default | 1 | qwen3-coder-flash |

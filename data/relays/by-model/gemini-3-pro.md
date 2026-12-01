@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.muxllm.com` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini对话模型 | gemini-3-pro |
-| 2 | `botcf.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity | gemini-3-pro |
+| 2 | `botcf.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3-pro |
 | 3 | `deepkey.top` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-anti | gemini-3-pro-high |
-| 4 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity | gemini-3-pro |
+| 4 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3-pro |
 | 5 | `api.unorouter.com` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini-pol-gemini-3-pro-preview | gemini-3-pro |
 | 6 | `api.xiaoyaoxx.cn` | ¥0.7 | $0.7 / $4.2 | 1 | JB geminni | gemini-3-pro |
 | 7 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $4.2 | 1 | Ant-Gemini | gemini-3-pro |
@@ -53,7 +53,7 @@
 | 41 | `api.ifopen.ai` | ¥7 | $2 / $12 | 3.5 | default | gemini-3-pro-all |
 | 42 | `api2.aigcbest.top` | ¥7 | $2 / $12 | 3.5 | default | gemini-3-pro-all |
 | 43 | `x.one-origin.ai` | ¥10.22 | $1.4 / $8.4 | 7.3 | Whale-ALL-7折 | gemini-3-pro |
-| 44 | `toapis.com` | ¥11.2 | $1.6 / $9.6 | 7 | default | gemini-3-pro-official |
+| 44 | `toapis.com` | ¥11.2 | $1.6 / $9.6 | 7 | default (官转) | gemini-3-pro-official |
 | 45 | `newapi.makelove.cloud` | ¥12 | $12 / $54 | 1 | Gemini | gemini-3-pro-high |
 | 46 | `nianhuaapi.com` | ¥12 | $12 / $54 | 1 | Gemini | gemini-3-pro-high |
 | 47 | `ai.mowen.vip` | ¥13.37 | $2 / $9 | 6.68494 | default | gemini-3-pro-high |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `apiai.fun` | $0.5 / $3 | Gemini【反重力】 | 0.25 | gemini-3-pro |
 | 2 | `api.apikl.ai` | $0.6 / $3.6 | Gemini【反重力】 | 0.3 | gemini-3-pro |

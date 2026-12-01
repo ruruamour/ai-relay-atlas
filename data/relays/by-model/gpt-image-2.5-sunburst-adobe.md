@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `deepkey.top` | ¥0.08 | $0.08 | 1 | gpt-image | gpt-image-2.5-sunburst-adobe |
 | 2 | `api.novaeworld.top` | ¥0.1 | $0.1 | 1 | 1-图片视频 | gpt-image-2.5-sunburst-adobe |
 | 3 | `api.xctokens.com` | ¥0.1 | $0.1 | 1 | 生图/视频渠道2 | gpt-image-2.5-sunburst-adobe |
 | 4 | `momoapi.xin` | ¥0.12 | $0.12 | 1 | img | gpt-image-2.5-sunburst-adobe |
 | 5 | `closedai.kylenqaq.com` | ¥0.13 | $0.13 | 1 | Adobe生图 | gpt-image-2.5-sunburst-adobe |
-| 6 | `www.dayueai.fun` | ¥0.15 | $0.15 | 1 | GPT官方 deep  满血 企业50w | gpt-image-2.5-sunburst-adobe |
+| 6 | `www.dayueai.fun` | ¥0.15 | $0.15 | 1 | GPT官方 deep 满血 企业50w (官转) | gpt-image-2.5-sunburst-adobe |
 | 7 | `api.slomerex.xyz` | ¥0.16 | $0.16 | 1 | Gpt Image | gpt-image-2.5-sunburst-adobe |
 | 8 | `www.mttie.com` | ¥0.18 | $0.18 | 1 | adobe生图 | gpt-image-2.5-sunburst-adobe |
 | 9 | `cf.a-piko.top` | ¥0.252 | $0.252 | 1 | image生图（adobe原生4k） | gpt-image-2.5-sunburst-adobe |
@@ -27,7 +27,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.zayuapi.com` | $0.14 | 图片生成-默认分组 | 1 | gpt-image-2.5-sunburst-adobe |
 | 2 | `llm-coding.space` | $0.15 | image综合分组 | 1 | gpt-image-2.5-sunburst-adobe |

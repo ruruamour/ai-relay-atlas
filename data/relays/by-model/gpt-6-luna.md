@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.nitrorouter.com` | ¥0.005 | $0.005 / $0.025 | 1 | gpt-cheap | gpt-6-luna |
 | 2 | `tuokeapi.com` | ¥0.006 | $0.006 / $0.03 | 1 | gpt稳定不降智90%缓存 | gpt-6-luna |
@@ -22,11 +22,11 @@
 | 10 | `aimgen.tech` | ¥0.012 | $0.012 / $0.06 | 1 | GPT不稳定分组 | gpt-6-luna |
 | 11 | `api.shuaiapi.com` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
 | 12 | `cdn.hlool.top` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
-| 13 | `liliapi.siphot.com` | ¥0.012 | $0.012 / $0.06 | 1 | gpt pro企业 | gpt-6-luna |
+| 13 | `liliapi.siphot.com` | ¥0.012 | $0.012 / $0.06 | 1 | gpt pro企业 (官转) | gpt-6-luna |
 | 14 | `oai.sb` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
 | 15 | `nbgpt.eu.cc` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
 | 16 | `nbgpt.xyz` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
-| 17 | `rivoapi.com` | ¥0.013 | $0.013 / $0.065 | 1 | OpenAI 官方 | gpt-6-luna |
+| 17 | `rivoapi.com` | ¥0.013 | $0.013 / $0.065 | 1 | OpenAI 官方 (官转) | gpt-6-luna |
 | 18 | `xckjj.com` | ¥0.013 | $0.013 / $0.065 | 1 | GPTPRO混池 | gpt-6-luna |
 | 19 | `kapibala.asia` | ¥0.015 | $0.05 / $0.25 | 0.3 | GPT-混池 | gpt-6-luna |
 | 20 | `www.nexotoken.net` | ¥0.015 | $0.015 / $0.075 | 1 | GPT·Codex Plus分组 | gpt-6-luna |
@@ -65,10 +65,10 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api-hub.asia` | $0.004 / $0.02 | 004不降智 | 0.04 | gpt-6-luna |
-| 2 | `api.cnvip.com.cn` | $0.005 / $0.025 | GPT  team | 0.05 | gpt-6-luna |
+| 2 | `api.cnvip.com.cn` | $0.005 / $0.025 | GPT team | 0.05 | gpt-6-luna |
 | 3 | `api.hyhawang.com` | $0.005 / $0.025 | gpt低倍率 | 0.05 | gpt-6-luna |
 | 4 | `sub.sixoner.com` | $0.005 / $0.025 | GPT005 | 0.05 | gpt-6-luna |
 | 5 | `super.aresaicode.cn` | $0.005 / $0.025 | gpt （降智不保证） | 0.05 | gpt-6-luna |
@@ -78,7 +78,7 @@
 | 9 | `ai.dyc.im` | $0.006 / $0.03 | ChatGPT Plus | 0.06 | gpt-6-luna |
 | 10 | `ai.websee.top` | $0.006 / $0.03 | ChatGPT Plus | 0.06 | gpt-6-luna |
 | 11 | `api.123uq.com` | $0.006 / $0.03 | plus狂欢 | 0.06 | gpt-6-luna |
-| 12 | `api.wopally.cn` | $0.006 / $0.03 | GPT 官方反代｜0.06x（可生图） | 0.06 | gpt-6-luna |
+| 12 | `api.wopally.cn` | $0.006 / $0.03 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6-luna |
 | 13 | `kuafushe.cc` | $0.006 / $0.03 | GPT-王炸组 | 0.06 | gpt-6-luna |
 | 14 | `pureai.ink` | $0.006 / $0.03 | Z-GPT-Team | 0.06 | gpt-6-luna |
 | 15 | `sub.callai.one` | $0.006 / $0.03 | gpt | 0.06 | gpt-6-luna |
@@ -88,7 +88,7 @@
 | 19 | `ai.blue1.top` | $0.007 / $0.035 | Plus 优惠组（不能用就切） | 0.07 | gpt-6-luna |
 | 20 | `sheepapi.top` | $0.0075 / $0.0375 | gpt-混池 | 0.075 | gpt-6-luna |
 | 21 | `gptzzz.ai` | $0.008 / $0.04 | 混合号池pro兜底 | 0.08 | gpt-6-luna |
-| 22 | `www.deponia.me` | $0.008 / $0.04 | 全模型分组（不降智） 自营  | 0.08 | gpt-6-luna |
+| 22 | `www.deponia.me` | $0.008 / $0.04 | 全模型分组（不降智） 自营 | 0.08 | gpt-6-luna |
 | 23 | `xinghubai.top` | $0.008 / $0.04 | Luna | 0.08 | gpt-6-luna |
 | 24 | `api.tcvps.cn` | $0.009 / $0.045 | GPT【Plus组】速度中等/稳定性一般★★ | 0.09 | gpt-6-luna |
 | 25 | `onliqiu.com` | $0.009 / $0.045 | GPT-S 使劲蹬 | 0.09 | gpt-6-luna |
@@ -98,7 +98,7 @@
 | 29 | `api.socode.cc` | $0.01 / $0.05 | GPT[Main] | 0.1 | gpt-6-luna |
 | 30 | `api.tohoqing.com` | $0.01 / $0.05 | plus号池 | 0.1 | gpt-6-luna |
 | 31 | `api.xuyizuo.top` | $0.01 / $0.01 | 多平台聚合 | 1 | gpt-6-luna |
-| 32 | `api340.com` | $0.01 / $0.05 | plus  team  pro混池 | 0.1 | gpt-6-luna |
+| 32 | `api340.com` | $0.01 / $0.05 | plus team pro混池 | 0.1 | gpt-6-luna |
 | 33 | `app.yylx.io` | $0.01 / $0.05 | GPT Codex - 标准 | 0.1 | gpt-6-luna |
 | 34 | `jd14l2.auto-code.net` | $0.01 / $0.05 | 自营plus | 0.1 | gpt-6-luna |
 | 35 | `newapi.relayport17.asia` | $0.01 / $0.05 | 国产模型 | 0.1 | gpt-6-luna |

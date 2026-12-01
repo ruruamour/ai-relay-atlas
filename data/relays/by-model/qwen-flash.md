@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.011 | $0.011 / $0.11 | 1 | 阿里-官-key | qwen-flash |
 | 2 | `api.zyai.online` | ¥0.075 | $0.075 / $0.75 | 1 | mini | qwen-flash |
@@ -21,12 +21,12 @@
 | 9 | `tokensmind.ai` | ¥0.146 | $0.02 / $0.2 | 7.3 | default | qwen-flash |
 | 10 | `api.solov.cc` | ¥0.15 | $0.15 / $1.5 | 1 | Qwen-通义千问 | qwen-flash |
 | 11 | `azapi.com.cn` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 12 | `coneverse.com` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official | qwen-flash |
-| 13 | `infistar.ai` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official | qwen-flash |
+| 12 | `coneverse.com` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official (官转) | qwen-flash |
+| 13 | `infistar.ai` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official (官转) | qwen-flash |
 | 14 | `keypool.space` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
 | 15 | `mb.dmxapi.cn` | ¥0.15 | $0.03 / $0.3 | 5 | vip | qwen-flash |
 | 16 | `new.foxi-api.cn` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 17 | `onetoken.one` | ¥0.15 | $0.15 / $1.5 | 1 | 官方原生通道 | qwen-flash |
+| 17 | `onetoken.one` | ¥0.15 | $0.15 / $1.5 | 1 | 官方原生通道 (官转) | qwen-flash |
 | 18 | `xinsuanai.com` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
 | 19 | `www.tokenage.ai` | ¥0.1572 | $0.0215296 / $0.215299 | 7.3 | vip | qwen-flash |
 | 20 | `api.openlux.ai` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.15 / $1.5 | default | 1 | qwen-flash |
 | 2 | `aiyiwei.vip` | $0.15 / $1.5 | default | 1 | qwen-flash |

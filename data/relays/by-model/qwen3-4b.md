@@ -8,13 +8,13 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.zyai.online` | ¥0.15 | $0.15 / $1.5 | 1 | mini | qwen3-4b |
 | 2 | `new.gateway.icu` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen3-4b |
 | 3 | `gpt777.top` | ¥0.16 | $0.16 / $0.48 | 1 | opensource | qwen3-4b |
 | 4 | `aifast.site` | ¥0.18 | $0.18 / $0.72 | 1 | 国产文本 | qwen3-4b |
-| 5 | `platform.anyrouter.ai` | ¥0.18 | $0.18 / $1.8 | 1 | official_cn | qwen3-4b |
+| 5 | `platform.anyrouter.ai` | ¥0.18 | $0.18 / $1.8 | 1 | official_cn (官转) | qwen3-4b |
 | 6 | `go.sbgpt.site` | ¥0.21 | $0.21 / $0.21 | 1 | openai逆向 | qwen3-4b |
 | 7 | `api.aiskt.com` | ¥0.3 | $0.3 / $3 | 1 | default | qwen3-4b |
 | 8 | `api.hopeai.cc` | ¥0.3 | $0.3 / $0.3 | 1 | default | qwen3-4b |
@@ -35,12 +35,12 @@
 | 23 | `api.ai-gaochao.cn` | ¥1.095 | $0.15 / $1.5 | 7.3 | guo_chan | qwen3-4b |
 | 24 | `apius.shubiaobiao.cn` | ¥1.095 | $0.15 / $1.5 | 7.3 | guo_chan | qwen3-4b |
 | 25 | `hy88.my` | ¥1.314 | $0.18 / $1.8 | 7.3 | qwen | qwen3-4b |
-| 26 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise | qwen3-4b |
-| 27 | `yutoapi.com` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise | qwen3-4b |
+| 26 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise (官转) | qwen3-4b |
+| 27 | `yutoapi.com` | ¥2.1 | $2.1 / $8.4 | 1 | enterprise (官转) | qwen3-4b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aiapihub.cloud` | $0.3 / $1.2 | default | 1 | qwen3-4b |
 | 2 | `aiyiwei.vip` | $0.3 / $1.2 | default | 1 | qwen3-4b |

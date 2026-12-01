@@ -8,29 +8,29 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.14 | $0.14 / $0.21 | 1 | relay | deepseek-chat |
 | 2 | `otoken.pro` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-chat |
 | 3 | `apijing.com` | ¥0.2002 | $0.2002 / $0.8001 | 1 | default | deepseek/deepseek-chat |
 | 4 | `api.2slk.com` | ¥0.27 | $0.27 / $1.1 | 1 | 官转 | deepseek-chat |
-| 5 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $0.89 | 1 | OpenRouter官方线路 | deepseek/deepseek-chat |
+| 5 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $0.89 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-chat |
 | 6 | `chrisapivip.com` | ¥0.4 | $0.4 / $1.6 | 1 | default | deepseek-chat |
 | 7 | `llm-hub.top` | ¥0.4 | $0.4 / $0.8 | 1 | default | deepseek-chat |
 | 8 | `api.chatfire.cn` | ¥0.5 | $0.5 / $2 | 1 | OpenSource | deepseek-chat |
 | 9 | `gpt-api.soruxgpt.com` | ¥0.57 | $0.285 / $1.14 | 2 | vip | deepseek-chat |
 | 10 | `api.camel-hub.cn` | ¥0.6 | $0.75 / $1.125 | 0.8 | default | deepseek-chat |
 | 11 | `go.sbgpt.site` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-0.4 | deepseek-chat |
-| 12 | `api.wukong.support` | ¥0.81 | $0.81 / $0.81 | 1 | gemini官渠 | deepseek-chat |
+| 12 | `api.wukong.support` | ¥0.81 | $0.81 / $0.81 | 1 | gemini官渠 (官转) | deepseek-chat |
 | 13 | `test.yibuapi.com` | ¥0.81 | $0.54 / $0.54 | 1.5 | default | deepseek-chat |
 | 14 | `pianyitoken.com` | ¥0.8994 | $0.1232 / $0.2464 | 7.3 | deep官key | deepseek-chat |
 | 15 | `ai.tiantoken.com` | ¥0.9855 | $0.135 / $0.135 | 7.3 | 鹏宇默认 | deepseek-chat |
 | 16 | `aizex.top` | ¥1 | $1 / $0.5 | 1 | default | deepseek-chat |
 | 17 | `api.hopeai.cc` | ¥1 | $1 / $1 | 1 | default | deepseek-chat |
 | 18 | `api.qiqiai.top` | ¥1 | $0.5 / $2 | 2 | 国产模型系列 | deepseek-chat |
-| 19 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 | deepseek-chat |
+| 19 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-chat |
 | 20 | `kfcv50.link` | ¥1 | $1 / $4 | 1 | Domestic_act | deepseek-chat |
-| 21 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | az-L1 | deepseek-chat |
+| 21 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | az-L1 (AZ) | deepseek-chat |
 | 22 | `newapi.prorisehub.com` | ¥1 | $1 / $4 | 1 | 海外国产编程模 | deepseek-chat |
 | 23 | `newapi.tu-zi.com` | ¥1 | $1 / $4 | 1 | default | deepseek-chat |
 | 24 | `deeptranx.apiqik.com` | ¥1.04 | $1.04 / $4.16 | 1 | default | deepseek-chat |
@@ -54,18 +54,18 @@
 | 42 | `api.xhuoai.com` | ¥1.8 | $1.2 / $4.8 | 1.5 | deepseek | deepseek-chat |
 | 43 | `yun.v1api.cc` | ¥1.8 | $1.2 / $4.8 | 1.5 | deepseek | deepseek-chat |
 | 44 | `tokencraft.net` | ¥1.809 | $0.27 / $0.27 | 6.7 | default | deepseek-chat |
-| 45 | `ai2.qiqiai.top` | ¥1.84 | $0.252 / $0.504 | 7.3 | 官方合作渠道 | deepseek/deepseek-chat |
+| 45 | `ai2.qiqiai.top` | ¥1.84 | $0.252 / $0.504 | 7.3 | 官方合作渠道 (官转) | deepseek/deepseek-chat |
 | 46 | `or.mux.la` | ¥1.879 | $0.2574 / $1.0287 | 7.3 | default | deepseek/deepseek-chat |
-| 47 | `cn.gptapi.asia` | ¥1.89 | $1.89 / $2.835 | 1 | enterprise | deepseek-chat |
+| 47 | `cn.gptapi.asia` | ¥1.89 | $1.89 / $2.835 | 1 | enterprise (官转) | deepseek-chat |
 | 48 | `freegpt.tech` | ¥1.89 | $1.89 / $1.89 | 1 | default | deepseek-chat |
-| 49 | `yutoapi.com` | ¥1.89 | $1.89 / $2.835 | 1 | enterprise | deepseek-chat |
+| 49 | `yutoapi.com` | ¥1.89 | $1.89 / $2.835 | 1 | enterprise (官转) | deepseek-chat |
 | 50 | `api.voltai.one` | ¥1.971 | $0.27 / $1.09998 | 7.3 | default | deepseek-chat |
 
 > 另有 44 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.1route.dev` | $0.15 / $0.6 | DeepSeek 🐋 (OpenAI协议) | 0.5 | deepseek-chat |
 | 2 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-chat |

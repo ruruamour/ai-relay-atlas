@@ -8,12 +8,12 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apijing.com` | ¥0.02 | $0.02 / $0.03 | 1 | default | meta-llama/llama-3.1-8b-instruct |
-| 2 | `xiaoqie.xyz` | ¥0.02 | $0.02 / $0.04 | 1 | OpenRouter官方线路 | meta-llama/llama-3.1-8b-instruct |
+| 2 | `xiaoqie.xyz` | ¥0.02 | $0.02 / $0.04 | 1 | OpenRouter官方线路 (官转) | meta-llama/llama-3.1-8b-instruct |
 | 3 | `api.eido.top` | ¥0.06 | $0.06 / $0.18 | 1 | default | llama-3.1-8b-instruct |
-| 4 | `new.yunai.link` | ¥0.09 | $0.09 / $0.189 | 1 | azure03-0 | llama-3.1-8b-instruct |
+| 4 | `new.yunai.link` | ¥0.09 | $0.09 / $0.189 | 1 | azure03-0 (AZ) | llama-3.1-8b-instruct |
 | 5 | `api.bltcy.ai` | ¥0.1 | $0.1 / $0.15 | 1 | default | llama-3.1-8b-instruct |
 | 6 | `apilio.ai` | ¥0.1 | $0.1 / $0.15 | 1 | default | llama-3.1-8b-instruct |
 | 7 | `test-ssl.bltcy.ai` | ¥0.1 | $0.1 / $0.15 | 1 | default | llama-3.1-8b-instruct |
@@ -25,7 +25,7 @@
 | 13 | `botcf.com` | ¥0.201 | $0.201 / $0.3216 | 1 | 🚄openweight-fast | llama-3.1-8b-instruct |
 | 14 | `xn--15q04w3tg4kio0a.com` | ¥0.201 | $0.201 / $0.3216 | 1 | 🧺otheropenweight-mix | llama-3.1-8b-instruct |
 | 15 | `runapi.co` | ¥0.2025 | $0.03 / $0.045 | 6.75 | default | meta-llama/llama-3.1-8b-instruct |
-| 16 | `ai2.qiqiai.top` | ¥0.2628 | $0.036 / $0.09 | 7.3 | 官方合作渠道 | meta-llama/llama-3.1-8b-instruct |
+| 16 | `ai2.qiqiai.top` | ¥0.2628 | $0.036 / $0.09 | 7.3 | 官方合作渠道 (官转) | meta-llama/llama-3.1-8b-instruct |
 | 17 | `or.mux.la` | ¥0.365 | $0.05 / $0.08 | 7.3 | default | meta-llama/llama-3.1-8b-instruct |
 | 18 | `api.qinzhiai.com` | ¥0.511 | $0.07 / $0.14 | 7.3 | openrouter | meta-llama/llama-3.1-8b-instruct |
 | 19 | `llm.kagu.one` | ¥0.803 | $0.11 / $0.11 | 7.3 | 大杂烩 | llama-3.1-8b-instruct |
@@ -37,7 +37,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `officesai.top` | $0.0375 / $0.0375 | 基础普及通道 | 0.15 | meta/llama-3.1-8b-instruct |
 | 2 | `chat-api4.087654.xyz` | $0.05 / $0.05 | default | 2 | meta/llama-3.1-8b-instruct |

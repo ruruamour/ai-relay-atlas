@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `art.taluna.ai` | ¥5.32 | $5.32 / $0 | 1 | seedance | dreamina-seedance-2-0-fast-260128 |
 | 2 | `api.dogrouter.ai` | ¥5.6 | $5.6 / $5.6 | 1 | default | dreamina-seedance-2-0-fast-260128 |
@@ -16,7 +16,7 @@
 | 4 | `taluna.ai` | ¥5.6 | $5.6 / $0 | 1 | seedance2.0 | dreamina-seedance-2-0-fast-260128 |
 | 5 | `sub.666api.ai` | ¥24.09 | $3.3 / $3.3 | 7.3 | vip | dreamina-seedance-2-0-fast |
 | 6 | `nexaxis.ai` | ¥32.37 | $32.368 / $32.368 | 1 | Seedance2.0 | dreamina-seedance-2-0-fast-260128 |
-| 7 | `ccoo.ai` | ¥38.08 | $5.6 / $5.6 | 6.8 | Byteplus 官方 | dreamina-seedance-2-0-fast-260128 |
+| 7 | `ccoo.ai` | ¥38.08 | $5.6 / $5.6 | 6.8 | Byteplus 官方 (官转) | dreamina-seedance-2-0-fast-260128 |
 | 8 | `cn.sandbox.dogrouter.ai` | ¥40.88 | $5.6 / $5.6 | 7.3 | default | dreamina-seedance-2-0-fast-260128 |
 | 9 | `flynn.sandbox.dogrouter.ai` | ¥40.88 | $5.6 / $5.6 | 7.3 | default | dreamina-seedance-2-0-fast-260128 |
 | 10 | `sandbox.dogrouter.ai` | ¥40.88 | $5.6 / $5.6 | 7.3 | default | dreamina-seedance-2-0-fast-260128 |
@@ -25,12 +25,12 @@
 | 13 | `ucenter.beehears.com` | ¥44.8 | $44.8 / $44.8 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-fast-260128 |
 | 14 | `maisi-ai.com` | ¥286.2 | $39.2 / $39.2 | 7.3 | 视频分组 | dreamina-seedance-2-0-fast-260128 |
 | 15 | `m78.newapi.botcf.com` | ¥485.7 | $66.528 / $66.528 | 7.3 | 🎞️SeedDance-Fast-视频-BOTCF02(国外满血渠道可NSFW) | dreamina-seedance-2-0-fast-260128 |
-| 16 | `api.weytoken.com` | ¥572.3 | $78.4 / $78.4 | 7.3 | 企业视频分组 | dreamina-seedance-2-0-fast-260128 |
+| 16 | `api.weytoken.com` | ¥572.3 | $78.4 / $78.4 | 7.3 | 企业视频分组 (官转) | dreamina-seedance-2-0-fast-260128 |
 | 17 | `inferhub.net` | ¥2794 | $399.168 / $399.168 | 7 | default | dreamina-seedance-2-0-fast-260128 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.hy88.my` | $5.6 / $5.6 | seedance | 0.95 | dreamina-seedance-2-0-fast-260128 |
 

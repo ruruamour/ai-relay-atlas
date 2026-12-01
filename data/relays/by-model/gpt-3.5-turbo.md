@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `ymeng.cc` | ¥0.03 | $0.03 / $0.06 | 1 | 国模遥遥领先 | gpt-3.5-turbo |
 | 2 | `comput.chat` | ¥0.05 | $0.05 / $0.15 | 1 | default | gpt-3.5-turbo |
@@ -18,16 +18,16 @@
 | 6 | `monking.ai` | ¥0.175 | $0.175 / $0.35 | 1 | codex-Pro | gpt-3.5-turbo |
 | 7 | `aifast.site` | ¥0.2 | $0.2 / $0.4 | 1 | default | gpt-3.5-turbo |
 | 8 | `chrisapivip.com` | ¥0.2 | $0.2 / $0.6 | 1 | default | gpt-3.5-turbo |
-| 9 | `big.sbgpt.site` | ¥0.24 | $0.24 / $0.48 | 1 | az-0.4 | gpt-3.5-turbo |
+| 9 | `big.sbgpt.site` | ¥0.24 | $0.24 / $0.48 | 1 | az-0.4 (AZ) | gpt-3.5-turbo |
 | 10 | `go.sbgpt.site` | ¥0.24 | $0.24 / $0.48 | 1 | 无审核az-0.38 | gpt-3.5-turbo |
 | 11 | `api.xingnian.vip` | ¥0.25 | $0.25 / $0.75 | 1 | default | gpt-3.5-turbo |
 | 12 | `api.zyai.online` | ¥0.25 | $0.25 / $0.75 | 1 | mini | gpt-3.5-turbo-0125 |
 | 13 | `new.gateway.icu` | ¥0.25 | $0.25 / $0.5 | 1 | default | gpt-3.5-turbo-0125 |
 | 14 | `newapi.link` | ¥0.25 | $0.25 / $0.75 | 1 | default | gpt-3.5-turbo-0125 |
-| 15 | `azapi.com.cn` | ¥0.3 | $0.3 / $0.9 | 1 | Azure | gpt-3.5-turbo |
+| 15 | `azapi.com.cn` | ¥0.3 | $0.3 / $0.9 | 1 | Azure (AZ) | gpt-3.5-turbo |
 | 16 | `i-sh.v1api.cc` | ¥0.3 | $0.3 / $0.9 | 1 | deepseek | gpt-3.5-turbo |
 | 17 | `i.v1api.cc` | ¥0.3 | $0.3 / $0.9 | 1 | deepseek | gpt-3.5-turbo |
-| 18 | `pro.gemai.cc` | ¥0.35 | $0.35 / $0.7 | 1 | Azure All | gpt-3.5-turbo |
+| 18 | `pro.gemai.cc` | ¥0.35 | $0.35 / $0.7 | 1 | Azure All (AZ) | gpt-3.5-turbo |
 | 19 | `rockapi.ai` | ¥0.35 | $0.35 / $1.05 | 1 | 0.7x | gpt-3.5-turbo |
 | 20 | `api.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
 | 21 | `api.camel-hub.com` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
@@ -38,7 +38,7 @@
 | 26 | `opus.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
 | 27 | `test-ssl.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
 | 28 | `xh.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
-| 29 | `ai.soruxgpt.com` | ¥0.45 | $0.45 / $0.9 | 1 | azure-low | gpt-3.5-turbo-0125 |
+| 29 | `ai.soruxgpt.com` | ¥0.45 | $0.45 / $0.9 | 1 | azure-low (AZ) | gpt-3.5-turbo-0125 |
 | 30 | `cnapi.kksj.org` | ¥0.45 | $0.45 / $0.9 | 1 | default | gpt-3.5-turbo |
 | 31 | `ai.comfly.org` | ¥0.48 | $0.4 / $0.8 | 1.2 | vip | gpt-3.5-turbo |
 | 32 | `123api.co` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
@@ -51,12 +51,12 @@
 | 39 | `api.routeeasy.ai` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
 | 40 | `api.wanapis.com` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
 | 41 | `api.yourapi.cn` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
-| 42 | `api.yuboar.com` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI | gpt-3.5-turbo |
-| 43 | `deepkey.top` | ¥0.5 | $0.5 / $1.5 | 1 | gpt-azure | gpt-3.5-turbo |
+| 42 | `api.yuboar.com` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
+| 43 | `deepkey.top` | ¥0.5 | $0.5 / $1.5 | 1 | gpt-azure (AZ) | gpt-3.5-turbo |
 | 44 | `dn.v1api.cc` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
-| 45 | `goapi.gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure | gpt-3.5-turbo |
-| 46 | `gptimgaz.aiearth.dev` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI | gpt-3.5-turbo |
-| 47 | `gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure | gpt-3.5-turbo |
+| 45 | `goapi.gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
+| 46 | `gptimgaz.aiearth.dev` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
+| 47 | `gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
 | 48 | `kuaipao.ai` | ¥0.5 | $1.25 / $0.125 | 0.4 | default | gpt-3.5-turbo |
 | 49 | `new.yihubang.top` | ¥0.5 | $0.5 / $1.5 | 1 | GPT 中转 | gpt-3.5-turbo |
 | 50 | `newapi.tu-zi.com` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `s169.bjhuiqu.net` | $0.03 / $0.09 | pro | 0.06 | gpt-3.5-turbo |
 | 2 | `api.clawhud.com` | $0.05 / $0.15 | Nvidia | 0.1 | gpt-3.5-turbo |
@@ -73,7 +73,7 @@
 | 4 | `test-sub2.sjapi.top` | $0.075 / $0.225 | plus | 0.15 | gpt-3.5-turbo |
 | 5 | `aixhub.shop` | $0.085 / $0.255 | Codex 混合池子 | 0.17 | gpt-3.5-turbo |
 | 6 | `saletoken.org` | $0.1 / $0.3 | CODEX-pro | 0.2 | gpt-3.5-turbo |
-| 7 | `sub2api.hyl2api.com` | $0.1 / $0.3 | GPT  | 0.2 | gpt-3.5-turbo |
+| 7 | `sub2api.hyl2api.com` | $0.1 / $0.3 | GPT | 0.2 | gpt-3.5-turbo |
 | 8 | `new.984275579.xyz` | $0.115 / $0.345 | Codex-官KEY | 0.23 | gpt-3.5-turbo |
 | 9 | `api.geniuscoder.net` | $0.125 / $0.375 | gpt优惠 | 0.25 | gpt-3.5-turbo |
 | 10 | `supersubscribe689.com` | $0.25 / $0.75 | chatgpt美区版 | 0.5 | gpt-3.5-turbo |

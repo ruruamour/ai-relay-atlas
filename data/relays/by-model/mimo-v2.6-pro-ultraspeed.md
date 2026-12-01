@@ -8,20 +8,20 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥2.175 | $2.175 / $4.35 | 1 | 阿里-官-key | mimo-v2.6-pro-ultraspeed |
-| 2 | `xiaoqie.xyz` | ¥4.35 | $4.35 / $8.7 | 1 | OpenRouter官方线路 | xiaomi/mimo-v2.6-pro-ultraspeed |
+| 2 | `xiaoqie.xyz` | ¥4.35 | $4.35 / $8.7 | 1 | OpenRouter官方线路 (官转) | xiaomi/mimo-v2.6-pro-ultraspeed |
 | 3 | `comput.chat` | ¥7.5 | $7.5 / $7.5 | 1 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
 | 4 | `token101.site` | ¥12 | $12 / $24 | 1 | mimmo系列 | mimo-v2.6-pro-ultraspeed |
-| 5 | `slb-v1.api.fan` | ¥24 | $24 / $48 | 1 | mimo-officially | mimo-v2.6-pro-ultraspeed |
-| 6 | `www.packyapi.com` | ¥24 | $24 / $48 | 1 | mimo-officially | mimo-v2.6-pro-ultraspeed |
+| 5 | `slb-v1.api.fan` | ¥24 | $24 / $48 | 1 | mimo-officially (官转) | mimo-v2.6-pro-ultraspeed |
+| 6 | `www.packyapi.com` | ¥24 | $24 / $48 | 1 | mimo-officially (官转) | mimo-v2.6-pro-ultraspeed |
 | 7 | `ai.mowen.vip` | ¥29.08 | $4.35 / $8.7 | 6.68494 | default | mimo-v2.6-pro-ultraspeed |
 | 8 | `ai.amaxsmp.com` | ¥30 | $30 / $60 | 1 | 原厂直供 | mimo-v2.6-pro-ultraspeed |
-| 9 | `cn.gptapi.asia` | ¥30 | $30 / $60 | 1 | enterprise | mimo-v2.6-pro-ultraspeed |
-| 10 | `coneverse.com` | ¥30 | $30 / $60 | 1 | mimo-official | mimo-v2.6-pro-ultraspeed |
-| 11 | `infistar.ai` | ¥30 | $30 / $60 | 1 | mimo-official | mimo-v2.6-pro-ultraspeed |
-| 12 | `yutoapi.com` | ¥30 | $30 / $60 | 1 | enterprise | mimo-v2.6-pro-ultraspeed |
+| 9 | `cn.gptapi.asia` | ¥30 | $30 / $60 | 1 | enterprise (官转) | mimo-v2.6-pro-ultraspeed |
+| 10 | `coneverse.com` | ¥30 | $30 / $60 | 1 | mimo-official (官转) | mimo-v2.6-pro-ultraspeed |
+| 11 | `infistar.ai` | ¥30 | $30 / $60 | 1 | mimo-official (官转) | mimo-v2.6-pro-ultraspeed |
+| 12 | `yutoapi.com` | ¥30 | $30 / $60 | 1 | enterprise (官转) | mimo-v2.6-pro-ultraspeed |
 | 13 | `api.tokenrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
 | 14 | `crazyrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | mimo-v2.6-pro-ultraspeed |
 | 15 | `emoxia.meta-api.vip` | ¥45 | $150 / $300 | 0.3 | vip | mimo-v2.6-pro-ultraspeed |
@@ -32,7 +32,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.123uq.com` | $4.5 / $9 | 国产模型 | 0.15 | mimo-v2.6-pro-ultraspeed |
 | 2 | `nmzz.wonderful.edu.kg` | $12 / $24 | 国模官key | 0.4 | mimo-v2.6-pro-ultraspeed |

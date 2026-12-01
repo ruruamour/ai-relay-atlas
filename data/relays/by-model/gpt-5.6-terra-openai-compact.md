@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `allrouter.cc` | ¥0.106 | $0.106 / $0.636 | 1 | gpt | gpt-5.6-terra-openai-compact |
 | 2 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.96 | 1 | Codex-Plus-Pro 混池 | gpt-5.6-terra-openai-compact |
@@ -16,7 +16,7 @@
 | 4 | `mv88.cn` | ¥0.2 | $0.2 / $1.2 | 1 | Codex-Plus | gpt-5.6-terra-openai-compact |
 | 5 | `ai.whistlelads.com` | ¥0.24 | $0.24 / $1.44 | 1 | default | gpt-5.6-terra-openai-compact |
 | 6 | `dragtokens.com` | ¥0.3 | $0.3 / $1.8 | 1 | Codex 专用分组-Plus号池 | gpt-5.6-terra-openai-compact |
-| 7 | `ai.sofurry.cloud` | ¥0.32 | $0.32 / $1.6 | 1 | GPT 独立池+混合池  | gpt-5.6-terra-openai-compact |
+| 7 | `ai.sofurry.cloud` | ¥0.32 | $0.32 / $1.6 | 1 | GPT 独立池+混合池 | gpt-5.6-terra-openai-compact |
 | 8 | `linkapi.ai` | ¥0.4 | $0.4 / $2.4 | 1 | codex | gpt-5.6-terra-openai-compact |
 | 9 | `otterl.com` | ¥0.4 | $0.4 / $2.4 | 1 | Plus号池 | gpt-5.6-terra-openai-compact |
 | 10 | `api.xi-ai.cn` | ¥0.5 | $0.5 / $3 | 1 | gpt_codex_0 | gpt-5.6-terra-openai-compact |
@@ -27,7 +27,7 @@
 | 15 | `apilinkapp.top` | ¥0.625 | $0.625 / $5 | 1 | gpt 2-b | gpt-5.6-terra-openai-compact |
 | 16 | `api.78code.cc` | ¥0.7 | $0.7 / $5.6 | 1 | vip-1-codex-a | gpt-5.6-terra-openai-compact |
 | 17 | `222650156.xyz` | ¥1 | $1 / $6 | 1 | Codex Pro | gpt-5.6-terra-openai-compact |
-| 18 | `claudeaihub.cloud` | ¥1 | $1 / $6 | 1 | Cursor | gpt-5.6-terra-openai-compact |
+| 18 | `claudeaihub.cloud` | ¥1 | $1 / $6 | 1 | Cursor (逆向) | gpt-5.6-terra-openai-compact |
 | 19 | `to-relay.com` | ¥1.095 | $0.15 / $0.6 | 7.3 | GPT-PLUS | gpt-5.6-terra-openai-compact |
 | 20 | `superxihe.com` | ¥1.314 | $0.18 / $0.9 | 7.3 | gpt-6性价比 | gpt-5.6-terra-openai-compact |
 | 21 | `momoapi.shop` | ¥1.46 | $0.2 / $1.2 | 7.3 | default | gpt-5.6-terra-openai-compact |
@@ -42,7 +42,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `jinglin.cc` | $0.08 / $0.4 | image-2｜生图 | 0.02 | gpt-5.6-terra-openai-compact |
 | 2 | `sub.sixoner.com` | $0.2 / $1 | GPT005 | 0.05 | gpt-5.6-terra-openai-compact |

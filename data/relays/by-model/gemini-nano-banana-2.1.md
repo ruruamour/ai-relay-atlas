@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.banban.plus` | ¥0.008219 | $0.00821918 | 1 | Z 生图-gemini-as | gemini-nano-banana-2.1 |
 | 2 | `api.ciyuanshen.top` | ¥0.01 | $0.01 | 1 | 生图 | gemini-nano-banana-2.1 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `kimera.cc` | $0.0054 | gemini生图分组 | 0.09 | gemini-nano-banana-2.1 |
 | 2 | `tokai.cc` | $0.01 | Gemini-image | 0.1 | gemini-nano-banana-2.1 |
@@ -73,7 +73,7 @@
 | 4 | `kukuai.ai` | $0.0198529 | 线路7 - 推荐 | 1 | gemini-nano-banana-2.1 |
 | 5 | `apiai.fun` | $0.02 | Gemini【反重力】 | 0.25 | gemini-nano-banana-2.1 |
 | 6 | `app.yylx.io` | $0.02 | Gemini Nano Banana | 1 | gemini-nano-banana-2.1 |
-| 7 | `api.onemini.top` | $0.022 | Gemini-Antigravity | 0.22 | gemini-nano-banana-2.1 |
+| 7 | `api.onemini.top` | $0.022 | Gemini-Antigravity (逆向) | 0.22 | gemini-nano-banana-2.1 |
 | 8 | `api.apikl.ai` | $0.024 | Gemini【反重力】 | 0.3 | gemini-nano-banana-2.1 |
 | 9 | `nodeai.click` | $0.0336 | image2-原生4k | 1 | gemini-nano-banana-2.1 |
 | 10 | `www.97api.com` | $0.035 | 香蕉图形分组 | 1 | gemini-nano-banana-2.1 |

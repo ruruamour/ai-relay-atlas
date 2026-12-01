@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `newapi.prorisehub.com` | ¥0.4375 | $0.4375 / $3.5 | 1 | Ant-Gemini | gemini-2.5-pro-preview |
 | 2 | `chrisapivip.com` | ¥0.5 | $0.5 / $4 | 1 | default | gemini-2.5-pro-preview-03-25 |
@@ -27,7 +27,7 @@
 | 15 | `i.v1api.cc` | ¥1.25 | $1.25 / $10 | 1 | default | gemini-2.5-pro-preview-03-25 |
 | 16 | `n.lconai.com` | ¥1.25 | $1.25 / $10 | 1 | B1 | gemini-2.5-pro-preview-03-25 |
 | 17 | `www.micuapi.ai` | ¥1.25 | $1.25 / - | 1 | - | gemini-2.5-pro-preview-03-25 |
-| 18 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $10 | 1 | OpenRouter官方线路 | google/gemini-2.5-pro-preview |
+| 18 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $10 | 1 | OpenRouter官方线路 (官转) | google/gemini-2.5-pro-preview |
 | 19 | `apiai.shop` | ¥1.5 | $1.25 / $10 | 1.2 | default | gemini-2.5-pro-preview-03-25 |
 | 20 | `hiapi.online` | ¥1.625 | $1.625 / $13 | 1 | default | gemini-2.5-pro-preview-03-25 |
 | 21 | `api.xhuoai.com` | ¥1.875 | $1.25 / $10 | 1.5 | default | gemini-2.5-pro-preview-03-25 |
@@ -44,7 +44,7 @@
 | 32 | `ai.comfly.org` | ¥3 | $2.5 / $20 | 1.2 | gemini优质 | gemini-2.5-pro-preview-03-25 |
 | 33 | `ai.t8star.org` | ¥3.375 | $2.5 / $20 | 1.35 | gemini优质 | gemini-2.5-pro-preview-03-25 |
 | 34 | `api.ocoolai.com` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-preview-03-25 |
-| 35 | `api.wukong.support` | ¥3.75 | $3.75 / $30 | 1 | gemini官渠 | gemini-2.5-pro-preview-03-25 |
+| 35 | `api.wukong.support` | ¥3.75 | $3.75 / $30 | 1 | gemini官渠 (官转) | gemini-2.5-pro-preview-03-25 |
 | 36 | `ocool.cn` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-preview-03-25 |
 | 37 | `one.ooo.cool` | ¥3.75 | $3.75 / $30 | 1 | default | gemini-2.5-pro-preview-03-25 |
 | 38 | `webapi.xjai.cc` | ¥3.75 | $1.25 / $29.175 | 3 | default | gemini-2.5-pro-preview-05-06 |
@@ -54,8 +54,8 @@
 | 42 | `mgrouter.com` | ¥5.78 | $0.85 / $6.8 | 6.8 | Gemini-原厂稳定版-6.8折 | gemini-2.5-pro-preview-05-06 |
 | 43 | `hk.moleapi.com` | ¥8.5 | $1.25 / $8 | 6.8 | default | gemini-2.5-pro-preview |
 | 44 | `api.apib.ai` | ¥8.75 | $1.25 / $10 | 7 | - | gemini-2.5-pro-preview-03-25 |
-| 45 | `cn.gptapi.asia` | ¥8.82 | $8.82 / $70.56 | 1 | enterprise | gemini-2.5-pro-preview-05-06 |
-| 46 | `yutoapi.com` | ¥8.82 | $8.82 / $70.56 | 1 | enterprise | gemini-2.5-pro-preview-05-06 |
+| 45 | `cn.gptapi.asia` | ¥8.82 | $8.82 / $70.56 | 1 | enterprise (官转) | gemini-2.5-pro-preview-05-06 |
+| 46 | `yutoapi.com` | ¥8.82 | $8.82 / $70.56 | 1 | enterprise (官转) | gemini-2.5-pro-preview-05-06 |
 | 47 | `ai.nodeloc.com` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-preview-03-25 |
 | 48 | `aio-api-ssvip.aiearth.dev` | ¥9.125 | $1.25 / $10 | 7.3 | gemini | gemini-2.5-pro-preview-05-06 |
 | 49 | `api.bianxie.ai` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-preview-03-25 |
@@ -65,7 +65,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `coultra.blueshirtmap.com` | $1.25 / $10 | - | - | gemini-2.5-pro-preview |
 | 2 | `gemini.sillydream.top` | $1.25 / $10 | default | 1 | gemini-2.5-pro-preview-03-25 |

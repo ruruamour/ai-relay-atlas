@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `cf.modelflare.dev` | ¥0.02119 | $0.0211926 | 1 | Media | wan2.7-image |
 | 2 | `api.dogrouter.ai` | ¥0.03 | $0.03 | 1 | default | wan2.7-image |
@@ -17,7 +17,7 @@
 | 5 | `ai.mowen.vip` | ¥0.09157 | $0.0136986 | 6.68494 | default | wan2.7-image |
 | 6 | `api.zyai.online` | ¥0.12 | $0.12 | 1 | AaLI | wan2.7-image |
 | 7 | `kubernetes-apiqik-3006-api.apiqik.online` | ¥0.12 | $0.12 | 1 | aliyun | wan2.7-image |
-| 8 | `test-api.apiqik.online` | ¥0.1279 | $0.01827 | 7 | aliyun/official | wan2.7-image |
+| 8 | `test-api.apiqik.online` | ¥0.1279 | $0.01827 | 7 | aliyun/official (官转) | wan2.7-image |
 | 9 | `aizzz.vip` | ¥0.144 | $0.36 | 0.4 | China | wan2.7-image |
 | 10 | `kuaipao.ai` | ¥0.144 | $0.36 | 0.4 | China | wan2.7-image |
 | 11 | `api.lingyaai.cn` | ¥0.158 | $0.158 | 1 | 国产普惠·源力计划 | wan2.7-image |
@@ -53,7 +53,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `aichronos.xyz` | $0.12 | 国模 | 0.6 | wan2.7-image |
 | 2 | `choohub.net` | $0.13 | 生图 | 1 | wan2.7-image |

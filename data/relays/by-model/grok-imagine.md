@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `windapi.cc` | ¥0.0016 | $0.0016 | 1 | grok | grok-imagine |
 | 2 | `yinziapi.top` | ¥0.003 | $0.003 | 1 | grok稳定备用分组4 | grok-imagine |
@@ -30,11 +30,11 @@
 | 18 | `nianhuaapi.com` | ¥0.8 | $0.8 | 1 | Grok | grok-imagine |
 | 19 | `console.mirrorcoding.xyz` | ¥1.277 | $0.175 | 7.3 | XAI | grok-imagine |
 | 20 | `www.codextopapi.com` | ¥2.19 | $0.3 | 7.3 | grok | grok-imagine |
-| 21 | `code.mmkg.cloud` | ¥15 | $3 | 5 | 普通猫猫 | 官方-3-grok-imagine |
+| 21 | `code.mmkg.cloud` | ¥15 | $3 | 5 | 普通猫猫 (官转) | 官方-3-grok-imagine |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `sub.hotapi.top` | $0.0028 | grok heavy | 0.14 | grok-imagine |
 | 2 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine |

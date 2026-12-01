@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `daoxe.com` | ¥0.01545 | $0.015 / $0.025 | 1.03 | Grok | grok-3-mini-fast |
 | 2 | `model-probe.jbbtoken.cn` | ¥0.03 | $0.03 / $0.05 | 1 | 专用grok | grok-3-mini-fast |
@@ -24,11 +24,11 @@
 | 12 | `8s.hk` | ¥1.2 | $1.2 / $8.004 | 1 | 全模型自动 | grok-3-mini-fast |
 | 13 | `api.aialma.club` | ¥2.01 | $0.3 / $0.3 | 6.7 | default | grok-3-mini-fast |
 | 14 | `2coding.com` | ¥2.19 | $0.3 / $0.5 | 7.3 | grok | grok-3-mini-fast |
-| 15 | `api.ocoolai.com` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official | grok-3-mini-fast |
-| 16 | `ocool.cn` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official | grok-3-mini-fast |
-| 17 | `one.ooo.cool` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official | grok-3-mini-fast |
+| 15 | `api.ocoolai.com` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official (官转) | grok-3-mini-fast |
+| 16 | `ocool.cn` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official (官转) | grok-3-mini-fast |
+| 17 | `one.ooo.cool` | ¥3.78 | $3.78 / $25.2126 | 1 | claude_official (官转) | grok-3-mini-fast |
 | 18 | `hk.apitoken.ai` | ¥4.38 | $0.6 / $4 | 7.3 | bi | grok-3-mini-fast |
-| 19 | `hy88.my` | ¥4.38 | $0.6 / $4 | 7.3 | grok_official | grok-3-mini-fast |
+| 19 | `hy88.my` | ¥4.38 | $0.6 / $4 | 7.3 | grok_official (官转) | grok-3-mini-fast |
 | 20 | `ai.mowen.vip` | ¥8.356 | $1.25 / $2.5 | 6.68494 | default | grok-3-mini-fast |
 | 21 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-mini-fast |
 | 22 | `api.bianxieai.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-mini-fast |
@@ -40,7 +40,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.168box.xyz` | $0.048 / $0.32 | grok | 0.08 | grok-3-mini-fast |
 | 2 | `api.wopally.cn` | $0.054 / $0.36 | grok｜0.09x | 0.09 | grok-3-mini-fast |

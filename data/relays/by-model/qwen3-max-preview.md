@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `pay.magic666.top` | ¥1.434 | $1.434 / $8.22399 | 1 | 国产 | qwen3-max-preview |
 | 2 | `gpt-api.cc` | ¥1.75 | $1.75 / $7 | 1 | vip | qwen3-max-preview |
@@ -33,17 +33,17 @@
 | 21 | `api.aiskt.com` | ¥15 | $15 / $75 | 1 | default | qwen3-max-preview |
 | 22 | `kfcv50.link` | ¥15 | $15 / $60 | 1 | Domestic | qwen3-max-preview |
 | 23 | `n.lconai.com` | ¥15 | $15 / $60 | 1 | A2 | qwen3-max-preview |
-| 24 | `ai.38yun.cn` | ¥15.75 | $15.75 / $63 | 1 | 官方全系稳定渠道 | qwen3-max-preview |
+| 24 | `ai.38yun.cn` | ¥15.75 | $15.75 / $63 | 1 | 官方全系稳定渠道 (官转) | qwen3-max-preview |
 | 25 | `api.34ku.com` | ¥19.5 | $19.5 / $78 | 1 | default | qwen3-max-preview |
 | 26 | `ai.tiantoken.com` | ¥28.47 | $3.9 / $15.6 | 7.3 | 鹏宇国内模型1 | qwen3-max-preview |
 | 27 | `codeyy.top` | ¥43.8 | $6 / $24 | 7.3 | default | qwen3-max-preview |
 | 28 | `hy88.my` | ¥43.8 | $6 / $24 | 7.3 | qwen | qwen3-max-preview |
-| 29 | `cn.gptapi.asia` | ¥105 | $105 / $420 | 1 | enterprise | qwen3-max-preview |
-| 30 | `yutoapi.com` | ¥105 | $105 / $420 | 1 | enterprise | qwen3-max-preview |
+| 29 | `cn.gptapi.asia` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
+| 30 | `yutoapi.com` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `happyapi.org` | $1.75 / $7 | vip | 1 | qwen3-max-preview |
 | 2 | `aiapihub.cloud` | $6 / $24 | default | 1 | qwen3-max-preview |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `cortexlane.cloud` | ¥0.14 | $0.14 / $0.616 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | glm-5v-turbo |
 | 2 | `newapi.prorisehub.com` | ¥0.3521 | $0.3521 / $1.54924 | 1 | 海外国产编程模 | glm-5v-turbo |
@@ -17,7 +17,7 @@
 | 5 | `new.weilai.chat` | ¥1.12 | $1.12 / $4.16 | 1 | 国模 | glm-5v-turbo |
 | 6 | `apijing.com` | ¥1.2 | $1.2 / $4 | 1 | default | z-ai/glm-5v-turbo |
 | 7 | `easyrouter.io` | ¥1.2 | $1.2 / $4 | 1 | default | glm-5v-turbo |
-| 8 | `xiaoqie.xyz` | ¥1.2 | $1.2 / $4 | 1 | OpenRouter官方线路 | z-ai/glm-5v-turbo |
+| 8 | `xiaoqie.xyz` | ¥1.2 | $1.2 / $4 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5v-turbo |
 | 9 | `airouter.dev` | ¥2.405 | $0.36 / $1.2 | 6.68 | default | z-ai/glm-5v-turbo |
 | 10 | `api.zhengmi.org` | ¥4.38 | $0.6 / $2 | 7.3 | 国模分组 | glm-5v-turbo |
 | 11 | `hk.moleapi.com` | ¥4.964 | $0.73 / $3.2 | 6.8 | default | glm-5v-turbo |
@@ -31,7 +31,7 @@
 | 19 | `onetoken.link` | ¥8.76 | $1.2 / $4 | 7.3 | default | zai-org/GLM-5V-Turbo |
 | 20 | `or.mux.la` | ¥8.76 | $1.2 / $4 | 7.3 | default | z-ai/glm-5v-turbo |
 | 21 | `x.one-origin.ai` | ¥8.76 | $1.2 / $4 | 7.3 | Lynx-ALL | z-ai/glm-5v-turbo |
-| 22 | `ai2.qiqiai.top` | ¥9.54 | $1.3068 / $5.75028 | 7.3 | 官方合作渠道 | z-ai/glm-5v-turbo |
+| 22 | `ai2.qiqiai.top` | ¥9.54 | $1.3068 / $5.75028 | 7.3 | 官方合作渠道 (官转) | z-ai/glm-5v-turbo |
 | 23 | `api.tacklekey.com` | ¥13.48 | $1.84615 / $6.15385 | 7.3 | default | z-ai/glm-5v-turbo |
 | 24 | `www.hohoapi.com` | ¥13.65 | $4.55 / $20.02 | 3 | default | glm-5v-turbo |
 | 25 | `api.ifopen.ai` | ¥24.5 | $7 / $26 | 3.5 | default | glm-5v-turbo |
@@ -42,7 +42,7 @@
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.text168.com` | $0.15 / $0.48 | glm | 0.15 | glm-5v-turbo |
 | 2 | `api.inktandwkx.top` | $0.25 / $1.1 | 国模 | 0.05 | glm-5v-turbo |

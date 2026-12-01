@@ -8,14 +8,14 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `aiapibase.top` | ¥0.5 | $0.5 | 1 | default | sora-2-pro |
 | 2 | `newapi.zone` | ¥0.5 | $0.5 | 1 | gpt API | sora-2-pro |
 | 3 | `rockapi.ai` | ¥0.5 | $0.5 | 1 | default | sora-2-pro |
 | 4 | `www.aiu7.com` | ¥0.5 | $0.5 | 1 | 生图专用分组 | sora-2-pro |
 | 5 | `newapi.prorisehub.com` | ¥0.51 | $0.51 | 1 | default | sora-2-pro |
-| 6 | `gpt777.top` | ¥0.6 | $0.6 | 1 | Azure | sora-2-pro |
+| 6 | `gpt777.top` | ¥0.6 | $0.6 | 1 | Azure (AZ) | sora-2-pro |
 | 7 | `api.annyun.cn` | ¥0.8 | $0.8 | 1 | default | sora-2-pro |
 | 8 | `chrisapivip.com` | ¥0.9 | $0.9 | 1 | grok-video | sora-2-pro |
 | 9 | `api.qiqiai.top` | ¥1 | $0.5 | 2 | 微软 OpenAI 渠道 | sora-2-pro |
@@ -47,16 +47,16 @@
 | 35 | `to-relay.com` | ¥8.395 | $1.15 | 7.3 | AZ-GPT | sora-2-pro |
 | 36 | `test.yibuapi.com` | ¥10.35 | $6.9 | 1.5 | default | sora-2-pro |
 | 37 | `api.routeeasy.ai` | ¥10.8 | $10.8 | 1 | oai-官转-3.6-1116 | sora-2-pro |
-| 38 | `gptnb.ai` | ¥15.3 | $15.3 | 1 | official | sora-2-pro |
-| 39 | `goapi.gptnb.ai` | ¥20.7 | $20.7 | 1 | official | sora-2-pro |
-| 40 | `oneapi.gptnb.ai` | ¥20.7 | $20.7 | 1 | official | sora-2-pro |
+| 38 | `gptnb.ai` | ¥15.3 | $15.3 | 1 | official (官转) | sora-2-pro |
+| 39 | `goapi.gptnb.ai` | ¥20.7 | $20.7 | 1 | official (官转) | sora-2-pro |
+| 40 | `oneapi.gptnb.ai` | ¥20.7 | $20.7 | 1 | official (官转) | sora-2-pro |
 | 41 | `nbapi.net` | ¥26.28 | $3.6 | 7.3 | default | sora-2-pro-all |
 | 42 | `api.zyai.online` | ¥37.5 | $37.5 | 1 | guan | sora-2-pro |
 | 43 | `api2.4xapi.com` | ¥102.2 | $14 | 7.3 | GPT-OpenAI | sora-2-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `lobe.zen-ai.top` | $0.3 | momo | 1 | sora-2-pro |
 | 2 | `ai.juguang.chat` | $16.5 | default | 4 | sora-2-pro |

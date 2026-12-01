@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api9.bjhuiqu.net` | ¥0.0625 | $0.0625 / $0.125 | 1 | grok4.5 | grok-4.20-multi-agent-0309 |
 | 2 | `daoxe.com` | ¥0.06438 | $0.0625 / $0.125 | 1.03 | Grok | grok-4.20-multi-agent-0309 |
@@ -39,14 +39,14 @@
 | 27 | `sub2api.closeapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok | grok-4.20-multi-agent-0309 |
 | 28 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4.20-multi-agent-0309 |
 | 29 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $6 | 0.5 | default | grok-4.20-multi-agent-0309 |
-| 30 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official | grok-4.20-multi-agent-0309 |
+| 30 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
 | 31 | `api.xkj666.top` | ¥1.25 | $1.25 / $2.5 | 1 | GorkHeavy | grok-4.20-multi-agent-0309 |
 | 32 | `apijing.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | x-ai/grok-4.20-multi-agent |
 | 33 | `easymax.ai` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
 | 34 | `hk-api.shqbb.com` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
 | 35 | `otoken.pro` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
 | 36 | `wzw.pp.ua` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
-| 37 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $2.5 | 1 | OpenRouter官方线路 | x-ai/grok-4.20-multi-agent |
+| 37 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $2.5 | 1 | OpenRouter官方线路 (官转) | x-ai/grok-4.20-multi-agent |
 | 38 | `linkapi.ai` | ¥1.6 | $1.6 / $4.8 | 1 | Grok | grok-4.20-multi-agent-0309 |
 | 39 | `ioll.pp.ua` | ¥1.875 | $0.625 / $1.25 | 3 | grok专属喵 | grok-4.20-multi-agent-0309 |
 | 40 | `api.2slk.com` | ¥2 | $2 / $6 | 1 | 官转 | grok-4.20-multi-agent-0309 |
@@ -54,23 +54,23 @@
 | 42 | `anticode.cn` | ¥2.188 | $0.3125 / $0.625 | 7 | Grok | grok-4.20-multi-agent-0309 |
 | 43 | `chrisapivip.com` | ¥2.5 | $2.5 / $5 | 1 | grok | grok-4.20-multi-agent-0309 |
 | 44 | `airouter.dev` | ¥2.505 | $0.375 / $0.75 | 6.68 | default | x-ai/grok-4.20-multi-agent |
-| 45 | `api.inxk.com` | ¥2.625 | $0.375 / $0.75 | 7 | 【Grok】【官方 API】（按量计费） | grok-4.20-multi-agent-0309 |
-| 46 | `api.wxiai.com` | ¥2.75 | $2.75 / $5.5 | 1 | grok-official | grok-4.20-multi-agent-0309 |
+| 45 | `api.inxk.com` | ¥2.625 | $0.375 / $0.75 | 7 | 【Grok】【官方 API】（按量计费） (官转) | grok-4.20-multi-agent-0309 |
+| 46 | `api.wxiai.com` | ¥2.75 | $2.75 / $5.5 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
 | 47 | `ai.vale.xin` | ¥2.966 | $0.40625 / $0.8125 | 7.3 | vale-text | grok-4.20-multi-agent |
 | 48 | `api.wapq.cn` | ¥3.65 | $0.5 / $0.5 | 7.3 | default | [暴富]grok-4.20-multi-agent-0309 |
-| 49 | `kfcv50.link` | ¥4.75 | $4.75 / $9.5 | 1 | grok_official_Mzg= | grok-4.20-multi-agent-0309 |
+| 49 | `kfcv50.link` | ¥4.75 | $4.75 / $9.5 | 1 | grok_official_Mzg= (官转) | grok-4.20-multi-agent-0309 |
 | 50 | `poloai.top` | ¥5.625 | $5.625 / $11.25 | 1 | grok官key | grok-4.20-multi-agent-0309 |
 
 > 另有 39 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ 输入/输出 | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `nodeai.cc` | $0.0375 / $0.075 | Grok | 0.03 | grok-4.20-multi-agent-0309 |
 | 2 | `bbapi.ainivox.cn` | $0.0625 / $0.125 | Grok分组0.05 | 0.05 | grok-4.20-multi-agent-0309 |
 | 3 | `api.168box.xyz` | $0.1 / $0.2 | grok | 0.08 | grok-4.20-multi-agent-0309 |
-| 4 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry]  | 0.08 | grok-4.20-multi-agent-0309 |
+| 4 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry] | 0.08 | grok-4.20-multi-agent-0309 |
 | 5 | `sub.vcnovb.cn` | $0.1 / $0.3 | Grokk(下午会慢，老马不行) | 0.05 | grok-4.20-multi-agent-high |
 | 6 | `api.wopally.cn` | $0.1125 / $0.225 | grok｜0.09x | 0.09 | grok-4.20-multi-agent-0309 |
 | 7 | `newapi.relayport17.asia` | $0.1125 / $0.225 | 不降智分组 | 0.09 | grok-4.20-multi-agent-0309 |
@@ -87,13 +87,13 @@
 | 18 | `linfengx.xyz` | $0.1875 / $0.375 | grok | 0.15 | grok-4.20-multi-agent-0309 |
 | 19 | `modelport.link` | $0.1875 / $0.375 | GrokHeavy-标准 | 0.15 | grok-4.20-multi-agent-0309 |
 | 20 | `poolai.chat` | $0.2125 / $0.425 | grok heavy | 0.17 | grok-4.20-multi-agent-0309 |
-| 21 | `ai.bayunzi.shop` | $0.225 / $0.45 | Grok-Ultra【企业】 | 0.18 | grok-4.20-multi-agent-0309 |
+| 21 | `ai.bayunzi.shop` | $0.225 / $0.45 | Grok-Ultra【企业】 (官转) | 0.18 | grok-4.20-multi-agent-0309 |
 | 22 | `api.apikl.ai` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.20-multi-agent-0309 |
 | 23 | `apiai.fun` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.20-multi-agent-0309 |
 | 24 | `gptcodex.top` | $0.225 / $0.45 | Grok-Heavy | 0.18 | grok-4.20-multi-agent-0309 |
 | 25 | `loveapi.top` | $0.2375 / $0.475 | Grok 0.19 super heavy | 0.19 | grok-4.20-multi-agent-0309 |
 | 26 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-4.20-multi-agent |
-| 27 | `88.scxai.top` | $0.25 / $0.5 | Grok-Heavy  | 0.2 | grok-4.20-multi-agent-0309 |
+| 27 | `88.scxai.top` | $0.25 / $0.5 | Grok-Heavy | 0.2 | grok-4.20-multi-agent-0309 |
 | 28 | `api-ap.onemini.top` | $0.25 / $0.5 | Grok-Heavy[满血不降智] | 0.2 | grok-4.20-multi-agent-0309 |
 | 29 | `api.bingoapi.top` | $0.25 / $0.5 | grok （heavy）稳定可用 | 0.2 | grok-4.20-multi-agent-0309 |
 | 30 | `api.hpeak.net` | $0.25 / $0.5 | Grok - heavy | 0.2 | grok-4.20-multi-agent-0309 |
@@ -103,7 +103,7 @@
 | 34 | `llmp.cc` | $0.25 / $0.5 | SuperGrok 0.2倍率 | 0.2 | grok-4.20-multi-agent-0309 |
 | 35 | `sub.pikaqiu.shop` | $0.25 / $0.5 | grok订阅 | 0.2 | grok-4.20-multi-agent-0309 |
 | 36 | `sub2api.luchikey.com` | $0.25 / $0.5 | SuperGrok Heavy | 0.2 | grok-4.20-multi-agent-0309 |
-| 37 | `supersubscribe689.com` | $0.25 / $0.5 | Grok  | 0.2 | grok-4.20-multi-agent-0309 |
+| 37 | `supersubscribe689.com` | $0.25 / $0.5 | Grok | 0.2 | grok-4.20-multi-agent-0309 |
 | 38 | `api.milesai.pro` | $0.2625 / $0.525 | SuperGrok | 0.21 | grok-4.20-multi-agent-0309 |
 | 39 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-multi-agent-0309 |
 | 40 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-multi-agent-0309 |

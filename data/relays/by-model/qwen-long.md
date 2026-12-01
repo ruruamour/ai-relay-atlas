@@ -8,25 +8,25 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.07143 | $0.0714286 / $0.285714 | 1 | default | qwen-long |
-| 2 | `goapi.gptnb.ai` | ¥0.2004 | $0.2004 / $0.8016 | 1 | cn_official | qwen-long |
-| 3 | `gptnb.ai` | ¥0.2004 | $0.2004 / $0.8016 | 1 | cn_official | qwen-long |
+| 2 | `goapi.gptnb.ai` | ¥0.2004 | $0.2004 / $0.8016 | 1 | cn_official (官转) | qwen-long |
+| 3 | `gptnb.ai` | ¥0.2004 | $0.2004 / $0.8016 | 1 | cn_official (官转) | qwen-long |
 | 4 | `oneapi.gptnb.ai` | ¥0.2004 | $0.2004 / $0.8016 | 1 | CN_discount | qwen-long |
 | 5 | `ai.mowen.vip` | ¥0.2497 | $0.037354 / $0.149416 | 6.68494 | default | qwen-long |
 | 6 | `api.zyai.online` | ¥0.25 | $0.25 / $1 | 1 | mini | qwen-long |
 | 7 | `newapi.prorisehub.com` | ¥0.25 | $0.25 / $1 | 1 | 海外国产编程模 | qwen-long |
 | 8 | `mb.dmxapi.cn` | ¥0.3 | $0.06 / $0.24 | 5 | default | qwen-long |
-| 9 | `platform.anyrouter.ai` | ¥0.3 | $0.3 / $1.2 | 1 | official_cn | qwen-long |
+| 9 | `platform.anyrouter.ai` | ¥0.3 | $0.3 / $1.2 | 1 | official_cn (官转) | qwen-long |
 | 10 | `rockapi.ai` | ¥0.35 | $0.35 / $1.4 | 1 | 0.7x | qwen-long |
 | 11 | `gpt777.top` | ¥0.4 | $0.4 / $1.6 | 1 | opensource | qwen-long |
 | 12 | `api.ifopen.ai` | ¥0.455 | $0.13 / $0.52 | 3.5 | 通用大模型 | qwen-long |
 | 13 | `api2.aigcbest.top` | ¥0.455 | $0.13 / $0.52 | 3.5 | 通用大模型 | qwen-long |
 | 14 | `api.apiyi.com` | ¥0.49 | $0.07 / $0.28 | 7 | default | qwen-long |
 | 15 | `api.aiskt.com` | ¥0.5 | $0.5 / $2 | 1 | default | qwen-long |
-| 16 | `coneverse.com` | ¥0.5 | $0.5 / $2 | 1 | qwen-official | qwen-long-latest |
-| 17 | `infistar.ai` | ¥0.5 | $0.5 / $2 | 1 | qwen-official | qwen-long-latest |
+| 16 | `coneverse.com` | ¥0.5 | $0.5 / $2 | 1 | qwen-official (官转) | qwen-long-latest |
+| 17 | `infistar.ai` | ¥0.5 | $0.5 / $2 | 1 | qwen-official (官转) | qwen-long-latest |
 | 18 | `kfcv50.link` | ¥0.5 | $0.5 / $2 | 1 | Domestic | qwen-long |
 | 19 | `n.lconai.com` | ¥0.5 | $0.5 / $2 | 1 | A2 | qwen-long |
 | 20 | `api.laozhang.ai` | ¥0.5 | $0.0714286 / $0.285714 | 7 | default | qwen-long |

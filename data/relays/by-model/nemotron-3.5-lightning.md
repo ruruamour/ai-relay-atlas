@@ -8,9 +8,9 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `xiaoqie.xyz` | ¥0.07 | $0.07 / $0.2 | 1 | OpenRouter官方线路 | nvidia/nemotron-3.5-lightning |
+| 1 | `xiaoqie.xyz` | ¥0.07 | $0.07 / $0.2 | 1 | OpenRouter官方线路 (官转) | nvidia/nemotron-3.5-lightning |
 | 2 | `ai.lfree.org` | ¥0.0876 | $0.012 / $0.021 | 7.3 | default | nemotron-3.5-lightning |
 | 3 | `botcf.com` | ¥0.2412 | $0.2412 / $0.6432 | 1 | 🚄openweight-fast | nemotron-3.5-lightning |
 | 4 | `xn--15q04w3tg4kio0a.com` | ¥0.2412 | $0.2412 / $0.6432 | 1 | 🚄openweight-fast | nemotron-3.5-lightning |

@@ -8,7 +8,7 @@
 
 实付 = 名义价 × 充值价（元 / 1 美元额度）。
 
-| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组 | 原始模型名 |
+| # | 站点 | 实付 ¥ | 名义 $ | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.ifopen.ai` | ¥0.273 | $0.078 | 3.5 | 通用大模型 | wan2.6-i2v-flash |
 | 2 | `api2.aigcbest.top` | ¥0.273 | $0.078 | 3.5 | 通用大模型 | wan2.6-i2v-flash |
@@ -16,15 +16,15 @@
 | 4 | `supertoken.pro` | ¥0.3 | $0.0411 | 7.3 | 万象 | wan2.6-i2v-flash |
 | 5 | `api.bianxie.ai` | ¥0.365 | $0.05 | 7.3 | default | wan2.6-i2v-flash |
 | 6 | `api.bianxieai.com` | ¥0.365 | $0.05 | 7.3 | default | wan2.6-i2v-flash |
-| 7 | `test-api.apiqik.online` | ¥0.3779 | $0.053991 | 7 | aliyun/official | wan2.6-i2v-flash |
-| 8 | `cn.gptapi.asia` | ¥0.5787 | $0.578704 | 1 | enterprise | wan2.6-i2v-flash |
-| 9 | `yutoapi.com` | ¥0.5787 | $0.578704 | 1 | enterprise | wan2.6-i2v-flash |
+| 7 | `test-api.apiqik.online` | ¥0.3779 | $0.053991 | 7 | aliyun/official (官转) | wan2.6-i2v-flash |
+| 8 | `cn.gptapi.asia` | ¥0.5787 | $0.578704 | 1 | enterprise (官转) | wan2.6-i2v-flash |
+| 9 | `yutoapi.com` | ¥0.5787 | $0.578704 | 1 | enterprise (官转) | wan2.6-i2v-flash |
 | 10 | `kubernetes-test-api.apiqik.online` | ¥0.6256 | $0.0857 | 7.3 | default | wan2.6-i2v-flash |
 | 11 | `www.hohoapi.com` | ¥1.17 | $0.39 | 3 | default | wan2.6-i2v-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
-| # | 站点 | 名义 $ | 分组 | 倍率 | 原始模型名 |
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.gpt666claude.top` | $0.5 | default | 1 | wan2.6-i2v-flash |
 | 2 | `api.token173.net` | $0.5 | default | 1 | wan2.6-i2v-flash |
