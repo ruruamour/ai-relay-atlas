@@ -1,6 +1,6 @@
 # codex-auto-review
 
-> 1181 站提供 · 正常价 680 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（528 站公开充值价） · 推算，未对账
+> 1183 站提供 · 正常价 681 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（529 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.4 | 1 | 🆙 GPT - Codex | codex-auto-review |
 | 38 | `zl.yyapi.cloud` | ¥0.1 | $0.1 / $1.2 | 1 | codex-plus | codex-auto-review |
 | 39 | `code.aigcpro.org` | ¥0.1125 | $0.1125 / $0.675 | 1 | gpt混池 | codex-auto-review |
-| 40 | `orange-ai.online` | ¥0.12 | $0.12 / $0.72 | 1 | 🍊-GPT-Sale (0.06-0.1) | codex-auto-review |
-| 41 | `ai.711ev.com` | ¥0.1275 | $0.1275 / $0.765 | 1 | 【GPT】Plus号池-稳定 | codex-auto-review |
-| 42 | `apibasis.com` | ¥0.1313 | $0.13125 / $1.05 | 1 | GPT 优惠 | codex-auto-review |
-| 43 | `freegiand.com` | ¥0.14 | $0.14 / $1.12 | 1 | GPTPlus | codex-auto-review |
-| 44 | `api.staryears.net` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro[不允许破限] | codex-auto-review |
-| 45 | `www.ggwk1.online` | ¥0.15 | $0.15 / $1.2 | 1 | codex分组 | codex-auto-review |
-| 46 | `zen-ai.top` | ¥0.15 | $0.15 / $0.9 | 1 | codex | codex-auto-review |
-| 47 | `api.tokenbits.net` | ¥0.16 | $0.16 / $2.4 | 1 | codex-plus | codex-auto-review |
-| 48 | `moyuu.cc` | ¥0.1625 | $0.1625 / $0.975 | 1 | codex_1111 | codex-auto-review |
-| 49 | `yetoken.vip` | ¥0.175 | $0.175 / $1.05 | 1 | E2-标准组 | codex-auto-review |
-| 50 | `api.muzeai.top` | ¥0.18 | $0.18 / $1.08 | 1 | codex_pro | codex-auto-review |
+| 40 | `api.yisama.asia` | ¥0.12 | $0.12 / $0.72 | 1 | 稳定gpt_plus | codex-auto-review |
+| 41 | `orange-ai.online` | ¥0.12 | $0.12 / $0.72 | 1 | 🍊-GPT-Sale (0.06-0.1) | codex-auto-review |
+| 42 | `ai.711ev.com` | ¥0.1275 | $0.1275 / $0.765 | 1 | 【GPT】Plus号池-稳定 | codex-auto-review |
+| 43 | `apibasis.com` | ¥0.1313 | $0.13125 / $1.05 | 1 | GPT 优惠 | codex-auto-review |
+| 44 | `freegiand.com` | ¥0.14 | $0.14 / $1.12 | 1 | GPTPlus | codex-auto-review |
+| 45 | `api.staryears.net` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro[不允许破限] | codex-auto-review |
+| 46 | `www.ggwk1.online` | ¥0.15 | $0.15 / $1.2 | 1 | codex分组 | codex-auto-review |
+| 47 | `zen-ai.top` | ¥0.15 | $0.15 / $0.9 | 1 | codex | codex-auto-review |
+| 48 | `api.tokenbits.net` | ¥0.16 | $0.16 / $2.4 | 1 | codex-plus | codex-auto-review |
+| 49 | `moyuu.cc` | ¥0.1625 | $0.1625 / $0.975 | 1 | codex_1111 | codex-auto-review |
+| 50 | `yetoken.vip` | ¥0.175 | $0.175 / $1.05 | 1 | E2-标准组 | codex-auto-review |
 
-> 另有 478 站未列出。
+> 另有 479 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 102 站未列出。
 
-> 501 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 502 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

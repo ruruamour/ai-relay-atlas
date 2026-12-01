@@ -1,6 +1,6 @@
 # minimax-m3.1-flash
 
-> 431 站提供 · 正常价 236 站 · 名义中位价 **$0.149395**/1M 输入 · 实付中位价 **¥0.4665**/1M 输入（185 站公开充值价） · 推算，未对账
+> 432 站提供 · 正常价 237 站 · 名义中位价 **$0.149395**/1M 输入 · 实付中位价 **¥0.459**/1M 输入（186 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `ikik.net` | ¥0.1 | $0.1 / $0.4 | 1 | 1折 | minimax-m3.1-flash |
 | 11 | `infinityrouter.dev` | ¥0.1 | $0.1 / $0.5 | 1 | max | minimax-m3.1-flash |
 | 12 | `cn.gptapi.asia` | ¥0.12 | $0.12 / $0.48 | 1 | default | minimax-m3.1-flash |
-| 13 | `pro.auroai.icu` | ¥0.12 | $0.12 / $0.48 | 1 | 012 | minimax-m3.1-flash |
-| 14 | `yutoapi.com` | ¥0.12 | $0.12 / $0.48 | 1 | default | minimax-m3.1-flash |
-| 15 | `www.kamiapi.top` | ¥0.134 | $0.134 / $0.536 | 1 | 国模分组 | minimax-m3.1-flash |
-| 16 | `ai.yanproxy.link` | ¥0.146 | $0.02 / $0.08 | 7.3 | official (官转) | minimax-m3.1-flash |
-| 17 | `coneverse.com` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
-| 18 | `infistar.ai` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
-| 19 | `dragon3api.com` | ¥0.15 | $0.15 / $0.6 | 1 | 国模 | minimax-m3.1-flash |
-| 20 | `newapi.ailyyzdk.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | 国模0.15 | minimax-m3.1-flash |
-| 21 | `www.xpivot.top` | ¥0.15 | $0.15 / $0.6 | 1 | 国模二梯队 | minimax-m3.1-flash |
-| 22 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3.1-flash |
-| 23 | `jiugx.com` | ¥0.165 | $0.165 / $0.66 | 1 | Minimax M3 | MiniMax-M3.1-Flash |
-| 24 | `token123.cfd` | ¥0.1825 | $0.025 / $0.125 | 7.3 | 国模分组 | minimax-m3.1-flash |
-| 25 | `ahei.asia` | ¥0.2 | $0.2 / $0.8 | 1 | 国产之光 | minimax-m3.1-flash |
-| 26 | `api.xctokens.com` | ¥0.2 | $0.2 / $0.8 | 1 | 国产稳定组渠道2【推荐】 | minimax-m3.1-flash |
-| 27 | `api9.bjhuiqu.net` | ¥0.2 | $0.2 / $0.8 | 1 | 国模特供 | minimax-m3.1-flash |
-| 28 | `aruhub.com` | ¥0.2 | $0.2 / $0.8 | 1 | 国模分组 | minimax-m3.1-flash |
-| 29 | `pipio.io` | ¥0.2 | $0.2 / $0.8 | 1 | 国模 | minimax-m3.1-flash |
-| 30 | `tok.sonetto.top` | ¥0.2 | $0.2 / $0.8 | 1 | 按量计费大杂烩 | minimax-m3.1-flash |
-| 31 | `ai.hebox.net` | ¥0.2081 | $0.0285 / $0.114 | 7.3 | 订阅_专属 | minimax-m3.1-flash |
-| 32 | `beehears.com` | ¥0.25 | $0.25 / $1 | 1 | 🇨🇳 Made in China | minimax-m3.1-flash |
-| 33 | `ucenter.beehears.com` | ¥0.25 | $0.25 / $1 | 1 | 🇨🇳 Made in China | minimax-m3.1-flash |
-| 34 | `codeworksta.com` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
-| 35 | `codex101.cf-cdn.site` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
-| 36 | `new-cdn.dg8.site` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
-| 37 | `kfcv50.link` | ¥0.3 | $0.3 / $1.2 | 1 | minimax_act_03 | MiniMax-M3.1-Flash |
-| 38 | `ooioo.work` | ¥0.3 | $0.3 / $1.2 | 1 | 国产模型-余额 | minimax-m3.1-flash |
-| 39 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3.1-flash |
-| 40 | `wolfai.top` | ¥0.3 | $0.15 / $0.6 | 2 | DeepSeek | minimax-m3.1-flash |
-| 41 | `www.nexotoken.net` | ¥0.3 | $0.3 / $1.2 | 1 | 国产优选 | minimax-m3.1-flash |
-| 42 | `api.openlux.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 43 | `api.relayrouter.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 44 | `openlux.zhongzhuan.chat` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 45 | `fishxcode.com` | ¥0.327 | $0.327 / $1.308 | 1 | tencent-china | minimax-m3.1-flash |
-| 46 | `api.arithcore.com` | ¥0.33 | $0.33 / $1.32 | 1 | 国模分组全有 | MiniMax-M3.1-Flash |
-| 47 | `4zapi.com` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 48 | `aiopus.top` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 49 | `aipipe.site` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 50 | `api.anthropicricardo.club` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 13 | `otterapi.top` | ¥0.12 | $0.12 / $0.48 | 1 | 国模合集-高质量-高稳（0.12倍率） | minimax-m3.1-flash |
+| 14 | `pro.auroai.icu` | ¥0.12 | $0.12 / $0.48 | 1 | 012 | minimax-m3.1-flash |
+| 15 | `yutoapi.com` | ¥0.12 | $0.12 / $0.48 | 1 | default | minimax-m3.1-flash |
+| 16 | `www.kamiapi.top` | ¥0.134 | $0.134 / $0.536 | 1 | 国模分组 | minimax-m3.1-flash |
+| 17 | `ai.yanproxy.link` | ¥0.146 | $0.02 / $0.08 | 7.3 | official (官转) | minimax-m3.1-flash |
+| 18 | `coneverse.com` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
+| 19 | `infistar.ai` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
+| 20 | `dragon3api.com` | ¥0.15 | $0.15 / $0.6 | 1 | 国模 | minimax-m3.1-flash |
+| 21 | `newapi.ailyyzdk.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | 国模0.15 | minimax-m3.1-flash |
+| 22 | `www.xpivot.top` | ¥0.15 | $0.15 / $0.6 | 1 | 国模二梯队 | minimax-m3.1-flash |
+| 23 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3.1-flash |
+| 24 | `jiugx.com` | ¥0.165 | $0.165 / $0.66 | 1 | Minimax M3 | MiniMax-M3.1-Flash |
+| 25 | `token123.cfd` | ¥0.1825 | $0.025 / $0.125 | 7.3 | 国模分组 | minimax-m3.1-flash |
+| 26 | `ahei.asia` | ¥0.2 | $0.2 / $0.8 | 1 | 国产之光 | minimax-m3.1-flash |
+| 27 | `api.xctokens.com` | ¥0.2 | $0.2 / $0.8 | 1 | 国产稳定组渠道2【推荐】 | minimax-m3.1-flash |
+| 28 | `api9.bjhuiqu.net` | ¥0.2 | $0.2 / $0.8 | 1 | 国模特供 | minimax-m3.1-flash |
+| 29 | `aruhub.com` | ¥0.2 | $0.2 / $0.8 | 1 | 国模分组 | minimax-m3.1-flash |
+| 30 | `pipio.io` | ¥0.2 | $0.2 / $0.8 | 1 | 国模 | minimax-m3.1-flash |
+| 31 | `tok.sonetto.top` | ¥0.2 | $0.2 / $0.8 | 1 | 按量计费大杂烩 | minimax-m3.1-flash |
+| 32 | `ai.hebox.net` | ¥0.2081 | $0.0285 / $0.114 | 7.3 | 订阅_专属 | minimax-m3.1-flash |
+| 33 | `beehears.com` | ¥0.25 | $0.25 / $1 | 1 | 🇨🇳 Made in China | minimax-m3.1-flash |
+| 34 | `ucenter.beehears.com` | ¥0.25 | $0.25 / $1 | 1 | 🇨🇳 Made in China | minimax-m3.1-flash |
+| 35 | `codeworksta.com` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
+| 36 | `codex101.cf-cdn.site` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
+| 37 | `new-cdn.dg8.site` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
+| 38 | `kfcv50.link` | ¥0.3 | $0.3 / $1.2 | 1 | minimax_act_03 | MiniMax-M3.1-Flash |
+| 39 | `ooioo.work` | ¥0.3 | $0.3 / $1.2 | 1 | 国产模型-余额 | minimax-m3.1-flash |
+| 40 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3.1-flash |
+| 41 | `wolfai.top` | ¥0.3 | $0.15 / $0.6 | 2 | DeepSeek | minimax-m3.1-flash |
+| 42 | `www.nexotoken.net` | ¥0.3 | $0.3 / $1.2 | 1 | 国产优选 | minimax-m3.1-flash |
+| 43 | `api.openlux.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 44 | `api.relayrouter.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 45 | `openlux.zhongzhuan.chat` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 46 | `fishxcode.com` | ¥0.327 | $0.327 / $1.308 | 1 | tencent-china | minimax-m3.1-flash |
+| 47 | `api.arithcore.com` | ¥0.33 | $0.33 / $1.32 | 1 | 国模分组全有 | MiniMax-M3.1-Flash |
+| 48 | `4zapi.com` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 49 | `aiopus.top` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 50 | `aipipe.site` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
 
-> 另有 135 站未列出。
+> 另有 136 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

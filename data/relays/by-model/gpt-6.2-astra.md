@@ -1,6 +1,6 @@
 # gpt-6.2-astra
 
-> 1098 站提供 · 正常价 480 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.313**/1M 输入（338 站公开充值价） · 推算，未对账
+> 1100 站提供 · 正常价 481 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.302**/1M 输入（339 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
 | 45 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
 | 46 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
-| 47 | `tbtk.asia` | ¥0.96 | $0.96 / $4.8 | 1 | GPT-plus | gpt-6.2-astra |
-| 48 | `www.onetopai.com` | ¥0.96 | $0.96 / $4.8 | 1 | default | gpt-6.2-astra |
-| 49 | `c.937ai.chat` | ¥1 | $1 / $6 | 1 | GPT Pro | gpt-6.2-astra |
-| 50 | `openkun.xyz` | ¥1 | $1 / $5 | 1 | Codex 官key | gpt-6.2-astra |
+| 47 | `api.yisama.asia` | ¥0.96 | $0.96 / $4.8 | 1 | 稳定gpt_plus | gpt-6.2-astra |
+| 48 | `tbtk.asia` | ¥0.96 | $0.96 / $4.8 | 1 | GPT-plus | gpt-6.2-astra |
+| 49 | `www.onetopai.com` | ¥0.96 | $0.96 / $4.8 | 1 | default | gpt-6.2-astra |
+| 50 | `c.937ai.chat` | ¥1 | $1 / $6 | 1 | GPT Pro | gpt-6.2-astra |
 
-> 另有 288 站未列出。
+> 另有 289 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 92 站未列出。
 
-> 618 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 619 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,5 +1,5 @@
 domain,score,flags,worst_pct,examples
-ai.hebox.net,29.5,20,0.0,glm-5 $0.00001 vs 中位 $1.5875（0.00%） | gemini-4-argon $0.0000075 vs 中位 $1.09（0.00%） | kimi-k3 $0.00003 vs 中位 $4（0.00%）
+ai.hebox.net,29.5,20,0.0,glm-5 $0.00001 vs 中位 $1.5875（0.00%） | gemini-4-argon $0.0000075 vs 中位 $1.1（0.00%） | kimi-k3 $0.00003 vs 中位 $4（0.00%）
 api520.pro,22.5,15,0.06,deepseek-v4-pro $0.0009108 vs 中位 $1.575（0.06%） | gpt-5.6-terra $0.0004312 vs 中位 $0.6（0.07%） | gemini-3.1-pro-preview $0.0015 vs 中位 $1.99705（0.08%）
 api522.pro,22.5,15,0.06,deepseek-v4-pro $0.0009108 vs 中位 $1.575（0.06%） | gpt-5.6-terra $0.0004312 vs 中位 $0.6（0.07%） | gemini-3.1-pro-preview $0.0015 vs 中位 $1.99705（0.08%）
 kukuai.ai,21.0,21,1.15,glm-5.2 $0.022932 vs 中位 $2（1.15%） | kimi-k3 $0.102245 vs 中位 $4（2.56%） | glm-5.3 $0.042685 vs 中位 $1.6（2.67%）
@@ -25,13 +25,13 @@ llmhub.ltd,9.0,9,4.0,grok-4.5 $0.02 vs 中位 $0.5（4.00%） | grok-4.6 $0.02 v
 aineapi.com,9.0,9,4.4,claude-sonnet-5-5 $0.044 vs 中位 $1（4.40%） | claude-opus-4-6 $0.11 vs 中位 $2.5（4.40%） | claude-opus-4-7 $0.11 vs 中位 $2.5（4.40%）
 api.socode.cc,8.5,8,0.95,deepseek-v4-pro $0.015 vs 中位 $1.575（0.95%） | glm-5 $0.0589614 vs 中位 $1.5875（3.71%） | glm-5.2 $0.117923 vs 中位 $2（5.90%）
 openkun.xyz,8.0,8,3.81,claude-sonnet-5 $0.04 vs 中位 $1.05（3.81%） | claude-sonnet-5-5 $0.04 vs 中位 $1（4.00%） | claude-opus-5-5 $0.08 vs 中位 $2（4.00%）
+api.aiyxgaw.com,7.0,7,4.11,gpt-5.6-sol $0.0513699 vs 中位 $1.25（4.11%） | claude-opus-4-7 $0.10274 vs 中位 $2.5（4.11%） | claude-opus-4-8 $0.10274 vs 中位 $2.5（4.11%）
 www.zhuanyuncang.top,7.0,7,5.62,kimi-k3 $0.225 vs 中位 $4（5.62%） | claude-sonnet-5 $0.0616 vs 中位 $1.05（5.87%） | claude-opus-5-5 $0.1232 vs 中位 $2（6.16%）
 code28.ccwu.cc,7.0,7,5.71,claude-sonnet-5 $0.06 vs 中位 $1.05（5.71%） | claude-sonnet-5-5 $0.06 vs 中位 $1（6.00%） | claude-opus-5-5 $0.12 vs 中位 $2（6.00%）
 tokenbox.cloud,7.0,7,7.47,claude-opus-5-5 $0.1495 vs 中位 $2（7.47%） | claude-sonnet-5-5 $0.075 vs 中位 $1（7.50%） | claude-opus-4-6 $0.1875 vs 中位 $2.5（7.50%）
 newaicxy.xyz,7.0,7,8.57,claude-sonnet-5 $0.09 vs 中位 $1.05（8.57%） | claude-sonnet-5-5 $0.09 vs 中位 $1（9.00%） | claude-opus-5-5 $0.18 vs 中位 $2（9.00%）
 api.robinsonai.shop,6.0,6,1.13,kimi-k3 $0.0453549 vs 中位 $4（1.13%） | gpt-6-luna $0.00107692 vs 中位 $0.08（1.35%） | claude-opus-4-6 $0.0384615 vs 中位 $2.5（1.54%）
 tokenus.net,6.0,6,3.75,kimi-k3 $0.15 vs 中位 $4（3.75%） | glm-5.2 $0.15 vs 中位 $2（7.50%） | kimi-k3.1-pro $0.15 vs 中位 $2（7.50%）
-api.aiyxgaw.com,6.0,6,4.11,gpt-5.6-sol $0.0513699 vs 中位 $1.25（4.11%） | claude-opus-4-7 $0.10274 vs 中位 $2.5（4.11%） | claude-opus-4-8 $0.10274 vs 中位 $2.5（4.11%）
 bmodels.top,6.0,6,5.28,claude-opus-4-6 $0.132 vs 中位 $2.5（5.28%） | claude-opus-4-8 $0.132 vs 中位 $2.5（5.28%） | claude-opus-5 $0.132 vs 中位 $2.5（5.28%）
 api.zcloudapi.com,6.0,6,5.48,gpt-6-astra $0.136986 vs 中位 $2.5（5.48%） | gpt-6-sol $0.0273973 vs 中位 $0.5（5.48%） | gpt-6.1-sol $0.0273973 vs 中位 $0.46（5.96%）
 kuafushe.cc,6.0,6,5.71,deepseek-v4-pro $0.09 vs 中位 $1.575（5.71%） | gpt-5.6-luna $0.012 vs 中位 $0.2（6.00%） | gpt-6-luna $0.006 vs 中位 $0.08（7.50%）
@@ -42,7 +42,7 @@ api.supxh.xin,5.5,4,0.41,deepseek-v4-pro $0.0064 vs 中位 $1.575（0.41%） | g
 speed23.toter.me,5.5,4,0.41,deepseek-v4-pro $0.0064 vs 中位 $1.575（0.41%） | glm-5.2 $0.01192 vs 中位 $2（0.60%） | glm-5.3 $0.01192 vs 中位 $1.6（0.74%）
 ai.kunkun.chat,5.0,5,1.0,gemini-3.1-pro-preview $0.02 vs 中位 $1.99705（1.00%） | kimi-k3 $0.0975 vs 中位 $4（2.44%） | gemini-3.1-pro $0.05 vs 中位 $1（5.00%）
 api.1aicode.space,5.0,5,1.28,glm-5.3-flash $0.00225 vs 中位 $0.176（1.28%） | glm-5.2 $0.042 vs 中位 $2（2.10%） | glm-5.3 $0.042 vs 中位 $1.6（2.62%）
-api.unorouter.com,5.0,5,2.85,gpt-5.6-sol $0.0356 vs 中位 $1.25（2.85%） | grok-4.7 $0.0144 vs 中位 $0.4（3.60%） | glm-5.1 $0.09786 vs 中位 $1.57779（6.20%）
+api.unorouter.com,5.0,5,2.85,gpt-5.6-sol $0.0356 vs 中位 $1.25（2.85%） | grok-4.7 $0.0144 vs 中位 $0.4（3.60%） | glm-5.1 $0.09786 vs 中位 $1.575（6.21%）
 mhapi.net,5.0,5,2.9,gpt-5.6-luna $0.0058 vs 中位 $0.2（2.90%） | gpt-6-luna $0.0029 vs 中位 $0.08（3.62%） | claude-opus-4-5 $0.25 vs 中位 $4（6.25%）
 api.lukyface.com,5.0,5,3.0,glm-5.2 $0.06 vs 中位 $2（3.00%） | deepseek-v4-pro $0.0696 vs 中位 $1.575（4.42%） | glm-5.3 $0.08 vs 中位 $1.6（5.00%）
 gpt.mzlone.top,5.0,5,3.0,gemini-3.1-pro-preview $0.06 vs 中位 $1.99705（3.00%） | claude-opus-4-6 $0.15 vs 中位 $2.5（6.00%） | claude-opus-4-7 $0.15 vs 中位 $2.5（6.00%）
@@ -54,7 +54,7 @@ zz.xcwang.cn,4.5,3,0.0,gpt-5.6-sol $0.000003 vs 中位 $1.25（0.00%） | gpt-5.
 xiaoqie.xyz,4.5,4,0.35,glm-5.2 $0.007 vs 中位 $2（0.35%） | kimi-k3 $0.192 vs 中位 $4（4.80%） | glm-5.3 $0.084 vs 中位 $1.6（5.25%）
 ai.saigou.work,4.0,4,1.0,gemini-3.1-pro-preview $0.02 vs 中位 $1.99705（1.00%） | kimi-k3 $0.1 vs 中位 $4（2.50%） | gemini-3.1-pro $0.05 vs 中位 $1（5.00%）
 allrouter.cc,4.0,4,1.38,kimi-k3.1-pro-highspeed $0.18 vs 中位 $13（1.38%） | kimi-k3 $0.135 vs 中位 $4（3.38%） | kimi-k3.1-pro $0.09 vs 中位 $2（4.50%）
-aeapi.cn,4.0,4,1.6,claude-opus-4-6 $0.04 vs 中位 $2.5（1.60%） | glm-5.1 $0.03 vs 中位 $1.57779（1.90%） | claude-opus-4-7 $0.05 vs 中位 $2.5（2.00%）
+aeapi.cn,4.0,4,1.6,claude-opus-4-6 $0.04 vs 中位 $2.5（1.60%） | glm-5.1 $0.03 vs 中位 $1.575（1.90%） | claude-opus-4-7 $0.05 vs 中位 $2.5（2.00%）
 6666.sso.asia,4.0,4,1.88,kimi-k3 $0.075 vs 中位 $4（1.88%） | glm-5.2 $0.075 vs 中位 $2（3.75%） | glm-5.3 $0.075 vs 中位 $1.6（4.69%）
 ai-pixel.online,4.0,4,2.0,gpt-5.6-sol $0.025 vs 中位 $1.25（2.00%） | gpt-5.6-terra $0.0125 vs 中位 $0.6（2.08%） | gpt-5.6-luna $0.005 vs 中位 $0.2（2.50%）
 cn.sandbox.dogrouter.ai,4.0,4,2.5,kimi-k3 $0.1 vs 中位 $4（2.50%） | glm-5.2 $0.1 vs 中位 $2（5.00%） | deepseek-v4-pro $0.1 vs 中位 $1.575（6.35%）
@@ -103,7 +103,7 @@ cn.lxtech.icu,2.0,2,2.4,gpt-6-astra $0.06 vs 中位 $2.5（2.40%） | gpt-5.6-so
 ai.wcapis.com,2.0,2,2.49,deepseek-v4-pro $0.03915 vs 中位 $1.575（2.49%） | kimi-k3 $0.36 vs 中位 $4（9.00%）
 flynn.sandbox.dogrouter.ai,2.0,2,2.5,kimi-k3 $0.1 vs 中位 $4（2.50%） | claude-sonnet-5 $0.1 vs 中位 $1.05（9.52%）
 hhw1231.com,2.0,2,2.67,claude-opus-4 $0.4 vs 中位 $15（2.67%） | claude-opus-4-1 $0.4 vs 中位 $15（2.67%）
-api.zeekai-cn.cc,2.0,2,2.85,glm-5.1 $0.045 vs 中位 $1.57779（2.85%） | glm-5.2 $0.11268 vs 中位 $2（5.63%）
+api.zeekai-cn.cc,2.0,2,2.86,glm-5.1 $0.045 vs 中位 $1.575（2.86%） | glm-5.2 $0.11268 vs 中位 $2（5.63%）
 apibei.shuxiashu.top,2.0,2,3.2,grok-4.5 $0.016 vs 中位 $0.5（3.20%） | grok-4.6 $0.016 vs 中位 $0.4（4.00%）
 www.lucase.club,2.0,2,3.36,claude-opus-4 $0.50355 vs 中位 $15（3.36%） | claude-opus-4-1 $0.50355 vs 中位 $15（3.36%）
 oojj.top,2.0,2,3.6,gpt-6-astra $0.09 vs 中位 $2.5（3.60%） | gpt-5.6 $0.036 vs 中位 $0.8（4.50%）
@@ -132,7 +132,7 @@ sub.pikaqiu.shop,2.0,2,6.0,gpt-5.6-luna $0.012 vs 中位 $0.2（6.00%） | gpt-6
 tuokeapi.com,2.0,2,6.0,gpt-5.6-luna $0.012 vs 中位 $0.2（6.00%） | gpt-6-luna $0.006 vs 中位 $0.08（7.50%）
 api.beibeiai.top,2.0,2,6.25,claude-opus-4-5 $0.25 vs 中位 $4（6.25%） | claude-sonnet-5 $0.1 vs 中位 $1.05（9.52%）
 api.lingzhouai.com,2.0,2,6.25,claude-opus-4-5 $0.25 vs 中位 $4（6.25%） | claude-sonnet-5 $0.1 vs 中位 $1.05（9.52%）
-comput.chat,2.0,2,6.3,glm-5 $0.1 vs 中位 $1.5875（6.30%） | glm-5.1 $0.14 vs 中位 $1.57779（8.87%）
+comput.chat,2.0,2,6.3,glm-5 $0.1 vs 中位 $1.5875（6.30%） | glm-5.1 $0.14 vs 中位 $1.575（8.89%）
 2api.me,2.0,2,6.35,deepseek-v4-pro $0.1 vs 中位 $1.575（6.35%） | glm-5.2 $0.15 vs 中位 $2（7.50%）
 xckjj.com,2.0,2,6.9,deepseek-v4-pro $0.10875 vs 中位 $1.575（6.90%） | gpt-5.6-luna $0.02 vs 中位 $0.2（10.00%）
 ai.blue1.top,2.0,2,7.0,gpt-5.6-luna $0.014 vs 中位 $0.2（7.00%） | gpt-6-luna $0.007 vs 中位 $0.08（8.75%）

@@ -1,6 +1,6 @@
 # mimo-v2.6-flash
 
-> 366 站提供 · 正常价 212 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.4691**/1M 输入（172 站公开充值价） · 推算，未对账
+> 367 站提供 · 正常价 213 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.4634**/1M 输入（173 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `api.relayrouter.ai` | ¥0.2809 | $0.042 / $0.084 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
 | 36 | `openlux.zhongzhuan.chat` | ¥0.2809 | $0.042 / $0.084 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
 | 37 | `keylinkclub.com` | ¥0.294 | $0.042 / - | 7 | guochan_便宜 | mimo-v2.6-flash |
-| 38 | `cdn.sta1n.cn` | ¥0.3 | $0.3 / $0.6 | 1 | default | mimo-v2.6-flash |
-| 39 | `4zapi.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 40 | `aiopus.top` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 41 | `aipipe.site` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 42 | `api.anthropicricardo.club` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 43 | `api.modelyard.cc` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 44 | `api.tidewhisper-ai.xyz` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 45 | `apistudio.vip` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 46 | `dawnnode.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 47 | `tiantoken.cn` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 48 | `token.kkdmx.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 49 | `www.vectronode.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
-| 50 | `www.xiaoruiera.top` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 38 | `api.yisama.asia` | ¥0.3 | $0.3 / $0.6 | 1 | 各种国模 | mimo-v2.6-flash |
+| 39 | `cdn.sta1n.cn` | ¥0.3 | $0.3 / $0.6 | 1 | default | mimo-v2.6-flash |
+| 40 | `4zapi.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 41 | `aiopus.top` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 42 | `aipipe.site` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 43 | `api.anthropicricardo.club` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 44 | `api.modelyard.cc` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 45 | `api.tidewhisper-ai.xyz` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 46 | `apistudio.vip` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 47 | `dawnnode.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 48 | `tiantoken.cn` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 49 | `token.kkdmx.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
+| 50 | `www.vectronode.com` | ¥0.309 | $0.0462 / $0.0924 | 6.68752 | Self-Deployed-1 | mimo-v2.6-flash |
 
-> 另有 122 站未列出。
+> 另有 123 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

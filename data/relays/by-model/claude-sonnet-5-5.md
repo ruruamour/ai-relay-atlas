@@ -1,6 +1,6 @@
 # claude-sonnet-5-5
 
-> 1715 站提供 · 正常价 1032 站 · 名义中位价 **$1.065**/1M 输入 · 实付中位价 **¥2**/1M 输入（742 站公开充值价） · 推算，未对账
+> 1717 站提供 · 正常价 1034 站 · 名义中位价 **$1.065**/1M 输入 · 实付中位价 **¥2**/1M 输入（744 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `xn--15q04w3tg4kio0a.com` | ¥0.24 | $0.24 / $1.2 | 1 | 🧪claude-kiro (逆向) | claude-sonnet-5-5 |
 | 40 | `cf.a-piko.top` | ¥0.26 | $0.26 / $1.3 | 1 | Kiro稳定 (逆向) | claude-sonnet-5-5 |
 | 41 | `codex-relay.codes` | ¥0.26 | $0.26 / $1.3 | 1 | default | claude-sonnet-5-5 |
-| 42 | `relay.nccnxta.cn` | ¥0.26 | $0.26 / $1.3 | 1 | G.Kiro(高缓存) (逆向) | claude-sonnet-5-5 |
-| 43 | `ai.sofurry.cloud` | ¥0.28 | $0.28 / $1.4 | 1 | Claude 标准版，kiro号池 (逆向) | claude-sonnet-5-5 |
-| 44 | `uo.mentoe.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 45 | `us.uocode.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 46 | `www.aitoke.top` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 47 | `api.everygpt.site` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-Kiro高缓存 (逆向) | claude-sonnet-5-5 |
-| 48 | `api.yanai.it.com` | ¥0.3 | $0.3 / $1.5 | 1 | cc-kiro-90缓 (逆向) | claude-sonnet-5-5 |
-| 49 | `ikun.love` | ¥0.3 | $0.3 / $1.5 | 1 | 自用 | claude-sonnet-5-5 |
-| 50 | `api.arithcore.com` | ¥0.32 | $0.32 / $1.6 | 1 | claude-kiro超缓95 (逆向) | claude-sonnet-5-5 |
+| 42 | `otterapi.top` | ¥0.26 | $0.26 / $1.3 | 1 | cc-kiro（0.13倍率） (逆向) | claude-sonnet-5-5 |
+| 43 | `relay.nccnxta.cn` | ¥0.26 | $0.26 / $1.3 | 1 | G.Kiro(高缓存) (逆向) | claude-sonnet-5-5 |
+| 44 | `ai.sofurry.cloud` | ¥0.28 | $0.28 / $1.4 | 1 | Claude 标准版，kiro号池 (逆向) | claude-sonnet-5-5 |
+| 45 | `uo.mentoe.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 46 | `us.uocode.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 47 | `www.aitoke.top` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 48 | `api.everygpt.site` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-Kiro高缓存 (逆向) | claude-sonnet-5-5 |
+| 49 | `api.yanai.it.com` | ¥0.3 | $0.3 / $1.5 | 1 | cc-kiro-90缓 (逆向) | claude-sonnet-5-5 |
+| 50 | `ikun.love` | ¥0.3 | $0.3 / $1.5 | 1 | 自用 | claude-sonnet-5-5 |
 
-> 另有 692 站未列出。
+> 另有 694 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

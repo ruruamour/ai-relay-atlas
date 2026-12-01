@@ -54,13 +54,19 @@
 | `aicodewith.ai` | `aicodewith.com`（AICodeWith） | 已收录主域 `aicodewith.com` 直接跳转至 `https://aicodewith.ai/zh`，文档说明覆盖多厂商模型；保持既有主域，登记新域为别名 |
 | `hziai.cc` | `api.hzapi.vip`（HZ- API） | 浏览器实核 `hziai.cc` 页脚声明「主站 hziai.cc · 网关 api.hzapi.vip」，首页给出 `https://api.hzapi.vip/v1`，两域 Sub2API 设置与模型广场（44 模型）完全一致；同步刷新主站报价（39 → 44） |
 
-[逐域核查记录](directory-review.jsonl)保存全部 24 个域名的公开页面链接、状态码与核验摘要。
+[逐域核查记录](directory-review.jsonl)保存全部 24 个队列域名的公开页面链接、状态码与核验摘要。
+
+## 同日社区 Issue 收录核验（2 家）
+
+同日另核验 2 条仓库收录 Issue，依据另存于 [directory-review-issues.jsonl](directory-review-issues.jsonl)：
+
+| Issue | 已核实主域 | 站名 | 系统 | 报价行数 | 站方依据 |
+|---|---|---|---|---:|---|
+| [#1](https://github.com/ruruamour/ai-relay-atlas/issues/1) | `api.yisama.asia` | YisamaAPI | New-API | 92 | 公开 `/api/status` 与 `/api/pricing` 覆豆包、OpenAI、Claude、Gemini、DeepSeek 等 14 家族，公开充值价 `¥1/$` |
+| [#2](https://github.com/ruruamour/ai-relay-atlas/issues/2) | `otterapi.top` | OtterAPI | Sub2API | 41 | 公开 `/api/v1/settings/public`（`0.2.23`）与 `/api/v1/model-plaza` 覆 Claude、OpenAI、Gemini、DeepSeek 等 7 家族，广场说明纯按量计费且 `¥1=$1` |
 
 ## 本批次的净变化
 
-| 表 | 批次前 | 批次后 | 净增 |
-|---|---:|---:|---:|
-| [中转站主表](../../../../relays/relays.csv) | 5,165 | 5,186 | +21 家服务 |
-| [别名表](../../../../relays/aliases.csv) | 4,328 | 4,331 | +3 个别名 |
-| [候选索引](../../candidate-index.jsonl) | 29,273 | 29,273 | +0 个新键（24 个队列域名均已补录 `directory-review`） |
-| [报价表](../../../../relays/relay-models.csv) | 271,412 | 272,492 | +1,080 条报价 |
+- **每日队列 24 域首轮复核**：中转站主表 `5,165 → 5,186`（+21），别名 `4,328 → 4,331`（+3），报价 `271,412 → 272,492`（+1,080）。
+- **随后数据清洗（`5124cf1`）**：剔除 5 个无报价 `微信服务器` 伪站（`5,186 → 5,181`），归一 `model_base` 分裂。
+- **社区 Issue #1、#2 增补**：中转站主表 `5,181 → 5,183`（+2），报价 `272,491 → 272,624`（+133），候选索引 `29,273 → 29,275`（+2）。

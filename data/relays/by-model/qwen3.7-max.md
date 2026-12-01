@@ -1,6 +1,6 @@
 # qwen3.7-max
 
-> 632 站提供 · 正常价 453 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.433**/1M 输入（376 站公开充值价） · 推算，未对账
+> 633 站提供 · 正常价 454 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.386**/1M 输入（377 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `dev.api.dimleap.cn` | ¥1.714 | $1.7143 / $5.143 | 1 | default | qwen3.7-max |
 | 34 | `rockapi.ai` | ¥1.75 | $1.75 / $5.25 | 1 | 0.7x | qwen3.7-max |
 | 35 | `1.cnmz.de` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
-| 36 | `deepkey.top` | ¥1.8 | $1.8 / $10.8 | 1 | opencode | qwen3.7-max |
-| 37 | `dragon3api.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模 | qwen3.7-max |
-| 38 | `getezo.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
-| 39 | `mzhcloud.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
-| 40 | `www.yysc.top` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
-| 41 | `agentapi.xyz` | ¥1.825 | $0.25 / $0.75 | 7.3 | default | qwen3.7-max |
-| 42 | `crowllm.com` | ¥1.99 | $1.99 / $5.00515 | 1 | pro | qwen3.7-max |
-| 43 | `api.67.si` | ¥2 | $2 / $2 | 1 | default | qwen3.7-max |
-| 44 | `qxy.jbbt.cc` | ¥2 | $2 / $6 | 1 | 国产模型 | qwen3.7-max |
-| 45 | `tokenspace.cloud` | ¥2 | $2 / $6 | 1 | default_special_2 | qwen3.7-max |
-| 46 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | qwen3.7-max |
-| 47 | `moligate.com` | ¥2.1 | $2.1 / $6.3 | 1 | 国产模型 | qwen3.7-max |
-| 48 | `api.dogrouter.ai` | ¥2.375 | $2.375 / $7.125 | 1 | default | qwen3.7-max |
-| 49 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
-| 50 | `api.nbility.ai` | ¥2.4 | $2.4 / $7.2 | 1 | china | qwen3.7-max |
+| 36 | `api.yisama.asia` | ¥1.8 | $1.8 / $5.4 | 1 | 各种国模 | qwen3.7-max |
+| 37 | `deepkey.top` | ¥1.8 | $1.8 / $10.8 | 1 | opencode | qwen3.7-max |
+| 38 | `dragon3api.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模 | qwen3.7-max |
+| 39 | `getezo.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
+| 40 | `mzhcloud.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
+| 41 | `www.yysc.top` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
+| 42 | `agentapi.xyz` | ¥1.825 | $0.25 / $0.75 | 7.3 | default | qwen3.7-max |
+| 43 | `crowllm.com` | ¥1.99 | $1.99 / $5.00515 | 1 | pro | qwen3.7-max |
+| 44 | `api.67.si` | ¥2 | $2 / $2 | 1 | default | qwen3.7-max |
+| 45 | `qxy.jbbt.cc` | ¥2 | $2 / $6 | 1 | 国产模型 | qwen3.7-max |
+| 46 | `tokenspace.cloud` | ¥2 | $2 / $6 | 1 | default_special_2 | qwen3.7-max |
+| 47 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | qwen3.7-max |
+| 48 | `moligate.com` | ¥2.1 | $2.1 / $6.3 | 1 | 国产模型 | qwen3.7-max |
+| 49 | `api.dogrouter.ai` | ¥2.375 | $2.375 / $7.125 | 1 | default | qwen3.7-max |
+| 50 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
 
-> 另有 326 站未列出。
+> 另有 327 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

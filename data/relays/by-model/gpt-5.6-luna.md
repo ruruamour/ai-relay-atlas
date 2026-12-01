@@ -1,6 +1,6 @@
 # gpt-5.6-luna
 
-> 1610 站提供 · 正常价 1068 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.439**/1M 输入（760 站公开充值价） · 推算，未对账
+> 1612 站提供 · 正常价 1069 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.438**/1M 输入（761 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,36 +32,36 @@
 | 20 | `aimgen.tech` | ¥0.024 | $0.024 / $0.144 | 1 | GPT不稳定分组 | gpt-5.6-luna |
 | 21 | `api.arithcore.com` | ¥0.024 | $0.024 / $0.144 | 1 | codex-gpt猛蹬 | gpt-5.6-luna |
 | 22 | `api.shuaiapi.com` | ¥0.024 | $0.024 / $0.144 | 1 | 【GPT】plus分组 | gpt-5.6-luna |
-| 23 | `cdn.hlool.top` | ¥0.024 | $0.024 / $0.144 | 1 | 【GPT】plus分组 | gpt-5.6-luna |
-| 24 | `chuangyuan.org` | ¥0.024 | $0.024 / $0.144 | 1 | GPT-Plus | gpt-5.6-luna |
-| 25 | `layso.ai` | ¥0.024 | $0.024 / $0.192 | 1 | Codex-Gpt-Discount | gpt-5.6-luna |
-| 26 | `liliapi.siphot.com` | ¥0.024 | $0.024 / $0.144 | 1 | gpt pro企业 (官转) | gpt-5.6-luna |
-| 27 | `oai.sb` | ¥0.024 | $0.024 / $0.144 | 1 | 【GPT】plus分组 | gpt-5.6-luna |
-| 28 | `www.3amtoken.com` | ¥0.024 | $0.024 / $0.192 | 1 | GPT畅享 | gpt-5.6-luna |
-| 29 | `api.mcapple.top` | ¥0.025 | $0.025 / $0.15 | 1 | gpt-plus | gpt-5.6-luna |
-| 30 | `api.0elog.com` | ¥0.026 | $0.026 / $0.156 | 1 | GPT-PRO混合PLUS | gpt-5.6-luna |
-| 31 | `api.monkey-tools.cn` | ¥0.026 | $0.026 / $0.156 | 1 | GPT-国模映射 | gpt-5.6-luna |
-| 32 | `rivoapi.com` | ¥0.026 | $0.026 / $0.156 | 1 | OpenAI 官方 (官转) | gpt-5.6-luna |
-| 33 | `itkk.cc` | ¥0.028 | $0.028 / $0.168 | 1 | gpt_plus | gpt-5.6-luna |
-| 34 | `ai.furry.vg` | ¥0.03 | $0.03 / $0.18 | 1 | CodexPro | gpt-5.6-luna |
-| 35 | `ai.luminai.cc` | ¥0.03 | $0.03 / $0.18 | 1 | A-Codex-Sale | gpt-5.6-luna |
-| 36 | `api.hopeplay.online` | ¥0.03 | $0.03 / $0.18 | 1 | 回馈 | gpt-5.6-luna |
-| 37 | `api.wukong.support` | ¥0.03 | $0.03 / $0.18 | 1 | gpt-plus | gpt-5.6-luna |
-| 38 | `ggniao.com` | ¥0.03 | $0.03 / $0.18 | 1 | OpenAI Pro1 | gpt-5.6-luna |
-| 39 | `hk.apixhm.com` | ¥0.03 | $0.03 / $0.18 | 1 | Codex-plus | gpt-5.6-luna |
-| 40 | `kapibala.asia` | ¥0.03 | $0.1 / $0.6 | 0.3 | GPT-混池 | gpt-5.6-luna |
-| 41 | `us.chengshuai6.icu` | ¥0.03 | $0.03 / $0.18 | 1 | 超稳定plus | gpt-5.6-luna |
-| 42 | `wyh.apijing.com` | ¥0.03 | $0.03 / $0.24 | 1 | gpt-plus | gpt-5.6-luna |
-| 43 | `api.strong-api.top` | ¥0.032 | $0.032 / $0.192 | 1 | GPT-PRO-中转 | gpt-5.6-luna |
-| 44 | `new.mhapi.net` | ¥0.035 | $0.035 / $0.21 | 1 | gpt-激励 | gpt-5.6-luna |
-| 45 | `api.muzeai.top` | ¥0.036 | $0.036 / $0.216 | 1 | codex_pro | gpt-5.6-luna |
-| 46 | `api.unorouter.com` | ¥0.036 | $0.036 / $0.216 | 1 | CX-Sale-duck-gpt-5.6-luna | gpt-5.6-luna |
-| 47 | `synapse-ai.uk` | ¥0.036 | $0.036 / $0.216 | 1 | 企业pro (官转) | gpt-5.6-luna |
-| 48 | `ai.soruxgpt.com` | ¥0.038 | $0.038 / $0.228 | 1 | codex-tb | gpt-5.6-luna |
-| 49 | `ai.wegoo.site` | ¥0.039 | $0.039 / $0.234 | 1 | Codex Max | gpt-5.6-luna |
-| 50 | `api-x.vip` | ¥0.04 | $0.04 / $0.24 | 1 | openai-low | gpt-5.6-luna |
+| 23 | `api.yisama.asia` | ¥0.024 | $0.024 / $0.144 | 1 | 稳定gpt_plus | gpt-5.6-luna |
+| 24 | `cdn.hlool.top` | ¥0.024 | $0.024 / $0.144 | 1 | 【GPT】plus分组 | gpt-5.6-luna |
+| 25 | `chuangyuan.org` | ¥0.024 | $0.024 / $0.144 | 1 | GPT-Plus | gpt-5.6-luna |
+| 26 | `layso.ai` | ¥0.024 | $0.024 / $0.192 | 1 | Codex-Gpt-Discount | gpt-5.6-luna |
+| 27 | `liliapi.siphot.com` | ¥0.024 | $0.024 / $0.144 | 1 | gpt pro企业 (官转) | gpt-5.6-luna |
+| 28 | `oai.sb` | ¥0.024 | $0.024 / $0.144 | 1 | 【GPT】plus分组 | gpt-5.6-luna |
+| 29 | `www.3amtoken.com` | ¥0.024 | $0.024 / $0.192 | 1 | GPT畅享 | gpt-5.6-luna |
+| 30 | `api.mcapple.top` | ¥0.025 | $0.025 / $0.15 | 1 | gpt-plus | gpt-5.6-luna |
+| 31 | `api.0elog.com` | ¥0.026 | $0.026 / $0.156 | 1 | GPT-PRO混合PLUS | gpt-5.6-luna |
+| 32 | `api.monkey-tools.cn` | ¥0.026 | $0.026 / $0.156 | 1 | GPT-国模映射 | gpt-5.6-luna |
+| 33 | `rivoapi.com` | ¥0.026 | $0.026 / $0.156 | 1 | OpenAI 官方 (官转) | gpt-5.6-luna |
+| 34 | `itkk.cc` | ¥0.028 | $0.028 / $0.168 | 1 | gpt_plus | gpt-5.6-luna |
+| 35 | `ai.furry.vg` | ¥0.03 | $0.03 / $0.18 | 1 | CodexPro | gpt-5.6-luna |
+| 36 | `ai.luminai.cc` | ¥0.03 | $0.03 / $0.18 | 1 | A-Codex-Sale | gpt-5.6-luna |
+| 37 | `api.hopeplay.online` | ¥0.03 | $0.03 / $0.18 | 1 | 回馈 | gpt-5.6-luna |
+| 38 | `api.wukong.support` | ¥0.03 | $0.03 / $0.18 | 1 | gpt-plus | gpt-5.6-luna |
+| 39 | `ggniao.com` | ¥0.03 | $0.03 / $0.18 | 1 | OpenAI Pro1 | gpt-5.6-luna |
+| 40 | `hk.apixhm.com` | ¥0.03 | $0.03 / $0.18 | 1 | Codex-plus | gpt-5.6-luna |
+| 41 | `kapibala.asia` | ¥0.03 | $0.1 / $0.6 | 0.3 | GPT-混池 | gpt-5.6-luna |
+| 42 | `us.chengshuai6.icu` | ¥0.03 | $0.03 / $0.18 | 1 | 超稳定plus | gpt-5.6-luna |
+| 43 | `wyh.apijing.com` | ¥0.03 | $0.03 / $0.24 | 1 | gpt-plus | gpt-5.6-luna |
+| 44 | `api.strong-api.top` | ¥0.032 | $0.032 / $0.192 | 1 | GPT-PRO-中转 | gpt-5.6-luna |
+| 45 | `new.mhapi.net` | ¥0.035 | $0.035 / $0.21 | 1 | gpt-激励 | gpt-5.6-luna |
+| 46 | `api.muzeai.top` | ¥0.036 | $0.036 / $0.216 | 1 | codex_pro | gpt-5.6-luna |
+| 47 | `api.unorouter.com` | ¥0.036 | $0.036 / $0.216 | 1 | CX-Sale-duck-gpt-5.6-luna | gpt-5.6-luna |
+| 48 | `synapse-ai.uk` | ¥0.036 | $0.036 / $0.216 | 1 | 企业pro (官转) | gpt-5.6-luna |
+| 49 | `ai.soruxgpt.com` | ¥0.038 | $0.038 / $0.228 | 1 | codex-tb | gpt-5.6-luna |
+| 50 | `ai.wegoo.site` | ¥0.039 | $0.039 / $0.234 | 1 | Codex Max | gpt-5.6-luna |
 
-> 另有 710 站未列出。
+> 另有 711 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 258 站未列出。
 
-> 542 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 543 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # mimo-v2.6-pro
 
-> 414 站提供 · 正常价 243 站 · 名义中位价 **$0.435**/1M 输入 · 实付中位价 **¥1.241**/1M 输入（187 站公开充值价） · 推算，未对账
+> 415 站提供 · 正常价 244 站 · 名义中位价 **$0.435**/1M 输入 · 实付中位价 **¥1.232**/1M 输入（188 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `new2.ailjf.cc` | ¥0.6 | $0.6 / $1.2 | 1 | Mimo | mimo-v2.6-pro |
 | 36 | `pipio.io` | ¥0.6 | $0.6 / $1.2 | 1 | 国模 | mimo-v2.6-pro |
 | 37 | `api.baorongxs.top` | ¥0.6525 | $0.6525 / $1.305 | 1 | F丨国产模型-3 | mimo-v2.6-pro |
-| 38 | `modelport.shop` | ¥0.6884 | $0.0943 / $0.2057 | 7.3 | default | mimo-v2.6-pro |
-| 39 | `www.fastapi.ltd` | ¥0.7 | $0.7 / $1.44 | 1 | 2-国产混合 | mimo-v2.6-pro |
-| 40 | `beehears.com` | ¥0.75 | $0.75 / $1.5 | 1 | 🇨🇳 Made in China | mimo-v2.6-pro |
-| 41 | `codeworksta.com` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
-| 42 | `codex101.cf-cdn.site` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
-| 43 | `new-cdn.dg8.site` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
-| 44 | `ucenter.beehears.com` | ¥0.75 | $0.75 / $1.5 | 1 | 🇨🇳 Made in China | mimo-v2.6-pro |
-| 45 | `pianyitoken.gay` | ¥0.8586 | $0.117612 / $0.235224 | 7.3 | 国模直价 | mimo-v2.6-pro |
-| 46 | `api.unorouter.com` | ¥0.87 | $0.87 / $1.74 | 1 | open1-deepinfra-fp8-mimo-v2.6-pro | mimo-v2.6-pro |
-| 47 | `api.xctokens.com` | ¥0.87 | $0.87 / $1.74 | 1 | 国产稳定组渠道2【推荐】 | mimo-v2.6-pro |
-| 48 | `tok.sonetto.top` | ¥0.87 | $0.87 / $1.74 | 1 | 国模按量计费分组 | mimo-v2.6-pro |
-| 49 | `api.openlux.ai` | ¥0.8727 | $0.1305 / $0.261 | 6.68752 | Self-Deployed-1 | mimo-v2.6-pro |
-| 50 | `api.relayrouter.ai` | ¥0.8727 | $0.1305 / $0.261 | 6.68752 | Self-Deployed-1 | mimo-v2.6-pro |
+| 38 | `api.yisama.asia` | ¥0.6525 | $0.6525 / $1.305 | 1 | 各种国模 | mimo-v2.6-pro |
+| 39 | `modelport.shop` | ¥0.6884 | $0.0943 / $0.2057 | 7.3 | default | mimo-v2.6-pro |
+| 40 | `www.fastapi.ltd` | ¥0.7 | $0.7 / $1.44 | 1 | 2-国产混合 | mimo-v2.6-pro |
+| 41 | `beehears.com` | ¥0.75 | $0.75 / $1.5 | 1 | 🇨🇳 Made in China | mimo-v2.6-pro |
+| 42 | `codeworksta.com` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
+| 43 | `codex101.cf-cdn.site` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
+| 44 | `new-cdn.dg8.site` | ¥0.75 | $0.75 / $1.5 | 1 | 国产模型-额度计费 | mimo-v2.6-pro |
+| 45 | `ucenter.beehears.com` | ¥0.75 | $0.75 / $1.5 | 1 | 🇨🇳 Made in China | mimo-v2.6-pro |
+| 46 | `pianyitoken.gay` | ¥0.8586 | $0.117612 / $0.235224 | 7.3 | 国模直价 | mimo-v2.6-pro |
+| 47 | `api.unorouter.com` | ¥0.87 | $0.87 / $1.74 | 1 | open1-deepinfra-fp8-mimo-v2.6-pro | mimo-v2.6-pro |
+| 48 | `api.xctokens.com` | ¥0.87 | $0.87 / $1.74 | 1 | 国产稳定组渠道2【推荐】 | mimo-v2.6-pro |
+| 49 | `tok.sonetto.top` | ¥0.87 | $0.87 / $1.74 | 1 | 国模按量计费分组 | mimo-v2.6-pro |
+| 50 | `api.openlux.ai` | ¥0.8727 | $0.1305 / $0.261 | 6.68752 | Self-Deployed-1 | mimo-v2.6-pro |
 
-> 另有 137 站未列出。
+> 另有 138 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

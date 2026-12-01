@@ -1,6 +1,6 @@
 # gemini-3.1-flash-image-preview
 
-> 817 站提供 · 正常价 462 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.1663**/次（394 站公开充值价） · 推算，未对账
+> 818 站提供 · 正常价 463 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.1656**/次（395 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -27,41 +27,41 @@
 | 15 | `ai.cangyuansuanli.cn` | ¥0.06 | $0.06 | 1 | IMAGE | gemini-3.1-flash-image-preview |
 | 16 | `api.manxiaobai.online` | ¥0.06 | $0.06 | 1 | default | gemini-3.1-flash-image-preview |
 | 17 | `api.satuo66.online` | ¥0.06 | $0.06 | 1 | 生图专用 | gemini-3.1-flash-image-preview |
-| 18 | `buliangrenai.com` | ¥0.06 | $0.06 | 1 | banana-image | gemini-3.1-flash-image-preview |
-| 19 | `byteclaude.io` | ¥0.06 | $0.06 | 1 | gemeni-image | gemini-3.1-flash-image-preview |
-| 20 | `direct-api.cangyuansuanli.cn` | ¥0.06 | $0.06 | 1 | 全模型-无claude/gpt | gemini-3.1-flash-image-preview |
-| 21 | `kittyapi.com` | ¥0.06 | $0.06 | 1 | NanoBanana AS渠道 | gemini-3.1-flash-image-preview |
-| 22 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex (GCP) | gemini-3.1-flash-image-preview |
-| 23 | `momoapi.xin` | ¥0.065 | $0.065 | 1 | img | gemini-3.1-flash-image-preview |
-| 24 | `lsapi.cloud` | ¥0.0672 | $0.0672 | 1 | 香蕉专用 | gemini-3.1-flash-image-preview |
-| 25 | `e.fishxcode.com` | ¥0.075 | $0.075 | 1 | default | gemini-3.1-flash-image-preview |
-| 26 | `video.liangrekui.com` | ¥0.075 | $0.075 | 1 | gemini生图 | gemini-3.1-flash-image-preview |
-| 27 | `api.amux.ai` | ¥0.0755 | $0.0755 | 1 | special/google | gemini-3.1-flash-image-preview |
-| 28 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-3.1-flash-image-preview |
-| 29 | `aceoai.com` | ¥0.08 | $0.08 | 1 | google-img专用 | gemini-3.1-flash-image-preview |
-| 30 | `ai.wegoo.site` | ¥0.08 | $0.08 | 1 | Image Plus | gemini-3.1-flash-image-preview |
-| 31 | `api-models.com` | ¥0.08 | $0.08 | 1 | Image | gemini-3.1-flash-image-preview |
-| 32 | `apibasis.com` | ¥0.08 | $0.08 | 1 | Gemini 谷歌 图片 4K | gemini-3.1-flash-image-preview |
-| 33 | `code.aigcpro.org` | ¥0.08 | $0.08 | 1 | 画图分组 | gemini-3.1-flash-image-preview |
-| 34 | `miaochuang.setbug.cn` | ¥0.08 | $0.08 | 1 | 【香蕉】1-4k | gemini-3.1-flash-image-preview |
-| 35 | `moyuu.cc` | ¥0.08 | $0.08 | 1 | image | gemini-3.1-flash-image-preview |
-| 36 | `newapi.aiopus.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
-| 37 | `newapi.aisonnet.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
-| 38 | `newapi.ishuhang.top` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
-| 39 | `nova.vcrauo.com` | ¥0.08 | $0.08 | 1 | Gemini·image Adobe节点 | gemini-3.1-flash-image-preview |
-| 40 | `routerapi.net` | ¥0.08 | $0.08 | 1 | gemini-image | gemini-3.1-flash-image-preview |
-| 41 | `tokencount.aigemini.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
-| 42 | `api.openlux.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 43 | `api.relayrouter.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 44 | `openlux.zhongzhuan.chat` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 45 | `api.lingxiaihub.com` | ¥0.085 | $0.085 | 1 | 香蕉生图按次 | gemini-3.1-flash-image-preview |
-| 46 | `4zapi.com` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 47 | `aiopus.top` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 48 | `aipipe.site` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 49 | `api.anthropicricardo.club` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
-| 50 | `api.modelyard.cc` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 18 | `api.yisama.asia` | ¥0.06 | $0.06 | 1 | images | gemini-3.1-flash-image-preview |
+| 19 | `buliangrenai.com` | ¥0.06 | $0.06 | 1 | banana-image | gemini-3.1-flash-image-preview |
+| 20 | `byteclaude.io` | ¥0.06 | $0.06 | 1 | gemeni-image | gemini-3.1-flash-image-preview |
+| 21 | `direct-api.cangyuansuanli.cn` | ¥0.06 | $0.06 | 1 | 全模型-无claude/gpt | gemini-3.1-flash-image-preview |
+| 22 | `kittyapi.com` | ¥0.06 | $0.06 | 1 | NanoBanana AS渠道 | gemini-3.1-flash-image-preview |
+| 23 | `origin.novai.su` | ¥0.06 | $0.06 | 1 | Vertex (GCP) | gemini-3.1-flash-image-preview |
+| 24 | `momoapi.xin` | ¥0.065 | $0.065 | 1 | img | gemini-3.1-flash-image-preview |
+| 25 | `lsapi.cloud` | ¥0.0672 | $0.0672 | 1 | 香蕉专用 | gemini-3.1-flash-image-preview |
+| 26 | `e.fishxcode.com` | ¥0.075 | $0.075 | 1 | default | gemini-3.1-flash-image-preview |
+| 27 | `video.liangrekui.com` | ¥0.075 | $0.075 | 1 | gemini生图 | gemini-3.1-flash-image-preview |
+| 28 | `api.amux.ai` | ¥0.0755 | $0.0755 | 1 | special/google | gemini-3.1-flash-image-preview |
+| 29 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-3.1-flash-image-preview |
+| 30 | `aceoai.com` | ¥0.08 | $0.08 | 1 | google-img专用 | gemini-3.1-flash-image-preview |
+| 31 | `ai.wegoo.site` | ¥0.08 | $0.08 | 1 | Image Plus | gemini-3.1-flash-image-preview |
+| 32 | `api-models.com` | ¥0.08 | $0.08 | 1 | Image | gemini-3.1-flash-image-preview |
+| 33 | `apibasis.com` | ¥0.08 | $0.08 | 1 | Gemini 谷歌 图片 4K | gemini-3.1-flash-image-preview |
+| 34 | `code.aigcpro.org` | ¥0.08 | $0.08 | 1 | 画图分组 | gemini-3.1-flash-image-preview |
+| 35 | `miaochuang.setbug.cn` | ¥0.08 | $0.08 | 1 | 【香蕉】1-4k | gemini-3.1-flash-image-preview |
+| 36 | `moyuu.cc` | ¥0.08 | $0.08 | 1 | image | gemini-3.1-flash-image-preview |
+| 37 | `newapi.aiopus.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
+| 38 | `newapi.aisonnet.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
+| 39 | `newapi.ishuhang.top` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
+| 40 | `nova.vcrauo.com` | ¥0.08 | $0.08 | 1 | Gemini·image Adobe节点 | gemini-3.1-flash-image-preview |
+| 41 | `routerapi.net` | ¥0.08 | $0.08 | 1 | gemini-image | gemini-3.1-flash-image-preview |
+| 42 | `tokencount.aigemini.org` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image-preview |
+| 43 | `api.openlux.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 44 | `api.relayrouter.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 45 | `openlux.zhongzhuan.chat` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 46 | `api.lingxiaihub.com` | ¥0.085 | $0.085 | 1 | 香蕉生图按次 | gemini-3.1-flash-image-preview |
+| 47 | `4zapi.com` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 48 | `aiopus.top` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 49 | `aipipe.site` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
+| 50 | `api.anthropicricardo.club` | ¥0.08952 | $0.0133861 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image-preview |
 
-> 另有 344 站未列出。
+> 另有 345 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

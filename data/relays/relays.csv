@@ -1704,6 +1704,7 @@ api.yescode.cloud,,Codex,Sub2API,0.2.23,,veridrop,,0,,0,,200,1574,2026-11-19,,,,
 api.yhlxj.ai,,Nebula API,New-API,,1,veridrop,,53,openai/claude/gemini/grok/glm/kimi,0,B062,200,2353,2026-11-19,,,,
 api.yifeikeji.cc,,yifeikeji,New-API/One-API,,1,veridrop,,0,,2,,200,7168,2026-11-19,,,,
 api.yilai-ai.com,,易来,Sub2API,0.2.23.1,,veridrop,,0,,0,,200,4040,2026-11-19,,,,
+api.yisama.asia,,YisamaAPI,New-API,v0.0.0,1,directory,,92,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,0,,200,3035,2026-12-01,,Issue #1 站长自荐；公开 New-API /api/status 与 /api/pricing 核验通过,0,Y
 api.yjs.im,,Jasper,New-API,newapi-jasper-20261119,1,veridrop,,114,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/other,0,,200,825,2026-11-19,,,,
 api.ykh.ai,,YKH.AI,New-API/One-API,api-1.4.0,1,veridrop,,0,,2,,200,5973,2026-11-19,,,,
 api.ylai.xyz,ylai.xyz,元流AI,Sub2API,0.2.16,,veridrop,,43,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,3,,200,5078,2026-11-19,,,,
@@ -3617,6 +3618,7 @@ osss.ai,,OSSS.AI,New-API,latest-3370466,1,veridrop,,52,openai/claude/gemini/grok
 ot.a2ne.com,,智枢API,New-API/One-API,v1.0.0-rc.40,1,scan,,0,,0,,502,7418,2026-11-19,,,,
 otokapi.com,,OpenToken,Sub2API,0.2.23-otok.1,,veridrop,,0,,1,,200,4236,2026-11-19,,,,
 otoken.pro,www.otoken.pro,O记,New-API,main-1721144-custom-e7502d9,1,scan,,231,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/other,1,,200,5745,2026-11-19,,,,
+otterapi.top,,OtterAPI,Sub2API,0.2.23,1,directory,,41,openai/claude/gemini/grok/deepseek/glm/minimax,0,,200,2216,2026-12-01,,Issue #2 运营方自荐；Sub2API 公开模型广场说明纯按量计费且站内额度 ¥1=$1,0,Y
 otterl.com,,otter Link,New-API,v0.0.0,1,directory,,48,openai/claude/gemini/glm/kimi/doubao,0,,200,764,2026-11-19,,,,
 ourchat.shop,,OurChat API,New-API/One-API,production-20261018-weekly-sub-ui3-cyber,,veridrop,,0,,2,,200,5437,2026-11-19,,,,
 ovo1.cn,,阿福API,Sub2API,0.2.16,,scan,,0,,1,,200,1189,2026-11-19,,,,
