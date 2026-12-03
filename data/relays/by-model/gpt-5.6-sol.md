@@ -1,6 +1,6 @@
 # gpt-5.6-sol
 
-> 2325 站提供 · 正常价 1477 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（1090 站公开充值价） · 推算，未对账
+> 2328 站提供 · 正常价 1480 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（1092 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,53 +15,53 @@
 | 3 | `aiaizz.com` | ¥0.12 | $0.12 / $0.96 | 1 | GPT-Image-4k生图 | gpt-5.6-sol |
 | 4 | `codex-relay.codes` | ¥0.128 | $0.128 / $0.64 | 1 | default | gpt-5.6-sol |
 | 5 | `llmhub.ltd` | ¥0.14 | $0.14 / $0.84 | 1 | GPT-TEAM | gpt-5.6-sol |
-| 6 | `ai.ikvv.cn` | ¥0.15 | $0.15 / $0.225 | 1 | codex | gpt-5.6-sol |
-| 7 | `api.hopeplay.online` | ¥0.15 | $0.15 / $0.9 | 1 | 回馈 | gpt-5.6-sol |
-| 8 | `api.lukyface.com` | ¥0.15 | $0.15 / $0.9 | 1 | prim反代gpt | gpt-5.6-sol |
-| 9 | `nikoapi.xyz` | ¥0.15 | $0.15 / $0.9 | 1 | codex-混池 | gpt-5.6-sol |
-| 10 | `suanzhou.top` | ¥0.15 | $0.15 / $0.225 | 1 | codex | gpt-5.6-sol |
-| 11 | `www.token.me.uk` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro-新用户专享 | gpt-5.6-sol |
-| 12 | `new.mhapi.net` | ¥0.175 | $0.175 / $1.05 | 1 | gpt-激励 | gpt-5.6-sol |
-| 13 | `azemm.cc` | ¥0.19 | $0.19 / $1.14 | 1 | GPT | gpt-5.6-sol |
-| 14 | `⚠️codelypixverse.com` | ¥0.1923 | $0.192308 / $0.961538 | 1 | vip | gpt-5.6-sol |
-| 15 | `liliapi.siphot.com` | ¥0.2 | $0.2 / $1.2 | 1 | gpt-a | gpt-5.6-sol |
-| 16 | `new.97api.com` | ¥0.2 | $0.2 / $1.2 | 1 | defalut | gpt-5.6-sol |
-| 17 | `tonkicapi.xyz` | ¥0.2 | $0.2 / $1 | 1 | 0.05羊毛 | gpt-5.6-sol |
-| 18 | `code.aigcpro.org` | ¥0.225 | $0.225 / $1.35 | 1 | gpt混池 | gpt-5.6-sol |
-| 19 | `coderelay.cn` | ¥0.225 | $0.225 / $1.8 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
-| 20 | `factory.pub` | ¥0.225 | $0.225 / $1.8 | 1 | default | gpt-5.6-sol |
-| 21 | `tuokeapi.com` | ¥0.24 | $0.24 / $1.2 | 1 | gpt稳定不降智90%缓存 | gpt-5.6-sol |
-| 22 | `api.nitrorouter.com` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-cheap | gpt-5.6-sol |
-| 23 | `codeworksta.com` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 24 | `codex101.cf-cdn.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 25 | `grok101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 26 | `llm-all.pro` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 27 | `model101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 28 | `new-cdn.dg8.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 29 | `pipio.io` | ¥0.25 | $0.25 / $1.5 | 1 | GPT | gpt-5.6-sol |
-| 30 | `sikarouter.com` | ¥0.25 | $0.25 / $1.5 | 1 | GPT/Codex-1 | gpt-5.6-sol |
-| 31 | `tk.8t.chat` | ¥0.25 | $0.25 / $1.5 | 1 | openai-plus | gpt-5.6-sol |
-| 32 | `token101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 33 | `tokenking.cc.cd` | ¥0.25 | $0.25 / $1.5 | 1 | D-default | gpt-5.6-sol |
-| 34 | `u-ai.me` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
-| 35 | `daoxe.com` | ¥0.2575 | $0.25 / $1.5 | 1.03 | Grok | gpt-5.6-sol |
-| 36 | `allrouter.cc` | ¥0.265 | $0.265 / $1.59 | 1 | gpt | gpt-5.6-sol |
-| 37 | `api.hk.toumingx.fun` | ¥0.275 | $0.275 / $1.65 | 1 | GPT-P3 | gpt-5.6-sol |
-| 38 | `api.suanniao.shop` | ¥0.275 | $0.275 / $1.65 | 1 | Codex Plus 号池 | gpt-5.6-sol |
-| 39 | `faojzoo.cn` | ¥0.275 | $0.55 / $3.3 | 0.5 | GPT Pro退款流不降智 | gpt-5.6-sol |
-| 40 | `555codex.xyz` | ¥0.3 | $0.3 / $1.8 | 1 | default | gpt-5.6-sol |
-| 41 | `api.linktoagi.com` | ¥0.3 | $0.3 / $2.4 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
-| 42 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
-| 43 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
-| 44 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
-| 45 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
-| 46 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
-| 47 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
-| 48 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
-| 49 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
-| 50 | `xl.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
+| 6 | `beiluoxi.top` | ¥0.145 | $0.145 / $0.87 | 1 | 全模型不降智-价格战 | gpt-5.6-sol |
+| 7 | `ai.ikvv.cn` | ¥0.15 | $0.15 / $0.225 | 1 | codex | gpt-5.6-sol |
+| 8 | `api.hopeplay.online` | ¥0.15 | $0.15 / $0.9 | 1 | 回馈 | gpt-5.6-sol |
+| 9 | `api.lukyface.com` | ¥0.15 | $0.15 / $0.9 | 1 | prim反代gpt | gpt-5.6-sol |
+| 10 | `nikoapi.xyz` | ¥0.15 | $0.15 / $0.9 | 1 | codex-混池 | gpt-5.6-sol |
+| 11 | `suanzhou.top` | ¥0.15 | $0.15 / $0.225 | 1 | codex | gpt-5.6-sol |
+| 12 | `www.token.me.uk` | ¥0.15 | $0.15 / $0.9 | 1 | GPT-Pro-新用户专享 | gpt-5.6-sol |
+| 13 | `new.mhapi.net` | ¥0.175 | $0.175 / $1.05 | 1 | gpt-激励 | gpt-5.6-sol |
+| 14 | `azemm.cc` | ¥0.19 | $0.19 / $1.14 | 1 | GPT | gpt-5.6-sol |
+| 15 | `⚠️codelypixverse.com` | ¥0.1923 | $0.192308 / $0.961538 | 1 | vip | gpt-5.6-sol |
+| 16 | `liliapi.siphot.com` | ¥0.2 | $0.2 / $1.2 | 1 | gpt-a | gpt-5.6-sol |
+| 17 | `new.97api.com` | ¥0.2 | $0.2 / $1.2 | 1 | defalut | gpt-5.6-sol |
+| 18 | `tonkicapi.xyz` | ¥0.2 | $0.2 / $1 | 1 | 0.05羊毛 | gpt-5.6-sol |
+| 19 | `code.aigcpro.org` | ¥0.225 | $0.225 / $1.35 | 1 | gpt混池 | gpt-5.6-sol |
+| 20 | `coderelay.cn` | ¥0.225 | $0.225 / $1.8 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
+| 21 | `factory.pub` | ¥0.225 | $0.225 / $1.8 | 1 | default | gpt-5.6-sol |
+| 22 | `tuokeapi.com` | ¥0.24 | $0.24 / $1.2 | 1 | gpt稳定不降智90%缓存 | gpt-5.6-sol |
+| 23 | `api.nitrorouter.com` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-cheap | gpt-5.6-sol |
+| 24 | `codeworksta.com` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 25 | `codex101.cf-cdn.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 26 | `grok101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 27 | `llm-all.pro` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 28 | `model101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 29 | `new-cdn.dg8.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 30 | `pipio.io` | ¥0.25 | $0.25 / $1.5 | 1 | GPT | gpt-5.6-sol |
+| 31 | `sikarouter.com` | ¥0.25 | $0.25 / $1.5 | 1 | GPT/Codex-1 | gpt-5.6-sol |
+| 32 | `tk.8t.chat` | ¥0.25 | $0.25 / $1.5 | 1 | openai-plus | gpt-5.6-sol |
+| 33 | `token101.site` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 34 | `tokenking.cc.cd` | ¥0.25 | $0.25 / $1.5 | 1 | D-default | gpt-5.6-sol |
+| 35 | `u-ai.me` | ¥0.25 | $0.25 / $1.5 | 1 | gpt-低价分组 | gpt-5.6-sol |
+| 36 | `daoxe.com` | ¥0.2575 | $0.25 / $1.5 | 1.03 | Grok | gpt-5.6-sol |
+| 37 | `allrouter.cc` | ¥0.265 | $0.265 / $1.59 | 1 | gpt | gpt-5.6-sol |
+| 38 | `api.hk.toumingx.fun` | ¥0.275 | $0.275 / $1.65 | 1 | GPT-P3 | gpt-5.6-sol |
+| 39 | `api.suanniao.shop` | ¥0.275 | $0.275 / $1.65 | 1 | Codex Plus 号池 | gpt-5.6-sol |
+| 40 | `faojzoo.cn` | ¥0.275 | $0.55 / $3.3 | 0.5 | GPT Pro退款流不降智 | gpt-5.6-sol |
+| 41 | `555codex.xyz` | ¥0.3 | $0.3 / $1.8 | 1 | default | gpt-5.6-sol |
+| 42 | `api.linktoagi.com` | ¥0.3 | $0.3 / $2.4 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
+| 43 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
+| 44 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
+| 45 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
+| 46 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
+| 47 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
+| 48 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
+| 49 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
+| 50 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
 
-> 另有 1040 站未列出。
+> 另有 1042 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -112,12 +112,12 @@
 | 43 | `s169.bjhuiqu.net` | $0.3 / $1.8 | pro | 0.06 | gpt-5.6-sol |
 | 44 | `sub.callai.one` | $0.3 / $1.8 | gpt | 0.06 | gpt-5.6-sol |
 | 45 | `sub.pikaqiu.shop` | $0.3 / $1.8 | team | 0.06 | gpt-5.6-sol |
-| 46 | `supercodes.vip` | $0.3 / $1.8 | GPT Plus | 0.06 | gpt-5.6-sol |
-| 47 | `api.apiz.vn` | $0.306885 / $1.84138 | GPT | 0.062 | gpt-5.6-sol |
-| 48 | `api.tyasai.com` | $0.325 / $1.95 | GPT 稳定 | 0.065 | gpt-5.6-sol |
-| 49 | `change2pro.com` | $0.34 / $2.04 | Codex-真香组 | 0.068 | gpt-5.6-sol |
-| 50 | `ai.bayunzi.shop` | $0.35 / $2.1 | ChatGPT-Plus | 0.07 | gpt-5.6-sol |
+| 46 | `sub.yunhuai.sbs` | $0.3 / $1.8 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-5.6-sol |
+| 47 | `supercodes.vip` | $0.3 / $1.8 | GPT Plus | 0.06 | gpt-5.6-sol |
+| 48 | `api.apiz.vn` | $0.306885 / $1.84138 | GPT | 0.062 | gpt-5.6-sol |
+| 49 | `api.tyasai.com` | $0.325 / $1.95 | GPT 稳定 | 0.065 | gpt-5.6-sol |
+| 50 | `change2pro.com` | $0.34 / $2.04 | Codex-真香组 | 0.068 | gpt-5.6-sol |
 
-> 另有 337 站未列出。
+> 另有 338 站未列出。
 
 > 848 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

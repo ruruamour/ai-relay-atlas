@@ -1,6 +1,6 @@
 # gemini-3-pro-image
 
-> 627 站提供 · 正常价 345 站 · 名义中位价 **$0.2**/次 · 实付中位价 **¥0.24**/次（256 站公开充值价） · 推算，未对账
+> 629 站提供 · 正常价 346 站 · 名义中位价 **$0.199**/次 · 实付中位价 **¥0.24**/次（257 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,30 +38,30 @@
 | 26 | `xl.8t.chat` | ¥0.084 | $0.084 | 1 | nanobanana | gemini-3-pro-image |
 | 27 | `ai.furry.vg` | ¥0.085 | $0.085 | 1 | default | gemini-3-pro-image |
 | 28 | `kfcv50.link` | ¥0.0912 | $0.0912 | 1 | gemini_cli_0401_038 | gemini-3-pro-image |
-| 29 | `apiroute.top` | ¥0.09506 | $0.014 | 6.79 | gemini-生图 | gemini-3-pro-image |
-| 30 | `ahhilai.top` | ¥0.1 | $0.1 | 1 | 各种生图模型混合分组 | gemini-3-pro-image |
-| 31 | `api.dzzi.org` | ¥0.1 | $0.1 | 1 | default | [按次]gemini-3-pro-image |
-| 32 | `api.lingxiaihub.com` | ¥0.1 | $0.1 | 1 | 香蕉生图按次 | gemini-3-pro-image |
-| 33 | `api.strong-api.top` | ¥0.1 | $0.1 | 1 | gemini香蕉生图 | gemini-3-pro-image |
-| 34 | `api2.yoshub.com` | ¥0.1 | $0.1 | 1 | 生图/视频专用 | gemini-3-pro-image |
-| 35 | `apiddt.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image |
-| 36 | `code.yansd666.com` | ¥0.1 | $0.1 | 1 | Gemini Image | gemini-3-pro-image |
-| 37 | `newapi.youkies.space` | ¥0.1 | $0.1 | 1 | Gemini | 「AIS」gemini-3-pro-image |
-| 38 | `qiuqiutoken.com` | ¥0.1 | $0.1 | 1 | 视觉生成专用-banana香蕉-外接供应商 | gemini-3-pro-image |
-| 39 | `www.ddtnew.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image |
-| 40 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | gemini-3-pro-image |
-| 41 | `via.8t.chat` | ¥0.1008 | $0.1008 | 1 | nanobanana | gemini-3-pro-image |
-| 42 | `ai.zhongygod.com` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image |
-| 43 | `ai.zyyun.xyz` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image |
-| 44 | `api-models.com` | ¥0.11 | $0.11 | 1 | Image | gemini-3-pro-image |
-| 45 | `api.camel-hub.com` | ¥0.1188 | $0.1485 | 0.8 | Gemini | gemini-3-pro-image |
-| 46 | `api.ludies.best` | ¥0.12 | $0.12 | 1 | vip | gemini-3-pro-image |
-| 47 | `open.selart.cc` | ¥0.12 | $0.12 | 1 | default | [图]gemini-3-pro-image |
-| 48 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/gemini-3-pro-image |
-| 49 | `aicf.heigh.vip` | ¥0.135 | $0.15 | 0.9 | image-2-seedance | gemini-3-pro-image |
-| 50 | `api.unorouter.com` | ¥0.135 | $0.135 | 1 | GC-duck-2-gemini-3-pro-image-preview | gemini-3-pro-image |
+| 29 | `beiluoxi.top` | ¥0.095 | $0.095 | 1 | Gemini-生图 | gemini-3-pro-image |
+| 30 | `apiroute.top` | ¥0.09506 | $0.014 | 6.79 | gemini-生图 | gemini-3-pro-image |
+| 31 | `ahhilai.top` | ¥0.1 | $0.1 | 1 | 各种生图模型混合分组 | gemini-3-pro-image |
+| 32 | `api.dzzi.org` | ¥0.1 | $0.1 | 1 | default | [按次]gemini-3-pro-image |
+| 33 | `api.lingxiaihub.com` | ¥0.1 | $0.1 | 1 | 香蕉生图按次 | gemini-3-pro-image |
+| 34 | `api.strong-api.top` | ¥0.1 | $0.1 | 1 | gemini香蕉生图 | gemini-3-pro-image |
+| 35 | `api2.yoshub.com` | ¥0.1 | $0.1 | 1 | 生图/视频专用 | gemini-3-pro-image |
+| 36 | `apiddt.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image |
+| 37 | `code.yansd666.com` | ¥0.1 | $0.1 | 1 | Gemini Image | gemini-3-pro-image |
+| 38 | `newapi.youkies.space` | ¥0.1 | $0.1 | 1 | Gemini | 「AIS」gemini-3-pro-image |
+| 39 | `qiuqiutoken.com` | ¥0.1 | $0.1 | 1 | 视觉生成专用-banana香蕉-外接供应商 | gemini-3-pro-image |
+| 40 | `www.ddtnew.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image |
+| 41 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | gemini-3-pro-image |
+| 42 | `via.8t.chat` | ¥0.1008 | $0.1008 | 1 | nanobanana | gemini-3-pro-image |
+| 43 | `ai.zhongygod.com` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image |
+| 44 | `ai.zyyun.xyz` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image |
+| 45 | `api-models.com` | ¥0.11 | $0.11 | 1 | Image | gemini-3-pro-image |
+| 46 | `api.camel-hub.com` | ¥0.1188 | $0.1485 | 0.8 | Gemini | gemini-3-pro-image |
+| 47 | `api.ludies.best` | ¥0.12 | $0.12 | 1 | vip | gemini-3-pro-image |
+| 48 | `open.selart.cc` | ¥0.12 | $0.12 | 1 | default | [图]gemini-3-pro-image |
+| 49 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/gemini-3-pro-image |
+| 50 | `aicf.heigh.vip` | ¥0.135 | $0.15 | 0.9 | image-2-seedance | gemini-3-pro-image |
 
-> 另有 206 站未列出。
+> 另有 207 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 39 站未列出。
 
-> 282 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 283 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

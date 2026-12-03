@@ -1,6 +1,6 @@
 # claude-haiku-4-5
 
-> 1796 站提供 · 正常价 1495 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1122 站公开充值价） · 推算，未对账
+> 1799 站提供 · 正常价 1498 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1124 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `airouter.mxyhi.com` | ¥0.081 | $0.081 / $0.405 | 1 | kiro (逆向) | claude-haiku-4-5-20251001 |
 | 40 | `api.aieyra.cn` | ¥0.08169 | $0.08169 / $0.40845 | 1 | Claude | claude-haiku-4-5-20251001 |
 | 41 | `apibasis.com` | ¥0.085 | $0.085 / $0.425 | 1 | Kiro 90%缓存 (逆向) | claude-haiku-4-5-20251001 |
-| 42 | `api.aihub8.top` | ¥0.09 | $0.09 / $0.45 | 1 | 【Claude】低价组 | claude-haiku-4-5-20251001 |
-| 43 | `api.zoowyoo.dpdns.org` | ¥0.09 | $0.09 / $0.45 | 1 | claude_kiro (逆向) | claude-haiku-4-5-20251001 |
-| 44 | `nova.vcrauo.com` | ¥0.09 | $0.09 / $0.45 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-haiku-4-5-20251001 |
-| 45 | `tk.8t.chat` | ¥0.09 | $0.09 / $0.45 | 1 | claude-kiro (逆向) | claude-haiku-4-5 |
-| 46 | `qiuqiutoken.com` | ¥0.098 | $0.098 / $0.49 | 1 | Claude Code专用-Kiro (逆向) | claude-haiku-4-5-20251001 |
-| 47 | `api.aisz.mom` | ¥0.099 | $0.099 / $0.495 | 1 | claude-3 | claude-haiku-4-5 |
-| 48 | `aircola.top` | ¥0.1 | $0.1 / $0.5 | 1 | kiro (逆向) | claude-haiku-4-5-20251001 |
-| 49 | `api.duckcoding.ai` | ¥0.1 | $0.1 / $0.5 | 1 | CodeX转Claude Code | claude-haiku-4-5-20251001 |
-| 50 | `api.guaiyun.cc` | ¥0.1 | $0.1 / $0.5 | 1 | ClaudeCode-廉价渠道 | claude-haiku-4-5 |
+| 42 | `beiluoxi.top` | ¥0.085 | $0.085 / $0.425 | 1 | 【claude-kiro】 (逆向) | claude-haiku-4-5 |
+| 43 | `api.aihub8.top` | ¥0.09 | $0.09 / $0.45 | 1 | 【Claude】低价组 | claude-haiku-4-5-20251001 |
+| 44 | `api.zoowyoo.dpdns.org` | ¥0.09 | $0.09 / $0.45 | 1 | claude_kiro (逆向) | claude-haiku-4-5-20251001 |
+| 45 | `nova.vcrauo.com` | ¥0.09 | $0.09 / $0.45 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-haiku-4-5-20251001 |
+| 46 | `tk.8t.chat` | ¥0.09 | $0.09 / $0.45 | 1 | claude-kiro (逆向) | claude-haiku-4-5 |
+| 47 | `qiuqiutoken.com` | ¥0.098 | $0.098 / $0.49 | 1 | Claude Code专用-Kiro (逆向) | claude-haiku-4-5-20251001 |
+| 48 | `api.aisz.mom` | ¥0.099 | $0.099 / $0.495 | 1 | claude-3 | claude-haiku-4-5 |
+| 49 | `aircola.top` | ¥0.1 | $0.1 / $0.5 | 1 | kiro (逆向) | claude-haiku-4-5-20251001 |
+| 50 | `api.duckcoding.ai` | ¥0.1 | $0.1 / $0.5 | 1 | CodeX转Claude Code | claude-haiku-4-5-20251001 |
 
-> 另有 1072 站未列出。
+> 另有 1074 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `77api.top` | $0.12 / $0.6 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-haiku-4-5-20251001 |
 | 50 | `api.ofapp.cn` | $0.12 / $0.6 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-haiku-4-5 |
 
-> 另有 323 站未列出。
+> 另有 324 站未列出。
 
 > 301 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

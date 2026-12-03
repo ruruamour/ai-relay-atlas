@@ -1,6 +1,6 @@
 # claude-fable-5-2
 
-> 1166 站提供 · 正常价 741 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（544 站公开充值价） · 推算，未对账
+> 1168 站提供 · 正常价 742 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（544 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,53 +13,53 @@
 | 1 | `apijing.com` | ¥0.4 | $0.4 / $2 | 1 | claudecode带缓存 | claude-fable-5-2 |
 | 2 | `cf.modelflare.dev` | ¥0.48 | $0.48 / $2.4 | 1 | claude-tmp-cheap | claude-fable-5-2 |
 | 3 | `synapse-ai.uk` | ¥0.48 | $0.48 / $2.4 | 1 | 95缓存Claude Kiro (逆向) | claude-fable-5-2 |
-| 4 | `ainzy.net` | ¥0.8 | $0.8 / $4 | 1 | cursor-claude (逆向) | claude-fable-5-2 |
-| 5 | `dragon3api.com` | ¥0.8 | $0.8 / $4 | 1 | claude-kiro (逆向) | claude-fable-5-2 |
-| 6 | `api.mxwell.ai` | ¥0.96 | $0.96 / $4.8 | 1 | Claude-kiro (逆向) | claude-fable-5-2 |
-| 7 | `momoapi.xin` | ¥0.96 | $0.96 / $4.8 | 1 | claude稳定号池 | claude-fable-5-2 |
-| 8 | `codex-relay.codes` | ¥1.2 | $1.2 / $6 | 1 | default | claude-fable-5-2 |
-| 9 | `fluxapi.vip` | ¥1.2 | $1.2 / $6 | 1 | CC神秘渠道 \| cursor 0.15x (逆向) | claude-fable-5-2 |
-| 10 | `openkun.xyz` | ¥1.2 | $1.2 / $6 | 1 | Claude Code·MAX | claude-fable-5-2 |
-| 11 | `tbtk.asia` | ¥1.28 | $1.28 / $6.4 | 1 | Claude-kiro高缓 (逆向) | claude-fable-5-2 |
-| 12 | `8stoken.com` | ¥1.44 | $1.44 / $7.2 | 1 | Claude-kiro满缓存 (逆向) | claude-fable-5-2 |
-| 13 | `aipaiai.cn` | ¥1.6 | $1.6 / $8 | 1 | Claude（Kiro正价渠道） (逆向) | claude-fable-5-2 |
-| 14 | `huablog.org` | ¥1.6 | $1.6 / $8 | 1 | cursor反代 (逆向) | claude-fable-5-2 |
-| 15 | `www.zzshu.cc` | ¥1.6 | $1.6 / $8 | 1 | Claude KIRO (逆向) | claude-fable-5-2 |
-| 16 | `nomissapi.com` | ¥1.84 | $1.84 / $9.2 | 1 | claude-优惠 | claude-fable-5-2 |
-| 17 | `vip.brioi.com` | ¥1.92 | $1.92 / $9.6 | 1 | Claude Code \| Kiro (逆向) | claude-fable-5-2 |
-| 18 | `allrouter.cc` | ¥2 | $2 / $10 | 1 | claude-max | claude-fable-5-2 |
-| 19 | `b.kr777.top` | ¥2 | $2 / $10 | 1 | kiro (逆向) | claude-fable-5-2 |
-| 20 | `op.aancn.cn` | ¥2 | $2 / $10 | 1 | 反代渠道1 | claude-fable-5-2 |
-| 21 | `tian-shu.org` | ¥2 | $2 / $10 | 1 | claude-kiro (逆向) | claude-fable-5-2 |
-| 22 | `www.nexotoken.net` | ¥2 | $2 / $10 | 1 | Anthropic 方案 2 | claude-fable-5-2 |
-| 23 | `yunmian.tech` | ¥2 | $2 / $10 | 1 | claude-cursor (逆向) | claude-fable-5-2 |
-| 24 | `api.unorouter.com` | ¥2.16 | $2.16 / $10.8 | 1 | a7-supplier-id-1827-7000-claude-fable-5.2 | claude-fable-5.2 |
-| 25 | `suanliai.top` | ¥2.2 | $2.2 / $9.5 | 1 | default | 特价优惠-claude-fable-5-2 |
-| 26 | `api.linktoagi.com` | ¥2.4 | $2.4 / $12 | 1 | ClaudeCode-Kiro逆向 | claude-fable-5-2 |
-| 27 | `apiv3.52codeflow.top` | ¥2.4 | $2.4 / $12 | 1 | cursor反代-按量 (逆向) | claude-fable-5-2 |
-| 28 | `coderelay.cn` | ¥2.4 | $2.4 / $12 | 1 | ClaudeCode-Kiro逆向 | claude-fable-5-2 |
-| 29 | `codiz.dev` | ¥2.4 | $2.4 / $12 | 1 | CC-CURSOR (逆向) | claude-fable-5-2 |
-| 30 | `lsapi.cloud` | ¥2.4 | $2.4 / $12 | 1 | cursor (逆向) | claude-fable-5-2 |
-| 31 | `new5.easysu.cn` | ¥2.4 | $2.4 / $12 | 1 | claude | claude-fable-5-2 |
-| 32 | `router.hctopup.com` | ¥2.4 | $2.4 / $12 | 1 | Default | claude-fable-5-2 |
-| 33 | `superapi.work` | ¥2.4 | $2.4 / $12 | 1 | gpt模型（pro分组） | claude-fable-5-2 |
-| 34 | `autorouter.top` | ¥2.8 | $2.8 / $14 | 1 | claude-max | claude-fable-5-2 |
-| 35 | `claudeagent.com.cn` | ¥2.8 | $2.8 / $14 | 1 | kiro pro (逆向) | claude-fable-5-2 |
-| 36 | `llmhub.ltd` | ¥2.8 | $2.8 / $14 | 1 | Claude-Max-Kiro (逆向) | claude-fable-5-2 |
-| 37 | `ai.bytonsec.com` | ¥3.2 | $3.2 / $16 | 1 | 国外claude渠道 | claude-fable-5-2 |
-| 38 | `aiapi.shiwuyan.cn` | ¥3.2 | $3.2 / $16 | 1 | default | claude-fable-5-2 |
-| 39 | `api.ciyuanshen.top` | ¥3.2 | $3.2 / $16 | 1 | Claude Cursor (逆向) | claude-fable-5-2 |
-| 40 | `dragtokens.com` | ¥3.2 | $3.2 / $16 | 1 | Claude-Kiro (逆向) | claude-fable-5-2 |
-| 41 | `mv88.cn` | ¥3.2 | $3.2 / $16 | 1 | Claude特殊渠道 | claude-fable-5-2 |
-| 42 | `zhangsan.yun` | ¥3.2 | $3.2 / $16 | 1 | cursor (逆向) | claude-fable-5-2 |
-| 43 | `beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
-| 44 | `cortexlane.cloud` | ¥3.6 | $3.6 / $18 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-fable-5-2 |
-| 45 | `shangyou.zhuozaiya.top` | ¥3.6 | $3.6 / $18 | 1 | CC【华强北】 | claude-fable-5-2 |
-| 46 | `ucenter.beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
-| 47 | `555codex.xyz` | ¥3.84 | $3.84 / $19.2 | 1 | cc-max | claude-fable-5-2 |
-| 48 | `api.aihub8.top` | ¥3.84 | $3.84 / $19.2 | 1 | 【Claude】专业组 | claude-fable-5-2 |
-| 49 | `crowllm.com` | ¥3.99 | $3.99 / $37 | 1 | pro | claude-fable-5-2 |
-| 50 | `api.aisecur1ty.top` | ¥4 | $4 / $20 | 1 | AWS_Claude | claude-fable-5-2 |
+| 4 | `beiluoxi.top` | ¥0.68 | $0.68 / $3.4 | 1 | 【claude-kiro】 (逆向) | claude-fable-5-2 |
+| 5 | `ainzy.net` | ¥0.8 | $0.8 / $4 | 1 | cursor-claude (逆向) | claude-fable-5-2 |
+| 6 | `dragon3api.com` | ¥0.8 | $0.8 / $4 | 1 | claude-kiro (逆向) | claude-fable-5-2 |
+| 7 | `api.mxwell.ai` | ¥0.96 | $0.96 / $4.8 | 1 | Claude-kiro (逆向) | claude-fable-5-2 |
+| 8 | `momoapi.xin` | ¥0.96 | $0.96 / $4.8 | 1 | claude稳定号池 | claude-fable-5-2 |
+| 9 | `codex-relay.codes` | ¥1.2 | $1.2 / $6 | 1 | default | claude-fable-5-2 |
+| 10 | `fluxapi.vip` | ¥1.2 | $1.2 / $6 | 1 | CC神秘渠道 \| cursor 0.15x (逆向) | claude-fable-5-2 |
+| 11 | `openkun.xyz` | ¥1.2 | $1.2 / $6 | 1 | Claude Code·MAX | claude-fable-5-2 |
+| 12 | `tbtk.asia` | ¥1.28 | $1.28 / $6.4 | 1 | Claude-kiro高缓 (逆向) | claude-fable-5-2 |
+| 13 | `8stoken.com` | ¥1.44 | $1.44 / $7.2 | 1 | Claude-kiro满缓存 (逆向) | claude-fable-5-2 |
+| 14 | `aipaiai.cn` | ¥1.6 | $1.6 / $8 | 1 | Claude（Kiro正价渠道） (逆向) | claude-fable-5-2 |
+| 15 | `huablog.org` | ¥1.6 | $1.6 / $8 | 1 | cursor反代 (逆向) | claude-fable-5-2 |
+| 16 | `www.zzshu.cc` | ¥1.6 | $1.6 / $8 | 1 | Claude KIRO (逆向) | claude-fable-5-2 |
+| 17 | `nomissapi.com` | ¥1.84 | $1.84 / $9.2 | 1 | claude-优惠 | claude-fable-5-2 |
+| 18 | `vip.brioi.com` | ¥1.92 | $1.92 / $9.6 | 1 | Claude Code \| Kiro (逆向) | claude-fable-5-2 |
+| 19 | `allrouter.cc` | ¥2 | $2 / $10 | 1 | claude-max | claude-fable-5-2 |
+| 20 | `b.kr777.top` | ¥2 | $2 / $10 | 1 | kiro (逆向) | claude-fable-5-2 |
+| 21 | `op.aancn.cn` | ¥2 | $2 / $10 | 1 | 反代渠道1 | claude-fable-5-2 |
+| 22 | `tian-shu.org` | ¥2 | $2 / $10 | 1 | claude-kiro (逆向) | claude-fable-5-2 |
+| 23 | `www.nexotoken.net` | ¥2 | $2 / $10 | 1 | Anthropic 方案 2 | claude-fable-5-2 |
+| 24 | `yunmian.tech` | ¥2 | $2 / $10 | 1 | claude-cursor (逆向) | claude-fable-5-2 |
+| 25 | `api.unorouter.com` | ¥2.16 | $2.16 / $10.8 | 1 | a7-supplier-id-1827-7000-claude-fable-5.2 | claude-fable-5.2 |
+| 26 | `suanliai.top` | ¥2.2 | $2.2 / $9.5 | 1 | default | 特价优惠-claude-fable-5-2 |
+| 27 | `api.linktoagi.com` | ¥2.4 | $2.4 / $12 | 1 | ClaudeCode-Kiro逆向 | claude-fable-5-2 |
+| 28 | `apiv3.52codeflow.top` | ¥2.4 | $2.4 / $12 | 1 | cursor反代-按量 (逆向) | claude-fable-5-2 |
+| 29 | `coderelay.cn` | ¥2.4 | $2.4 / $12 | 1 | ClaudeCode-Kiro逆向 | claude-fable-5-2 |
+| 30 | `codiz.dev` | ¥2.4 | $2.4 / $12 | 1 | CC-CURSOR (逆向) | claude-fable-5-2 |
+| 31 | `lsapi.cloud` | ¥2.4 | $2.4 / $12 | 1 | cursor (逆向) | claude-fable-5-2 |
+| 32 | `new5.easysu.cn` | ¥2.4 | $2.4 / $12 | 1 | claude | claude-fable-5-2 |
+| 33 | `router.hctopup.com` | ¥2.4 | $2.4 / $12 | 1 | Default | claude-fable-5-2 |
+| 34 | `superapi.work` | ¥2.4 | $2.4 / $12 | 1 | gpt模型（pro分组） | claude-fable-5-2 |
+| 35 | `autorouter.top` | ¥2.8 | $2.8 / $14 | 1 | claude-max | claude-fable-5-2 |
+| 36 | `claudeagent.com.cn` | ¥2.8 | $2.8 / $14 | 1 | kiro pro (逆向) | claude-fable-5-2 |
+| 37 | `llmhub.ltd` | ¥2.8 | $2.8 / $14 | 1 | Claude-Max-Kiro (逆向) | claude-fable-5-2 |
+| 38 | `ai.bytonsec.com` | ¥3.2 | $3.2 / $16 | 1 | 国外claude渠道 | claude-fable-5-2 |
+| 39 | `aiapi.shiwuyan.cn` | ¥3.2 | $3.2 / $16 | 1 | default | claude-fable-5-2 |
+| 40 | `api.ciyuanshen.top` | ¥3.2 | $3.2 / $16 | 1 | Claude Cursor (逆向) | claude-fable-5-2 |
+| 41 | `dragtokens.com` | ¥3.2 | $3.2 / $16 | 1 | Claude-Kiro (逆向) | claude-fable-5-2 |
+| 42 | `mv88.cn` | ¥3.2 | $3.2 / $16 | 1 | Claude特殊渠道 | claude-fable-5-2 |
+| 43 | `zhangsan.yun` | ¥3.2 | $3.2 / $16 | 1 | cursor (逆向) | claude-fable-5-2 |
+| 44 | `beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
+| 45 | `cortexlane.cloud` | ¥3.6 | $3.6 / $18 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-fable-5-2 |
+| 46 | `shangyou.zhuozaiya.top` | ¥3.6 | $3.6 / $18 | 1 | CC【华强北】 | claude-fable-5-2 |
+| 47 | `ucenter.beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
+| 48 | `555codex.xyz` | ¥3.84 | $3.84 / $19.2 | 1 | cc-max | claude-fable-5-2 |
+| 49 | `api.aihub8.top` | ¥3.84 | $3.84 / $19.2 | 1 | 【Claude】专业组 | claude-fable-5-2 |
+| 50 | `crowllm.com` | ¥3.99 | $3.99 / $37 | 1 | pro | claude-fable-5-2 |
 
 > 另有 494 站未列出。
 
@@ -118,6 +118,6 @@
 | 49 | `codexpert.top` | $1.6 / $8 | Claude-Kiro渠道 (逆向) | 0.2 | claude-fable-5-2 |
 | 50 | `fcodex.top` | $1.6 / $8 | claude kiro (逆向) | 0.2 | claude-fable-5-2 |
 
-> 另有 147 站未列出。
+> 另有 148 站未列出。
 
-> 425 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 426 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

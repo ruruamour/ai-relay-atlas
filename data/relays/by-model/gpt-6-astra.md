@@ -1,6 +1,6 @@
 # gpt-6-astra
 
-> 2162 站提供 · 正常价 1167 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥5**/1M 输入（864 站公开充值价） · 推算，未对账
+> 2165 站提供 · 正常价 1168 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥5**/1M 输入（864 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,52 +14,52 @@
 | 2 | `boai.iisbo.com` | ¥0.1965 | $0.1965 / $0.9825 | 1 | default | [Pro20x]gpt-6-astra |
 | 3 | `aiprc.top` | ¥0.2 | $0.2 / $1 | 1 | gpt-k12 | gpt-6-astra |
 | 4 | `llmhub.ltd` | ¥0.28 | $0.28 / $1.4 | 1 | GPT-TEAM | gpt-6-astra |
-| 5 | `nikoapi.xyz` | ¥0.3 | $0.3 / $1.5 | 1 | codex-混池 | gpt-6-astra |
-| 6 | `yyapis.com` | ¥0.3 | $0.3 / $0.6 | 1 | gptplus | gpt-6-astra |
-| 7 | `codex-relay.codes` | ¥0.32 | $0.32 / $1.6 | 1 | default | gpt-6-astra |
-| 8 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.75 | 1 | room-256 | gpt-6-astra |
-| 9 | `azemm.cc` | ¥0.38 | $0.38 / $1.9 | 1 | GPT | gpt-6-astra |
-| 10 | `liliapi.siphot.com` | ¥0.4 | $0.4 / $2 | 1 | gpt-a | gpt-6-astra |
-| 11 | `zl.yyapi.cloud` | ¥0.4 | $0.4 / $2 | 1 | codex-plus | gpt-6-astra |
-| 12 | `code.aigcpro.org` | ¥0.45 | $0.45 / $2.25 | 1 | gpt混池 | gpt-6-astra |
-| 13 | `⚠️codelypixverse.com` | ¥0.4615 | $0.461538 / $1.53846 | 1 | vip | gpt-6-astra |
-| 14 | `8yes.cc` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-默认降智 | gpt-6-astra |
-| 15 | `api.nitrorouter.com` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-cheap | gpt-6-astra |
-| 16 | `codeworksta.com` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 17 | `codex101.cf-cdn.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 18 | `deepkey.top` | ¥0.5 | $0.5 / $2.5 | 1 | codex-discount | gpt-6-astra |
-| 19 | `gpt.api456.me` | ¥0.5 | $0.5 / $3 | 1 | default | gpt-6-astra |
-| 20 | `grok101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 21 | `llm-all.pro` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 22 | `model101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 23 | `new-cdn.dg8.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 24 | `pipio.io` | ¥0.5 | $0.5 / $2.5 | 1 | GPT | gpt-6-astra |
-| 25 | `sikarouter.com` | ¥0.5 | $0.5 / $2.5 | 1 | GPT/Codex-1 | gpt-6-astra |
-| 26 | `token101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 27 | `u-ai.me` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
-| 28 | `daoxe.com` | ¥0.515 | $0.5 / $2.5 | 1.03 | Grok | gpt-6-astra |
-| 29 | `xixiapi.com` | ¥0.54 | $0.54 / $2.56 | 1 | gpt-plus号池 | gpt-6-astra |
-| 30 | `api.hk.toumingx.fun` | ¥0.55 | $0.55 / $2.75 | 1 | GPT-P3 | gpt-6-astra |
-| 31 | `api.suanniao.shop` | ¥0.55 | $0.55 / $2.75 | 1 | Codex Plus 号池 | gpt-6-astra |
-| 32 | `faojzoo.cn` | ¥0.55 | $1.1 / $5.5 | 0.5 | GPT Pro退款流不降智 | gpt-6-astra |
-| 33 | `api.xkj666.top` | ¥0.6 | $0.6 / $3 | 1 | gpt plus 狂欢组 | gpt-6-astra |
-| 34 | `tuokeapi.com` | ¥0.6 | $0.6 / $3 | 1 | gpt稳定不降智90%缓存 | gpt-6-astra |
-| 35 | `www.onetopai.com` | ¥0.6 | $0.6 / $2.4 | 1 | plus | gpt-6-astra |
-| 36 | `itoken.cc` | ¥0.625 | $0.625 / $3.125 | 1 | gpt-plus | gpt-6-astra |
-| 37 | `moyuu.cc` | ¥0.65 | $0.65 / $3.25 | 1 | codex_1111 | gpt-6-astra |
-| 38 | `www.kamiapi.top` | ¥0.65 | $0.65 / $0.65 | 1 | GPT Standard 标准号池 | gpt-6-astra |
-| 39 | `new.tianluo.ccwu.cc` | ¥0.7 | $0.7 / $3.5 | 1 | GPT-Plus小队 | gpt-6-astra |
-| 40 | `havai.im` | ¥0.72 | $0.72 / $3.6 | 1 | default | gpt-6-astra |
-| 41 | `api.xwsz.top` | ¥0.75 | $0.75 / $3.75 | 1 | codex1 | gpt-6-astra |
-| 42 | `apibasis.com` | ¥0.75 | $0.75 / $3.75 | 1 | GPT 优惠 | gpt-6-astra |
-| 43 | `kapibala.asia` | ¥0.75 | $2.5 / $12.5 | 0.3 | GPT-混池 | gpt-6-astra |
-| 44 | `api3.kscsnkli.site` | ¥0.77 | $0.77 / $3.5 | 1 | GPT 1-4 | gpt-6-astra |
-| 45 | `8stoken.com` | ¥0.8 | $0.8 / $4 | 1 | Codex-Team | gpt-6-astra |
-| 46 | `ai.sofurry.cloud` | ¥0.8 | $0.8 / $4 | 1 | GPT 独立池+混合池 | gpt-6-astra |
-| 47 | `aimoniker.top` | ¥0.8 | $0.8 / $4 | 1 | codex-cheap | gpt-6-astra |
-| 48 | `api-models.com` | ¥0.8 | $0.8 / $4 | 1 | Promo | gpt-6-astra |
-| 49 | `api.jail173.cc.cd` | ¥0.8 | $0.8 / $4 | 1 | 00 GPT(随时拉闸) | gpt-6-astra |
-| 50 | `api.lukyface.com` | ¥0.8 | $0.8 / $4 | 1 | plus-team混池 | gpt-6-astra |
+| 5 | `beiluoxi.top` | ¥0.29 | $0.29 / $1.45 | 1 | 全模型不降智-价格战 | gpt-6-astra |
+| 6 | `nikoapi.xyz` | ¥0.3 | $0.3 / $1.5 | 1 | codex-混池 | gpt-6-astra |
+| 7 | `yyapis.com` | ¥0.3 | $0.3 / $0.6 | 1 | gptplus | gpt-6-astra |
+| 8 | `codex-relay.codes` | ¥0.32 | $0.32 / $1.6 | 1 | default | gpt-6-astra |
+| 9 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.75 | 1 | room-256 | gpt-6-astra |
+| 10 | `azemm.cc` | ¥0.38 | $0.38 / $1.9 | 1 | GPT | gpt-6-astra |
+| 11 | `liliapi.siphot.com` | ¥0.4 | $0.4 / $2 | 1 | gpt-a | gpt-6-astra |
+| 12 | `zl.yyapi.cloud` | ¥0.4 | $0.4 / $2 | 1 | codex-plus | gpt-6-astra |
+| 13 | `code.aigcpro.org` | ¥0.45 | $0.45 / $2.25 | 1 | gpt混池 | gpt-6-astra |
+| 14 | `⚠️codelypixverse.com` | ¥0.4615 | $0.461538 / $1.53846 | 1 | vip | gpt-6-astra |
+| 15 | `8yes.cc` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-默认降智 | gpt-6-astra |
+| 16 | `api.nitrorouter.com` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-cheap | gpt-6-astra |
+| 17 | `codeworksta.com` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 18 | `codex101.cf-cdn.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 19 | `deepkey.top` | ¥0.5 | $0.5 / $2.5 | 1 | codex-discount | gpt-6-astra |
+| 20 | `gpt.api456.me` | ¥0.5 | $0.5 / $3 | 1 | default | gpt-6-astra |
+| 21 | `grok101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 22 | `llm-all.pro` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 23 | `model101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 24 | `new-cdn.dg8.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 25 | `pipio.io` | ¥0.5 | $0.5 / $2.5 | 1 | GPT | gpt-6-astra |
+| 26 | `sikarouter.com` | ¥0.5 | $0.5 / $2.5 | 1 | GPT/Codex-1 | gpt-6-astra |
+| 27 | `token101.site` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 28 | `u-ai.me` | ¥0.5 | $0.5 / $2.5 | 1 | gpt-低价分组 | gpt-6-astra |
+| 29 | `daoxe.com` | ¥0.515 | $0.5 / $2.5 | 1.03 | Grok | gpt-6-astra |
+| 30 | `xixiapi.com` | ¥0.54 | $0.54 / $2.56 | 1 | gpt-plus号池 | gpt-6-astra |
+| 31 | `api.hk.toumingx.fun` | ¥0.55 | $0.55 / $2.75 | 1 | GPT-P3 | gpt-6-astra |
+| 32 | `api.suanniao.shop` | ¥0.55 | $0.55 / $2.75 | 1 | Codex Plus 号池 | gpt-6-astra |
+| 33 | `faojzoo.cn` | ¥0.55 | $1.1 / $5.5 | 0.5 | GPT Pro退款流不降智 | gpt-6-astra |
+| 34 | `api.xkj666.top` | ¥0.6 | $0.6 / $3 | 1 | gpt plus 狂欢组 | gpt-6-astra |
+| 35 | `tuokeapi.com` | ¥0.6 | $0.6 / $3 | 1 | gpt稳定不降智90%缓存 | gpt-6-astra |
+| 36 | `www.onetopai.com` | ¥0.6 | $0.6 / $2.4 | 1 | plus | gpt-6-astra |
+| 37 | `itoken.cc` | ¥0.625 | $0.625 / $3.125 | 1 | gpt-plus | gpt-6-astra |
+| 38 | `moyuu.cc` | ¥0.65 | $0.65 / $3.25 | 1 | codex_1111 | gpt-6-astra |
+| 39 | `www.kamiapi.top` | ¥0.65 | $0.65 / $0.65 | 1 | GPT Standard 标准号池 | gpt-6-astra |
+| 40 | `new.tianluo.ccwu.cc` | ¥0.7 | $0.7 / $3.5 | 1 | GPT-Plus小队 | gpt-6-astra |
+| 41 | `havai.im` | ¥0.72 | $0.72 / $3.6 | 1 | default | gpt-6-astra |
+| 42 | `api.xwsz.top` | ¥0.75 | $0.75 / $3.75 | 1 | codex1 | gpt-6-astra |
+| 43 | `apibasis.com` | ¥0.75 | $0.75 / $3.75 | 1 | GPT 优惠 | gpt-6-astra |
+| 44 | `kapibala.asia` | ¥0.75 | $2.5 / $12.5 | 0.3 | GPT-混池 | gpt-6-astra |
+| 45 | `api3.kscsnkli.site` | ¥0.77 | $0.77 / $3.5 | 1 | GPT 1-4 | gpt-6-astra |
+| 46 | `8stoken.com` | ¥0.8 | $0.8 / $4 | 1 | Codex-Team | gpt-6-astra |
+| 47 | `ai.sofurry.cloud` | ¥0.8 | $0.8 / $4 | 1 | GPT 独立池+混合池 | gpt-6-astra |
+| 48 | `aimoniker.top` | ¥0.8 | $0.8 / $4 | 1 | codex-cheap | gpt-6-astra |
+| 49 | `api-models.com` | ¥0.8 | $0.8 / $4 | 1 | Promo | gpt-6-astra |
+| 50 | `api.jail173.cc.cd` | ¥0.8 | $0.8 / $4 | 1 | 00 GPT(随时拉闸) | gpt-6-astra |
 
 > 另有 814 站未列出。
 
@@ -113,11 +113,11 @@
 | 44 | `pureai.ink` | $0.6 / $3 | Z-GPT-Team | 0.06 | gpt-6-astra |
 | 45 | `sub.callai.one` | $0.6 / $3 | gpt | 0.06 | gpt-6-astra |
 | 46 | `sub.pikaqiu.shop` | $0.6 / $3 | team | 0.06 | gpt-6-astra |
-| 47 | `supercodes.vip` | $0.6 / $3 | GPT Plus | 0.06 | gpt-6-astra |
-| 48 | `ttapi123.xyz` | $0.6 / $3 | Codex-降智组 | 0.06 | gpt-6-astra |
-| 49 | `api.apiz.vn` | $0.613808 / $3.069 | GPT | 0.062 | gpt-6-astra |
-| 50 | `api.168box.xyz` | $0.65 / $3.25 | gpt | 0.065 | gpt-6-astra |
+| 47 | `sub.yunhuai.sbs` | $0.6 / $3 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6-astra |
+| 48 | `supercodes.vip` | $0.6 / $3 | GPT Plus | 0.06 | gpt-6-astra |
+| 49 | `ttapi123.xyz` | $0.6 / $3 | Codex-降智组 | 0.06 | gpt-6-astra |
+| 50 | `api.apiz.vn` | $0.613808 / $3.069 | GPT | 0.062 | gpt-6-astra |
 
-> 另有 253 站未列出。
+> 另有 254 站未列出。
 
-> 995 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 997 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

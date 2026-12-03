@@ -1,6 +1,6 @@
 # dreamina-seedance-2-5
 
-> 28 站提供 · 正常价 9 站 · 名义中位价 **$11.7**/1M 输入 · 实付中位价 **¥60.81**/1M 输入（8 站公开充值价） · 推算，未对账
+> 29 站提供 · 正常价 10 站 · 名义中位价 **$11.2**/1M 输入 · 实付中位价 **¥74.9**/1M 输入（9 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -16,8 +16,9 @@
 | 4 | `sub.666api.ai` | ¥46.72 | $6.4 / $6.4 | 7.3 | svip | dreamina-seedance-2-5 |
 | 5 | `aiapi.hk` | ¥74.9 | $10.7 / $10.7 | 7 | seedance-2-5 | dreamina-seedance-2-5-260628 |
 | 6 | `ai.centos.hk` | ¥77 | $77 / $77 | 1 | 海外-dreamina-seedance2 | dreamina-seedance-2-5-260628 |
-| 7 | `ccoo.ai` | ¥79.56 | $11.7 / $11.7 | 6.8 | Seedance 国际版开白 | dreamina-seedance-2-5-260628 |
-| 8 | `video.ai98pro.xyz` | ¥219 | $30 / $30 | 7.3 | 视频生成分组 | dreamina-seedance-2-5-260628 |
+| 7 | `router.aionclaw.ai` | ¥78.11 | $10.7 / $10.7 | 7.3 | Standard | dreamina-seedance-2-5-260628 |
+| 8 | `ccoo.ai` | ¥79.56 | $11.7 / $11.7 | 6.8 | Seedance 国际版开白 | dreamina-seedance-2-5-260628 |
+| 9 | `video.ai98pro.xyz` | ¥219 | $30 / $30 | 7.3 | 视频生成分组 | dreamina-seedance-2-5-260628 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

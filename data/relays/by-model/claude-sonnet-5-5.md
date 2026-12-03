@@ -1,6 +1,6 @@
 # claude-sonnet-5-5
 
-> 1717 站提供 · 正常价 1034 站 · 名义中位价 **$1.065**/1M 输入 · 实付中位价 **¥2**/1M 输入（744 站公开充值价） · 推算，未对账
+> 1720 站提供 · 正常价 1036 站 · 名义中位价 **$1.025**/1M 输入 · 实付中位价 **¥2**/1M 输入（745 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -27,41 +27,41 @@
 | 15 | `cf.rule91.wtf` | ¥0.16 | $0.16 / $0.8 | 1 | CC-kiro (逆向) | claude-sonnet-5-5 |
 | 16 | `liliapi.siphot.com` | ¥0.16 | $0.16 / $0.8 | 1 | kiro 高缓 (逆向) | claude-sonnet-5-5 |
 | 17 | `www.kamiapi.top` | ¥0.16 | $0.16 / $0.8 | 1 | Claude Kiro 标准版 (逆向) | claude-sonnet-5-5 |
-| 18 | `api.aisz.mom` | ¥0.198 | $0.198 / $0.99 | 1 | claude-3 | claude-sonnet-5-5 |
-| 19 | `ainzy.net` | ¥0.2 | $0.2 / $1 | 1 | cursor-claude (逆向) | claude-sonnet-5-5 |
-| 20 | `api.routeeasy.ai` | ¥0.2 | $0.2 / $1 | 1 | anti-cc-0.1 | claude-sonnet-5-5-high |
-| 21 | `api.taffcloud.xyz` | ¥0.2 | $0.2 / $1 | 1 | Claude -kiro (逆向) | claude-sonnet-5-5 |
-| 22 | `api.tokentaken.org` | ¥0.2 | $0.2 / $1 | 1 | Kiro (逆向) | claude-sonnet-5-5 |
-| 23 | `dragon3api.com` | ¥0.2 | $0.2 / $1 | 1 | claude-kiro (逆向) | claude-sonnet-5-5 |
-| 24 | `tokengo.ccwu.cc` | ¥0.2 | $0.2 / $1 | 1 | default | claude-sonnet-5-5 |
-| 25 | `www.astralgate.dev` | ¥0.2 | $0.2 / $1 | 1 | Claude kiro 超低价 (逆向) | claude-sonnet-5-5 |
-| 26 | `www.tokensflux.net` | ¥0.2 | $0.2 / $1 | 1 | Claude kiro 超低价 (逆向) | claude-sonnet-5-5 |
-| 27 | `cheapai.info` | ¥0.23 | $0.23 / $1.15 | 1 | claude-kiro-撕破底价 (逆向) | claude-sonnet-5-5 |
-| 28 | `ai.cangyuansuanli.cn` | ¥0.24 | $0.24 / $1.2 | 1 | LLM-Claude-kiro (逆向) | claude-sonnet-5-5 |
-| 29 | `ai.daoyivip.com` | ¥0.24 | $0.24 / $1.2 | 1 | kiro (逆向) | claude-sonnet-5-5 |
-| 30 | `api.ethancode.xyz` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-Kiro (逆向) | claude-sonnet-5-5 |
-| 31 | `api.kkrich.ltd` | ¥0.24 | $0.24 / $1.2 | 1 | claudecode-kiro 带缓存 (逆向) | claude-sonnet-5-5 |
-| 32 | `api.mxwell.ai` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-kiro (逆向) | claude-sonnet-5-5 |
-| 33 | `api.strong-api.top` | ¥0.24 | $0.24 / $1.2 | 1 | claude-kiro (逆向) | claude-sonnet-5-5 |
-| 34 | `botcf.com` | ¥0.24 | $0.24 / $1.2 | 1 | 🧪claude-kiro (逆向) | claude-sonnet-5-5 |
-| 35 | `business.newcli.com` | ¥0.24 | $0.24 / $1.2 | 1 | svip | claude-sonnet-5-5 |
-| 36 | `deepkey.top` | ¥0.24 | $0.24 / $1.2 | 1 | claude-kiro-discount2 (逆向) | claude-sonnet-5-5 |
-| 37 | `direct-api.cangyuansuanli.cn` | ¥0.24 | $0.24 / $1.2 | 1 | LLM-Claude-kiro (逆向) | claude-sonnet-5-5 |
-| 38 | `pdhlzy.com` | ¥0.24 | $0.24 / $1.2 | 1 | kiro-稳定版 (逆向) | claude-sonnet-5-5 |
-| 39 | `xn--15q04w3tg4kio0a.com` | ¥0.24 | $0.24 / $1.2 | 1 | 🧪claude-kiro (逆向) | claude-sonnet-5-5 |
-| 40 | `cf.a-piko.top` | ¥0.26 | $0.26 / $1.3 | 1 | Kiro稳定 (逆向) | claude-sonnet-5-5 |
-| 41 | `codex-relay.codes` | ¥0.26 | $0.26 / $1.3 | 1 | default | claude-sonnet-5-5 |
-| 42 | `otterapi.top` | ¥0.26 | $0.26 / $1.3 | 1 | cc-kiro（0.13倍率） (逆向) | claude-sonnet-5-5 |
-| 43 | `relay.nccnxta.cn` | ¥0.26 | $0.26 / $1.3 | 1 | G.Kiro(高缓存) (逆向) | claude-sonnet-5-5 |
-| 44 | `ai.sofurry.cloud` | ¥0.28 | $0.28 / $1.4 | 1 | Claude 标准版，kiro号池 (逆向) | claude-sonnet-5-5 |
-| 45 | `uo.mentoe.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 46 | `us.uocode.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 47 | `www.aitoke.top` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
-| 48 | `api.everygpt.site` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-Kiro高缓存 (逆向) | claude-sonnet-5-5 |
-| 49 | `api.yanai.it.com` | ¥0.3 | $0.3 / $1.5 | 1 | cc-kiro-90缓 (逆向) | claude-sonnet-5-5 |
-| 50 | `ikun.love` | ¥0.3 | $0.3 / $1.5 | 1 | 自用 | claude-sonnet-5-5 |
+| 18 | `beiluoxi.top` | ¥0.17 | $0.17 / $0.85 | 1 | 【claude-kiro】 (逆向) | claude-sonnet-5-5 |
+| 19 | `api.aisz.mom` | ¥0.198 | $0.198 / $0.99 | 1 | claude-3 | claude-sonnet-5-5 |
+| 20 | `ainzy.net` | ¥0.2 | $0.2 / $1 | 1 | cursor-claude (逆向) | claude-sonnet-5-5 |
+| 21 | `api.routeeasy.ai` | ¥0.2 | $0.2 / $1 | 1 | anti-cc-0.1 | claude-sonnet-5-5-high |
+| 22 | `api.taffcloud.xyz` | ¥0.2 | $0.2 / $1 | 1 | Claude -kiro (逆向) | claude-sonnet-5-5 |
+| 23 | `api.tokentaken.org` | ¥0.2 | $0.2 / $1 | 1 | Kiro (逆向) | claude-sonnet-5-5 |
+| 24 | `dragon3api.com` | ¥0.2 | $0.2 / $1 | 1 | claude-kiro (逆向) | claude-sonnet-5-5 |
+| 25 | `tokengo.ccwu.cc` | ¥0.2 | $0.2 / $1 | 1 | default | claude-sonnet-5-5 |
+| 26 | `www.astralgate.dev` | ¥0.2 | $0.2 / $1 | 1 | Claude kiro 超低价 (逆向) | claude-sonnet-5-5 |
+| 27 | `www.tokensflux.net` | ¥0.2 | $0.2 / $1 | 1 | Claude kiro 超低价 (逆向) | claude-sonnet-5-5 |
+| 28 | `cheapai.info` | ¥0.23 | $0.23 / $1.15 | 1 | claude-kiro-撕破底价 (逆向) | claude-sonnet-5-5 |
+| 29 | `ai.cangyuansuanli.cn` | ¥0.24 | $0.24 / $1.2 | 1 | LLM-Claude-kiro (逆向) | claude-sonnet-5-5 |
+| 30 | `ai.daoyivip.com` | ¥0.24 | $0.24 / $1.2 | 1 | kiro (逆向) | claude-sonnet-5-5 |
+| 31 | `api.ethancode.xyz` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-Kiro (逆向) | claude-sonnet-5-5 |
+| 32 | `api.kkrich.ltd` | ¥0.24 | $0.24 / $1.2 | 1 | claudecode-kiro 带缓存 (逆向) | claude-sonnet-5-5 |
+| 33 | `api.mxwell.ai` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-kiro (逆向) | claude-sonnet-5-5 |
+| 34 | `api.strong-api.top` | ¥0.24 | $0.24 / $1.2 | 1 | claude-kiro (逆向) | claude-sonnet-5-5 |
+| 35 | `botcf.com` | ¥0.24 | $0.24 / $1.2 | 1 | 🧪claude-kiro (逆向) | claude-sonnet-5-5 |
+| 36 | `business.newcli.com` | ¥0.24 | $0.24 / $1.2 | 1 | svip | claude-sonnet-5-5 |
+| 37 | `deepkey.top` | ¥0.24 | $0.24 / $1.2 | 1 | claude-kiro-discount2 (逆向) | claude-sonnet-5-5 |
+| 38 | `direct-api.cangyuansuanli.cn` | ¥0.24 | $0.24 / $1.2 | 1 | LLM-Claude-kiro (逆向) | claude-sonnet-5-5 |
+| 39 | `pdhlzy.com` | ¥0.24 | $0.24 / $1.2 | 1 | kiro-稳定版 (逆向) | claude-sonnet-5-5 |
+| 40 | `xn--15q04w3tg4kio0a.com` | ¥0.24 | $0.24 / $1.2 | 1 | 🧪claude-kiro (逆向) | claude-sonnet-5-5 |
+| 41 | `cf.a-piko.top` | ¥0.26 | $0.26 / $1.3 | 1 | Kiro稳定 (逆向) | claude-sonnet-5-5 |
+| 42 | `codex-relay.codes` | ¥0.26 | $0.26 / $1.3 | 1 | default | claude-sonnet-5-5 |
+| 43 | `otterapi.top` | ¥0.26 | $0.26 / $1.3 | 1 | cc-kiro（0.13倍率） (逆向) | claude-sonnet-5-5 |
+| 44 | `relay.nccnxta.cn` | ¥0.26 | $0.26 / $1.3 | 1 | G.Kiro(高缓存) (逆向) | claude-sonnet-5-5 |
+| 45 | `ai.sofurry.cloud` | ¥0.28 | $0.28 / $1.4 | 1 | Claude 标准版，kiro号池 (逆向) | claude-sonnet-5-5 |
+| 46 | `uo.mentoe.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 47 | `us.uocode.com` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 48 | `www.aitoke.top` | ¥0.28 | $0.28 / $1.4 | 1 | Claude_AG | claude-sonnet-5-5 |
+| 49 | `api.everygpt.site` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-Kiro高缓存 (逆向) | claude-sonnet-5-5 |
+| 50 | `api.yanai.it.com` | ¥0.3 | $0.3 / $1.5 | 1 | cc-kiro-90缓 (逆向) | claude-sonnet-5-5 |
 
-> 另有 694 站未列出。
+> 另有 695 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `fugui.im` | $0.26 / $1.3 | 【LV】Claude Kiro 专业稳定 (逆向) | 0.13 | claude-sonnet-5-5 |
 | 50 | `toknex.ai` | $0.26 / $1.3 | claude | 0.13 | claude-sonnet-5-5 |
 
-> 另有 240 站未列出。
+> 另有 241 站未列出。
 
-> 683 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 684 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

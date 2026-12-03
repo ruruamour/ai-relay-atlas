@@ -1,6 +1,6 @@
 # gemini-3-pro-image-preview
 
-> 813 站提供 · 正常价 477 站 · 名义中位价 **$0.17**/次 · 实付中位价 **¥0.2564**/次（405 站公开充值价） · 推算，未对账
+> 814 站提供 · 正常价 478 站 · 名义中位价 **$0.17**/次 · 实付中位价 **¥0.2534**/次（406 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `newapi.aisonnet.org` | ¥0.09 | $0.09 | 1 | default | gemini-3-pro-image-preview |
 | 34 | `www.dayueai.fun` | ¥0.09 | $0.09 | 1 | 图片便宜 image2 4k nana kimi3 企业专用 (官转) | gemini-3-pro-image-preview |
 | 35 | `kfcv50.link` | ¥0.0912 | $0.0912 | 1 | gemini_cli_0401_038 | gemini-3-pro-image-preview |
-| 36 | `api.lingxiaihub.com` | ¥0.1 | $0.1 | 1 | 香蕉生图按次 | gemini-3-pro-image-preview |
-| 37 | `api.novaeworld.top` | ¥0.1 | $0.1 | 1 | 1-图片视频 | gemini-3-pro-image-preview |
-| 38 | `api.strong-api.top` | ¥0.1 | $0.1 | 1 | gemini香蕉生图 | gemini-3-pro-image-preview |
-| 39 | `api2.yoshub.com` | ¥0.1 | $0.1 | 1 | 生图/视频专用 | gemini-3-pro-image-preview |
-| 40 | `apiddt.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image-preview |
-| 41 | `linapi.net` | ¥0.1 | $0.1 | 1 | default | gemini-3-pro-image-preview |
-| 42 | `moyuu.cc` | ¥0.1 | $0.1 | 1 | image | gemini-3-pro-image-preview |
-| 43 | `new.vbcoding.cc` | ¥0.1 | $0.1 | 1 | Gemini-反重力（Banana2） | gemini-3-pro-image-preview |
-| 44 | `nikoapi.xyz` | ¥0.1 | $0.1 | 1 | 生图专用 | gemini-3-pro-image-preview |
-| 45 | `routerapi.net` | ¥0.1 | $0.1 | 1 | gemini-image | gemini-3-pro-image-preview |
-| 46 | `tokencount.aigemini.org` | ¥0.1 | $0.1 | 1 | default | gemini-3-pro-image-preview |
-| 47 | `www.ddtnew.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image-preview |
-| 48 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | gemini-3-pro-image-preview |
-| 49 | `ai.zhongygod.com` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image-preview |
-| 50 | `ai.zyyun.xyz` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image-preview |
+| 36 | `beiluoxi.top` | ¥0.095 | $0.095 | 1 | Gemini-生图 | gemini-3-pro-image-preview |
+| 37 | `api.lingxiaihub.com` | ¥0.1 | $0.1 | 1 | 香蕉生图按次 | gemini-3-pro-image-preview |
+| 38 | `api.novaeworld.top` | ¥0.1 | $0.1 | 1 | 1-图片视频 | gemini-3-pro-image-preview |
+| 39 | `api.strong-api.top` | ¥0.1 | $0.1 | 1 | gemini香蕉生图 | gemini-3-pro-image-preview |
+| 40 | `api2.yoshub.com` | ¥0.1 | $0.1 | 1 | 生图/视频专用 | gemini-3-pro-image-preview |
+| 41 | `apiddt.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image-preview |
+| 42 | `linapi.net` | ¥0.1 | $0.1 | 1 | default | gemini-3-pro-image-preview |
+| 43 | `moyuu.cc` | ¥0.1 | $0.1 | 1 | image | gemini-3-pro-image-preview |
+| 44 | `new.vbcoding.cc` | ¥0.1 | $0.1 | 1 | Gemini-反重力（Banana2） | gemini-3-pro-image-preview |
+| 45 | `nikoapi.xyz` | ¥0.1 | $0.1 | 1 | 生图专用 | gemini-3-pro-image-preview |
+| 46 | `routerapi.net` | ¥0.1 | $0.1 | 1 | gemini-image | gemini-3-pro-image-preview |
+| 47 | `tokencount.aigemini.org` | ¥0.1 | $0.1 | 1 | default | gemini-3-pro-image-preview |
+| 48 | `www.ddtnew.com` | ¥0.1 | $0.1 | 1 | Banana2 | gemini-3-pro-image-preview |
+| 49 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | gemini-3-pro-image-preview |
+| 50 | `ai.zhongygod.com` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image-preview |
 
-> 另有 355 站未列出。
+> 另有 356 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

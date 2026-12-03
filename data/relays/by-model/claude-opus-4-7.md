@@ -1,6 +1,6 @@
 # claude-opus-4-7
 
-> 2048 站提供 · 正常价 1673 站 · 名义中位价 **$2.75**/1M 输入 · 实付中位价 **¥5**/1M 输入（1262 站公开充值价） · 推算，未对账
+> 2051 站提供 · 正常价 1676 站 · 名义中位价 **$2.75**/1M 输入 · 实付中位价 **¥5**/1M 输入（1264 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `xlapis.com` | ¥0.4 | $0.4 / $2 | 1 | Claude-CHAT | claude-opus-4-7 |
 | 43 | `ymeng.cc` | ¥0.4 | $0.4 / $2 | 1 | Claude-AwsQ-Kiro (逆向) | claude-opus-4-7 |
 | 44 | `apibasis.com` | ¥0.425 | $0.425 / $2.125 | 1 | Kiro 90%缓存 (逆向) | claude-opus-4-7 |
-| 45 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-4-7 |
-| 46 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-4-7-thinking |
-| 47 | `lsapi.cloud` | ¥0.45 | $0.45 / $2.25 | 1 | kiro (逆向) | claude-opus-4-7 |
-| 48 | `nova.vcrauo.com` | ¥0.45 | $0.45 / $2.25 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-opus-4-7 |
-| 49 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-4-7 |
-| 50 | `www.dxlingxiapi.top` | ¥0.45 | $0.45 / $2.25 | 1 | Claude kiro (逆向) | claude-opus-4-7 |
+| 45 | `beiluoxi.top` | ¥0.425 | $0.425 / $2.125 | 1 | 【claude-kiro】 (逆向) | claude-opus-4-7 |
+| 46 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-4-7 |
+| 47 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-4-7-thinking |
+| 48 | `lsapi.cloud` | ¥0.45 | $0.45 / $2.25 | 1 | kiro (逆向) | claude-opus-4-7 |
+| 49 | `nova.vcrauo.com` | ¥0.45 | $0.45 / $2.25 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-opus-4-7 |
+| 50 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-4-7 |
 
-> 另有 1212 站未列出。
+> 另有 1214 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `yyds.chybenzun.top` | $0.5 / $2.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-opus-4-7 |
 | 50 | `yzstudio.vip` | $0.5 / $2.5 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-opus-4-7 |
 
-> 另有 361 站未列出。
+> 另有 362 站未列出。
 
 > 375 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

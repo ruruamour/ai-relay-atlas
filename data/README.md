@@ -54,7 +54,7 @@
 | `billing` | `token` 按量，`call` 按次 |
 | `input_usd_m` / `output_usd_m` / `call_usd` | 按量的输入、输出价（USD / 百万 token）或按次价（USD / 次）。不适用或缺失的价格留空 |
 | `group` / `group_ratio` / `model_ratio` | 取价分组及分组倍率、模型倍率 |
-| `source` | 常见为 `newapi:/api/pricing` 和 `sub2api:/api/v1/model-plaza`。现有数据也保留 `browser-render` 和 `scan:model-list` |
+| `source` | 常见为 `newapi:/api/pricing`、`sub2api:/api/v1/model-plaza` 与 `provider:/api/provider/pricing`。现有数据也保留 `browser-render` 和 `scan:model-list` |
 | `flag` / `last_checked` | 报价标记和快照日期。多个标记用 `+` 连接 |
 | `cache_read_usd_m` | 公开缓存读取价（USD / 百万 token，来自 New-API `cache_ratio` 或 Sub2API `cache_read_price`），缺则留空 |
 | `channel_type` | 由分组名/模型标签自动归类的渠道类型（`官转`/`逆向`/`号池`/`AZ`/`AWS`/`GCP`/`特价`），不明留空 |

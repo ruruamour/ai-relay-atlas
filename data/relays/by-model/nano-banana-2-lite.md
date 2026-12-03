@@ -1,6 +1,6 @@
 # nano-banana-2-lite
 
-> 30 站提供 · 正常价 18 站 · 名义中位价 **$0.0368**/次 · 实付中位价 **¥0.05**/次（11 站公开充值价） · 推算，未对账
+> 31 站提供 · 正常价 19 站 · 名义中位价 **$0.04**/次 · 实付中位价 **¥0.05**/次（12 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,10 +17,11 @@
 | 5 | `starapi.fun` | ¥0.04 | $0.04 | 1 | default | nano-banana-2-lite |
 | 6 | `api.jui87.com` | ¥0.05 | $0.05 | 1 | 生图分组 | nano-banana-2-lite |
 | 7 | `api.klong.lat` | ¥0.05 | $0.05 | 1 | 画图分组 | nano-banana-2-lite |
-| 8 | `gpt.qinnaonao.com` | ¥0.09 | $0.09 | 1 | 图片vip | nano-banana-2-lite |
-| 9 | `newapi.prorisehub.com` | ¥0.11 | $0.11 | 1 | default | nano-banana-2-lite |
-| 10 | `ccdox.0755.click` | ¥0.15 | $0.15 | 1 | 画图 | nano-banana-2-lite |
-| 11 | `hiapi.ai` | ¥0.2409 | $0.033 | 7.3 | default | Nano-Banana-2-Lite |
+| 8 | `beiluoxi.top` | ¥0.065 | $0.065 | 1 | Gemini-生图 | nano-banana-2-lite |
+| 9 | `gpt.qinnaonao.com` | ¥0.09 | $0.09 | 1 | 图片vip | nano-banana-2-lite |
+| 10 | `newapi.prorisehub.com` | ¥0.11 | $0.11 | 1 | default | nano-banana-2-lite |
+| 11 | `ccdox.0755.click` | ¥0.15 | $0.15 | 1 | 画图 | nano-banana-2-lite |
+| 12 | `hiapi.ai` | ¥0.2409 | $0.033 | 7.3 | default | Nano-Banana-2-Lite |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

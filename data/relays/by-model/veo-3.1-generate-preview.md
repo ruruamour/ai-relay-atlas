@@ -1,6 +1,6 @@
 # veo-3.1-generate-preview
 
-> 51 站提供 · 正常价 31 站 · 名义中位价 **$0.42**/次 · 实付中位价 **¥2.8**/次（30 站公开充值价） · 推算，未对账
+> 52 站提供 · 正常价 32 站 · 名义中位价 **$0.41**/次 · 实付中位价 **¥2.8**/次（31 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,17 +29,18 @@
 | 17 | `api-core.weidu.pro` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
 | 18 | `api.qhhengxin.top` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
 | 19 | `newapi.ailingnan.top` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
-| 20 | `seedrouter.net` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
-| 21 | `xytoken.top` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
-| 22 | `apimaster.ai` | ¥2.94 | $0.42 | 7 | default | veo-3.1-generate-preview |
-| 23 | `api.yuboar.com` | ¥3.2 | $3.2 | 1 | Gemini | veo-3.1-generate-preview |
-| 24 | `gptimgaz.aiearth.dev` | ¥3.2 | $3.2 | 1 | Gemini | veo-3.1-generate-preview |
-| 25 | `wochirou.com` | ¥3.2 | $3.2 | 1 | Official (官转) | veo-3.1-generate-preview |
-| 26 | `www.dayueai.fun` | ¥3.3 | $3.3 | 1 | vip | veo-3.1-generate-preview |
-| 27 | `yinli.pro` | ¥4.38 | $0.6 | 7.3 | Gemini-低价-90%稳定性 | veo-3.1-generate-preview |
-| 28 | `m78.newapi.botcf.com` | ¥6.36 | $0.8712 | 7.3 | 😡Gemini-Vertex (GCP) | veo-3.1-generate-preview |
-| 29 | `api.zyai.online` | ¥9.6 | $9.6 | 1 | Banana2_VIP | veo-3.1-generate-preview |
-| 30 | `zen-ai.top` | ¥20 | $20 | 1 | 优质gemini | veo-3.1-generate-preview |
+| 20 | `router.aionclaw.ai` | ¥2.92 | $0.4 | 7.3 | Standard | veo-3.1-generate-preview |
+| 21 | `seedrouter.net` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
+| 22 | `xytoken.top` | ¥2.92 | $0.4 | 7.3 | default | veo-3.1-generate-preview |
+| 23 | `apimaster.ai` | ¥2.94 | $0.42 | 7 | default | veo-3.1-generate-preview |
+| 24 | `api.yuboar.com` | ¥3.2 | $3.2 | 1 | Gemini | veo-3.1-generate-preview |
+| 25 | `gptimgaz.aiearth.dev` | ¥3.2 | $3.2 | 1 | Gemini | veo-3.1-generate-preview |
+| 26 | `wochirou.com` | ¥3.2 | $3.2 | 1 | Official (官转) | veo-3.1-generate-preview |
+| 27 | `www.dayueai.fun` | ¥3.3 | $3.3 | 1 | vip | veo-3.1-generate-preview |
+| 28 | `yinli.pro` | ¥4.38 | $0.6 | 7.3 | Gemini-低价-90%稳定性 | veo-3.1-generate-preview |
+| 29 | `m78.newapi.botcf.com` | ¥6.36 | $0.8712 | 7.3 | 😡Gemini-Vertex (GCP) | veo-3.1-generate-preview |
+| 30 | `api.zyai.online` | ¥9.6 | $9.6 | 1 | Banana2_VIP | veo-3.1-generate-preview |
+| 31 | `zen-ai.top` | ¥20 | $20 | 1 | 优质gemini | veo-3.1-generate-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

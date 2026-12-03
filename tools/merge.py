@@ -24,7 +24,11 @@ from common import (  # noqa: E402
 
 def rows_from(blob):
     seen, out = set(), []
-    for key, src in (('pricing', 'newapi:/api/pricing'), ('plaza', 'sub2api:/api/v1/model-plaza')):
+    for key, src in (
+        ('pricing', 'newapi:/api/pricing'),
+        ('plaza', 'sub2api:/api/v1/model-plaza'),
+        ('provider_pricing', 'provider:/api/provider/pricing'),
+    ):
         for x in blob.get(key) or []:
             m = clean_text(x.get('model'))
             g = clean_text(x.get('group'), 80)
@@ -55,20 +59,22 @@ def rows_from(blob):
 
 
 def meta_from(blob):
-    st, se = blob.get('status') or {}, blob.get('settings') or {}
-    m = st or se
+    st, se, pm = blob.get('status') or {}, blob.get('settings') or {}, blob.get('provider_meta') or {}
+    m = st or se or pm
     if not m:
         return None
-    raw_name = clean_text(m.get('name'), 120)
+    raw_name = clean_text((st or se or pm).get('name'), 120)
     tls_ok = blob.get('tls_ok')
+    topup_known = 'topup_cny' in st or (pm.get('topup_cny') is not None)
+    topup_val = st.get('topup_cny') if 'topup_cny' in st else pm.get('topup_cny')
     return dict(
         raw_name=raw_name,
         name=clean_site_name(raw_name),
         notice_tag=detect_notice_tag(raw_name),
-        version=clean_text(m.get('version'), 40),
-        topup=st.get('topup_cny'),
-        topup_known='topup_cny' in st,
-        system='Sub2API' if se else 'New-API/One-API',
+        version=clean_text((st or se).get('version'), 40),
+        topup=topup_val,
+        topup_known=topup_known,
+        system='Sub2API' if se else ('New-API/One-API' if st else ''),
         tls_ok=('Y' if tls_ok is True else ('N' if tls_ok is False else '')),
         non_relay=is_non_relay_name(raw_name),
         public=not (st.get('self_use') or st.get('demo')) and (not se or se.get('registration') or se.get('plaza')),

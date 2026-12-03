@@ -1,6 +1,6 @@
 # claude-opus-5
 
-> 2061 站提供 · 正常价 1544 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.927**/1M 输入（1162 站公开充值价） · 推算，未对账
+> 2064 站提供 · 正常价 1547 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.927**/1M 输入（1164 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `xixi.bjhuiqu.net` | ¥0.4 | $0.4 / $2 | 1 | site_34~5641acb98aaba7ce | claude-opus-5 |
 | 41 | `ymeng.cc` | ¥0.4 | $0.4 / $2 | 1 | Claude-AwsQ-Kiro (逆向) | claude-opus-5 |
 | 42 | `apibasis.com` | ¥0.425 | $0.425 / $2.125 | 1 | Kiro 90%缓存 (逆向) | claude-opus-5 |
-| 43 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-5 |
-| 44 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-5 |
-| 45 | `lsapi.cloud` | ¥0.45 | $0.45 / $2.25 | 1 | kiro (逆向) | claude-opus-5 |
-| 46 | `nova.vcrauo.com` | ¥0.45 | $0.45 / $2.25 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-opus-5 |
-| 47 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-5 |
-| 48 | `www.dxlingxiapi.top` | ¥0.45 | $0.45 / $2.25 | 1 | Claude kiro (逆向) | claude-opus-5 |
-| 49 | `api.aisz.mom` | ¥0.495 | $0.495 / $2.475 | 1 | claude-3 | claude-opus-5 |
-| 50 | `aircola.top` | ¥0.5 | $0.5 / $2.5 | 1 | kiro (逆向) | claude-opus-5 |
+| 43 | `beiluoxi.top` | ¥0.425 | $0.425 / $2.125 | 1 | 【claude-kiro】 (逆向) | claude-opus-5 |
+| 44 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-5 |
+| 45 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-5 |
+| 46 | `lsapi.cloud` | ¥0.45 | $0.45 / $2.25 | 1 | kiro (逆向) | claude-opus-5 |
+| 47 | `nova.vcrauo.com` | ¥0.45 | $0.45 / $2.25 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-opus-5 |
+| 48 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-5 |
+| 49 | `www.dxlingxiapi.top` | ¥0.45 | $0.45 / $2.25 | 1 | Claude kiro (逆向) | claude-opus-5 |
+| 50 | `api.aisz.mom` | ¥0.495 | $0.495 / $2.475 | 1 | claude-3 | claude-opus-5 |
 
-> 另有 1112 站未列出。
+> 另有 1114 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-5 |
 | 50 | `www.largechestnut.com` | $0.5 / $2.5 | claude-kiro (逆向) | 0.1 | claude-opus-5 |
 
-> 另有 332 站未列出。
+> 另有 333 站未列出。
 
 > 517 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

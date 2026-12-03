@@ -1,6 +1,6 @@
 # gemini-3.1-flash-image
 
-> 826 站提供 · 正常价 441 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.169**/次（338 站公开充值价） · 推算，未对账
+> 828 站提供 · 正常价 442 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.167**/次（339 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,25 +43,25 @@
 | 31 | `open.selart.cc` | ¥0.06 | $0.06 | 1 | default | [丁香花]gemini-3.1-flash-image |
 | 32 | `vaelo.8t.chat` | ¥0.06 | $0.06 | 1 | nanobanana | gemini-3.1-flash-image |
 | 33 | `xl.8t.chat` | ¥0.06 | $0.06 | 1 | nanobanana | gemini-3.1-flash-image |
-| 34 | `moyuu.cc` | ¥0.0675 | $0.0675 | 1 | gemini | gemini-3.1-flash-image-1K |
-| 35 | `apiroute.top` | ¥0.0679 | $0.01 | 6.79 | gemini-生图 | gemini-3.1-flash-image |
-| 36 | `zl.yyapi.cloud` | ¥0.07 | $0.07 | 1 | default | gemini-3.1-flash-image |
-| 37 | `via.8t.chat` | ¥0.072 | $0.072 | 1 | nanobanana | gemini-3.1-flash-image |
-| 38 | `api.ciyuanapis.xyz` | ¥0.075 | $0.075 | 1 | Gemini生图 | gemini-3.1-flash-image |
-| 39 | `topapi.link` | ¥0.077 | $0.077 | 1 | 生图专用 | gemini-3.1-flash-image |
-| 40 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-3.1-flash-image |
-| 41 | `api-models.com` | ¥0.08 | $0.08 | 1 | Image | gemini-3.1-flash-image |
-| 42 | `api.ludies.best` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image |
-| 43 | `api.mooko.ai` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image |
-| 44 | `api.muxllm.com` | ¥0.08 | $0.08 | 1 | Gemini图片/视频模型 | gemini-3.1-flash-image |
-| 45 | `api.token-hacker.com` | ¥0.08 | $0.08 | 1 | 绘图专用 | gemini-3.1-flash-image |
-| 46 | `api.openlux.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
-| 47 | `api.relayrouter.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
-| 48 | `openlux.zhongzhuan.chat` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
-| 49 | `api.unorouter.com` | ¥0.0825 | $0.0825 | 1 | GC-duck-2-gemini-3.1-flash-image | gemini-3.1-flash-image |
-| 50 | `api.lingxiaihub.com` | ¥0.085 | $0.085 | 1 | 香蕉生图按次 | gemini-3.1-flash-image |
+| 34 | `beiluoxi.top` | ¥0.065 | $0.065 | 1 | Gemini-生图 | gemini-3.1-flash-image |
+| 35 | `moyuu.cc` | ¥0.0675 | $0.0675 | 1 | gemini | gemini-3.1-flash-image-1K |
+| 36 | `apiroute.top` | ¥0.0679 | $0.01 | 6.79 | gemini-生图 | gemini-3.1-flash-image |
+| 37 | `zl.yyapi.cloud` | ¥0.07 | $0.07 | 1 | default | gemini-3.1-flash-image |
+| 38 | `via.8t.chat` | ¥0.072 | $0.072 | 1 | nanobanana | gemini-3.1-flash-image |
+| 39 | `api.ciyuanapis.xyz` | ¥0.075 | $0.075 | 1 | Gemini生图 | gemini-3.1-flash-image |
+| 40 | `topapi.link` | ¥0.077 | $0.077 | 1 | 生图专用 | gemini-3.1-flash-image |
+| 41 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-3.1-flash-image |
+| 42 | `api-models.com` | ¥0.08 | $0.08 | 1 | Image | gemini-3.1-flash-image |
+| 43 | `api.ludies.best` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image |
+| 44 | `api.mooko.ai` | ¥0.08 | $0.08 | 1 | default | gemini-3.1-flash-image |
+| 45 | `api.muxllm.com` | ¥0.08 | $0.08 | 1 | Gemini图片/视频模型 | gemini-3.1-flash-image |
+| 46 | `api.token-hacker.com` | ¥0.08 | $0.08 | 1 | 绘图专用 | gemini-3.1-flash-image |
+| 47 | `api.openlux.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
+| 48 | `api.relayrouter.ai` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
+| 49 | `openlux.zhongzhuan.chat` | ¥0.08138 | $0.0121692 | 6.68752 | Discounted-Banana-1 | gemini-3.1-flash-image |
+| 50 | `api.unorouter.com` | ¥0.0825 | $0.0825 | 1 | GC-duck-2-gemini-3.1-flash-image | gemini-3.1-flash-image |
 
-> 另有 288 站未列出。
+> 另有 289 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 53 站未列出。
 
-> 385 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 386 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

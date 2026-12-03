@@ -1,6 +1,6 @@
 # claude-fable-5
 
-> 1957 站提供 · 正常价 1577 站 · 名义中位价 **$8.9**/1M 输入 · 实付中位价 **¥13.22**/1M 输入（1173 站公开充值价） · 推算，未对账
+> 1960 站提供 · 正常价 1580 站 · 名义中位价 **$8.7**/1M 输入 · 实付中位价 **¥13.22**/1M 输入（1175 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,30 +38,30 @@
 | 26 | `liliapi.siphot.com` | ¥0.8 | $0.8 / $4 | 1 | kiro 高缓 (逆向) | claude-fable-5 |
 | 27 | `xixi.bjhuiqu.net` | ¥0.8 | $0.8 / $4 | 1 | site_34~5641acb98aaba7ce | claude-fable-5 |
 | 28 | `airouter.mxyhi.com` | ¥0.81 | $0.81 / $4.05 | 1 | kiro (逆向) | claude-fable-5 |
-| 29 | `api.aihub8.top` | ¥0.9 | $0.9 / $4.5 | 1 | 【Claude】低价组 | claude-fable-5 |
-| 30 | `api.xiaoyaoxx.cn` | ¥0.9 | $0.9 / $4.5 | 1 | EA kiro claude (逆向) | claude-fable-5 |
-| 31 | `apiv3.52codeflow.top` | ¥0.9 | $0.9 / $5.55 | 1 | cursor反代-按量 (逆向) | claude-fable-5 |
-| 32 | `lsapi.cloud` | ¥0.9 | $0.9 / $4.5 | 1 | kiro (逆向) | claude-fable-5 |
-| 33 | `tk.8t.chat` | ¥0.9 | $0.9 / $4.5 | 1 | claude-kiro (逆向) | claude-fable-5 |
-| 34 | `www.dxlingxiapi.top` | ¥0.9 | $0.9 / $4.5 | 1 | Claude kiro (逆向) | claude-fable-5 |
-| 35 | `api.aisz.mom` | ¥0.99 | $0.99 / $4.95 | 1 | claude-3 | claude-fable-5 |
-| 36 | `ainzy.net` | ¥1 | $1 / $5 | 1 | cursor-claude (逆向) | claude-fable-5 |
-| 37 | `aircola.top` | ¥1 | $1 / $5 | 1 | kiro (逆向) | claude-fable-5 |
-| 38 | `api.guaiyun.cc` | ¥1 | $1 / $5 | 1 | ClaudeCode-廉价渠道 | claude-fable-5 |
-| 39 | `api.lukyface.com` | ¥1 | $1 / $5 | 1 | kiro (逆向) | claude-fable-5 |
-| 40 | `api.renice.cc` | ¥1 | $1 / $5 | 1 | default | claude-fable-5 |
-| 41 | `api.sqface.sbs` | ¥1 | $1 / $5 | 1 | 新增cc | claude-fable-5 |
-| 42 | `api.squarefaceicon.org` | ¥1 | $1 / $5 | 1 | 新增cc | claude-fable-5 |
-| 43 | `api.taffcloud.xyz` | ¥1 | $1 / $5 | 1 | Claude -kiro (逆向) | claude-fable-5 |
-| 44 | `api.yanai.it.com` | ¥1 | $1 / $5 | 1 | cc-kiro-90缓 (逆向) | claude-fable-5 |
-| 45 | `api.yuaiapi.com` | ¥1 | $1 / $5 | 1 | Claude-kiro正价 (逆向) | claude-fable-5 |
-| 46 | `apiclaw.ai` | ¥1 | $1 / $1 | 1 | default | claude-fable-5 |
-| 47 | `dragon3api.com` | ¥1 | $1 / $5 | 1 | claude-kiro (逆向) | claude-fable-5 |
-| 48 | `llm-api.aigw2.cn` | ¥1 | $1 / $5 | 1 | Claude Kiro (逆向) | claude-fable-5 |
-| 49 | `shendun.vip` | ¥1 | $1 / $5 | 1 | Kiro-Claude-分组 (逆向) | claude-fable-5 |
-| 50 | `webmart.tech` | ¥1 | $1 / $6 | 1 | CLAUDE-原生 | claude-fable-5 |
+| 29 | `beiluoxi.top` | ¥0.85 | $0.85 / $4.25 | 1 | 【claude-kiro】 (逆向) | claude-fable-5 |
+| 30 | `api.aihub8.top` | ¥0.9 | $0.9 / $4.5 | 1 | 【Claude】低价组 | claude-fable-5 |
+| 31 | `api.xiaoyaoxx.cn` | ¥0.9 | $0.9 / $4.5 | 1 | EA kiro claude (逆向) | claude-fable-5 |
+| 32 | `apiv3.52codeflow.top` | ¥0.9 | $0.9 / $5.55 | 1 | cursor反代-按量 (逆向) | claude-fable-5 |
+| 33 | `lsapi.cloud` | ¥0.9 | $0.9 / $4.5 | 1 | kiro (逆向) | claude-fable-5 |
+| 34 | `tk.8t.chat` | ¥0.9 | $0.9 / $4.5 | 1 | claude-kiro (逆向) | claude-fable-5 |
+| 35 | `www.dxlingxiapi.top` | ¥0.9 | $0.9 / $4.5 | 1 | Claude kiro (逆向) | claude-fable-5 |
+| 36 | `api.aisz.mom` | ¥0.99 | $0.99 / $4.95 | 1 | claude-3 | claude-fable-5 |
+| 37 | `ainzy.net` | ¥1 | $1 / $5 | 1 | cursor-claude (逆向) | claude-fable-5 |
+| 38 | `aircola.top` | ¥1 | $1 / $5 | 1 | kiro (逆向) | claude-fable-5 |
+| 39 | `api.guaiyun.cc` | ¥1 | $1 / $5 | 1 | ClaudeCode-廉价渠道 | claude-fable-5 |
+| 40 | `api.lukyface.com` | ¥1 | $1 / $5 | 1 | kiro (逆向) | claude-fable-5 |
+| 41 | `api.renice.cc` | ¥1 | $1 / $5 | 1 | default | claude-fable-5 |
+| 42 | `api.sqface.sbs` | ¥1 | $1 / $5 | 1 | 新增cc | claude-fable-5 |
+| 43 | `api.squarefaceicon.org` | ¥1 | $1 / $5 | 1 | 新增cc | claude-fable-5 |
+| 44 | `api.taffcloud.xyz` | ¥1 | $1 / $5 | 1 | Claude -kiro (逆向) | claude-fable-5 |
+| 45 | `api.yanai.it.com` | ¥1 | $1 / $5 | 1 | cc-kiro-90缓 (逆向) | claude-fable-5 |
+| 46 | `api.yuaiapi.com` | ¥1 | $1 / $5 | 1 | Claude-kiro正价 (逆向) | claude-fable-5 |
+| 47 | `apiclaw.ai` | ¥1 | $1 / $1 | 1 | default | claude-fable-5 |
+| 48 | `dragon3api.com` | ¥1 | $1 / $5 | 1 | claude-kiro (逆向) | claude-fable-5 |
+| 49 | `llm-api.aigw2.cn` | ¥1 | $1 / $5 | 1 | Claude Kiro (逆向) | claude-fable-5 |
+| 50 | `shendun.vip` | ¥1 | $1 / $5 | 1 | Kiro-Claude-分组 (逆向) | claude-fable-5 |
 
-> 另有 1123 站未列出。
+> 另有 1125 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `subapi.ishuhang.top` | $1.2 / $6 | kiro (逆向) | 0.12 | claude-fable-5 |
 | 50 | `www.shitapi.cn` | $1.2 / $6 | CLAUDE-KIRO[0.1~0.2动态调整] (逆向) | 0.12 | claude-fable-5 |
 
-> 另有 354 站未列出。
+> 另有 355 站未列出。
 
 > 380 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

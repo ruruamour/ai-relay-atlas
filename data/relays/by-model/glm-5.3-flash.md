@@ -1,6 +1,6 @@
 # glm-5.3-flash
 
-> 1241 站提供 · 正常价 887 站 · 名义中位价 **$0.18**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（633 站公开充值价） · 推算，未对账
+> 1243 站提供 · 正常价 889 站 · 名义中位价 **$0.18**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（634 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,25 +43,25 @@
 | 31 | `api-models.com` | ¥0.064 | $0.064 / $0.224 | 1 | Promo | glm-5.3-flash |
 | 32 | `www.omniroute.cc` | ¥0.064 | $0.064 / $0.224 | 1 | 国模【全家桶】 | glm-5.3-flash |
 | 33 | `api.ouu.ch` | ¥0.07 | $0.07 / $0.22 | 1 | default | glm-5.3-flash |
-| 34 | `faojzoo.cn` | ¥0.072 | $0.144 / $0.504 | 0.5 | GLM自研特供 | glm-5.3-flash |
-| 35 | `aiapi.mjiutang.top` | ¥0.075 | $0.075 / $0.25 | 1 | 默认分组 | glm-5.3-flash |
-| 36 | `api.aliyunfuwu.top` | ¥0.075 | $0.075 / $0.25 | 1 | relay | glm-5.3-flash |
-| 37 | `api.dawclaudecode.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
-| 38 | `dawcode.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
-| 39 | `dawvip.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
-| 40 | `status.xcode.best` | ¥0.075 | $0.075 / $0.25 | 1 | glm | glm-5.3-flash |
-| 41 | `api.886365.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | 国模C1 | glm-5.3-flash |
-| 42 | `api.kbq.de5.net` | ¥0.08 | $0.08 / $0.28 | 1 | default | [0.2]glm-5.3-flash |
-| 43 | `api.oaiapis.com` | ¥0.08 | $0.08 / $0.28 | 1 | deepseek | glm-5.3-flash |
-| 44 | `cc.yzzt.top` | ¥0.08 | $0.08 / $0.28 | 1 | 国产模型 | glm-5.3-flash |
-| 45 | `cf.rule91.wtf` | ¥0.08 | $0.08 / $0.28 | 1 | GLM-flash特供线 | glm-5.3-flash |
-| 46 | `cpa057.meta-api.vip` | ¥0.08 | $0.08 / $0.28 | 1 | 5.1-国模跑量 | glm-5.3-flash |
-| 47 | `direct.mianyouyou.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | KIMI超低 | glm-5.3-flash |
-| 48 | `hk.xn--0xv303ar5c.com` | ¥0.08 | $0.08 / $0.28 | 1 | default | [0.2]glm-5.3-flash |
-| 49 | `ikik.net` | ¥0.08 | $0.08 / $0.28 | 1 | 1折 | glm-5.3-flash |
-| 50 | `liliapi.siphot.com` | ¥0.08 | $0.08 / $0.28 | 1 | GLM | glm-5.3-flash |
+| 34 | `beiluoxi.top` | ¥0.072 | $0.072 / $0.252 | 1 | GLM-全模型特供 | glm-5.3-flash |
+| 35 | `faojzoo.cn` | ¥0.072 | $0.144 / $0.504 | 0.5 | GLM自研特供 | glm-5.3-flash |
+| 36 | `aiapi.mjiutang.top` | ¥0.075 | $0.075 / $0.25 | 1 | 默认分组 | glm-5.3-flash |
+| 37 | `api.aliyunfuwu.top` | ¥0.075 | $0.075 / $0.25 | 1 | relay | glm-5.3-flash |
+| 38 | `api.dawclaudecode.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
+| 39 | `dawcode.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
+| 40 | `dawvip.com` | ¥0.075 | $0.075 / $0.25 | 1 | 国模-标准 | glm-5.3-flash |
+| 41 | `status.xcode.best` | ¥0.075 | $0.075 / $0.25 | 1 | glm | glm-5.3-flash |
+| 42 | `api.886365.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | 国模C1 | glm-5.3-flash |
+| 43 | `api.kbq.de5.net` | ¥0.08 | $0.08 / $0.28 | 1 | default | [0.2]glm-5.3-flash |
+| 44 | `api.oaiapis.com` | ¥0.08 | $0.08 / $0.28 | 1 | deepseek | glm-5.3-flash |
+| 45 | `cc.yzzt.top` | ¥0.08 | $0.08 / $0.28 | 1 | 国产模型 | glm-5.3-flash |
+| 46 | `cf.rule91.wtf` | ¥0.08 | $0.08 / $0.28 | 1 | GLM-flash特供线 | glm-5.3-flash |
+| 47 | `cpa057.meta-api.vip` | ¥0.08 | $0.08 / $0.28 | 1 | 5.1-国模跑量 | glm-5.3-flash |
+| 48 | `direct.mianyouyou.xyz` | ¥0.08 | $0.08 / $0.28 | 1 | KIMI超低 | glm-5.3-flash |
+| 49 | `hk.xn--0xv303ar5c.com` | ¥0.08 | $0.08 / $0.28 | 1 | default | [0.2]glm-5.3-flash |
+| 50 | `ikik.net` | ¥0.08 | $0.08 / $0.28 | 1 | 1折 | glm-5.3-flash |
 
-> 另有 583 站未列出。
+> 另有 584 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `api.www-cx-api.cn.mt` | $0.07 / $0.224 | 国模 0.07 | 0.07 | glm-5.3-flash |
 | 50 | `www.deponia.me` | $0.07 / $0.224 | 国模分组 | 0.07 | glm-5.3-flash |
 
-> 另有 204 站未列出。
+> 另有 205 站未列出。
 
 > 354 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

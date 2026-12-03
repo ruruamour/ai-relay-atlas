@@ -1,6 +1,6 @@
 # claude-opus-4
 
-> 397 站提供 · 正常价 335 站 · 名义中位价 **$15**/1M 输入 · 实付中位价 **¥23.2**/1M 输入（218 站公开充值价） · 推算，未对账
+> 398 站提供 · 正常价 336 站 · 名义中位价 **$15**/1M 输入 · 实付中位价 **¥23.2**/1M 输入（218 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -102,22 +102,22 @@
 | 33 | `ai.aiaimark.com` | $7.5 / $37.5 | claude-优惠分组 | 1.5 | claude-opus-4-20250514 |
 | 34 | `x.ailzd.com` | $7.5 / $37.5 | Claude Cursor (逆向) | 0.5 | claude-opus-4-20250514 |
 | 35 | `ciyuan.fast` | $10.5 / $52.5 | Claude-kiro (逆向) | 0.7 | claude-opus-4-20250514 |
-| 36 | `api.www-cx-api.cn.mt` | $12.75 / $63.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-opus-4-20250514 |
-| 37 | `juhecode.cn` | $13.5 / $67.5 | default | 1 | claude-opus-4-20250514 |
-| 38 | `ai.mggoo.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-opus-4-20250514 |
-| 39 | `aiapihub.cloud` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 40 | `aiyiwei.vip` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 41 | `anyaigc.com` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 42 | `api-hub.vip` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 43 | `api.aibh.site` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 44 | `api.aicso.top` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 45 | `api.antmoo.com` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 46 | `api.apiplus.org` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 47 | `api.bitidea.cn` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 48 | `api.clai.click` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
-| 49 | `api.clawhud.com` | $15 / $75 | Anthropic | 1 | claude-opus-4-20250514 |
-| 50 | `api.cloudmist.cloud` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 36 | `sub.yunhuai.sbs` | $10.8 / $54 | Claude-Max【微注入】禁蒸/禁破 | 0.72 | claude-opus-4-20250514 |
+| 37 | `api.www-cx-api.cn.mt` | $12.75 / $63.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-opus-4-20250514 |
+| 38 | `juhecode.cn` | $13.5 / $67.5 | default | 1 | claude-opus-4-20250514 |
+| 39 | `ai.mggoo.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-opus-4-20250514 |
+| 40 | `aiapihub.cloud` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 41 | `aiyiwei.vip` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 42 | `anyaigc.com` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 43 | `api-hub.vip` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 44 | `api.aibh.site` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 45 | `api.aicso.top` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 46 | `api.antmoo.com` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 47 | `api.apiplus.org` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 48 | `api.bitidea.cn` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 49 | `api.clai.click` | $15 / $75 | default | 1 | claude-opus-4-20250514 |
+| 50 | `api.clawhud.com` | $15 / $75 | Anthropic | 1 | claude-opus-4-20250514 |
 
-> 另有 67 站未列出。
+> 另有 68 站未列出。
 
 > 62 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

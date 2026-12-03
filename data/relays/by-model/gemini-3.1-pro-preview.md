@@ -1,6 +1,6 @@
 # gemini-3.1-pro-preview
 
-> 1067 站提供 · 正常价 758 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（592 站公开充值价） · 推算，未对账
+> 1069 站提供 · 正常价 759 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（593 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,20 +48,20 @@
 | 36 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.6 | $0.6 / $3.6 | 1 | 反重力 | gemini-3.1-pro-preview |
 | 37 | `www.shenlanqaq.com` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-aistudio | gemini-3.1-pro-preview |
 | 38 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-pro-preview |
-| 39 | `api.ethancode.xyz` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
-| 40 | `api.wynb.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
-| 41 | `fast.unmcode.cc` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini满血不降智 | gemini-3.1-pro-preview |
-| 42 | `hk.apixhm.com` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini | gemini-3.1-pro-preview |
-| 43 | `momoapi.xin` | ¥0.7 | $0.7 / $4.2 | 1 | gemini反重力 | gemini-3.1-pro-preview-low |
-| 44 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $4.2 | 1 | Ant-Gemini | gemini-3.1-pro-preview |
-| 45 | `pay.magic666.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini-nx | gemini-3.1-pro-preview |
-| 46 | `api.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview |
-| 47 | `kitty.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview-low |
-| 48 | `nexa.buycodekey.com` | ¥0.72 | $0.72 / $4.32 | 1 | gemini | gemini-3.1-pro-preview |
-| 49 | `buliangrenai.com` | ¥0.75 | $0.75 / $3 | 1 | gemini-0.60 | gemini-3.1-pro-preview |
-| 50 | `api.ccode.vip` | ¥0.756 | $0.756 / $4.698 | 1 | Gemini 反重力 | gemini-3.1-pro-preview |
+| 39 | `beiluoxi.top` | ¥0.64 | $0.64 / $3.84 | 1 | Gemini-【反重力】 | gemini-3.1-pro-preview |
+| 40 | `api.ethancode.xyz` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
+| 41 | `api.wynb.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
+| 42 | `fast.unmcode.cc` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini满血不降智 | gemini-3.1-pro-preview |
+| 43 | `hk.apixhm.com` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini | gemini-3.1-pro-preview |
+| 44 | `momoapi.xin` | ¥0.7 | $0.7 / $4.2 | 1 | gemini反重力 | gemini-3.1-pro-preview-low |
+| 45 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $4.2 | 1 | Ant-Gemini | gemini-3.1-pro-preview |
+| 46 | `pay.magic666.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini-nx | gemini-3.1-pro-preview |
+| 47 | `api.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview |
+| 48 | `kitty.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview-low |
+| 49 | `nexa.buycodekey.com` | ¥0.72 | $0.72 / $4.32 | 1 | gemini | gemini-3.1-pro-preview |
+| 50 | `buliangrenai.com` | ¥0.75 | $0.75 / $3 | 1 | gemini-0.60 | gemini-3.1-pro-preview |
 
-> 另有 542 站未列出。
+> 另有 543 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 116 站未列出。
 
-> 309 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 310 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

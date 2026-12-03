@@ -1,6 +1,6 @@
 # gemini-3.5-flash-lite
 
-> 699 站提供 · 正常价 496 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（374 站公开充值价） · 推算，未对账
+> 701 站提供 · 正常价 498 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（376 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `synapse-ai.uk` | ¥0.09 | $0.09 / $0.75 | 1 | Gemini Cli (逆向) | gemini-3.5-flash-lite |
 | 36 | `token101.site` | ¥0.09 | $0.09 / $0.75 | 1 | gemini-额度计费 | gemini-3.5-flash-lite |
 | 37 | `xn--15q04w3tg4kio0a.com` | ¥0.09 | $0.09 / $0.75 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.5-flash-lite |
-| 38 | `⚠️codelypixverse.com` | ¥0.1 | $0.1 / $0.32 | 1 | default | gemini-3-5-flash-lite |
-| 39 | `aiapi.cc` | ¥0.105 | $0.105 / $0.875 | 1 | 反重力 | gemini-3.5-flash-lite |
-| 40 | `api.ethancode.xyz` | ¥0.105 | $0.105 / $0.875 | 1 | gemini | gemini-3.5-flash-lite |
-| 41 | `api.yanai.it.com` | ¥0.105 | $0.105 / $0.875 | 1 | gemini-anti | gemini-3.5-flash-lite |
-| 42 | `deeprouter.top` | ¥0.105 | $0.105 / $0.875 | 1 | Gemini-Mix | gemini-3.5-flash-lite |
-| 43 | `fast.unmcode.cc` | ¥0.105 | $0.105 / $0.875 | 1 | Gemini满血不降智 | gemini-3.5-flash-lite |
-| 44 | `newapi.prorisehub.com` | ¥0.105 | $0.105 / $0.875 | 1 | Ant-Gemini | gemini-3.5-flash-lite |
-| 45 | `api.cloudpass.space` | ¥0.1071 | $0.105 / $0.875 | 1.02 | Gemini | gemini-3.5-flash-lite |
-| 46 | `nexa.buycodekey.com` | ¥0.108 | $0.108 / $0.9 | 1 | gemini | gemini-3.5-flash-lite |
-| 47 | `api.ccode.vip` | ¥0.1134 | $0.1134 / $0.97875 | 1 | Gemini 反重力 | gemini-3.5-flash-lite |
-| 48 | `ai.kdysite.cloud` | ¥0.114 | $0.114 / $0.95 | 1 | Gemini-2 | gemini-3.5-flash-lite |
-| 49 | `kfcv50.link` | ¥0.114 | $0.114 / $0.95076 | 1 | gemini_cli_0401_038 | gemini-3.5-flash-lite |
-| 50 | `7k7kapi.xyz` | ¥0.12 | $0.12 / $0.81 | 1 | gemini | gemini-3.5-flash-lite |
+| 38 | `beiluoxi.top` | ¥0.096 | $0.096 / $0.8 | 1 | Gemini-【反重力】 | gemini-3.5-flash-lite |
+| 39 | `⚠️codelypixverse.com` | ¥0.1 | $0.1 / $0.32 | 1 | default | gemini-3-5-flash-lite |
+| 40 | `aiapi.cc` | ¥0.105 | $0.105 / $0.875 | 1 | 反重力 | gemini-3.5-flash-lite |
+| 41 | `api.ethancode.xyz` | ¥0.105 | $0.105 / $0.875 | 1 | gemini | gemini-3.5-flash-lite |
+| 42 | `api.yanai.it.com` | ¥0.105 | $0.105 / $0.875 | 1 | gemini-anti | gemini-3.5-flash-lite |
+| 43 | `deeprouter.top` | ¥0.105 | $0.105 / $0.875 | 1 | Gemini-Mix | gemini-3.5-flash-lite |
+| 44 | `fast.unmcode.cc` | ¥0.105 | $0.105 / $0.875 | 1 | Gemini满血不降智 | gemini-3.5-flash-lite |
+| 45 | `newapi.prorisehub.com` | ¥0.105 | $0.105 / $0.875 | 1 | Ant-Gemini | gemini-3.5-flash-lite |
+| 46 | `api.cloudpass.space` | ¥0.1071 | $0.105 / $0.875 | 1.02 | Gemini | gemini-3.5-flash-lite |
+| 47 | `nexa.buycodekey.com` | ¥0.108 | $0.108 / $0.9 | 1 | gemini | gemini-3.5-flash-lite |
+| 48 | `api.ccode.vip` | ¥0.1134 | $0.1134 / $0.97875 | 1 | Gemini 反重力 | gemini-3.5-flash-lite |
+| 49 | `ai.kdysite.cloud` | ¥0.114 | $0.114 / $0.95 | 1 | Gemini-2 | gemini-3.5-flash-lite |
+| 50 | `kfcv50.link` | ¥0.114 | $0.114 / $0.95076 | 1 | gemini_cli_0401_038 | gemini-3.5-flash-lite |
 
-> 另有 324 站未列出。
+> 另有 326 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

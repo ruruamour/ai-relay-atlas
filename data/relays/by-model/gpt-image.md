@@ -1,6 +1,6 @@
 # gpt-image
 
-> 36 站提供 · 正常价 16 站 · 名义中位价 **$0.06592**/次 · 实付中位价 **¥0.08**/次（13 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 17 站 · 名义中位价 **$0.05184**/次 · 实付中位价 **¥0.06592**/次（14 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,14 +15,15 @@
 | 3 | `tk.8t.chat` | ¥0.036 | $0.036 | 1 | gpt-image-2 | gpt-image-2k |
 | 4 | `vaelo.8t.chat` | ¥0.0432 | $0.0432 | 1 | gpt-image-2 | gpt-image-2k |
 | 5 | `xl.8t.chat` | ¥0.0432 | $0.0432 | 1 | gpt-image-2 | gpt-image-2k |
-| 6 | `via.8t.chat` | ¥0.05184 | $0.05184 | 1 | gpt-image-2 | gpt-image-2k |
-| 7 | `buliangrenai.com` | ¥0.08 | $0.08 | 1 | auto | gpt-image-4K |
-| 8 | `chrisapivip.com` | ¥0.1125 | $0.1125 | 1 | image-2-pro | gpt-image-high |
-| 9 | `gptch.cloud` | ¥0.15 | $0.15 | 1 | gpt-image-2 | gpt-image-4K |
-| 10 | `www.371181668.xyz` | ¥0.15 | $0.15 | 1 | default | gpt-image-medium |
-| 11 | `api.manbeihu.top` | ¥0.18 | $0.18 | 1 | image生图原生2/4K | gpt-image-medium |
-| 12 | `ai.hebox.net` | ¥0.2 | $0.0273973 | 7.3 | gpt-image原生4K | gpt-image |
-| 13 | `api.3365api.cn` | ¥3.285 | $0.45 | 7.3 | image-2稳定生图 | gpt-image-4K |
+| 6 | `beiluoxi.top` | ¥0.05 | $0.05 | 1 | image生图-1k2k4k | gpt-image-medium |
+| 7 | `via.8t.chat` | ¥0.05184 | $0.05184 | 1 | gpt-image-2 | gpt-image-2k |
+| 8 | `buliangrenai.com` | ¥0.08 | $0.08 | 1 | auto | gpt-image-4K |
+| 9 | `chrisapivip.com` | ¥0.1125 | $0.1125 | 1 | image-2-pro | gpt-image-high |
+| 10 | `gptch.cloud` | ¥0.15 | $0.15 | 1 | gpt-image-2 | gpt-image-4K |
+| 11 | `www.371181668.xyz` | ¥0.15 | $0.15 | 1 | default | gpt-image-medium |
+| 12 | `api.manbeihu.top` | ¥0.18 | $0.18 | 1 | image生图原生2/4K | gpt-image-medium |
+| 13 | `ai.hebox.net` | ¥0.2 | $0.0273973 | 7.3 | gpt-image原生4K | gpt-image |
+| 14 | `api.3365api.cn` | ¥3.285 | $0.45 | 7.3 | image-2稳定生图 | gpt-image-4K |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

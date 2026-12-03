@@ -1,6 +1,6 @@
 # kimi-k2.7-code-highspeed
 
-> 164 站提供 · 正常价 131 站 · 名义中位价 **$12.35**/1M 输入 · 实付中位价 **¥8.711**/1M 输入（58 站公开充值价） · 推算，未对账
+> 166 站提供 · 正常价 132 站 · 名义中位价 **$11.7**/1M 输入 · 实付中位价 **¥8.711**/1M 输入（58 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,9 +57,9 @@
 | 45 | `cn.gptapi.asia` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
 | 46 | `yutoapi.com` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
 | 47 | `api.witflow.ai` | ¥13.87 | $1.9 / $8 | 7.3 | default | kimi-k2.7-code-highspeed |
-| 48 | `new.foxi-api.cn` | ¥19.5 | $19.5 / $81 | 1 | 纯AZ | kimi-k2.7-code-highspeed |
-| 49 | `tokenworldapi.com` | ¥19.5 | $19.5 / $81 | 1 | kimi官key | kimi-k2.7-code-highspeed |
-| 50 | `gpt.venlacy.com` | ¥30 | $30 / $30 | 1 | 国模 | kimi/kimi-k2.7-code-highspeed |
+| 48 | `router.aionclaw.ai` | ¥13.87 | $1.9 / $8 | 7.3 | Standard | kimi-k2.7-code-highspeed |
+| 49 | `new.foxi-api.cn` | ¥19.5 | $19.5 / $81 | 1 | 纯AZ | kimi-k2.7-code-highspeed |
+| 50 | `tokenworldapi.com` | ¥19.5 | $19.5 / $81 | 1 | kimi官key | kimi-k2.7-code-highspeed |
 
 > 另有 8 站未列出。
 
@@ -80,44 +80,44 @@
 | 11 | `api.qiuming-web.com` | $2.08 / $8.64 | Kimi | 0.32 | kimi-k2.7-code-highspeed |
 | 12 | `ciyuan.fast` | $2.24 / $8.96 | Kimi专线 | 4 | kimi-k2.7-code-highspeed |
 | 13 | `kimera.cc` | $3.9 / $16.2 | 国模官Key系列 | 0.3 | kimi-k2.7-code-highspeed |
-| 14 | `nmzz.wonderful.edu.kg` | $5.2 / $21.6 | 国模官key | 0.4 | kimi-k2.7-code-highspeed |
-| 15 | `sub.wonderful.edu.kg` | $5.2 / $21.6 | 国模官key | 0.4 | kimi-k2.7-code-highspeed |
-| 16 | `sub.vcnovb.cn` | $5.85 / $24.3 | 国模官key分组 | 0.45 | kimi-k2.7-code-highspeed |
-| 17 | `api.hack3rx.top` | $9.1 / $37.8 | Kimi 余额卡 0.7 倍率 · 旗舰分组（官渠） (官转) | 0.7 | kimi-k2.7-code-highspeed |
-| 18 | `api.lmuai.ai` | $11.7 / $48.6 | 国产旗舰大模型甄选(Openai协议)-自由切换 | 0.9 | kimi-k2.7-code-highspeed |
-| 19 | `levelup.mom` | $12.35 / $51.3 | Kimi 满血官转 | 0.95 | kimi-k2.7-code-highspeed |
-| 20 | `aiapihub.cloud` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 21 | `aiyiwei.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 22 | `anyaigc.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 23 | `api-hub.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 24 | `api.aibh.site` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 25 | `api.aicso.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 26 | `api.antmoo.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 27 | `api.apiplus.org` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 28 | `api.bitidea.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 29 | `api.clai.click` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 30 | `api.cloudmist.cloud` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 31 | `api.gpt666claude.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 32 | `api.mumuverse.space` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 33 | `api.qingyuntop.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 34 | `api.token173.net` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 35 | `api.vectorengine.ai` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 36 | `api.winfull.cloud-ip.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 37 | `api.wlai.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 38 | `api.xueai.me` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 39 | `api.zhiyikeji.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 40 | `api.zhongzhuan.chat` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 41 | `api.zhongzhuan.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 42 | `api123.eu.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 43 | `apilink.shop` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 44 | `apixin.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 45 | `juapi.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 46 | `juhe.34ku.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 47 | `lemonapi.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 48 | `linxingran.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 49 | `minitoken.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
-| 50 | `new.xhuoai.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 14 | `sub.yunhuai.sbs` | $4.55 / $18.9 | Kimi【官Key】 | 0.35 | kimi-k2.7-code-highspeed |
+| 15 | `nmzz.wonderful.edu.kg` | $5.2 / $21.6 | 国模官key | 0.4 | kimi-k2.7-code-highspeed |
+| 16 | `sub.wonderful.edu.kg` | $5.2 / $21.6 | 国模官key | 0.4 | kimi-k2.7-code-highspeed |
+| 17 | `sub.vcnovb.cn` | $5.85 / $24.3 | 国模官key分组 | 0.45 | kimi-k2.7-code-highspeed |
+| 18 | `api.hack3rx.top` | $9.1 / $37.8 | Kimi 余额卡 0.7 倍率 · 旗舰分组（官渠） (官转) | 0.7 | kimi-k2.7-code-highspeed |
+| 19 | `api.lmuai.ai` | $11.7 / $48.6 | 国产旗舰大模型甄选(Openai协议)-自由切换 | 0.9 | kimi-k2.7-code-highspeed |
+| 20 | `levelup.mom` | $12.35 / $51.3 | Kimi 满血官转 | 0.95 | kimi-k2.7-code-highspeed |
+| 21 | `aiapihub.cloud` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 22 | `aiyiwei.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 23 | `anyaigc.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 24 | `api-hub.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 25 | `api.aibh.site` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 26 | `api.aicso.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 27 | `api.antmoo.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 28 | `api.apiplus.org` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 29 | `api.bitidea.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 30 | `api.clai.click` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 31 | `api.cloudmist.cloud` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 32 | `api.gpt666claude.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 33 | `api.mumuverse.space` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 34 | `api.qingyuntop.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 35 | `api.token173.net` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 36 | `api.vectorengine.ai` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 37 | `api.winfull.cloud-ip.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 38 | `api.wlai.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 39 | `api.xueai.me` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 40 | `api.zhiyikeji.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 41 | `api.zhongzhuan.chat` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 42 | `api.zhongzhuan.vip` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 43 | `api123.eu.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 44 | `apilink.shop` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 45 | `apixin.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 46 | `juapi.cc` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 47 | `juhe.34ku.com` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 48 | `lemonapi.cn` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 49 | `linxingran.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
+| 50 | `minitoken.top` | $19.5 / $81 | 纯AZ | 1.5 | kimi-k2.7-code-highspeed |
 
-> 另有 23 站未列出。
+> 另有 24 站未列出。
 
-> 33 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 34 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

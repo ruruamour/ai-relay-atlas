@@ -1,6 +1,6 @@
 # claude-3-5-haiku
 
-> 204 站提供 · 正常价 175 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（133 站公开充值价） · 推算，未对账
+> 205 站提供 · 正常价 176 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -76,38 +76,39 @@
 | 7 | `cc2.cx` | $0.22 / $1.1 | 高缓正价kiro (逆向) | 0.22 | claude-3-5-haiku-20241022 |
 | 8 | `api.gohok.top` | $0.25 / $1.25 | claude-aws (AWS) | 0.25 | claude-3-5-haiku-20241022 |
 | 9 | `new.984275579.xyz` | $0.35 / $1.75 | Claude-Kiro-高智商 (逆向) | 0.35 | claude-3-5-haiku-20241022 |
-| 10 | `api.bingoapi.top` | $0.4 / $2 | AWS-claude | 0.4 | claude-3-5-haiku-20241022 |
-| 11 | `happyapi.org` | $0.5 / $2.5 | default | 1 | claude-3-5-haiku-20241022 |
-| 12 | `ai.furry.edu.gr` | $0.6 / $3 | K反代 | 0.6 | claude-3-5-haiku-20241022 |
-| 13 | `ciyuan.fast` | $0.7 / $3.5 | Claude-kiro (逆向) | 0.7 | claude-3-5-haiku-20241022 |
-| 14 | `api.gpt666claude.top` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 15 | `api.token173.net` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 16 | `api.vectorengine.ai` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 17 | `api.zhiyikeji.cn` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 18 | `api.zhongzhuan.vip` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 19 | `juhe.34ku.com` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 20 | `juhecode.cn` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 21 | `one.chatshare.one` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 22 | `ruishiglobal.com` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 23 | `yuli.host` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
-| 24 | `aixhub.shop` | $0.82 / $4.1 | claude max | 0.82 | claude-3-5-haiku-20241022 |
-| 25 | `ai.mzlone.top` | $0.94 / $4.7 | Claude Max | 0.94 | claude-3-5-haiku-20241022 |
-| 26 | `ent.mmkg.cloud` | $1 / $5 | Claude Max | 1 | claude-3-5-haiku-20241022 |
-| 27 | `llmp.cc` | $1 / $5 | MAX】Claude-Max 企业版 1.2倍 (官转) | 1 | claude-3-5-haiku-20241022 |
-| 28 | `riyuexy.cc` | $1 / $5 | cc max | 1 | claude-3-5-haiku-20241022 |
-| 29 | `wanfaai.com` | $1.1 / $5.5 | CC-MAX 0注入 | 1.1 | claude-3-5-haiku-20241022 |
-| 30 | `api.coderplan.ai` | $1.2 / $6 | claudecode | 1.5 | claude-3-5-haiku-20241022 |
-| 31 | `api.hyhawang.com` | $1.2 / $6 | Claude-CC Max | 1.2 | claude-3-5-haiku-20241022 |
-| 32 | `dmit.yyrouter.cc` | $1.2 / $6 | Claude Max满血订阅(仅限官方客户端) (官转) | 1.2 | claude-3-5-haiku-20241022 |
-| 33 | `www.qianweikeji.fun` | $1.2 / $6 | Claude-CC Max | 1.2 | claude-3-5-haiku-20241022 |
-| 34 | `www.ohmycodex.cn` | $1.35 / $6.75 | Anthropic - MAX | 1.35 | claude-3-5-haiku |
-| 35 | `api.aiportx.com` | $1.5 / $7.5 | ccmax蒸馏 | 1.5 | claude-3-5-haiku-20241022 |
-| 36 | `api.168box.xyz` | $1.6 / $8 | Claude max 满血 | 1.6 | claude-3-5-haiku-20241022 |
-| 37 | `api.openai.fans` | $1.6 / $8 | cc-max | 2 | claude-3-5-haiku-20241022 |
-| 38 | `loveapi.top` | $1.6 / $8 | Claude Code 1.6x ccmax | 1.6 | claude-3-5-haiku-20241022 |
-| 39 | `g.openai365.top` | $2 / $10 | default | 1 | claude-3-5-haiku-20241022 |
-| 40 | `big-model.smart-agi.com` | $10 / $50 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-haiku-20241022 |
-| 41 | `tokenlab.pro` | $11.52 / $57.6 | Claude Max余额 | 9.6 | claude-3-5-haiku-20241022 |
-| 42 | `liangjiewis.com` | $38 / $190 | default | 1 | claude-3-5-haiku-20241022 |
+| 10 | `sub.yunhuai.sbs` | $0.35 / $1.75 | Claude-Kiro (逆向) | 0.35 | claude-3-5-haiku-20241022 |
+| 11 | `api.bingoapi.top` | $0.4 / $2 | AWS-claude | 0.4 | claude-3-5-haiku-20241022 |
+| 12 | `happyapi.org` | $0.5 / $2.5 | default | 1 | claude-3-5-haiku-20241022 |
+| 13 | `ai.furry.edu.gr` | $0.6 / $3 | K反代 | 0.6 | claude-3-5-haiku-20241022 |
+| 14 | `ciyuan.fast` | $0.7 / $3.5 | Claude-kiro (逆向) | 0.7 | claude-3-5-haiku-20241022 |
+| 15 | `api.gpt666claude.top` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 16 | `api.token173.net` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 17 | `api.vectorengine.ai` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 18 | `api.zhiyikeji.cn` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 19 | `api.zhongzhuan.vip` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 20 | `juhe.34ku.com` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 21 | `juhecode.cn` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 22 | `one.chatshare.one` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 23 | `ruishiglobal.com` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 24 | `yuli.host` | $0.8 / $4 | default | 1 | claude-3-5-haiku-20241022 |
+| 25 | `aixhub.shop` | $0.82 / $4.1 | claude max | 0.82 | claude-3-5-haiku-20241022 |
+| 26 | `ai.mzlone.top` | $0.94 / $4.7 | Claude Max | 0.94 | claude-3-5-haiku-20241022 |
+| 27 | `ent.mmkg.cloud` | $1 / $5 | Claude Max | 1 | claude-3-5-haiku-20241022 |
+| 28 | `llmp.cc` | $1 / $5 | MAX】Claude-Max 企业版 1.2倍 (官转) | 1 | claude-3-5-haiku-20241022 |
+| 29 | `riyuexy.cc` | $1 / $5 | cc max | 1 | claude-3-5-haiku-20241022 |
+| 30 | `wanfaai.com` | $1.1 / $5.5 | CC-MAX 0注入 | 1.1 | claude-3-5-haiku-20241022 |
+| 31 | `api.coderplan.ai` | $1.2 / $6 | claudecode | 1.5 | claude-3-5-haiku-20241022 |
+| 32 | `api.hyhawang.com` | $1.2 / $6 | Claude-CC Max | 1.2 | claude-3-5-haiku-20241022 |
+| 33 | `dmit.yyrouter.cc` | $1.2 / $6 | Claude Max满血订阅(仅限官方客户端) (官转) | 1.2 | claude-3-5-haiku-20241022 |
+| 34 | `www.qianweikeji.fun` | $1.2 / $6 | Claude-CC Max | 1.2 | claude-3-5-haiku-20241022 |
+| 35 | `www.ohmycodex.cn` | $1.35 / $6.75 | Anthropic - MAX | 1.35 | claude-3-5-haiku |
+| 36 | `api.aiportx.com` | $1.5 / $7.5 | ccmax蒸馏 | 1.5 | claude-3-5-haiku-20241022 |
+| 37 | `api.168box.xyz` | $1.6 / $8 | Claude max 满血 | 1.6 | claude-3-5-haiku-20241022 |
+| 38 | `api.openai.fans` | $1.6 / $8 | cc-max | 2 | claude-3-5-haiku-20241022 |
+| 39 | `loveapi.top` | $1.6 / $8 | Claude Code 1.6x ccmax | 1.6 | claude-3-5-haiku-20241022 |
+| 40 | `g.openai365.top` | $2 / $10 | default | 1 | claude-3-5-haiku-20241022 |
+| 41 | `big-model.smart-agi.com` | $10 / $50 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-haiku-20241022 |
+| 42 | `tokenlab.pro` | $11.52 / $57.6 | Claude Max余额 | 9.6 | claude-3-5-haiku-20241022 |
+| 43 | `liangjiewis.com` | $38 / $190 | default | 1 | claude-3-5-haiku-20241022 |
 
 > 29 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

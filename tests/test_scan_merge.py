@@ -91,6 +91,37 @@ class ScanAndMergeTests(unittest.TestCase):
         self.assertEqual(r['cache_read'], 0.2)
         self.assertEqual(r['n_groups'], 2)
 
+    def test_parse_provider_pricing_token_call_and_cny_meta(self):
+        payload = {
+            'schema_version': '1.1',
+            'success': True,
+            'data': {
+                'currency': 'CNY',
+                'price_unit': 'per_1m_tokens',
+                'site_name': '北洛API',
+                'models': [
+                    {'model_name': 'gpt-6.2-sol', 'group_name': 'GPT 官key', 'input_price': 0.4,
+                     'output_price': 2.0, 'cache_input_price': 0.02, 'enabled': True},
+                    {'model_name': 'gpt-6.2-sol', 'group_name': 'GPT【特惠组】', 'input_price': 0.078,
+                     'output_price': 0.39, 'cache_input_price': 0.0039, 'enabled': True},
+                    {'model_name': 'gpt-6.2-sol', 'group_name': '已停用', 'input_price': 0.001,
+                     'output_price': 0.002, 'enabled': False},
+                    {'model_name': 'nano-banana-2', 'group_name': 'Gemini-生图', 'price_unit': 'per_call',
+                     'unit_price': 0.065, 'enabled': True},
+                ],
+            },
+        }
+        rows, meta = scan.parse_provider_pricing(payload)
+        self.assertEqual(meta['topup_cny'], 1.0)
+        self.assertEqual(meta['currency'], 'CNY')
+        by = {r['model']: r for r in rows}
+        self.assertEqual(by['gpt-6.2-sol']['input'], 0.078)
+        self.assertEqual(by['gpt-6.2-sol']['cache_read'], 0.0039)
+        self.assertEqual(by['gpt-6.2-sol']['n_groups'], 2)
+        self.assertEqual(by['gpt-6.2-sol']['max_input'], 0.4)
+        self.assertEqual(by['nano-banana-2']['billing'], 'call')
+        self.assertEqual(by['nano-banana-2']['call'], 0.065)
+
     def test_merge_updates_api_host_and_logs_price_history(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

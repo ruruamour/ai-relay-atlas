@@ -218,6 +218,72 @@ def parse_sub2api(j, *, all_groups=False):
     return out or None
 
 
+def parse_provider_pricing(j, *, all_groups=False):
+    """解析公开只读 /api/provider/pricing（schema_version 1.x，如北洛API）。
+    返回 (rows, meta) 或 (None, None)。当 currency=CNY 时记 topup_cny=1.0（按 1:1 保留实付人民币原值）。
+    """
+    data = (j or {}).get('data') if isinstance(j, dict) else None
+    if not isinstance(data, dict) or not isinstance(data.get('models'), list):
+        return None, None
+    currency = clean_text(data.get('currency'), 16).upper()
+    default_unit = clean_text(data.get('price_unit'), 32).lower() or 'per_1m_tokens'
+    meta = dict(
+        name=clean_site_name(data.get('site_name')),
+        currency=currency,
+        topup_cny=(1.0 if currency == 'CNY' else None),
+    )
+    per_model = {}
+    all_rows = []
+    for m in data['models']:
+        if not isinstance(m, dict) or m.get('enabled') is False:
+            continue
+        model_name = clean_text(m.get('model_name'))
+        if not model_name:
+            continue
+        gname = clean_text(m.get('group_name'), 80)
+        unit = clean_text(m.get('price_unit'), 32).lower() or default_unit
+        up = num(m.get('unit_price'))
+        inp = num(m.get('input_price'))
+        outp = num(m.get('output_price'))
+        cinp = num(m.get('cache_input_price'))
+        rec = dict(
+            model=model_name, group=gname, group_ratio=None, model_ratio=None,
+            input=None, output=None, call=None, cache_read=None, billing='token',
+            n_groups=None, max_input=None,
+        )
+        if unit == 'per_call' or (up is not None and inp is None):
+            if up is None:
+                continue
+            rec['billing'] = 'call'
+            rec['call'] = r6(up)
+            key = rec['call']
+        else:
+            if inp is None:
+                continue
+            rec['input'] = r6(inp)
+            rec['output'] = r6(outp) if outp is not None else None
+            if cinp is not None and cinp >= 0:
+                rec['cache_read'] = r6(cinp)
+            key = rec['input']
+        score = (key is None or key <= 0, key if key is not None else 1e18, gname)
+        all_rows.append(rec)
+        per_model.setdefault(model_name, []).append((score, rec))
+
+    if all_groups:
+        return (all_rows or None), meta
+
+    out = []
+    for model_name, entries in per_model.items():
+        entries.sort(key=lambda x: x[0])
+        best_rec = dict(entries[0][1])
+        best_rec['n_groups'] = len(entries)
+        paid_inputs = [e[1]['input'] for e in entries if e[1]['billing'] == 'token' and (e[1]['input'] or 0) > 0]
+        if len(paid_inputs) > 1:
+            best_rec['max_input'] = max(paid_inputs)
+        out.append(best_rec)
+    return (out or None), meta
+
+
 ONLY = None
 ALL_GROUPS = False
 STRICT_TLS = False
@@ -259,6 +325,12 @@ def work(host):
                 p = parse_newapi(get('https://%s/api/pricing' % host), all_groups=ALL_GROUPS)
                 if p:
                     res['pricing'] = p
+        if not any(k in res for k in ('pricing', 'plaza')):
+            pp, pm = parse_provider_pricing(get('https://%s/api/provider/pricing' % host), all_groups=ALL_GROUPS)
+            if pp:
+                res['provider_pricing'] = pp
+                if pm:
+                    res['provider_meta'] = pm
     except Down:
         pass
     if res:

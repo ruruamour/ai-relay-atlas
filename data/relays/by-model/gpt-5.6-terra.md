@@ -1,6 +1,6 @@
 # gpt-5.6-terra
 
-> 2189 站提供 · 正常价 1400 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1033 站公开充值价） · 推算，未对账
+> 2192 站提供 · 正常价 1402 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1034 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `api-models.com` | ¥0.16 | $0.16 / $0.96 | 1 | Promo | gpt-5.6-terra |
 | 50 | `api.jail173.cc.cd` | ¥0.16 | $0.16 / $0.96 | 1 | 00 GPT(随时拉闸) | gpt-5.6-terra |
 
-> 另有 983 站未列出。
+> 另有 984 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -107,17 +107,17 @@
 | 38 | `s169.bjhuiqu.net` | $0.12 / $0.72 | pro | 0.06 | gpt-5.6-terra |
 | 39 | `sub.callai.one` | $0.12 / $0.72 | gpt | 0.06 | gpt-5.6-terra |
 | 40 | `sub.pikaqiu.shop` | $0.12 / $0.72 | team | 0.06 | gpt-5.6-terra |
-| 41 | `supercodes.vip` | $0.12 / $0.72 | GPT Plus | 0.06 | gpt-5.6-terra |
-| 42 | `ttapi123.xyz` | $0.12 / $0.72 | Codex-降智组 | 0.06 | gpt-5.6-terra |
-| 43 | `api.cnvip.com.cn` | $0.125 / $0.75 | GPT team | 0.05 | gpt-5.6-terra |
-| 44 | `api.tyasai.com` | $0.13 / $0.78 | GPT 稳定 | 0.065 | gpt-5.6-terra |
-| 45 | `ai.blue1.top` | $0.14 / $0.84 | Plus 优惠组（不能用就切） | 0.07 | gpt-5.6-terra |
-| 46 | `ovo1.vip` | $0.14 / $0.84 | Codex Plus | 0.07 | gpt-5.6-terra |
-| 47 | `www.civilian.asia` | $0.14 / $0.84 | 狼人分组 | 0.07 | gpt-5.6-terra |
-| 48 | `www.shitapi.cn` | $0.14 / $0.84 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-5.6-terra |
-| 49 | `fugui.im` | $0.15 / $0.9 | 【无名】ChatGPT-Pro-科研小组 | 0.075 | gpt-5.6-terra |
-| 50 | `sheepapi.top` | $0.15 / $0.9 | gpt-混池 | 0.075 | gpt-5.6-terra |
+| 41 | `sub.yunhuai.sbs` | $0.12 / $0.72 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-5.6-terra |
+| 42 | `supercodes.vip` | $0.12 / $0.72 | GPT Plus | 0.06 | gpt-5.6-terra |
+| 43 | `ttapi123.xyz` | $0.12 / $0.72 | Codex-降智组 | 0.06 | gpt-5.6-terra |
+| 44 | `api.cnvip.com.cn` | $0.125 / $0.75 | GPT team | 0.05 | gpt-5.6-terra |
+| 45 | `api.tyasai.com` | $0.13 / $0.78 | GPT 稳定 | 0.065 | gpt-5.6-terra |
+| 46 | `ai.blue1.top` | $0.14 / $0.84 | Plus 优惠组（不能用就切） | 0.07 | gpt-5.6-terra |
+| 47 | `ovo1.vip` | $0.14 / $0.84 | Codex Plus | 0.07 | gpt-5.6-terra |
+| 48 | `www.civilian.asia` | $0.14 / $0.84 | 狼人分组 | 0.07 | gpt-5.6-terra |
+| 49 | `www.shitapi.cn` | $0.14 / $0.84 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-5.6-terra |
+| 50 | `fugui.im` | $0.15 / $0.9 | 【无名】ChatGPT-Pro-科研小组 | 0.075 | gpt-5.6-terra |
 
-> 另有 317 站未列出。
+> 另有 318 站未列出。
 
-> 789 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 790 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

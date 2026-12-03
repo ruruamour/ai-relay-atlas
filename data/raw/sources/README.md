@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2026-12-03 每日候选与北洛API 报价补录](batches/2026-12-03/README.md) | [每日候选队列增量 2 域](daily-candidates.jsonl) + Issue #6 | [3 条逐域记录](batches/2026-12-03/directory-review.jsonl) | 站点主表 +2，既有主站补报价 1 站，报价 +306 条 |
 | [2026-12-01 每日候选首轮复核与社区 Issue 收录](batches/2026-12-01/README.md) | [每日候选队列 24 域](daily-candidates.jsonl) + Issue #1/#2 | [24 条队列记录](batches/2026-12-01/directory-review.jsonl) · [2 条 Issue 记录](batches/2026-12-01/directory-review-issues.jsonl) | 站点主表 +23，别名 +3，报价 +1,213 条 |
 | [2026-11-23 中文目录复核](batches/2026-11-23/README.md) | [141 条记录，140 个域名](batches/2026-11-23/directory-listings.jsonl) | [30 条逐域记录](batches/2026-11-23/directory-review.jsonl) | 站点主表 +10，别名 +2，候选索引 +34 个域名 |
 | <a id="2026-11-21-公开目录补录"></a>[2026-11-21 公开目录补录](batches/2026-11-21/README.md) | [940 个目录域名](veridrop-directory-2026-11-21.txt) | [15 条逐站核实记录](directory-review-2026-11-21.jsonl) | 站点主表 +15，候选索引 +497 个域名 |

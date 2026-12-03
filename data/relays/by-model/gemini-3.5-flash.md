@@ -1,6 +1,6 @@
 # gemini-3.5-flash
 
-> 1022 站提供 · 正常价 785 站 · 名义中位价 **$1.4**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（611 站公开充值价） · 推算，未对账
+> 1024 站提供 · 正常价 787 站 · 名义中位价 **$1.35**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（613 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `yinziapi.top` | ¥0.1781 | $0.178125 / $0.890625 | 1 | 上游3-gemini-反重力 | gemini-3.5-flash |
 | 11 | `api.rua.chat` | ¥0.225 | $0.225 / $1.125 | 1 | Gemini-按量 | gemini-3.5-flash |
 | 12 | `cf.modelflare.dev` | ¥0.225 | $0.225 / $1.35 | 1 | gemini-stable | gemini-3.5-flash |
-| 13 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.5-flash |
-| 14 | `byteclaude.io` | ¥0.3 | $0.3 / $1.8 | 1 | gemeni | gemini-3.5-flash |
-| 15 | `claude.bestswifter.com` | ¥0.3 | $0.3 / $1.8 | 1 | gemini-native | gemini-3.5-flash |
-| 16 | `itkk.cc` | ¥0.3 | $0.3 / $1.8 | 1 | gemini_反重力 | gemini-3.5-flash |
-| 17 | `status.xcode.best` | ¥0.3 | $0.3 / $1.8 | 1 | gemini | gemini-3.5-flash |
-| 18 | `www.aqzzz.com` | ¥0.3 | $0.3 / $1.8 | 1 | Gemini | gemini-3.5-flash |
-| 19 | `ai.furry.vg` | ¥0.33 | $0.33 / $1.98 | 1 | Gemini | gemini-3.5-flash |
-| 20 | `momoapi.xin` | ¥0.33 | $0.33 / $1.98 | 1 | gemini02 | gemini-3.5-flash-low |
-| 21 | `apipaths.com` | ¥0.345 | $0.345 / $2.07 | 1 | gemini-官转 | gemini-3.5-flash-high |
-| 22 | `api.guaiyun.cc` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
-| 23 | `api.liangrekui.com` | ¥0.375 | $0.375 / $2.25 | 1 | C gemeni-antigravity（反重力） (逆向) | gemini-3.5-flash |
-| 24 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-low |
-| 25 | `dragtokens.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash |
-| 26 | `jiujiuapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
-| 27 | `moeapi.cloud` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
-| 28 | `www.mttie.com` | ¥0.375 | $0.375 / $2.25 | 1 | Antigravity_Gemini (逆向) | gemini-3.5-flash |
-| 29 | `xiaok.lol` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
-| 30 | `aizzz.vip` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
-| 31 | `kuaipao.ai` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
-| 32 | `linapi.net` | ¥0.4 | $0.4 / $1.8 | 1 | default | gemini-3.5-flash |
-| 33 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-3.5-flash |
-| 34 | `llmhub.me` | ¥0.42 | $0.42 / $2.52 | 1 | Claude-Trial | gemini-3.5-flash |
-| 35 | `www.lingxiapi.com` | ¥0.42 | $0.42 / $2.52 | 1 | Gemini | gemini-3.5-flash |
-| 36 | `yunshuapi.wiki` | ¥0.4457 | $0.44568 / $2.67408 | 1 | vt Gemini | gemini-3.5-flash |
-| 37 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
-| 38 | `api.muxllm.com` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini对话模型 | gemini-3.5-flash |
-| 39 | `api.novaris.com.cn` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini cli (逆向) | gemini-3.5-flash-low |
-| 40 | `api.openai-labs.com` | ¥0.45 | $0.45 / $2.7 | 1 | geminicli | gemini-3.5-flash-high |
-| 41 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.7 | 1 | JC geminni | gemini-3.5-flash |
-| 42 | `api.yelu.ai` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-反重力 | gemini-3.5-flash |
-| 43 | `b.kr777.top` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini | gemini-3.5-flash |
-| 44 | `bboluo.com` | ¥0.45 | $0.45 / $2.7 | 1 | default | (反重力量)gemini-3.5-flash |
-| 45 | `botcf.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.5-flash |
-| 46 | `console.lqapi.xyz` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-pro | gemini-3.5-flash |
-| 47 | `deepkey.top` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
-| 48 | `topapi.link` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash |
-| 49 | `xn--15q04w3tg4kio0a.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.5-flash |
-| 50 | `fluxa.camila.qzz.io` | ¥0.4635 | $0.45 / $0.045 | 1.03 | 【按量】gemini ultra | gemini-3.5-flash-low |
+| 13 | `beiluoxi.top` | ¥0.24 | $0.24 / $1.2 | 1 | Gemini-【反重力】 | gemini-3.5-flash |
+| 14 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.5-flash |
+| 15 | `byteclaude.io` | ¥0.3 | $0.3 / $1.8 | 1 | gemeni | gemini-3.5-flash |
+| 16 | `claude.bestswifter.com` | ¥0.3 | $0.3 / $1.8 | 1 | gemini-native | gemini-3.5-flash |
+| 17 | `itkk.cc` | ¥0.3 | $0.3 / $1.8 | 1 | gemini_反重力 | gemini-3.5-flash |
+| 18 | `status.xcode.best` | ¥0.3 | $0.3 / $1.8 | 1 | gemini | gemini-3.5-flash |
+| 19 | `www.aqzzz.com` | ¥0.3 | $0.3 / $1.8 | 1 | Gemini | gemini-3.5-flash |
+| 20 | `ai.furry.vg` | ¥0.33 | $0.33 / $1.98 | 1 | Gemini | gemini-3.5-flash |
+| 21 | `momoapi.xin` | ¥0.33 | $0.33 / $1.98 | 1 | gemini02 | gemini-3.5-flash-low |
+| 22 | `apipaths.com` | ¥0.345 | $0.345 / $2.07 | 1 | gemini-官转 | gemini-3.5-flash-high |
+| 23 | `api.guaiyun.cc` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
+| 24 | `api.liangrekui.com` | ¥0.375 | $0.375 / $2.25 | 1 | C gemeni-antigravity（反重力） (逆向) | gemini-3.5-flash |
+| 25 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-low |
+| 26 | `dragtokens.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash |
+| 27 | `jiujiuapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
+| 28 | `moeapi.cloud` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini自营号池 | gemini-3.5-flash |
+| 29 | `www.mttie.com` | ¥0.375 | $0.375 / $2.25 | 1 | Antigravity_Gemini (逆向) | gemini-3.5-flash |
+| 30 | `xiaok.lol` | ¥0.375 | $0.375 / $2.25 | 1 | gemini | gemini-3.5-flash |
+| 31 | `aizzz.vip` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
+| 32 | `kuaipao.ai` | ¥0.4 | $1 / $9 | 0.4 | gemini | gemini-3.5-flash |
+| 33 | `linapi.net` | ¥0.4 | $0.4 / $1.8 | 1 | default | gemini-3.5-flash |
+| 34 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-3.5-flash |
+| 35 | `llmhub.me` | ¥0.42 | $0.42 / $2.52 | 1 | Claude-Trial | gemini-3.5-flash |
+| 36 | `www.lingxiapi.com` | ¥0.42 | $0.42 / $2.52 | 1 | Gemini | gemini-3.5-flash |
+| 37 | `yunshuapi.wiki` | ¥0.4457 | $0.44568 / $2.67408 | 1 | vt Gemini | gemini-3.5-flash |
+| 38 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
+| 39 | `api.muxllm.com` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini对话模型 | gemini-3.5-flash |
+| 40 | `api.novaris.com.cn` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini cli (逆向) | gemini-3.5-flash-low |
+| 41 | `api.openai-labs.com` | ¥0.45 | $0.45 / $2.7 | 1 | geminicli | gemini-3.5-flash-high |
+| 42 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.7 | 1 | JC geminni | gemini-3.5-flash |
+| 43 | `api.yelu.ai` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-反重力 | gemini-3.5-flash |
+| 44 | `b.kr777.top` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini | gemini-3.5-flash |
+| 45 | `bboluo.com` | ¥0.45 | $0.45 / $2.7 | 1 | default | (反重力量)gemini-3.5-flash |
+| 46 | `botcf.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.5-flash |
+| 47 | `console.lqapi.xyz` | ¥0.45 | $0.45 / $2.7 | 1 | Gemini-pro | gemini-3.5-flash |
+| 48 | `deepkey.top` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-low |
+| 49 | `topapi.link` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash |
+| 50 | `xn--15q04w3tg4kio0a.com` | ¥0.45 | $0.45 / $2.7 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.5-flash |
 
-> 另有 561 站未列出。
+> 另有 563 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

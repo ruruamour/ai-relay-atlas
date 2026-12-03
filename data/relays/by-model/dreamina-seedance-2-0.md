@@ -1,6 +1,6 @@
 # dreamina-seedance-2-0
 
-> 40 站提供 · 正常价 20 站 · 名义中位价 **$7.85**/1M 输入 · 实付中位价 **¥51.1**/1M 输入（19 站公开充值价） · 推算，未对账
+> 41 站提供 · 正常价 21 站 · 名义中位价 **$7.7**/1M 输入 · 实付中位价 **¥51.1**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,16 +19,17 @@
 | 7 | `aiapi.hk` | ¥49 | $7 / $7 | 7 | seedance-2-0 | dreamina-seedance-2-0-260128 |
 | 8 | `cn.sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
 | 9 | `flynn.sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
-| 10 | `sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
-| 11 | `ccoo.ai` | ¥52.36 | $7.7 / $7.7 | 6.8 | Byteplus 官方 (官转) | dreamina-seedance-2-0-260128 |
-| 12 | `ai.centos.hk` | ¥55 | $55 / $55 | 1 | 海外-dreamina-seedance2 | dreamina-seedance-2-0-260128 |
-| 13 | `beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
-| 14 | `ucenter.beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
-| 15 | `xapi-token.xyz` | ¥335.1 | $45.9 / $45.9 | 7.3 | seedance | dreamina-seedance-2-0-260128 |
-| 16 | `maisi-ai.com` | ¥357.7 | $49 / $49 | 7.3 | 视频分组 | dreamina-seedance-2-0-260128 |
-| 17 | `m78.newapi.botcf.com` | ¥607.1 | $83.16 / $83.16 | 7.3 | 🎥SeedDance-Pro-视频-BOTCF02(国外满血渠道可NSFW) | dreamina-seedance-2-0-260128 |
-| 18 | `api.weytoken.com` | ¥788.4 | $108 / $108 | 7.3 | 企业视频分组 (官转) | dreamina-seedance-2-0-260128 |
-| 19 | `inferhub.net` | ¥3493 | $498.96 / $498.96 | 7 | default | dreamina-seedance-2-0-260128 |
+| 10 | `router.aionclaw.ai` | ¥51.1 | $7 / $7 | 7.3 | Standard | dreamina-seedance-2-0-260128 |
+| 11 | `sandbox.dogrouter.ai` | ¥51.1 | $7 / $7 | 7.3 | default | dreamina-seedance-2-0-260128 |
+| 12 | `ccoo.ai` | ¥52.36 | $7.7 / $7.7 | 6.8 | Byteplus 官方 (官转) | dreamina-seedance-2-0-260128 |
+| 13 | `ai.centos.hk` | ¥55 | $55 / $55 | 1 | 海外-dreamina-seedance2 | dreamina-seedance-2-0-260128 |
+| 14 | `beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
+| 15 | `ucenter.beehears.com` | ¥56 | $56 / $56 | 1 | 🎥 视频生成 SeeDance-2 | dreamina-seedance-2-0-260128 |
+| 16 | `xapi-token.xyz` | ¥335.1 | $45.9 / $45.9 | 7.3 | seedance | dreamina-seedance-2-0-260128 |
+| 17 | `maisi-ai.com` | ¥357.7 | $49 / $49 | 7.3 | 视频分组 | dreamina-seedance-2-0-260128 |
+| 18 | `m78.newapi.botcf.com` | ¥607.1 | $83.16 / $83.16 | 7.3 | 🎥SeedDance-Pro-视频-BOTCF02(国外满血渠道可NSFW) | dreamina-seedance-2-0-260128 |
+| 19 | `api.weytoken.com` | ¥788.4 | $108 / $108 | 7.3 | 企业视频分组 (官转) | dreamina-seedance-2-0-260128 |
+| 20 | `inferhub.net` | ¥3493 | $498.96 / $498.96 | 7 | default | dreamina-seedance-2-0-260128 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

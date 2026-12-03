@@ -1,6 +1,6 @@
 # gemini-3.6-flash
 
-> 1029 站提供 · 正常价 774 站 · 名义中位价 **$0.75**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（593 站公开充值价） · 推算，未对账
+> 1031 站提供 · 正常价 776 站 · 名义中位价 **$0.75**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（595 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.225 | $0.225 / $1.125 | 1 | 反重力 | gemini-3.6-flash |
 | 41 | `xn--15q04w3tg4kio0a.com` | ¥0.225 | $0.225 / $1.125 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.6-flash |
 | 42 | `66ai.org` | ¥0.24 | $0.24 / $1.2 | 1 | gemini | gemini-3.6-flash-high |
-| 43 | `api.mcapple.top` | ¥0.255 | $0.255 / $1.275 | 1 | 反重力-Gemini | gemini-3.6-flash |
-| 44 | `aiapi.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 反重力 | gemini-3.6-flash-high |
-| 45 | `api.manxiaobai.online` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 谷歌语言模型 | gemini-3.6-flash |
-| 46 | `api.yanai.it.com` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini-anti | gemini-3.6-flash |
-| 47 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.6-flash |
-| 48 | `momoapi.xin` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini反重力 | gemini-3.6-flash-high |
-| 49 | `pay.magic666.top` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini-nx | gemini-3.6-flash |
-| 50 | `www.tokenbuy.shop` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini哈基米 | gemini-3.6-flash |
+| 43 | `beiluoxi.top` | ¥0.24 | $0.24 / $1.2 | 1 | Gemini-【反重力】 | gemini-3.6-flash |
+| 44 | `api.mcapple.top` | ¥0.255 | $0.255 / $1.275 | 1 | 反重力-Gemini | gemini-3.6-flash |
+| 45 | `aiapi.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 反重力 | gemini-3.6-flash-high |
+| 46 | `api.manxiaobai.online` | ¥0.2625 | $0.2625 / $1.3125 | 1 | 谷歌语言模型 | gemini-3.6-flash |
+| 47 | `api.yanai.it.com` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini-anti | gemini-3.6-flash |
+| 48 | `fast.unmcode.cc` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini满血不降智 | gemini-3.6-flash |
+| 49 | `momoapi.xin` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini反重力 | gemini-3.6-flash-high |
+| 50 | `pay.magic666.top` | ¥0.2625 | $0.2625 / $1.3125 | 1 | gemini-nx | gemini-3.6-flash |
 
-> 另有 543 站未列出。
+> 另有 545 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

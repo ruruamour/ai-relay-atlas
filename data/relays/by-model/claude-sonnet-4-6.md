@@ -1,6 +1,6 @@
 # claude-sonnet-4-6
 
-> 2020 站提供 · 正常价 1597 站 · 名义中位价 **$1.65**/1M 输入 · 实付中位价 **¥3**/1M 输入（1203 站公开充值价） · 推算，未对账
+> 2023 站提供 · 正常价 1600 站 · 名义中位价 **$1.65**/1M 输入 · 实付中位价 **¥3**/1M 输入（1205 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `xlapis.com` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-CHAT | claude-sonnet-4-6 |
 | 38 | `ymeng.cc` | ¥0.24 | $0.24 / $1.2 | 1 | Claude-AwsQ-Kiro (逆向) | claude-sonnet-4-6 |
 | 39 | `apibasis.com` | ¥0.255 | $0.255 / $1.275 | 1 | Kiro 90%缓存 (逆向) | claude-sonnet-4-6 |
-| 40 | `api.aihub8.top` | ¥0.27 | $0.27 / $1.35 | 1 | 【Claude】低价组 | claude-sonnet-4-6 |
-| 41 | `api.xiaoyaoxx.cn` | ¥0.27 | $0.27 / $1.35 | 1 | EA kiro claude (逆向) | claude-sonnet-4-6-thinking |
-| 42 | `nova.vcrauo.com` | ¥0.27 | $0.27 / $1.35 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-sonnet-4-6 |
-| 43 | `tk.8t.chat` | ¥0.27 | $0.27 / $1.35 | 1 | claude-kiro (逆向) | claude-sonnet-4-6 |
-| 44 | `api.aisz.mom` | ¥0.297 | $0.297 / $1.485 | 1 | claude-3 | claude-sonnet-4-6 |
-| 45 | `ahhilai.top` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-kiro(90%缓存) (逆向) | claude-sonnet-4-6 |
-| 46 | `aircola.top` | ¥0.3 | $0.3 / $1.5 | 1 | kiro (逆向) | claude-sonnet-4-6 |
-| 47 | `api.erasebg.xin` | ¥0.3 | $0.3 / $1.5 | 1 | gemini | claude-sonnet-4-6 |
-| 48 | `api.guaiyun.cc` | ¥0.3 | $0.3 / $1.5 | 1 | ClaudeCode-廉价渠道 | claude-sonnet-4-6 |
-| 49 | `api.hopeplay.online` | ¥0.3 | $0.3 / $1.5 | 1 | Kiro低缓 (逆向) | claude-sonnet-4-6 |
-| 50 | `api.lukyface.com` | ¥0.3 | $0.3 / $1.5 | 1 | kiro (逆向) | claude-sonnet-4-6 |
+| 40 | `beiluoxi.top` | ¥0.255 | $0.255 / $1.275 | 1 | 【claude-kiro】 (逆向) | claude-sonnet-4-6 |
+| 41 | `api.aihub8.top` | ¥0.27 | $0.27 / $1.35 | 1 | 【Claude】低价组 | claude-sonnet-4-6 |
+| 42 | `api.xiaoyaoxx.cn` | ¥0.27 | $0.27 / $1.35 | 1 | EA kiro claude (逆向) | claude-sonnet-4-6-thinking |
+| 43 | `nova.vcrauo.com` | ¥0.27 | $0.27 / $1.35 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-sonnet-4-6 |
+| 44 | `tk.8t.chat` | ¥0.27 | $0.27 / $1.35 | 1 | claude-kiro (逆向) | claude-sonnet-4-6 |
+| 45 | `api.aisz.mom` | ¥0.297 | $0.297 / $1.485 | 1 | claude-3 | claude-sonnet-4-6 |
+| 46 | `ahhilai.top` | ¥0.3 | $0.3 / $1.5 | 1 | Claude-kiro(90%缓存) (逆向) | claude-sonnet-4-6 |
+| 47 | `aircola.top` | ¥0.3 | $0.3 / $1.5 | 1 | kiro (逆向) | claude-sonnet-4-6 |
+| 48 | `api.erasebg.xin` | ¥0.3 | $0.3 / $1.5 | 1 | gemini | claude-sonnet-4-6 |
+| 49 | `api.guaiyun.cc` | ¥0.3 | $0.3 / $1.5 | 1 | ClaudeCode-廉价渠道 | claude-sonnet-4-6 |
+| 50 | `api.hopeplay.online` | ¥0.3 | $0.3 / $1.5 | 1 | Kiro低缓 (逆向) | claude-sonnet-4-6 |
 
-> 另有 1153 站未列出。
+> 另有 1155 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `api.robinsonai.shop` | $0.324 / $1.62 | Claude Pro 订阅 | 0.702 | claude-sonnet-4-6 |
 | 50 | `77api.top` | $0.36 / $1.8 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-sonnet-4-6 |
 
-> 另有 344 站未列出。
+> 另有 345 站未列出。
 
 > 423 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
