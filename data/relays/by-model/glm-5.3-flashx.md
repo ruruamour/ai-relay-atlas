@@ -1,6 +1,6 @@
 # glm-5.3-flashx
 
-> 371 站提供 · 正常价 218 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（147 站公开充值价） · 推算，未对账
+> 372 站提供 · 正常价 219 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（147 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -93,31 +93,31 @@
 | 24 | `nexapi.store` | $0.2 / $0.7 | GLM | 0.1 | glm-5.3-flashx |
 | 25 | `sub.pikaqiu.shop` | $0.2 / $0.7 | 国模大杂烩 | 0.1 | glm-5.3-flashx |
 | 26 | `flashcoding.ai` | $0.24 / $0.84 | 国产低价-均价0.1x | 1 | glm-5.3-flashx |
-| 27 | `tuzkiapi.tuzki.online` | $0.24 / $0.52 | 国模兜底 | 0.1 | GLM-5.3-FlashX |
-| 28 | `wahaapi.top` | $0.24 / $0.84 | 国模-自营 | 0.12 | glm-5.3-flashx |
-| 29 | `luckyapi.online` | $0.296 / $1 | LuckyAPI | 0.8 | glm-5.3-flashx |
-| 30 | `api.123uq.com` | $0.3 / $1.05 | 国产模型 | 0.15 | glm-5.3-flashx |
-| 31 | `apis.cccjin.cn` | $0.3 / $1.05 | glm全模型 | 1 | glm-5.3-flashx |
-| 32 | `business.starway.lol` | $0.3 / $1.05 | 国模大杂烩-P1组 | 0.15 | glm-5.3-flashx |
-| 33 | `nextpro.top` | $0.3 / $1.05 | GLM（自部署） | 0.15 | glm-5.3-flashx |
-| 34 | `sub.flashcode.cc` | $0.3 / $1.05 | GLM 官转 | 0.15 | glm-5.3-flashx |
-| 35 | `zhiyuanapis.top` | $0.3 / $1.05 | 国内模型 | 0.15 | glm-5.3-flashx |
-| 36 | `www.kk-vibe.top` | $0.32 / $1.12 | 国模稳定分组 | 0.16 | glm-5.3-flashx |
-| 37 | `api.binzzz.xyz` | $0.34 / $1.19 | 智谱【满血】 | 0.17 | glm-5.3-flashx |
-| 38 | `emooo.cc` | $0.36 / $1.26 | 【国模】反代★★★ | 0.15 | glm-5.3-flashx |
-| 39 | `rapidapi.cc` | $0.36 / $0.78 | 国模二组（官key） | 0.15 | GLM-5.3-FlashX |
-| 40 | `sub.skypoem.top` | $0.36 / $1.26 | qwen-自部署 | 0.18 | glm-5.3-flashx |
-| 41 | `www.starapi.cc` | $0.36 / $1.26 | GLM Cheap | 0.18 | glm-5.3-flashx |
-| 42 | `genshin.darkprometheus.top` | $0.366 / $1.281 | 智谱 | 0.183 | glm-5.3-flashx |
-| 43 | `api.chuangxiangai.asia` | $0.375 / $1.25 | 国模官key 0.25x | 2.5 | glm-5.3-flashx |
-| 44 | `api.xiaojue.cloud` | $0.375 / $1.275 | 国模 | 0.15 | glm-5.3-flashx |
-| 45 | `hetune.top` | $0.375 / $1.275 | 国模统一分组 | 1 | glm-5.3-flashx |
-| 46 | `8888.name` | $0.4 / $1.4 | 国模 | 1 | glm-5.3-flashx |
-| 47 | `api.8888.name` | $0.4 / $1.4 | 国模 | 1 | glm-5.3-flashx |
-| 48 | `api.relaycore.cn` | $0.4 / $1.4 | GLM | 0.2 | glm-5.3-flashx |
-| 49 | `nuoapi.net` | $0.4 / $1.4 | 国模 (Chinese LLMs) | 0.2 | glm-5.3-flashx |
-| 50 | `sub.rkshadow.com` | $0.4 / $1.4 | 国模-高质量 | 0.2 | glm-5.3-flashx |
+| 27 | `redapi.vip` | $0.24 / $0.84 | 国模按量分组 | 0.12 | glm-5.3-flashx |
+| 28 | `tuzkiapi.tuzki.online` | $0.24 / $0.52 | 国模兜底 | 0.1 | GLM-5.3-FlashX |
+| 29 | `wahaapi.top` | $0.24 / $0.84 | 国模-自营 | 0.12 | glm-5.3-flashx |
+| 30 | `luckyapi.online` | $0.296 / $1 | LuckyAPI | 0.8 | glm-5.3-flashx |
+| 31 | `api.123uq.com` | $0.3 / $1.05 | 国产模型 | 0.15 | glm-5.3-flashx |
+| 32 | `apis.cccjin.cn` | $0.3 / $1.05 | glm全模型 | 1 | glm-5.3-flashx |
+| 33 | `business.starway.lol` | $0.3 / $1.05 | 国模大杂烩-P1组 | 0.15 | glm-5.3-flashx |
+| 34 | `nextpro.top` | $0.3 / $1.05 | GLM（自部署） | 0.15 | glm-5.3-flashx |
+| 35 | `sub.flashcode.cc` | $0.3 / $1.05 | GLM 官转 | 0.15 | glm-5.3-flashx |
+| 36 | `zhiyuanapis.top` | $0.3 / $1.05 | 国内模型 | 0.15 | glm-5.3-flashx |
+| 37 | `www.kk-vibe.top` | $0.32 / $1.12 | 国模稳定分组 | 0.16 | glm-5.3-flashx |
+| 38 | `api.binzzz.xyz` | $0.34 / $1.19 | 智谱【满血】 | 0.17 | glm-5.3-flashx |
+| 39 | `emooo.cc` | $0.36 / $1.26 | 【国模】反代★★★ | 0.15 | glm-5.3-flashx |
+| 40 | `rapidapi.cc` | $0.36 / $0.78 | 国模二组（官key） | 0.15 | GLM-5.3-FlashX |
+| 41 | `sub.skypoem.top` | $0.36 / $1.26 | qwen-自部署 | 0.18 | glm-5.3-flashx |
+| 42 | `www.starapi.cc` | $0.36 / $1.26 | GLM Cheap | 0.18 | glm-5.3-flashx |
+| 43 | `genshin.darkprometheus.top` | $0.366 / $1.281 | 智谱 | 0.183 | glm-5.3-flashx |
+| 44 | `api.chuangxiangai.asia` | $0.375 / $1.25 | 国模官key 0.25x | 2.5 | glm-5.3-flashx |
+| 45 | `api.xiaojue.cloud` | $0.375 / $1.275 | 国模 | 0.15 | glm-5.3-flashx |
+| 46 | `hetune.top` | $0.375 / $1.275 | 国模统一分组 | 1 | glm-5.3-flashx |
+| 47 | `8888.name` | $0.4 / $1.4 | 国模 | 1 | glm-5.3-flashx |
+| 48 | `api.8888.name` | $0.4 / $1.4 | 国模 | 1 | glm-5.3-flashx |
+| 49 | `api.relaycore.cn` | $0.4 / $1.4 | GLM | 0.2 | glm-5.3-flashx |
+| 50 | `nuoapi.net` | $0.4 / $1.4 | 国模 (Chinese LLMs) | 0.2 | glm-5.3-flashx |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 153 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

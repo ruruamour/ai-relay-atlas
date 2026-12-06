@@ -1,6 +1,6 @@
 # pixverse-multi-transition
 
-> 115 站提供 · 正常价 114 站 · 名义中位价 **$0.00226534**/次 · 实付中位价 **¥0.009194**/次（62 站公开充值价） · 推算，未对账
+> 117 站提供 · 正常价 116 站 · 名义中位价 **$0.00226534**/次 · 实付中位价 **¥0.009194**/次（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -37,31 +37,31 @@
 | 25 | `makerend.com` | ¥0.008608 | $0.00128713 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
 | 26 | `gptapi.top` | ¥0.00861 | $0.00128713 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
 | 27 | `moliapi.com` | ¥0.008677 | $0.00129742 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 28 | `ai-api.cc` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 29 | `infai.cc` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 30 | `sucloud.vip` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 31 | `nodapi.com` | ¥0.009092 | $0.0013592 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
-| 32 | `anyaigc.ai` | ¥0.009296 | $0.0013901 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 33 | `sheepaiplus.top` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 34 | `xiguapi.icu` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 35 | `fluxapi.top` | ¥0.009643 | $0.00144158 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
-| 36 | `api.88api.chat` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 37 | `lanbuff.app` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 38 | `new.aigc2d.com` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 39 | `open.clai.click` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 40 | `oyy-ai.xyz` | ¥0.01033 | $0.00154455 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
-| 41 | `api.videocaptioner.cn` | ¥0.01102 | $0.00164752 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 42 | `wodapis.com` | ¥0.01136 | $0.00169901 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 43 | `api.nixapi.com` | ¥0.01164 | $0.00174019 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 44 | `api.levogat.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-multi-transition |
-| 45 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 46 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 47 | `api.echoflowai.cc` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 48 | `api.n1n.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 49 | `api.quickrouter.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
-| 50 | `llm-api.net` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 28 | `www.plusapi.cn` | ¥0.008946 | $0.00133861 | 6.68274 | Pix-CN-1 | pixverse-multi-transition |
+| 29 | `ai-api.cc` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 30 | `infai.cc` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 31 | `sucloud.vip` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 32 | `nodapi.com` | ¥0.009092 | $0.0013592 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
+| 33 | `anyaigc.ai` | ¥0.009296 | $0.0013901 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 34 | `sheepaiplus.top` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 35 | `xiguapi.icu` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 36 | `fluxapi.top` | ¥0.009643 | $0.00144158 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
+| 37 | `api.88api.chat` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 38 | `lanbuff.app` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 39 | `new.aigc2d.com` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 40 | `open.clai.click` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 41 | `oyy-ai.xyz` | ¥0.01033 | $0.00154455 | 6.68934 | Pix-CN-1 | pixverse-multi-transition |
+| 42 | `api.videocaptioner.cn` | ¥0.01102 | $0.00164752 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 43 | `wodapis.com` | ¥0.01136 | $0.00169901 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 44 | `api.nixapi.com` | ¥0.01164 | $0.00174019 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 45 | `api.levogat.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-multi-transition |
+| 46 | `apiniuma.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-multi-transition |
+| 47 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 48 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 49 | `api.echoflowai.cc` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
+| 50 | `api.n1n.ai` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-multi-transition |
 
-> 另有 12 站未列出。
+> 另有 14 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

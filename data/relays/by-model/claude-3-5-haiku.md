@@ -1,6 +1,6 @@
 # claude-3-5-haiku
 
-> 205 站提供 · 正常价 176 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（133 站公开充值价） · 推算，未对账
+> 206 站提供 · 正常价 177 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -107,8 +107,9 @@
 | 38 | `api.openai.fans` | $1.6 / $8 | cc-max | 2 | claude-3-5-haiku-20241022 |
 | 39 | `loveapi.top` | $1.6 / $8 | Claude Code 1.6x ccmax | 1.6 | claude-3-5-haiku-20241022 |
 | 40 | `g.openai365.top` | $2 / $10 | default | 1 | claude-3-5-haiku-20241022 |
-| 41 | `big-model.smart-agi.com` | $10 / $50 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-haiku-20241022 |
-| 42 | `tokenlab.pro` | $11.52 / $57.6 | Claude Max余额 | 9.6 | claude-3-5-haiku-20241022 |
-| 43 | `liangjiewis.com` | $38 / $190 | default | 1 | claude-3-5-haiku-20241022 |
+| 41 | `vibeloop.cc` | $2 / $10 | Claude ccmax反代 只能使用claudecode！！！禁止探针！！！ | 2 | claude-3-5-haiku-20241022 |
+| 42 | `big-model.smart-agi.com` | $10 / $50 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-haiku-20241022 |
+| 43 | `tokenlab.pro` | $11.52 / $57.6 | Claude Max余额 | 9.6 | claude-3-5-haiku-20241022 |
+| 44 | `liangjiewis.com` | $38 / $190 | default | 1 | claude-3-5-haiku-20241022 |
 
 > 29 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

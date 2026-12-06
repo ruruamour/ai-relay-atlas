@@ -1,6 +1,6 @@
 # claude-fable-5-2
 
-> 1168 站提供 · 正常价 742 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（544 站公开充值价） · 推算，未对账
+> 1174 站提供 · 正常价 744 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（543 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `api.aihub8.top` | ¥3.84 | $3.84 / $19.2 | 1 | 【Claude】专业组 | claude-fable-5-2 |
 | 50 | `crowllm.com` | ¥3.99 | $3.99 / $37 | 1 | pro | claude-fable-5-2 |
 
-> 另有 494 站未列出。
+> 另有 493 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -85,39 +85,39 @@
 | 16 | `ahao.online` | $0.8 / $4 | Claude-kiro (逆向) | 0.1 | claude-fable-5-2 |
 | 17 | `ai.entrylk.cn` | $0.8 / $4 | cc kiro (逆向) | 0.08 | claude-fable-5-2 |
 | 18 | `api.tokenfree.chat` | $0.8 / $4 | KIRO 高缓 (逆向) | 0.1 | claude-fable-5-2 |
-| 19 | `sub.sixoner.com` | $0.8 / $4 | kiro 高缓 (逆向) | 0.1 | claude-fable-5-2 |
-| 20 | `sub2api.luchikey.com` | $0.8 / $4 | kiro反代普通 (逆向) | 0.1 | claude-fable-5-2 |
-| 21 | `wanwuplus.com` | $0.8 / $4 | AnyRouter-cc | 0.1 | claude-fable-5-2 |
-| 22 | `yzstudio.vip` | $0.8 / $4 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-fable-5-2 |
-| 23 | `77api.top` | $0.96 / $4.8 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-fable-5-2 |
-| 24 | `99ai.club` | $0.96 / $4.8 | Kiro (逆向) | 0.12 | claude-fable-5-2 |
-| 25 | `api.lumenai.cc` | $0.96 / $4.8 | Kiro 分组 (逆向) | 0.12 | claude-fable-5-2 |
-| 26 | `api.ofapp.cn` | $0.96 / $4.8 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-fable-5-2 |
-| 27 | `api.relaylink.cloud` | $0.96 / $4.8 | claude kiro组 (逆向) | 0.12 | claude-fable-5-2 |
-| 28 | `api.tmiaow.cn` | $0.96 / $4.8 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-fable-5-2 |
-| 29 | `all-api.ccode.dev` | $1.04 / $5.2 | Claude-Lite | 0.13 | claude-fable-5-2 |
-| 30 | `api.aiportx.com` | $1.04 / $5.2 | Claude-稳定 | 0.13 | claude-fable-5-2 |
-| 31 | `toknex.ai` | $1.04 / $5.2 | claude | 0.13 | claude-fable-5-2 |
-| 32 | `88token.net` | $1.2 / $6 | A002 kiro (逆向) | 0.15 | claude-fable-5-2 |
-| 33 | `ai.qystart.top` | $1.2 / $6 | claude-kiro💦0.15 (逆向) | 0.15 | claude-fable-5-2 |
-| 34 | `api.sanbailab.com` | $1.2 / $6 | Claude Kiro 分组 (逆向) | 0.15 | claude-fable-5-2 |
-| 35 | `levelup.mom` | $1.2 / $6 | Claude Kiro反代贫血号池 (逆向) | 0.15 | claude-fable-5-2 |
-| 36 | `ai.blue1.top` | $1.35 / $6.75 | Kiro（高缓存） (逆向) | 0.135 | claude-fable-5.2 |
-| 37 | `xigong.cloud` | $1.36 / $6.8 | 企业KIRO (逆向) | 0.17 | claude-fable-5-2 |
-| 38 | `ai.dmapi.xyz` | $1.44 / $7.2 | Claude kiro (逆向) | 0.18 | claude-fable-5-2 |
-| 39 | `api.onemini.top` | $1.44 / $7.2 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-fable-5-2 |
-| 40 | `bbapi.ainivox.cn` | $1.44 / $7.2 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.18 | claude-fable-5-2 |
-| 41 | `meilinn.xyz` | $1.44 / $7.2 | kiro 克劳德 (逆向) | 0.18 | claude-fable-5-2 |
-| 42 | `www.xmapi.cc` | $1.44 / $7.2 | Kiro (逆向) | 0.18 | claude-fable-5-2 |
-| 43 | `cn.fluxtoken.ai` | $1.5 / $7.5 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-fable-5-2 |
-| 44 | `linfengx.xyz` | $1.5 / $7.5 | Claude kiro 高缓 接的上游（自测） (逆向) | 0.15 | claude-fable-5-2 |
-| 45 | `aichronos.xyz` | $1.6 / $8 | Cluade官转混合Kiro (逆向) | 0.2 | claude-fable-5-2 |
-| 46 | `api.aisj.ai` | $1.6 / $8 | Claude-Kiro（高缓存） (逆向) | 0.2 | claude-fable-5-2 |
-| 47 | `api.hpeak.net` | $1.6 / $8 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-fable-5-2 |
-| 48 | `api.rumeng-ai.com` | $1.6 / $8 | Claude | 0.2 | claude-fable-5-2 |
-| 49 | `codexpert.top` | $1.6 / $8 | Claude-Kiro渠道 (逆向) | 0.2 | claude-fable-5-2 |
-| 50 | `fcodex.top` | $1.6 / $8 | claude kiro (逆向) | 0.2 | claude-fable-5-2 |
+| 19 | `redapi.vip` | $0.8 / $4 | claude-kiro[高缓存] (逆向) | 0.1 | claude-fable-5-2 |
+| 20 | `sub.sixoner.com` | $0.8 / $4 | kiro 高缓 (逆向) | 0.1 | claude-fable-5-2 |
+| 21 | `sub2api.luchikey.com` | $0.8 / $4 | kiro反代普通 (逆向) | 0.1 | claude-fable-5-2 |
+| 22 | `wanwuplus.com` | $0.8 / $4 | AnyRouter-cc | 0.1 | claude-fable-5-2 |
+| 23 | `yzstudio.vip` | $0.8 / $4 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-fable-5-2 |
+| 24 | `77api.top` | $0.96 / $4.8 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-fable-5-2 |
+| 25 | `99ai.club` | $0.96 / $4.8 | Kiro (逆向) | 0.12 | claude-fable-5-2 |
+| 26 | `api.lumenai.cc` | $0.96 / $4.8 | Kiro 分组 (逆向) | 0.12 | claude-fable-5-2 |
+| 27 | `api.ofapp.cn` | $0.96 / $4.8 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-fable-5-2 |
+| 28 | `api.relaylink.cloud` | $0.96 / $4.8 | claude kiro组 (逆向) | 0.12 | claude-fable-5-2 |
+| 29 | `api.tmiaow.cn` | $0.96 / $4.8 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-fable-5-2 |
+| 30 | `all-api.ccode.dev` | $1.04 / $5.2 | Claude-Lite | 0.13 | claude-fable-5-2 |
+| 31 | `api.aiportx.com` | $1.04 / $5.2 | Claude-稳定 | 0.13 | claude-fable-5-2 |
+| 32 | `toknex.ai` | $1.04 / $5.2 | claude | 0.13 | claude-fable-5-2 |
+| 33 | `88token.net` | $1.2 / $6 | A002 kiro (逆向) | 0.15 | claude-fable-5-2 |
+| 34 | `ai.qystart.top` | $1.2 / $6 | claude-kiro💦0.15 (逆向) | 0.15 | claude-fable-5-2 |
+| 35 | `api.sanbailab.com` | $1.2 / $6 | Claude Kiro 分组 (逆向) | 0.15 | claude-fable-5-2 |
+| 36 | `levelup.mom` | $1.2 / $6 | Claude Kiro反代贫血号池 (逆向) | 0.15 | claude-fable-5-2 |
+| 37 | `ai.blue1.top` | $1.35 / $6.75 | Kiro（高缓存） (逆向) | 0.135 | claude-fable-5.2 |
+| 38 | `xigong.cloud` | $1.36 / $6.8 | 企业KIRO (逆向) | 0.17 | claude-fable-5-2 |
+| 39 | `ai.dmapi.xyz` | $1.44 / $7.2 | Claude kiro (逆向) | 0.18 | claude-fable-5-2 |
+| 40 | `api.onemini.top` | $1.44 / $7.2 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-fable-5-2 |
+| 41 | `bbapi.ainivox.cn` | $1.44 / $7.2 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.18 | claude-fable-5-2 |
+| 42 | `meilinn.xyz` | $1.44 / $7.2 | kiro 克劳德 (逆向) | 0.18 | claude-fable-5-2 |
+| 43 | `www.xmapi.cc` | $1.44 / $7.2 | Kiro (逆向) | 0.18 | claude-fable-5-2 |
+| 44 | `cn.fluxtoken.ai` | $1.5 / $7.5 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-fable-5-2 |
+| 45 | `linfengx.xyz` | $1.5 / $7.5 | Claude kiro 高缓 接的上游（自测） (逆向) | 0.15 | claude-fable-5-2 |
+| 46 | `aichronos.xyz` | $1.6 / $8 | Cluade官转混合Kiro (逆向) | 0.2 | claude-fable-5-2 |
+| 47 | `api.aisj.ai` | $1.6 / $8 | Claude-Kiro（高缓存） (逆向) | 0.2 | claude-fable-5-2 |
+| 48 | `api.hpeak.net` | $1.6 / $8 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-fable-5-2 |
+| 49 | `api.rumeng-ai.com` | $1.6 / $8 | Claude | 0.2 | claude-fable-5-2 |
+| 50 | `codexpert.top` | $1.6 / $8 | Claude-Kiro渠道 (逆向) | 0.2 | claude-fable-5-2 |
 
-> 另有 148 站未列出。
+> 另有 151 站未列出。
 
-> 426 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 430 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # grok-4.7-build-fast
 
-> 209 站提供 · 正常价 111 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.95**/1M 输入（46 站公开充值价） · 推算，未对账
+> 211 站提供 · 正常价 113 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.95**/1M 输入（46 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -99,19 +99,19 @@
 | 36 | `api-hub.asia` | $0.8 / $2.4 | Grok Ultra订阅 | 0.2 | grok-4.7-build-fast |
 | 37 | `api.tohoqing.com` | $0.8 / $2.4 | grok4.5/4.6/4.7 | 0.2 | grok-4.7-build-fast |
 | 38 | `llmp.cc` | $0.8 / $2.4 | SuperGrok 0.2倍率 | 0.2 | grok-4.7-build-fast |
-| 39 | `sub.pikaqiu.shop` | $0.8 / $2.4 | grok订阅 | 0.2 | grok-4.7-build-fast |
-| 40 | `www.kk-vibe.top` | $0.8 / $2.4 | grok Ultra | 0.2 | grok-4.7-build-fast |
-| 41 | `www.xmapi.cc` | $0.8 / $2.4 | Grok Ultra | 0.2 | grok-4.7-build-fast |
-| 42 | `aodo.ai` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
-| 43 | `business.starway.lol` | $1 / $3 | Grok-Business-Ultra池 | 0.25 | grok-4.7-build-fast |
-| 44 | `cuicuimianhua.top` | $1 / $3 | Grok Super | 0.25 | grok-4.7-build-fast |
-| 45 | `ebondai.com` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
-| 46 | `gptzzz.ai` | $1 / $3 | grok heavy | 0.25 | grok-4.7-build-fast |
-| 47 | `wanfaai.com` | $1 / $3 | grok | 0.25 | grok-4.7-build-fast |
-| 48 | `www.ohmycodex.cn` | $1.16 / $3.48 | Grok - Ultra | 0.29 | grok-4.7-build-fast |
-| 49 | `aegisy.cc` | $1.2 / $3.6 | grok-0.3 | 0.3 | grok-4.7-build-fast |
-| 50 | `api.boluomiapi.cc` | $1.2 / $3.6 | G01-grok heavy | 0.2 | grok-4.7-build-fast |
+| 39 | `redapi.vip` | $0.8 / $2.4 | grok ultra | 0.2 | grok-4.7-build-fast |
+| 40 | `sub.pikaqiu.shop` | $0.8 / $2.4 | grok订阅 | 0.2 | grok-4.7-build-fast |
+| 41 | `www.kk-vibe.top` | $0.8 / $2.4 | grok Ultra | 0.2 | grok-4.7-build-fast |
+| 42 | `www.xmapi.cc` | $0.8 / $2.4 | Grok Ultra | 0.2 | grok-4.7-build-fast |
+| 43 | `aodo.ai` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
+| 44 | `business.starway.lol` | $1 / $3 | Grok-Business-Ultra池 | 0.25 | grok-4.7-build-fast |
+| 45 | `cuicuimianhua.top` | $1 / $3 | Grok Super | 0.25 | grok-4.7-build-fast |
+| 46 | `ebondai.com` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
+| 47 | `gptzzz.ai` | $1 / $3 | grok heavy | 0.25 | grok-4.7-build-fast |
+| 48 | `wanfaai.com` | $1 / $3 | grok | 0.25 | grok-4.7-build-fast |
+| 49 | `www.ohmycodex.cn` | $1.16 / $3.48 | Grok - Ultra | 0.29 | grok-4.7-build-fast |
+| 50 | `aegisy.cc` | $1.2 / $3.6 | grok-0.3 | 0.3 | grok-4.7-build-fast |
 
-> 另有 15 站未列出。
+> 另有 17 站未列出。
 
 > 98 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

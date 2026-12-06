@@ -1,6 +1,6 @@
 # gemini-3-pro-image-preview
 
-> 814 站提供 · 正常价 478 站 · 名义中位价 **$0.17**/次 · 实付中位价 **¥0.2534**/次（406 站公开充值价） · 推算，未对账
+> 816 站提供 · 正常价 480 站 · 名义中位价 **$0.165**/次 · 实付中位价 **¥0.2534**/次（408 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `www.omniroute.cc` | ¥0.1 | $0.1 | 1 | Gemini-nano-banana【原生4k】 | gemini-3-pro-image-preview |
 | 50 | `ai.zhongygod.com` | ¥0.11 | $0.11 | 1 | Nanobanana Pro生图 | gemini-3-pro-image-preview |
 
-> 另有 356 站未列出。
+> 另有 358 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

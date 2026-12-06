@@ -1,6 +1,6 @@
 # qwen3.7-plus
 
-> 473 站提供 · 正常价 326 站 · 名义中位价 **$0.825**/1M 输入 · 实付中位价 **¥2.207**/1M 输入（240 站公开充值价） · 推算，未对账
+> 476 站提供 · 正常价 329 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.207**/1M 输入（242 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `newapi.prorisehub.com` | ¥1 | $1 / $4 | 1 | 海外国产编程模 | qwen3.7-plus |
 | 50 | `slb-v1.api.fan` | ¥1 | $1 / $4 | 1 | bailian | qwen3.7-plus |
 
-> 另有 190 站未列出。
+> 另有 192 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -79,45 +79,45 @@
 | 10 | `inferaichat.com` | $0.4 / $1.6 | auto分组 | 1 | qwen3.7-plus |
 | 11 | `pincc.flowapi.fun` | $0.4 / $1.6 | Qwen专线 | 1 | qwen3.7-plus |
 | 12 | `pro.fan142.top` | $0.4 / $1.6 | coding api | 1 | Qwen/Qwen3.7-Plus |
-| 13 | `api.jucode.cn` | $0.5 / $2 | 国产模型 · 自部署 | 0.25 | qwen3.7-plus |
-| 14 | `codexauv.com` | $0.528 / $2.112 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | qwen3.7-plus |
-| 15 | `api.nornless.com` | $0.5525 / $2.18167 | 国产模型 按量 | 1 | qwen3.7-plus |
-| 16 | `api.kcne.top` | $0.56 / $2.24 | 国模组 | 1.4 | qwen3.7-plus |
-| 17 | `levelup.mom` | $0.56 / $2.24 | OpenCode Go满血号池 | 0.2 | qwen3.7-plus |
-| 18 | `goforai.top` | $0.64 / $2.56 | Kimi K3 | 0.4 | qwen3.7-plus |
-| 19 | `www.likeai520.cc` | $0.64 / $2.56 | 国模分组 | 0.4 | qwen3.7-plus |
-| 20 | `nodeai.cc` | $0.8 / $3.2 | Qwen | 0.5 | Qwen3.7-Plus |
-| 21 | `api.hyhawang.com` | $0.84 / $3.36 | 国模3折 | 0.3 | qwen3.7-plus |
-| 22 | `www.qianweikeji.fun` | $0.84 / $3.36 | 国模3折 | 0.3 | qwen3.7-plus |
-| 23 | `api.bestai.chat` | $0.96 / $3.84 | 国产模型（Anthropic协议） | 0.6 | qwen3.7-plus |
-| 24 | `happyapi.org` | $1 / $4 | default | 1 | qwen-3.7-plus |
-| 25 | `xmapi.me` | $1.15 / $4.6 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | qwen3.7-plus |
-| 26 | `aichronos.xyz` | $1.2 / $4.8 | 国模 | 0.6 | qwen3.7-plus |
-| 27 | `supersubscribe689.com` | $1.2 / $4.8 | Qwen 3.8-max | 0.6 | qwen3.7-plus |
-| 28 | `api.lmuai.ai` | $1.6 / $6.4 | 阿里Qwen(Anthropic协议) | 0.8 | qwen3.7-plus |
-| 29 | `aiapihub.cloud` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 30 | `aiyiwei.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 31 | `anyaigc.com` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 32 | `api-hub.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 33 | `api.aibh.site` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 34 | `api.aicso.top` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 35 | `api.antmoo.com` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 36 | `api.apiplus.org` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 37 | `api.bitidea.cn` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 38 | `api.clai.click` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 39 | `api.cloudmist.cloud` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 40 | `api.gpt666claude.top` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 41 | `api.mumuverse.space` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 42 | `api.qingyuntop.top` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 43 | `api.token173.net` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 44 | `api.vectorengine.ai` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 45 | `api.winfull.cloud-ip.cc` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 46 | `api.wlai.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 47 | `api.xueai.me` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 48 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 49 | `api.zhongzhuan.chat` | $2 / $8 | default | 1 | qwen3.7-plus |
-| 50 | `api.zhongzhuan.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 13 | `redapi.vip` | $0.42 / $1.68 | Qwen【满血-阿里渠道】 | 0.21 | qwen3.7-plus |
+| 14 | `api.jucode.cn` | $0.5 / $2 | 国产模型 · 自部署 | 0.25 | qwen3.7-plus |
+| 15 | `codexauv.com` | $0.528 / $2.112 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | qwen3.7-plus |
+| 16 | `api.nornless.com` | $0.5525 / $2.18167 | 国产模型 按量 | 1 | qwen3.7-plus |
+| 17 | `api.kcne.top` | $0.56 / $2.24 | 国模组 | 1.4 | qwen3.7-plus |
+| 18 | `levelup.mom` | $0.56 / $2.24 | OpenCode Go满血号池 | 0.2 | qwen3.7-plus |
+| 19 | `goforai.top` | $0.64 / $2.56 | Kimi K3 | 0.4 | qwen3.7-plus |
+| 20 | `www.likeai520.cc` | $0.64 / $2.56 | 国模分组 | 0.4 | qwen3.7-plus |
+| 21 | `nodeai.cc` | $0.8 / $3.2 | Qwen | 0.5 | Qwen3.7-Plus |
+| 22 | `api.hyhawang.com` | $0.84 / $3.36 | 国模3折 | 0.3 | qwen3.7-plus |
+| 23 | `www.qianweikeji.fun` | $0.84 / $3.36 | 国模3折 | 0.3 | qwen3.7-plus |
+| 24 | `api.bestai.chat` | $0.96 / $3.84 | 国产模型（Anthropic协议） | 0.6 | qwen3.7-plus |
+| 25 | `happyapi.org` | $1 / $4 | default | 1 | qwen-3.7-plus |
+| 26 | `xmapi.me` | $1.15 / $4.6 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | qwen3.7-plus |
+| 27 | `aichronos.xyz` | $1.2 / $4.8 | 国模 | 0.6 | qwen3.7-plus |
+| 28 | `supersubscribe689.com` | $1.2 / $4.8 | Qwen 3.8-max | 0.6 | qwen3.7-plus |
+| 29 | `api.lmuai.ai` | $1.6 / $6.4 | 阿里Qwen(Anthropic协议) | 0.8 | qwen3.7-plus |
+| 30 | `aiapihub.cloud` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 31 | `aiyiwei.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 32 | `anyaigc.com` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 33 | `api-hub.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 34 | `api.aibh.site` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 35 | `api.aicso.top` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 36 | `api.antmoo.com` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 37 | `api.apiplus.org` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 38 | `api.bitidea.cn` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 39 | `api.clai.click` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 40 | `api.cloudmist.cloud` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 41 | `api.gpt666claude.top` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 42 | `api.mumuverse.space` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 43 | `api.qingyuntop.top` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 44 | `api.token173.net` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 45 | `api.vectorengine.ai` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 46 | `api.winfull.cloud-ip.cc` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 47 | `api.wlai.vip` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 48 | `api.xueai.me` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 49 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | qwen3.7-plus |
+| 50 | `api.zhongzhuan.chat` | $2 / $8 | default | 1 | qwen3.7-plus |
 
-> 另有 36 站未列出。
+> 另有 37 站未列出。
 
 > 147 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

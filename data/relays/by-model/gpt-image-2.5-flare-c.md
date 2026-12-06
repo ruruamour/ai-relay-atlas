@@ -1,6 +1,6 @@
 # gpt-image-2.5-flare-c
 
-> 93 站提供 · 正常价 82 站 · 名义中位价 **$0.0191178**/次 · 实付中位价 **¥0.118**/次（80 站公开充值价） · 推算，未对账
+> 95 站提供 · 正常价 84 站 · 名义中位价 **$0.0191178**/次 · 实付中位价 **¥0.118**/次（82 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -39,29 +39,29 @@
 | 27 | `gptapi.top` | ¥0.09837 | $0.014706 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 | 28 | `moliapi.com` | ¥0.09913 | $0.0148236 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 | 29 | `api.unifyllm.top` | ¥0.1 | $0.1 | 1 | default | gpt-image-2.5-flare-c |
-| 30 | `ai-api.cc` | ¥0.1023 | $0.0152942 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 31 | `sucloud.vip` | ¥0.1023 | $0.0152942 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 32 | `nodapi.com` | ¥0.1039 | $0.0155295 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 33 | `anyaigc.ai` | ¥0.1062 | $0.0158825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 34 | `sheepaiplus.top` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 35 | `xiguapi.icu` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 36 | `fluxapi.top` | ¥0.1102 | $0.0164707 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 37 | `api.88api.chat` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 38 | `lanbuff.app` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 39 | `new.aigc2d.com` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 40 | `open.clai.click` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 41 | `oyy-ai.xyz` | ¥0.118 | $0.0176472 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 42 | `infai.cc` | ¥0.1243 | $0.0185884 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 43 | `api.videocaptioner.cn` | ¥0.1259 | $0.0188237 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 44 | `wodapis.com` | ¥0.1298 | $0.0194119 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 45 | `api.nixapi.com` | ¥0.133 | $0.0198825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 46 | `layso.ai` | ¥0.1456 | $0.1456 | 1 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 47 | `top.qingyuntop.top` | ¥0.15 | $0.15 | 1 | 按次计费 | gpt-image-2.5-flare-c |
-| 48 | `api.levogat.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 49 | `aiwuje.com` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
-| 50 | `api.cursorai.art` | ¥0.1574 | $0.0235296 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 30 | `www.plusapi.cn` | ¥0.1022 | $0.0152942 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 31 | `ai-api.cc` | ¥0.1023 | $0.0152942 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 32 | `sucloud.vip` | ¥0.1023 | $0.0152942 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 33 | `nodapi.com` | ¥0.1039 | $0.0155295 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 34 | `anyaigc.ai` | ¥0.1062 | $0.0158825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 35 | `sheepaiplus.top` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 36 | `xiguapi.icu` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 37 | `fluxapi.top` | ¥0.1102 | $0.0164707 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 38 | `api.88api.chat` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 39 | `lanbuff.app` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 40 | `new.aigc2d.com` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 41 | `open.clai.click` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 42 | `oyy-ai.xyz` | ¥0.118 | $0.0176472 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 43 | `infai.cc` | ¥0.1243 | $0.0185884 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 44 | `api.videocaptioner.cn` | ¥0.1259 | $0.0188237 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 45 | `wodapis.com` | ¥0.1298 | $0.0194119 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 46 | `api.nixapi.com` | ¥0.133 | $0.0198825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 47 | `layso.ai` | ¥0.1456 | $0.1456 | 1 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 48 | `top.qingyuntop.top` | ¥0.15 | $0.15 | 1 | 按次计费 | gpt-image-2.5-flare-c |
+| 49 | `api.levogat.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-flare-c |
+| 50 | `apiniuma.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-flare-c |
 
-> 另有 30 站未列出。
+> 另有 32 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

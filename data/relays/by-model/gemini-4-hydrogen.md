@@ -1,6 +1,6 @@
 # gemini-4-hydrogen
 
-> 721 站提供 · 正常价 412 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.475**/1M 输入（309 站公开充值价） · 推算，未对账
+> 727 站提供 · 正常价 418 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.475**/1M 输入（312 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `cdn.sta1n.cn` | ¥0.6 | $0.6 / $3 | 1 | default | [AN]gemini-4-hydrogen-high |
 | 50 | `deepkey.top` | ¥0.6 | $0.6 / $3 | 1 | gemini-ultra | gemini-4-hydrogen |
 
-> 另有 259 站未列出。
+> 另有 262 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -115,9 +115,9 @@
 | 46 | `api.sanbailab.com` | $0.525 / $2.625 | Gemini Ultra 分组 | 0.35 | gemini-4-hydrogen |
 | 47 | `corealgos.com` | $0.525 / $2.625 | Gemini 计量分组（余额消费） | 0.35 | gemini-4-hydrogen |
 | 48 | `nuoapi.net` | $0.525 / $2.625 | Gemini | 0.35 | gemini-4-hydrogen |
-| 49 | `riyuexy.cc` | $0.525 / $2.625 | Grmini-Ultra | 0.35 | gemini-4-hydrogen |
-| 50 | `sub.sixoner.com` | $0.525 / $2.625 | Gemini Ultra | 0.35 | gemini-4-hydrogen |
+| 49 | `redapi.vip` | $0.525 / $2.625 | 【稳定 hydrogen】Gemini 酒馆 035 | 0.35 | gemini-4-hydrogen |
+| 50 | `riyuexy.cc` | $0.525 / $2.625 | Grmini-Ultra | 0.35 | gemini-4-hydrogen |
 
-> 另有 53 站未列出。
+> 另有 56 站未列出。
 
 > 309 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

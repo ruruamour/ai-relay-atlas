@@ -1,6 +1,6 @@
 # grok-4.5
 
-> 1373 站提供 · 正常价 998 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（662 站公开充值价） · 推算，未对账
+> 1379 站提供 · 正常价 1004 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（665 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `tm-token.com` | ¥0.2 | $0.2 / $0.6 | 1 | XAI-P1 | grok-4.5 |
 | 50 | `us.lgdfort.com` | ¥0.2 | $0.2 / $0.6 | 1 | Grok-Main | grok-4.5 |
 
-> 另有 612 站未列出。
+> 另有 615 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -92,32 +92,32 @@
 | 23 | `api.text168.com` | $0.2 / $0.6 | Grok-heavy | 0.1 | grok-4.5 |
 | 24 | `api.zayuapi.com` | $0.2 / $0.6 | Grok-Cursor自营 (逆向) | 0.1 | grok-4.5 |
 | 25 | `app.yylx.io` | $0.2 / $0.6 | X.AI Grok - 标准 | 0.1 | grok-4.5 |
-| 26 | `kuai.dmxcode.com` | $0.2 / $0.6 | 按量-grok | 0.1 | grok-4.5 |
-| 27 | `mofa.love.gd` | $0.2 / $0.6 | grok-heavy | 0.1 | grok-4.5 |
-| 28 | `supercodes.vip` | $0.2 / $0.6 | Grok Super | 0.1 | grok-4.5 |
-| 29 | `salcara.top` | $0.22 / $0.66 | grok | 0.11 | grok-4.5 |
-| 30 | `millionengine.com` | $0.235296 / $0.705888 | Cli-Grok-1 (逆向) | 0.117648 | grok-4.5 |
-| 31 | `api.biuapi.com` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.5 |
-| 32 | `api.opens.chat` | $0.24 / $0.72 | Grok-不降智 | 0.12 | grok-4.5 |
-| 33 | `hetune.top` | $0.24 / $0.72 | Grok-官方 (官转) | 0.12 | grok-4.5 |
-| 34 | `ican-gpt.com` | $0.24 / $0.72 | Super Grok Heavy Grok 4.7 | 0.12 | grok-4.5 |
-| 35 | `kedaya.ai` | $0.24 / $0.72 | Grok「Ultra」 | 0.12 | grok-4.5 |
-| 36 | `o10.top` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.5 |
-| 37 | `tntapi.com` | $0.24 / $0.72 | Grok Ultra | 0.12 | grok-4.5 |
-| 38 | `www.kk-vibe.top` | $0.24 / $0.72 | Grok-Heavy | 0.12 | grok-4.5 |
-| 39 | `www.shitapi.cn` | $0.24 / $0.72 | GROK[0.1~0.3动态调整] | 0.12 | grok-4.5 |
-| 40 | `xigong.cloud` | $0.24 / $0.72 | Grok-全模型 | 0.12 | grok-4.5 |
-| 41 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-4.5-latest |
-| 42 | `z30.top` | $0.24 / $0.72 | Grok Ultra | 0.12 | grok-4.5 |
-| 43 | `cc2.cx` | $0.25 / $0.75 | Grok Heavy | 0.125 | grok-4.5 |
-| 44 | `xai.740414025.xyz` | $0.25 / $0.75 | ALL IN ONE | 0.125 | grok-4.5 |
-| 45 | `abinapi.com` | $0.26 / $0.78 | Grok纯血 | 0.13 | grok-4.5 |
-| 46 | `api.xag-api.com` | $0.26 / $0.78 | Grok | 0.13 | grok-4.5 |
-| 47 | `aus.aivra.lat` | $0.26 / $0.78 | Grok 会员 | 0.13 | grok-4.5 |
-| 48 | `kimera.cc` | $0.26 / $0.78 | Grok Ultra | 0.13 | grok-4.5-latest |
-| 49 | `sub.callai.one` | $0.26 / $0.78 | grok heavy | 0.13 | grok-4.5 |
-| 50 | `sub.skypoem.top` | $0.26 / $0.78 | grok-heavy | 0.13 | grok-4.5 |
+| 26 | `huanvel.com` | $0.2 / $0.6 | grok | 0.1 | grok-4.5 |
+| 27 | `kuai.dmxcode.com` | $0.2 / $0.6 | 按量-grok | 0.1 | grok-4.5 |
+| 28 | `mofa.love.gd` | $0.2 / $0.6 | grok-heavy | 0.1 | grok-4.5 |
+| 29 | `supercodes.vip` | $0.2 / $0.6 | Grok Super | 0.1 | grok-4.5 |
+| 30 | `salcara.top` | $0.22 / $0.66 | grok | 0.11 | grok-4.5 |
+| 31 | `millionengine.com` | $0.235296 / $0.705888 | Cli-Grok-1 (逆向) | 0.117648 | grok-4.5 |
+| 32 | `api.biuapi.com` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.5 |
+| 33 | `api.opens.chat` | $0.24 / $0.72 | Grok-不降智 | 0.12 | grok-4.5 |
+| 34 | `hetune.top` | $0.24 / $0.72 | Grok-官方 (官转) | 0.12 | grok-4.5 |
+| 35 | `ican-gpt.com` | $0.24 / $0.72 | Super Grok Heavy Grok 4.7 | 0.12 | grok-4.5 |
+| 36 | `kedaya.ai` | $0.24 / $0.72 | Grok「Ultra」 | 0.12 | grok-4.5 |
+| 37 | `o10.top` | $0.24 / $0.72 | grok Ultra | 0.12 | grok-4.5 |
+| 38 | `tntapi.com` | $0.24 / $0.72 | Grok Ultra | 0.12 | grok-4.5 |
+| 39 | `www.kk-vibe.top` | $0.24 / $0.72 | Grok-Heavy | 0.12 | grok-4.5 |
+| 40 | `www.shitapi.cn` | $0.24 / $0.72 | GROK[0.1~0.3动态调整] | 0.12 | grok-4.5 |
+| 41 | `xigong.cloud` | $0.24 / $0.72 | Grok-全模型 | 0.12 | grok-4.5 |
+| 42 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-4.5-latest |
+| 43 | `z30.top` | $0.24 / $0.72 | Grok Ultra | 0.12 | grok-4.5 |
+| 44 | `cc2.cx` | $0.25 / $0.75 | Grok Heavy | 0.125 | grok-4.5 |
+| 45 | `xai.740414025.xyz` | $0.25 / $0.75 | ALL IN ONE | 0.125 | grok-4.5 |
+| 46 | `abinapi.com` | $0.26 / $0.78 | Grok纯血 | 0.13 | grok-4.5 |
+| 47 | `api.xag-api.com` | $0.26 / $0.78 | Grok | 0.13 | grok-4.5 |
+| 48 | `aus.aivra.lat` | $0.26 / $0.78 | Grok 会员 | 0.13 | grok-4.5 |
+| 49 | `kimera.cc` | $0.26 / $0.78 | Grok Ultra | 0.13 | grok-4.5-latest |
+| 50 | `sub.callai.one` | $0.26 / $0.78 | grok heavy | 0.13 | grok-4.5 |
 
-> 另有 286 站未列出。
+> 另有 289 站未列出。
 
 > 375 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

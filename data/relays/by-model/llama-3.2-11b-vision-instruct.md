@@ -1,6 +1,6 @@
 # llama-3.2-11b-vision-instruct
 
-> 164 站提供 · 正常价 133 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.092**/1M 输入（80 站公开充值价） · 推算，未对账
+> 166 站提供 · 正常价 135 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.226**/1M 输入（82 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `makerend.com` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
 | 44 | `gptapi.top` | ¥8.362 | $1.25 / $1.25 | 6.68934 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
 | 45 | `moliapi.com` | ¥8.426 | $1.26 / $1.26 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
-| 46 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
-| 47 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
-| 48 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
-| 49 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
-| 50 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
+| 46 | `www.plusapi.cn` | ¥8.688 | $1.3 / $1.3 | 6.68274 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
+| 47 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
+| 48 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
+| 49 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
+| 50 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3.2-11b-vision-instruct |
 
-> 另有 30 站未列出。
+> 另有 32 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # kimi-k2.7-code
 
-> 752 站提供 · 正常价 600 站 · 名义中位价 **$1.9248**/1M 输入 · 实付中位价 **¥3.484**/1M 输入（430 站公开充值价） · 推算，未对账
+> 755 站提供 · 正常价 603 站 · 名义中位价 **$1.7875**/1M 输入 · 实付中位价 **¥3.484**/1M 输入（432 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `yutoapi.com` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
 | 50 | `beiluoxi.top` | ¥0.78 | $0.78 / $3.24 | 1 | Kimi-全系列专供 | kimi-k2.7-code |
 
-> 另有 380 站未列出。
+> 另有 382 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -102,22 +102,22 @@
 | 33 | `api.hy88.my` | $0.76 / $3.2 | kimi | 0.8 | kimi-k2.7-code |
 | 34 | `luckyapi.online` | $0.76 / $3.2 | LuckyAPI | 0.8 | kimi-k2.7-code |
 | 35 | `heilovehei.com` | $0.77 / $3.5 | kimi | 0.1 | kimi-k2.7-code |
-| 36 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.7-code |
-| 37 | `tken.lol` | $0.795 / $3.71 | 官方全系稳定渠道 (官转) | 1.06 | moonshotai/kimi-k2.7-code |
-| 38 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.7-Code |
-| 39 | `api.clawhud.com` | $0.958123 / $3.97989 | kimi | 1 | kimi-k2.7-code |
-| 40 | `xclaude.cn` | $0.958123 / $3.97989 | kimi-按量计费 | 1 | kimi-k2.7-code |
-| 41 | `88.scxai.top` | $0.975 / $4.05 | 创世の鑫元 | 0.15 | kimi-k2.7-code |
-| 42 | `api.123uq.com` | $0.975 / $4.05 | 国产模型 | 0.15 | kimi-k2.7-code |
-| 43 | `api.l4dder.dpdns.org` | $0.975 / $4.05 | kimi-官key-0.15x | 0.15 | kimi-k2.7-code |
-| 44 | `business.starway.lol` | $0.975 / $4.05 | 国模大杂烩-P1组 | 0.15 | kimi-k2.7-code |
-| 45 | `emooo.cc` | $0.975 / $4.05 | 【国模】反代★★★ | 0.15 | kimi-k2.7-code |
-| 46 | `fugui.im` | $0.975 / $4.05 | 【极速】KIMI-K3-自部署-无侵权 | 0.15 | kimi-k2.7-code |
-| 47 | `kuai.dmxcode.com` | $0.975 / $4.05 | 国模-c | 0.15 | kimi-k2.7-code |
-| 48 | `mzeapi.top` | $0.975 / $4.05 | 国模-【KIMI】 | 0.15 | kimi-k2.7-code |
-| 49 | `zhiyuanapis.top` | $0.975 / $4.05 | 国内模型 | 0.15 | kimi-k2.7-code |
-| 50 | `weilai.chat` | $1.04 / $4.32 | Kimi | 0.16 | kimi-k2.7-code |
+| 36 | `redapi.vip` | $0.78 / $3.24 | 国模按量分组 | 0.12 | kimi-k2.7-code |
+| 37 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.7-code |
+| 38 | `tken.lol` | $0.795 / $3.71 | 官方全系稳定渠道 (官转) | 1.06 | moonshotai/kimi-k2.7-code |
+| 39 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.7-Code |
+| 40 | `api.clawhud.com` | $0.958123 / $3.97989 | kimi | 1 | kimi-k2.7-code |
+| 41 | `xclaude.cn` | $0.958123 / $3.97989 | kimi-按量计费 | 1 | kimi-k2.7-code |
+| 42 | `88.scxai.top` | $0.975 / $4.05 | 创世の鑫元 | 0.15 | kimi-k2.7-code |
+| 43 | `api.123uq.com` | $0.975 / $4.05 | 国产模型 | 0.15 | kimi-k2.7-code |
+| 44 | `api.l4dder.dpdns.org` | $0.975 / $4.05 | kimi-官key-0.15x | 0.15 | kimi-k2.7-code |
+| 45 | `business.starway.lol` | $0.975 / $4.05 | 国模大杂烩-P1组 | 0.15 | kimi-k2.7-code |
+| 46 | `emooo.cc` | $0.975 / $4.05 | 【国模】反代★★★ | 0.15 | kimi-k2.7-code |
+| 47 | `fugui.im` | $0.975 / $4.05 | 【极速】KIMI-K3-自部署-无侵权 | 0.15 | kimi-k2.7-code |
+| 48 | `kuai.dmxcode.com` | $0.975 / $4.05 | 国模-c | 0.15 | kimi-k2.7-code |
+| 49 | `mzeapi.top` | $0.975 / $4.05 | 国模-【KIMI】 | 0.15 | kimi-k2.7-code |
+| 50 | `zhiyuanapis.top` | $0.975 / $4.05 | 国内模型 | 0.15 | kimi-k2.7-code |
 
-> 另有 120 站未列出。
+> 另有 121 站未列出。
 
 > 152 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

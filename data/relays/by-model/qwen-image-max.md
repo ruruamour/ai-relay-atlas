@@ -1,6 +1,6 @@
 # qwen-image-max
 
-> 165 站提供 · 正常价 138 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.455**/次（85 站公开充值价） · 推算，未对账
+> 167 站提供 · 正常价 140 站 · 名义中位价 **$0.13**/次 · 实付中位价 **¥0.455**/次（87 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `makerend.com` | ¥0.4075 | $0.0609375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 | 34 | `gptapi.top` | ¥0.4076 | $0.0609375 | 6.68934 | Alibaba-image-1 | qwen-image-max |
 | 35 | `moliapi.com` | ¥0.4108 | $0.061425 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 36 | `ai-api.cc` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 37 | `infai.cc` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 38 | `sucloud.vip` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 39 | `nodapi.com` | ¥0.4305 | $0.06435 | 6.68934 | Alibaba-image-1 | qwen-image-max |
-| 40 | `layso.ai` | ¥0.4387 | $0.43875 | 1 | Alibaba-image-1 | qwen-image-max |
-| 41 | `anyaigc.ai` | ¥0.4401 | $0.0658125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 42 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
-| 43 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
-| 44 | `sheepaiplus.top` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 45 | `xiguapi.icu` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 46 | `fluxapi.top` | ¥0.4565 | $0.06825 | 6.68934 | Alibaba-image-1 | qwen-image-max |
-| 47 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 48 | `lanbuff.app` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 49 | `new.aigc2d.com` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 50 | `open.clai.click` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 36 | `www.plusapi.cn` | ¥0.4235 | $0.063375 | 6.68274 | Alibaba-image-1 | qwen-image-max |
+| 37 | `ai-api.cc` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 38 | `infai.cc` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 39 | `sucloud.vip` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 40 | `nodapi.com` | ¥0.4305 | $0.06435 | 6.68934 | Alibaba-image-1 | qwen-image-max |
+| 41 | `layso.ai` | ¥0.4387 | $0.43875 | 1 | Alibaba-image-1 | qwen-image-max |
+| 42 | `anyaigc.ai` | ¥0.4401 | $0.0658125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 43 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
+| 44 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
+| 45 | `sheepaiplus.top` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 46 | `xiguapi.icu` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 47 | `fluxapi.top` | ¥0.4565 | $0.06825 | 6.68934 | Alibaba-image-1 | qwen-image-max |
+| 48 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 49 | `lanbuff.app` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 50 | `new.aigc2d.com` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 
-> 另有 35 站未列出。
+> 另有 37 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # deepseek-v4-flash-vision-exp
 
-> 290 站提供 · 正常价 180 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（109 站公开充值价） · 推算，未对账
+> 291 站提供 · 正常价 181 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（109 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -77,47 +77,47 @@
 | 8 | `api.123uq.com` | $0.12 / $0.48 | 低价deepseek | 0.12 | deepseek-v4-flash-vision-exp |
 | 9 | `flashcoding.ai` | $0.12 / $0.48 | 国产低价-均价0.1x | 1 | deepseek-v4-flash-vision-exp |
 | 10 | `luckyapi.online` | $0.12 / $0.48 | LuckyAPI | 0.8 | deepseek-v4-flash-vision-exp |
-| 11 | `kukuai.ai` | $0.148899 / $0.327576 | 线路6 - 推荐 | 1 | deepseek-v4-flash-vision-exp |
-| 12 | `88.scxai.top` | $0.15 / $0.6 | 创世の鑫元 | 0.15 | deepseek-v4-flash-vision-exp |
-| 13 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-v4-flash-vision-exp |
-| 14 | `www.largechestnut.com` | $0.15 / $0.6 | DeepSeek | 0.15 | deepseek-v4-flash-vision-exp |
-| 15 | `sub.geiliapi.com` | $0.1875 / $0.5625 | 国模 Flex | 0.25 | deepseek-v4-flash-vision-exp |
-| 16 | `api.168box.xyz` | $0.195 / $0.78 | deepseek | 0.65 | deepseek-v4-flash-vision-exp |
-| 17 | `abinapi.com` | $0.2 / $0.8 | deepseek4.1模型 | 0.1 | deepseek-v4-flash-vision-exp |
-| 18 | `api.relaylink.cloud` | $0.2 / $0.8 | 国模分组 | 0.2 | deepseek-v4-flash-vision-exp |
-| 19 | `tokai.cc` | $0.2 / $0.8 | 国模 | 0.2 | deepseek-v4-flash-vision-exp |
-| 20 | `wanfaai.com` | $0.2 / $0.8 | ds 4.1 | 0.2 | deepseek-v4-flash-vision-exp |
-| 21 | `pro.fan142.top` | $0.22 / $0.66 | coding api | 1 | deepseek/deepseek-v4-flash-vision-exp |
-| 22 | `api.tcvps.cn` | $0.24 / $0.72 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | deepseek-v4-flash-vision-exp |
-| 23 | `apis.cccjin.cn` | $0.24 / $0.96 | deepseek全模型 | 0.1 | deepseek-v4-flash-vision-exp |
-| 24 | `www.yydsapi.uno` | $0.24 / $0.72 | DeepSeek | 0.08 | deepseek-v4-flash-vision-exp |
-| 25 | `ltgpt.xyz` | $0.27 / $0.81 | 国模分组A 0.18 | 0.18 | deepseek-v4-flash-vision-exp |
-| 26 | `chat-api4.087654.xyz` | $0.28 / $0.56 | default | 2 | deepseek-v4-flash-vision-exp |
-| 27 | `ahao.online` | $0.3 / $0.9 | DeepSeek-全系列 | 0.1 | deepseek-v4-flash-vision-exp |
-| 28 | `ai.blue1.top` | $0.3 / $0.9 | 国模（定价看右上角模型广场 ） | 0.1 | deepseek-v4-flash-vision-exp |
-| 29 | `aiapibank.com` | $0.3 / $1.2 | DeepSeek分组 | 0.3 | deepseek-v4-flash-vision-exp |
-| 30 | `api.hyhawang.com` | $0.3 / $1.2 | 国模3折 | 0.3 | deepseek-v4-flash-vision-exp |
-| 31 | `api.khala.online` | $0.3 / $0.9 | DeepSeek 稳定组 | 0.1 | deepseek-v4-flash-vision-exp |
-| 32 | `api.opkaa.com` | $0.3 / $1.2 | DeepSeek | 0.3 | DeepSeek-V4-Flash-Vision-Exp |
-| 33 | `heilovehei.com` | $0.3 / $1.2 | DeepSeek | 0.15 | deepseek-v4-flash-vision-exp |
-| 34 | `kuai.dmxcode.com` | $0.3 / $1.2 | 国模-c | 0.15 | deepseek-v4-flash-vision-exp |
-| 35 | `nuoapi.net` | $0.3 / $0.9 | 国模 (Chinese LLMs) | 0.2 | deepseek-v4-flash-vision-exp |
-| 36 | `www.qianweikeji.fun` | $0.3 / $1.2 | 国模3折 | 0.3 | deepseek-v4-flash-vision-exp |
-| 37 | `weilai.chat` | $0.32 / $1.28 | DeepSeek | 0.16 | deepseek-v4-flash-vision-exp |
-| 38 | `okmcode.com` | $0.336 / $0.98 | 国模cc兼容 | 0.2 | deepseek-v4-flash-vision-exp |
-| 39 | `api.schyler.top` | $0.35 / $1.4 | DeepSeek | 0.35 | deepseek-v4-flash-vision-exp |
-| 40 | `api.tyasai.com` | $0.35 / $1.4 | DeepSeek | 0.35 | deepseek-v4-flash-vision-exp |
-| 41 | `tokenkey.vip` | $0.36 / $1.08 | 【国模大全分组】 | 1 | deepseek-v4-flash-vision-exp |
-| 42 | `magicai.click` | $0.375 / $1.5 | 国模-聚合 | 2.5 | deepseek-v4-flash-vision-exp |
-| 43 | `api.binzzz.xyz` | $0.4 / $1.6 | 国模蒸馏专用分组【支持高并发】 | 0.2 | deepseek-v4-flash-vision-exp |
-| 44 | `nmzz.wonderful.edu.kg` | $0.4 / $1.6 | 国模官key | 0.4 | deepseek-v4-flash-vision-exp |
-| 45 | `sub-lax.autorouter.io` | $0.4 / $0.8 | DeepSeek | 0.4 | deepseek-v4-flash-vision-exp |
-| 46 | `sub.wonderful.edu.kg` | $0.4 / $1.6 | 国模官key | 0.4 | deepseek-v4-flash-vision-exp |
-| 47 | `xindu.xyz` | $0.4 / $1.6 | 国模全系列 | 0.2 | deepseek-v4-flash-vision-exp |
-| 48 | `api.hy88.my` | $0.44 / $1.32 | deepseek | 1 | deepseek-v4-flash-vision-exp |
-| 49 | `go.mkapi.top` | $0.5 / $2 | deep seek | 0.25 | deepseek-v4-flash-vision-exp |
-| 50 | `goforai.top` | $0.6 / $2.4 | DeepSeek统一入口（推荐） | 0.6 | deepseek-v4-flash-vision-exp |
+| 11 | `redapi.vip` | $0.12 / $0.48 | 国模按量分组 | 0.12 | deepseek-v4-flash-vision-exp |
+| 12 | `kukuai.ai` | $0.148899 / $0.327576 | 线路6 - 推荐 | 1 | deepseek-v4-flash-vision-exp |
+| 13 | `88.scxai.top` | $0.15 / $0.6 | 创世の鑫元 | 0.15 | deepseek-v4-flash-vision-exp |
+| 14 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-v4-flash-vision-exp |
+| 15 | `www.largechestnut.com` | $0.15 / $0.6 | DeepSeek | 0.15 | deepseek-v4-flash-vision-exp |
+| 16 | `sub.geiliapi.com` | $0.1875 / $0.5625 | 国模 Flex | 0.25 | deepseek-v4-flash-vision-exp |
+| 17 | `api.168box.xyz` | $0.195 / $0.78 | deepseek | 0.65 | deepseek-v4-flash-vision-exp |
+| 18 | `abinapi.com` | $0.2 / $0.8 | deepseek4.1模型 | 0.1 | deepseek-v4-flash-vision-exp |
+| 19 | `api.relaylink.cloud` | $0.2 / $0.8 | 国模分组 | 0.2 | deepseek-v4-flash-vision-exp |
+| 20 | `tokai.cc` | $0.2 / $0.8 | 国模 | 0.2 | deepseek-v4-flash-vision-exp |
+| 21 | `wanfaai.com` | $0.2 / $0.8 | ds 4.1 | 0.2 | deepseek-v4-flash-vision-exp |
+| 22 | `pro.fan142.top` | $0.22 / $0.66 | coding api | 1 | deepseek/deepseek-v4-flash-vision-exp |
+| 23 | `api.tcvps.cn` | $0.24 / $0.72 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | deepseek-v4-flash-vision-exp |
+| 24 | `apis.cccjin.cn` | $0.24 / $0.96 | deepseek全模型 | 0.1 | deepseek-v4-flash-vision-exp |
+| 25 | `www.yydsapi.uno` | $0.24 / $0.72 | DeepSeek | 0.08 | deepseek-v4-flash-vision-exp |
+| 26 | `ltgpt.xyz` | $0.27 / $0.81 | 国模分组A 0.18 | 0.18 | deepseek-v4-flash-vision-exp |
+| 27 | `chat-api4.087654.xyz` | $0.28 / $0.56 | default | 2 | deepseek-v4-flash-vision-exp |
+| 28 | `ahao.online` | $0.3 / $0.9 | DeepSeek-全系列 | 0.1 | deepseek-v4-flash-vision-exp |
+| 29 | `ai.blue1.top` | $0.3 / $0.9 | 国模（定价看右上角模型广场 ） | 0.1 | deepseek-v4-flash-vision-exp |
+| 30 | `aiapibank.com` | $0.3 / $1.2 | DeepSeek分组 | 0.3 | deepseek-v4-flash-vision-exp |
+| 31 | `api.hyhawang.com` | $0.3 / $1.2 | 国模3折 | 0.3 | deepseek-v4-flash-vision-exp |
+| 32 | `api.khala.online` | $0.3 / $0.9 | DeepSeek 稳定组 | 0.1 | deepseek-v4-flash-vision-exp |
+| 33 | `api.opkaa.com` | $0.3 / $1.2 | DeepSeek | 0.3 | DeepSeek-V4-Flash-Vision-Exp |
+| 34 | `heilovehei.com` | $0.3 / $1.2 | DeepSeek | 0.15 | deepseek-v4-flash-vision-exp |
+| 35 | `kuai.dmxcode.com` | $0.3 / $1.2 | 国模-c | 0.15 | deepseek-v4-flash-vision-exp |
+| 36 | `nuoapi.net` | $0.3 / $0.9 | 国模 (Chinese LLMs) | 0.2 | deepseek-v4-flash-vision-exp |
+| 37 | `www.qianweikeji.fun` | $0.3 / $1.2 | 国模3折 | 0.3 | deepseek-v4-flash-vision-exp |
+| 38 | `weilai.chat` | $0.32 / $1.28 | DeepSeek | 0.16 | deepseek-v4-flash-vision-exp |
+| 39 | `okmcode.com` | $0.336 / $0.98 | 国模cc兼容 | 0.2 | deepseek-v4-flash-vision-exp |
+| 40 | `api.schyler.top` | $0.35 / $1.4 | DeepSeek | 0.35 | deepseek-v4-flash-vision-exp |
+| 41 | `api.tyasai.com` | $0.35 / $1.4 | DeepSeek | 0.35 | deepseek-v4-flash-vision-exp |
+| 42 | `tokenkey.vip` | $0.36 / $1.08 | 【国模大全分组】 | 1 | deepseek-v4-flash-vision-exp |
+| 43 | `magicai.click` | $0.375 / $1.5 | 国模-聚合 | 2.5 | deepseek-v4-flash-vision-exp |
+| 44 | `api.binzzz.xyz` | $0.4 / $1.6 | 国模蒸馏专用分组【支持高并发】 | 0.2 | deepseek-v4-flash-vision-exp |
+| 45 | `nmzz.wonderful.edu.kg` | $0.4 / $1.6 | 国模官key | 0.4 | deepseek-v4-flash-vision-exp |
+| 46 | `sub-lax.autorouter.io` | $0.4 / $0.8 | DeepSeek | 0.4 | deepseek-v4-flash-vision-exp |
+| 47 | `sub.wonderful.edu.kg` | $0.4 / $1.6 | 国模官key | 0.4 | deepseek-v4-flash-vision-exp |
+| 48 | `xindu.xyz` | $0.4 / $1.6 | 国模全系列 | 0.2 | deepseek-v4-flash-vision-exp |
+| 49 | `api.hy88.my` | $0.44 / $1.32 | deepseek | 1 | deepseek-v4-flash-vision-exp |
+| 50 | `go.mkapi.top` | $0.5 / $2 | deep seek | 0.25 | deepseek-v4-flash-vision-exp |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 110 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # veo-3-1-fast
 
-> 91 站提供 · 正常价 85 站 · 名义中位价 **$0.136487**/次 · 实付中位价 **¥0.7**/次（85 站公开充值价） · 推算，未对账
+> 93 站提供 · 正常价 87 站 · 名义中位价 **$0.136487**/次 · 实付中位价 **¥0.7**/次（87 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,13 +54,13 @@
 | 42 | `minuapi.duoyuanx.net` | ¥0.7 | $0.7 | 1 | default | veo_3_1-fast |
 | 43 | `www.fastapi.ltd` | ¥0.7 | $0.7 | 1 | 5-gemini | veo_3_1-fast |
 | 44 | `zz.ai-wx.cn` | ¥0.7 | $0.7 | 1 | default | veo_3_1-fast |
-| 45 | `ai-api.cc` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
-| 46 | `infai.cc` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
-| 47 | `sucloud.vip` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
-| 48 | `nodapi.com` | ¥0.7304 | $0.10919 | 6.68934 | Discounted-Gemini-2 | veo_3_1-fast |
-| 49 | `anyaigc.ai` | ¥0.7468 | $0.111671 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
-| 50 | `sheepaiplus.top` | ¥0.7745 | $0.115807 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
+| 45 | `www.plusapi.cn` | ¥0.7186 | $0.107535 | 6.68274 | Discounted-Gemini-2 | veo_3_1-fast |
+| 46 | `ai-api.cc` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
+| 47 | `infai.cc` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
+| 48 | `sucloud.vip` | ¥0.7191 | $0.107535 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
+| 49 | `nodapi.com` | ¥0.7304 | $0.10919 | 6.68934 | Discounted-Gemini-2 | veo_3_1-fast |
+| 50 | `anyaigc.ai` | ¥0.7468 | $0.111671 | 6.68752 | Discounted-Gemini-2 | veo_3_1-fast |
 
-> 另有 35 站未列出。
+> 另有 37 站未列出。
 
 > 6 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

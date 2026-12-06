@@ -1,6 +1,6 @@
 # gpt-image-2-c
 
-> 164 站提供 · 正常价 152 站 · 名义中位价 **$0.101**/次 · 实付中位价 **¥0.09441**/次（95 站公开充值价） · 推算，未对账
+> 166 站提供 · 正常价 154 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.09441**/次（97 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,28 @@
 | 28 | `makerend.com` | ¥0.07376 | $0.0110295 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
 | 29 | `gptapi.top` | ¥0.07378 | $0.0110295 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
 | 30 | `moliapi.com` | ¥0.07435 | $0.0111177 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 31 | `ai-api.cc` | ¥0.07671 | $0.0114707 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 32 | `sucloud.vip` | ¥0.07671 | $0.0114707 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 33 | `nodapi.com` | ¥0.07791 | $0.0116472 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
-| 34 | `anyaigc.ai` | ¥0.07966 | $0.0119119 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 35 | `sheepaiplus.top` | ¥0.08261 | $0.012353 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 36 | `xiguapi.icu` | ¥0.08261 | $0.012353 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 37 | `fluxapi.top` | ¥0.08263 | $0.012353 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
-| 38 | `tokenpro.shop` | ¥0.08807 | $0.012065 | 7.3 | default | 启航-gpt-image-2-c |
-| 39 | `api.88api.chat` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 40 | `lanbuff.app` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 41 | `new.aigc2d.com` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 42 | `open.clai.click` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 43 | `oyy-ai.xyz` | ¥0.08854 | $0.0132354 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
-| 44 | `ai.ufoai.online` | ¥0.09 | $0.18 | 0.5 | 次卡 | gpt-image-2-c |
-| 45 | `www.moxin.plus` | ¥0.09 | $0.18 | 0.5 | 次卡 | gpt-image-2-c |
-| 46 | `www.moxin.studio` | ¥0.09 | $0.09 | 1 | 次卡 | gpt-image-2-c |
-| 47 | `infai.cc` | ¥0.09323 | $0.0139413 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 48 | `api.videocaptioner.cn` | ¥0.09441 | $0.0141178 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 49 | `wodapis.com` | ¥0.09736 | $0.0145589 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
-| 50 | `api.nixapi.com` | ¥0.09972 | $0.0149119 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 31 | `www.plusapi.cn` | ¥0.07666 | $0.0114707 | 6.68274 | Gpt-Image-1 | gpt-image-2-c |
+| 32 | `ai-api.cc` | ¥0.07671 | $0.0114707 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 33 | `sucloud.vip` | ¥0.07671 | $0.0114707 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 34 | `nodapi.com` | ¥0.07791 | $0.0116472 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
+| 35 | `anyaigc.ai` | ¥0.07966 | $0.0119119 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 36 | `sheepaiplus.top` | ¥0.08261 | $0.012353 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 37 | `xiguapi.icu` | ¥0.08261 | $0.012353 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 38 | `fluxapi.top` | ¥0.08263 | $0.012353 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
+| 39 | `tokenpro.shop` | ¥0.08807 | $0.012065 | 7.3 | default | 启航-gpt-image-2-c |
+| 40 | `api.88api.chat` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 41 | `lanbuff.app` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 42 | `new.aigc2d.com` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 43 | `open.clai.click` | ¥0.08851 | $0.0132354 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 44 | `oyy-ai.xyz` | ¥0.08854 | $0.0132354 | 6.68934 | Gpt-Image-1 | gpt-image-2-c |
+| 45 | `ai.ufoai.online` | ¥0.09 | $0.18 | 0.5 | 次卡 | gpt-image-2-c |
+| 46 | `www.moxin.plus` | ¥0.09 | $0.18 | 0.5 | 次卡 | gpt-image-2-c |
+| 47 | `www.moxin.studio` | ¥0.09 | $0.09 | 1 | 次卡 | gpt-image-2-c |
+| 48 | `infai.cc` | ¥0.09323 | $0.0139413 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 49 | `api.videocaptioner.cn` | ¥0.09441 | $0.0141178 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
+| 50 | `wodapis.com` | ¥0.09736 | $0.0145589 | 6.68752 | Gpt-Image-1 | gpt-image-2-c |
 
-> 另有 45 站未列出。
+> 另有 47 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

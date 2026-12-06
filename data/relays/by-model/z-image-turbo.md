@@ -1,6 +1,6 @@
 # z-image-turbo
 
-> 174 站提供 · 正常价 154 站 · 名义中位价 **$0.05**/次 · 实付中位价 **¥0.07523**/次（96 站公开充值价） · 推算，未对账
+> 176 站提供 · 正常价 156 站 · 名义中位价 **$0.05**/次 · 实付中位价 **¥0.07523**/次（98 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `gptapi.top` | ¥0.06271 | $0.009375 | 6.68934 | Alibaba-1 | z-image-turbo |
 | 36 | `moliapi.com` | ¥0.0632 | $0.00945 | 6.68752 | Alibaba-1 | z-image-turbo |
 | 37 | `api.34ku.com` | ¥0.065 | $0.065 | 1 | default | z-image-turbo |
-| 38 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 39 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 40 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Alibaba-1 | z-image-turbo |
-| 41 | `anyaigc.ai` | ¥0.06771 | $0.010125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 42 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 43 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 44 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Alibaba-1 | z-image-turbo |
-| 45 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 46 | `infai.cc` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 47 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 48 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 49 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 50 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Alibaba-1 | z-image-turbo |
+| 38 | `www.plusapi.cn` | ¥0.06516 | $0.00975 | 6.68274 | Alibaba-1 | z-image-turbo |
+| 39 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 40 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 41 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Alibaba-1 | z-image-turbo |
+| 42 | `anyaigc.ai` | ¥0.06771 | $0.010125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 43 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 44 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 45 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Alibaba-1 | z-image-turbo |
+| 46 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 47 | `infai.cc` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 48 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 49 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 50 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
 
-> 另有 46 站未列出。
+> 另有 48 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

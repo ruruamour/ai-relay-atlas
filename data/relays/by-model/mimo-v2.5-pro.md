@@ -1,6 +1,6 @@
 # mimo-v2.5-pro
 
-> 434 站提供 · 正常价 339 站 · 名义中位价 **$0.82**/1M 输入 · 实付中位价 **¥2.4**/1M 输入（230 站公开充值价） · 推算，未对账
+> 435 站提供 · 正常价 340 站 · 名义中位价 **$0.81**/1M 输入 · 实付中位价 **¥2.4**/1M 输入（230 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -77,47 +77,47 @@
 | 8 | `api.tcvps.cn` | $0.24 / $0.48 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | mimo-v2.5-pro |
 | 9 | `api.happyouai.org` | $0.3 / $0.6 | Xiaomi MiMo | 0.1 | MiMo-V2.5-Pro |
 | 10 | `hongai.co` | $0.3 / $0.6 | 国模-缓存正常 | 0.1 | mimo-v2.5-pro |
-| 11 | `wahaapi.top` | $0.36 / $0.72 | 国模-自营 | 0.12 | mimo-v2.5-pro |
-| 12 | `x-coding.net` | $0.428571 / $0.857114 | Xiaomi | 1 | mimo-v2.5-pro |
-| 13 | `pro.fan142.top` | $0.435 / $0.87 | coding api | 1 | xiaomi/mimo-v2.5-pro |
-| 14 | `api.123uq.com` | $0.45 / $0.9 | 国产模型 | 0.15 | mimo-v2.5-pro |
-| 15 | `emooo.cc` | $0.45 / $0.9 | 【国模】反代★★★ | 0.15 | mimo-v2.5-pro |
-| 16 | `kuai.dmxcode.com` | $0.45 / $0.9 | 国模-c | 0.15 | mimo-v2.5-pro |
-| 17 | `mzeapi.top` | $0.45 / $0.9 | 国模 - MIMO | 0.15 | mimo-v2.5-pro |
-| 18 | `88.scxai.top` | $0.465 / $0.915 | 创世の鑫元 | 0.15 | mimo-v2.5-pro |
-| 19 | `business.starway.lol` | $0.465 / $0.915 | 国模大杂烩-P1组 | 0.15 | mimo-v2.5-pro |
-| 20 | `www.kk-vibe.top` | $0.48 / $0.96 | 国模稳定分组 | 0.16 | mimo-v2.5-pro |
-| 21 | `tokenkey.vip` | $0.496 / $0.976 | 【国模大全分组】 | 1 | mimo-v2.5-pro |
-| 22 | `millionengine.com` | $0.522 / - | Xiaomi-1 | 1.2000000000000002 | mimo-v2.5-pro |
-| 23 | `api.nornless.com` | $0.527 / $1.037 | 国产模型 按量 | 1 | mimo-v2.5-pro |
-| 24 | `ltgpt.xyz` | $0.54 / $1.08 | 国模分组A 0.18 | 0.18 | mimo-v2.5-pro |
-| 25 | `www.starapi.cc` | $0.54 / $1.08 | MIMO Cheap | 0.18 | mimo-v2.5-pro |
-| 26 | `genshin.darkprometheus.top` | $0.549 / $1.098 | Doubao | 0.183 | MiMo-V2.5-Pro |
-| 27 | `sub.skypoem.top` | $0.558 / $1.098 | qwen-自部署 | 0.18 | mimo-v2.5-pro |
-| 28 | `tokai.cc` | $0.6 / $1.2 | 国模 | 0.2 | mimo-v2.5-pro |
-| 29 | `8888.name` | $0.62 / $1.22 | 国模 | 1 | mimo-v2.5-pro |
-| 30 | `api.8888.name` | $0.62 / $1.22 | 国模 | 1 | mimo-v2.5-pro |
-| 31 | `api.relaylink.cloud` | $0.62 / $1.22 | 国模分组 | 0.2 | mimo-v2.5-pro |
-| 32 | `okmcode.com` | $0.62 / $1.22 | 国模cc兼容 | 0.2 | mimo-v2.5-pro |
-| 33 | `api.dreamaitoken.cloud` | $0.8 / $1.5 | Mimo | 1 | mimo-v2.5-pro |
-| 34 | `nuoapi.net` | $0.82 / $1.64 | 国模 (Chinese LLMs) | 0.2 | mimo-v2.5-pro |
-| 35 | `chat-api4.087654.xyz` | $0.87 / $1.74 | default | 2 | mimo-v2.5-pro |
-| 36 | `api.opkaa.com` | $0.9 / $1.8 | Deepseek.. | 0.3 | mimo-v2.5-pro |
-| 37 | `yzstudio.vip` | $0.9 / $1.8 | mimo | 0.3 | mimo-v2.5-pro |
-| 38 | `codexauv.com` | $0.99 / $1.98 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | mimo-v2.5-pro |
-| 39 | `inferaichat.com` | $1 / $3 | auto分组 | 1 | mimo-v2.5-pro |
-| 40 | `pureai.ink` | $1.125 / $2.25 | Z-国产模型-破限专享 | 0.375 | mimo-v2.5-pro |
-| 41 | `goforai.top` | $1.2 / $2.4 | Kimi K3 | 0.4 | mimo-v2.5-pro |
-| 42 | `nmzz.wonderful.edu.kg` | $1.2 / $2.4 | 国模官key | 0.4 | mimo-v2.5-pro |
-| 43 | `oapi.shop` | $1.2 / $2.4 | 国模/非GPT模型汇总 | 0.4 | xiaomi/mimo-v2.5-pro |
-| 44 | `sub.wonderful.edu.kg` | $1.2 / $2.4 | 国模官key | 0.4 | mimo-v2.5-pro |
-| 45 | `api.1route.dev` | $1.5 / $3 | 国模大乱炖 🥘（啥都有） | 0.5 | mimo-v2.5-pro |
-| 46 | `api.ylai.xyz` | $1.5 / $3 | 国内模型 | 0.5 | mimo-v2.5-pro |
-| 47 | `nodeai.cc` | $1.5 / $3 | MiMo | 0.5 | mimo-v2.5-pro |
-| 48 | `xclaude.cn` | $1.5 / $3 | 按量计费-OpenAI | 1 | mimo-v2.5-pro |
-| 49 | `api.bestai.chat` | $1.8 / $3.6 | 国产模型（Anthropic协议） | 0.6 | mimo-v2.5-pro |
-| 50 | `tokenshengsheng.com` | $2.1 / $4.2 | 国产模型Pro | 0.7 | mimo-v2.5-pro |
+| 11 | `redapi.vip` | $0.36 / $0.72 | 国模按量分组 | 0.12 | mimo-v2.5-pro |
+| 12 | `wahaapi.top` | $0.36 / $0.72 | 国模-自营 | 0.12 | mimo-v2.5-pro |
+| 13 | `x-coding.net` | $0.428571 / $0.857114 | Xiaomi | 1 | mimo-v2.5-pro |
+| 14 | `pro.fan142.top` | $0.435 / $0.87 | coding api | 1 | xiaomi/mimo-v2.5-pro |
+| 15 | `api.123uq.com` | $0.45 / $0.9 | 国产模型 | 0.15 | mimo-v2.5-pro |
+| 16 | `emooo.cc` | $0.45 / $0.9 | 【国模】反代★★★ | 0.15 | mimo-v2.5-pro |
+| 17 | `kuai.dmxcode.com` | $0.45 / $0.9 | 国模-c | 0.15 | mimo-v2.5-pro |
+| 18 | `mzeapi.top` | $0.45 / $0.9 | 国模 - MIMO | 0.15 | mimo-v2.5-pro |
+| 19 | `88.scxai.top` | $0.465 / $0.915 | 创世の鑫元 | 0.15 | mimo-v2.5-pro |
+| 20 | `business.starway.lol` | $0.465 / $0.915 | 国模大杂烩-P1组 | 0.15 | mimo-v2.5-pro |
+| 21 | `www.kk-vibe.top` | $0.48 / $0.96 | 国模稳定分组 | 0.16 | mimo-v2.5-pro |
+| 22 | `tokenkey.vip` | $0.496 / $0.976 | 【国模大全分组】 | 1 | mimo-v2.5-pro |
+| 23 | `millionengine.com` | $0.522 / - | Xiaomi-1 | 1.2000000000000002 | mimo-v2.5-pro |
+| 24 | `api.nornless.com` | $0.527 / $1.037 | 国产模型 按量 | 1 | mimo-v2.5-pro |
+| 25 | `ltgpt.xyz` | $0.54 / $1.08 | 国模分组A 0.18 | 0.18 | mimo-v2.5-pro |
+| 26 | `www.starapi.cc` | $0.54 / $1.08 | MIMO Cheap | 0.18 | mimo-v2.5-pro |
+| 27 | `genshin.darkprometheus.top` | $0.549 / $1.098 | Doubao | 0.183 | MiMo-V2.5-Pro |
+| 28 | `sub.skypoem.top` | $0.558 / $1.098 | qwen-自部署 | 0.18 | mimo-v2.5-pro |
+| 29 | `tokai.cc` | $0.6 / $1.2 | 国模 | 0.2 | mimo-v2.5-pro |
+| 30 | `8888.name` | $0.62 / $1.22 | 国模 | 1 | mimo-v2.5-pro |
+| 31 | `api.8888.name` | $0.62 / $1.22 | 国模 | 1 | mimo-v2.5-pro |
+| 32 | `api.relaylink.cloud` | $0.62 / $1.22 | 国模分组 | 0.2 | mimo-v2.5-pro |
+| 33 | `okmcode.com` | $0.62 / $1.22 | 国模cc兼容 | 0.2 | mimo-v2.5-pro |
+| 34 | `api.dreamaitoken.cloud` | $0.8 / $1.5 | Mimo | 1 | mimo-v2.5-pro |
+| 35 | `nuoapi.net` | $0.82 / $1.64 | 国模 (Chinese LLMs) | 0.2 | mimo-v2.5-pro |
+| 36 | `chat-api4.087654.xyz` | $0.87 / $1.74 | default | 2 | mimo-v2.5-pro |
+| 37 | `api.opkaa.com` | $0.9 / $1.8 | Deepseek.. | 0.3 | mimo-v2.5-pro |
+| 38 | `yzstudio.vip` | $0.9 / $1.8 | mimo | 0.3 | mimo-v2.5-pro |
+| 39 | `codexauv.com` | $0.99 / $1.98 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | mimo-v2.5-pro |
+| 40 | `inferaichat.com` | $1 / $3 | auto分组 | 1 | mimo-v2.5-pro |
+| 41 | `pureai.ink` | $1.125 / $2.25 | Z-国产模型-破限专享 | 0.375 | mimo-v2.5-pro |
+| 42 | `goforai.top` | $1.2 / $2.4 | Kimi K3 | 0.4 | mimo-v2.5-pro |
+| 43 | `nmzz.wonderful.edu.kg` | $1.2 / $2.4 | 国模官key | 0.4 | mimo-v2.5-pro |
+| 44 | `oapi.shop` | $1.2 / $2.4 | 国模/非GPT模型汇总 | 0.4 | xiaomi/mimo-v2.5-pro |
+| 45 | `sub.wonderful.edu.kg` | $1.2 / $2.4 | 国模官key | 0.4 | mimo-v2.5-pro |
+| 46 | `api.1route.dev` | $1.5 / $3 | 国模大乱炖 🥘（啥都有） | 0.5 | mimo-v2.5-pro |
+| 47 | `api.ylai.xyz` | $1.5 / $3 | 国内模型 | 0.5 | mimo-v2.5-pro |
+| 48 | `nodeai.cc` | $1.5 / $3 | MiMo | 0.5 | mimo-v2.5-pro |
+| 49 | `xclaude.cn` | $1.5 / $3 | 按量计费-OpenAI | 1 | mimo-v2.5-pro |
+| 50 | `api.bestai.chat` | $1.8 / $3.6 | 国产模型（Anthropic协议） | 0.6 | mimo-v2.5-pro |
 
-> 另有 59 站未列出。
+> 另有 60 站未列出。
 
 > 95 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

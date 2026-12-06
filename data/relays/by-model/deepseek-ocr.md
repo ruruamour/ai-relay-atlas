@@ -1,6 +1,6 @@
 # deepseek-ocr
 
-> 63 站提供 · 正常价 29 站 · 名义中位价 **$0.24**/1M 输入 · 实付中位价 **¥0.2604**/1M 输入（20 站公开充值价） · 推算，未对账
+> 64 站提供 · 正常价 30 站 · 名义中位价 **$0.228**/1M 输入 · 实付中位价 **¥0.2604**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -35,14 +35,15 @@
 
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `kedaya.ai` | $0.066 / $0.198 | Kimi 官key | 0.3 | deepseek-ocr |
-| 2 | `api.qiuming-ai.com` | $0.0704 / $0.2112 | Kimi | 0.32 | deepseek-ocr |
-| 3 | `api.qiuming-web.com` | $0.0704 / $0.2112 | Kimi | 0.32 | deepseek-ocr |
-| 4 | `www.digitalcats.cc` | $0.12 / $0.48 | Deepseek 官key | 0.4 | deepseek-ocr |
-| 5 | `sub.sixoner.com` | $0.132 / $0.396 | Deepseek 官key | 0.3 | deepseek-ocr |
-| 6 | `codexauv.com` | $0.198 / $0.594 | DeepSeek-官key专线【严禁破甲】 | 0.45 | deepseek-ocr |
-| 7 | `vip.zen-ai.top` | $1.6 / $7.2 | deepseek | 4 | deepseek-ocr |
-| 8 | `chat-api4.087654.xyz` | $8 / $8 | default | 2 | deepseek-ai/DeepSeek-OCR |
-| 9 | `liangjiewis.com` | $89 / $342.65 | self-hosted | 1 | deepseek-ai/DeepSeek-OCR |
+| 1 | `redapi.vip` | $0.057 / $0.228 | DeepSeek官转渠道 | 0.38 | deepseek-ocr |
+| 2 | `kedaya.ai` | $0.066 / $0.198 | Kimi 官key | 0.3 | deepseek-ocr |
+| 3 | `api.qiuming-ai.com` | $0.0704 / $0.2112 | Kimi | 0.32 | deepseek-ocr |
+| 4 | `api.qiuming-web.com` | $0.0704 / $0.2112 | Kimi | 0.32 | deepseek-ocr |
+| 5 | `www.digitalcats.cc` | $0.12 / $0.48 | Deepseek 官key | 0.4 | deepseek-ocr |
+| 6 | `sub.sixoner.com` | $0.132 / $0.396 | Deepseek 官key | 0.3 | deepseek-ocr |
+| 7 | `codexauv.com` | $0.198 / $0.594 | DeepSeek-官key专线【严禁破甲】 | 0.45 | deepseek-ocr |
+| 8 | `vip.zen-ai.top` | $1.6 / $7.2 | deepseek | 4 | deepseek-ocr |
+| 9 | `chat-api4.087654.xyz` | $8 / $8 | default | 2 | deepseek-ai/DeepSeek-OCR |
+| 10 | `liangjiewis.com` | $89 / $342.65 | self-hosted | 1 | deepseek-ai/DeepSeek-OCR |
 
 > 34 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

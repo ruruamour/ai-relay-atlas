@@ -1,6 +1,6 @@
 # qwen3-vl-plus
 
-> 209 站提供 · 正常价 126 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥1.003**/1M 输入（121 站公开充值价） · 推算，未对账
+> 211 站提供 · 正常价 128 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥1.003**/1M 输入（123 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `makerend.com` | ¥0.8359 | $0.125 / $1 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
 | 43 | `gptapi.top` | ¥0.8362 | $0.125 / $1 | 6.68934 | Alibaba-1 | qwen3-vl-plus |
 | 44 | `moliapi.com` | ¥0.8426 | $0.126 / $1.008 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
-| 45 | `ai-api.cc` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
-| 46 | `infai.cc` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Self-Deployed-2 | qwen3-vl-plus |
-| 47 | `sucloud.vip` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
-| 48 | `nodapi.com` | ¥0.883 | $0.132 / $1.056 | 6.68934 | Alibaba-1 | qwen3-vl-plus |
-| 49 | `anyaigc.ai` | ¥0.9028 | $0.135 / $1.08 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
-| 50 | `sheepaiplus.top` | ¥0.9363 | $0.14 / $1.12 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
+| 45 | `www.plusapi.cn` | ¥0.8688 | $0.13 / $1.04 | 6.68274 | Alibaba-1 | qwen3-vl-plus |
+| 46 | `ai-api.cc` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
+| 47 | `infai.cc` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Self-Deployed-2 | qwen3-vl-plus |
+| 48 | `sucloud.vip` | ¥0.8694 | $0.13 / $1.04 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
+| 49 | `nodapi.com` | ¥0.883 | $0.132 / $1.056 | 6.68934 | Alibaba-1 | qwen3-vl-plus |
+| 50 | `anyaigc.ai` | ¥0.9028 | $0.135 / $1.08 | 6.68752 | Alibaba-1 | qwen3-vl-plus |
 
-> 另有 71 站未列出。
+> 另有 73 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

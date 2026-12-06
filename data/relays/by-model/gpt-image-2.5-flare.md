@@ -1,6 +1,6 @@
 # gpt-image-2.5-flare
 
-> 1407 站提供 · 正常价 785 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（625 站公开充值价） · 推算，未对账
+> 1412 站提供 · 正常价 786 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（625 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -69,55 +69,55 @@
 |---|---|---|---|---|---|
 | 1 | `www.starapi.cc` | $0.00425 | OpenAI Neo | 0.05 | gpt-image-2.5-flare |
 | 2 | `api.999555999.com` | $0.005 | gpt-绘画 | 1 | gpt-image-2.5-flare |
-| 3 | `api.heartyuan.com` | $0.008 | GPT-Image | 0.1 | gpt-image-2.5-flare |
-| 4 | `api.hud.im` | $0.01 | 【生图】gpt-image-0.01 | 1 | gpt-image-2.5-flare |
-| 5 | `emooo.cc` | $0.01 | 【图片模型】GPT Image 2 / 2.5 · 1K | 1 | gpt-image-2.5-flare |
-| 6 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2.5-flare |
-| 7 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2.5-flare |
-| 8 | `new.984275579.xyz` | $0.01 | image生图超分 4K | 1 | gpt-image-2.5-flare |
-| 9 | `xinyue.mom` | $0.01 | 生图【GPT】 | 1 | gpt-image-2.5-flare |
-| 10 | `yyds.chybenzun.top` | $0.01 | 【GPT 网页端 逆向生图】Image 2.0/2.5 · 1K 对接专用 | 1 | gpt-image-2.5-flare |
-| 11 | `2api.app` | $0.010609 | 生图分组（稳定版） | 1.03 | gpt-image-2.5-flare |
-| 12 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | gpt-image-2.5-flare |
-| 13 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2.5-flare |
-| 14 | `api.apiz.vn` | $0.0144231 | GPT | 0.062 | gpt-image-2.5-flare |
-| 15 | `api.apikl.ai` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.5-flare |
-| 16 | `apiai.fun` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.5-flare |
-| 17 | `momoapi.cn` | $0.015 | OpenAI Plus | 0.15 | gpt-image-2.5-flare |
-| 18 | `wawazz.xyz` | $0.015 | 生图专用分组-反代 | 0.1 | gpt-image-2.5-flare |
-| 19 | `aigw.store` | $0.016 | GPT 【原生生图】 | 0.08 | gpt-image-2.5-flare |
-| 20 | `aixhub.shop` | $0.0198 | GPT IMAGE-2 生图 1k图0.045 2k图0.075 4k图0.15 | 0.22 | gpt-image-2.5-flare |
-| 21 | `aiapihub.cc` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-flare |
-| 22 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-flare |
-| 23 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-flare |
-| 24 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2.5-flare |
-| 25 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2.5-flare |
-| 26 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.5-flare |
-| 27 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-flare |
-| 28 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2.5-flare |
-| 29 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.5-flare |
-| 30 | `www.shitapi.cn` | $0.028 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-image-2.5-flare |
-| 31 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2.5-flare |
-| 32 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2.5-flare |
-| 33 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.5-flare |
-| 34 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2.5-flare |
-| 35 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5-flare |
-| 36 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.5-flare |
-| 37 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5-flare |
-| 38 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2.5-flare |
-| 39 | `zcbbzzz.online` | $0.03 | GTP 生图专用 | 1 | gpt-image-2.5-flare |
-| 40 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5-flare |
-| 41 | `quick-pivot.com` | $0.0375 | OpenAI | 0.15 | gpt-image-2.5-flare |
-| 42 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5-flare |
-| 43 | `api.20020723.xyz` | $0.04 | 图像生成分组 | 1 | gpt-image-2.5-flare |
-| 44 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5-flare |
-| 45 | `api.linkcode.site` | $0.0402 | GPT-生图专用分组 | 0.3 | gpt-image-2.5-flare |
-| 46 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5-flare |
-| 47 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5-flare |
-| 48 | `aistudio.heigh.vip` | $0.05 | default | 1 | gpt-image-2.5-flare |
-| 49 | `api.cnvip.com.cn` | $0.05 | GPT原生逆向生图+香蕉 | 1 | gpt-image-2.5-flare |
-| 50 | `api.nornless.com` | $0.05 | ChatGPT-生图（超分4k）优先使用此分组 | 1 | gpt-image-2.5-flare |
+| 3 | `vibeloop.cc` | $0.006 | ChatGPT-Pro 主力分组 | 0.2 | gpt-image-2.5-flare |
+| 4 | `api.heartyuan.com` | $0.008 | GPT-Image | 0.1 | gpt-image-2.5-flare |
+| 5 | `api.hud.im` | $0.01 | 【生图】gpt-image-0.01 | 1 | gpt-image-2.5-flare |
+| 6 | `emooo.cc` | $0.01 | 【图片模型】GPT Image 2 / 2.5 · 1K | 1 | gpt-image-2.5-flare |
+| 7 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2.5-flare |
+| 8 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2.5-flare |
+| 9 | `new.984275579.xyz` | $0.01 | image生图超分 4K | 1 | gpt-image-2.5-flare |
+| 10 | `xinyue.mom` | $0.01 | 生图【GPT】 | 1 | gpt-image-2.5-flare |
+| 11 | `yyds.chybenzun.top` | $0.01 | 【GPT 网页端 逆向生图】Image 2.0/2.5 · 1K 对接专用 | 1 | gpt-image-2.5-flare |
+| 12 | `2api.app` | $0.010609 | 生图分组（稳定版） | 1.03 | gpt-image-2.5-flare |
+| 13 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | gpt-image-2.5-flare |
+| 14 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2.5-flare |
+| 15 | `api.apiz.vn` | $0.0144231 | GPT | 0.062 | gpt-image-2.5-flare |
+| 16 | `api.apikl.ai` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.5-flare |
+| 17 | `apiai.fun` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.5-flare |
+| 18 | `momoapi.cn` | $0.015 | OpenAI Plus | 0.15 | gpt-image-2.5-flare |
+| 19 | `wawazz.xyz` | $0.015 | 生图专用分组-反代 | 0.1 | gpt-image-2.5-flare |
+| 20 | `aigw.store` | $0.016 | GPT 【原生生图】 | 0.08 | gpt-image-2.5-flare |
+| 21 | `aixhub.shop` | $0.0198 | GPT IMAGE-2 生图 1k图0.045 2k图0.075 4k图0.15 | 0.22 | gpt-image-2.5-flare |
+| 22 | `aiapihub.cc` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-flare |
+| 23 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2.5-flare |
+| 24 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-flare |
+| 25 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2.5-flare |
+| 26 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2.5-flare |
+| 27 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.5-flare |
+| 28 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.5-flare |
+| 29 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2.5-flare |
+| 30 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.5-flare |
+| 31 | `www.shitapi.cn` | $0.028 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-image-2.5-flare |
+| 32 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2.5-flare |
+| 33 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2.5-flare |
+| 34 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.5-flare |
+| 35 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2.5-flare |
+| 36 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5-flare |
+| 37 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.5-flare |
+| 38 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5-flare |
+| 39 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2.5-flare |
+| 40 | `zcbbzzz.online` | $0.03 | GTP 生图专用 | 1 | gpt-image-2.5-flare |
+| 41 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5-flare |
+| 42 | `quick-pivot.com` | $0.0375 | OpenAI | 0.15 | gpt-image-2.5-flare |
+| 43 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5-flare |
+| 44 | `api.20020723.xyz` | $0.04 | 图像生成分组 | 1 | gpt-image-2.5-flare |
+| 45 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5-flare |
+| 46 | `api.linkcode.site` | $0.0402 | GPT-生图专用分组 | 0.3 | gpt-image-2.5-flare |
+| 47 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5-flare |
+| 48 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5-flare |
+| 49 | `aistudio.heigh.vip` | $0.05 | default | 1 | gpt-image-2.5-flare |
+| 50 | `api.cnvip.com.cn` | $0.05 | GPT原生逆向生图+香蕉 | 1 | gpt-image-2.5-flare |
 
-> 另有 110 站未列出。
+> 另有 111 站未列出。
 
-> 622 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 626 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

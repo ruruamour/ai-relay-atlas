@@ -1,6 +1,6 @@
 # doubao-seedream-5-5
 
-> 86 站提供 · 正常价 59 站 · 名义中位价 **$0.0136**/次 · 实付中位价 **¥0.08527**/次（57 站公开充值价） · 推算，未对账
+> 88 站提供 · 正常价 61 站 · 名义中位价 **$0.0136**/次 · 实付中位价 **¥0.08527**/次（59 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,38 +30,38 @@
 | 18 | `newapi.xueai.me` | ¥0.06878 | $0.010285 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
 | 19 | `ciyuan.today` | ¥0.07105 | $0.010625 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
 | 20 | `moliapi.com` | ¥0.07162 | $0.01071 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 21 | `ai-api.cc` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 22 | `infai.cc` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 23 | `sucloud.vip` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 24 | `anyaigc.ai` | ¥0.07674 | $0.011475 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 25 | `sheepaiplus.top` | ¥0.07958 | $0.0119 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 26 | `xiguapi.icu` | ¥0.07958 | $0.0119 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 27 | `api.88api.chat` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 28 | `lanbuff.app` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 29 | `open.clai.click` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 30 | `api.videocaptioner.cn` | ¥0.09095 | $0.0136 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 31 | `wodapis.com` | ¥0.09379 | $0.014025 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 32 | `api.nixapi.com` | ¥0.09607 | $0.014365 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 33 | `toapis.com` | ¥0.112 | $0.016 | 7 | default | doubao-seedream-5-5 |
-| 34 | `api.levogat.com` | ¥0.1136 | $0.017 | 6.68274 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 35 | `aiwuje.com` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 36 | `api.cursorai.art` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 37 | `api.echoflowai.cc` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 38 | `api.quickrouter.ai` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 39 | `llm-api.net` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 40 | `wellapi.ai` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 41 | `thousandengine.com` | ¥0.1157 | $0.0172975 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 42 | `jeniya.cn` | ¥0.1194 | $0.01785 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 43 | `quanzil.com` | ¥0.1194 | $0.01785 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 44 | `direct-api.cangyuansuanli.cn` | ¥0.12 | $0.12 | 1 | IMAGE | doubao-seedream-5-5 |
-| 45 | `apipro.maynor1024.live` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 46 | `linoapi.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 47 | `linoroute.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 48 | `tryallapi.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
-| 49 | `laysoai.com` | ¥0.13 | $0.13 | 1 | HS-Image-1 | doubao-seedream-5-5 |
-| 50 | `apimaster.ai` | ¥0.1365 | $0.0195 | 7 | default | doubao-seedream-5-5-261028 |
+| 21 | `www.plusapi.cn` | ¥0.07384 | $0.01105 | 6.68274 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 22 | `ai-api.cc` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 23 | `infai.cc` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 24 | `sucloud.vip` | ¥0.0739 | $0.01105 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 25 | `anyaigc.ai` | ¥0.07674 | $0.011475 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 26 | `sheepaiplus.top` | ¥0.07958 | $0.0119 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 27 | `xiguapi.icu` | ¥0.07958 | $0.0119 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 28 | `api.88api.chat` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 29 | `lanbuff.app` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 30 | `open.clai.click` | ¥0.08527 | $0.01275 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 31 | `api.videocaptioner.cn` | ¥0.09095 | $0.0136 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 32 | `wodapis.com` | ¥0.09379 | $0.014025 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 33 | `api.nixapi.com` | ¥0.09607 | $0.014365 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 34 | `toapis.com` | ¥0.112 | $0.016 | 7 | default | doubao-seedream-5-5 |
+| 35 | `api.levogat.com` | ¥0.1136 | $0.017 | 6.68274 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 36 | `apiniuma.com` | ¥0.1136 | $0.017 | 6.68274 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 37 | `aiwuje.com` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 38 | `api.cursorai.art` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 39 | `api.echoflowai.cc` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 40 | `api.quickrouter.ai` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 41 | `llm-api.net` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 42 | `wellapi.ai` | ¥0.1137 | $0.017 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 43 | `thousandengine.com` | ¥0.1157 | $0.0172975 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 44 | `jeniya.cn` | ¥0.1194 | $0.01785 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 45 | `quanzil.com` | ¥0.1194 | $0.01785 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 46 | `direct-api.cangyuansuanli.cn` | ¥0.12 | $0.12 | 1 | IMAGE | doubao-seedream-5-5 |
+| 47 | `apipro.maynor1024.live` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 48 | `linoapi.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 49 | `linoroute.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
+| 50 | `tryallapi.com` | ¥0.1251 | $0.0187 | 6.68752 | doubao-image-2 | doubao-seedream-5-5-261028 |
 
-> 另有 7 站未列出。
+> 另有 9 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

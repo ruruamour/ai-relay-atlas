@@ -1,6 +1,6 @@
 # muse-image
 
-> 84 站提供 · 正常价 77 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04132**/次（75 站公开充值价） · 推算，未对账
+> 86 站提供 · 正常价 79 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04132**/次（77 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,28 @@
 | 28 | `makerend.com` | ¥0.03688 | $0.005515 | 6.68752 | Special-Muse-1 | muse-image |
 | 29 | `gptapi.top` | ¥0.03689 | $0.005515 | 6.68934 | Special-Muse-1 | muse-image |
 | 30 | `moliapi.com` | ¥0.03718 | $0.00555912 | 6.68752 | Special-Muse-1 | muse-image |
-| 31 | `ai-api.cc` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
-| 32 | `infai.cc` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
-| 33 | `sucloud.vip` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
-| 34 | `nodapi.com` | ¥0.03896 | $0.00582384 | 6.68934 | Special-Muse-1 | muse-image |
-| 35 | `anyaigc.ai` | ¥0.03983 | $0.0059562 | 6.68752 | Special-Muse-1 | muse-image |
-| 36 | `sheepaiplus.top` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
-| 37 | `xiguapi.icu` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
-| 38 | `fluxapi.top` | ¥0.04132 | $0.0061768 | 6.68934 | Special-Muse-1 | muse-image |
-| 39 | `api.88api.chat` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 40 | `lanbuff.app` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 41 | `new.aigc2d.com` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 42 | `open.clai.click` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 43 | `oyy-ai.xyz` | ¥0.04427 | $0.006618 | 6.68934 | Special-Muse-1 | muse-image |
-| 44 | `api.videocaptioner.cn` | ¥0.04721 | $0.0070592 | 6.68752 | Special-Muse-1 | muse-image |
-| 45 | `wodapis.com` | ¥0.04868 | $0.0072798 | 6.68752 | Special-Muse-1 | muse-image |
-| 46 | `api.nixapi.com` | ¥0.04986 | $0.00745628 | 6.68752 | Special-Muse-1 | muse-image |
-| 47 | `api.levogat.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
-| 48 | `aiwuje.com` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
-| 49 | `api.cursorai.art` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
-| 50 | `api.echoflowai.cc` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
+| 31 | `www.plusapi.cn` | ¥0.03833 | $0.0057356 | 6.68274 | Special-Muse-1 | muse-image |
+| 32 | `ai-api.cc` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
+| 33 | `infai.cc` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
+| 34 | `sucloud.vip` | ¥0.03836 | $0.0057356 | 6.68752 | Special-Muse-1 | muse-image |
+| 35 | `nodapi.com` | ¥0.03896 | $0.00582384 | 6.68934 | Special-Muse-1 | muse-image |
+| 36 | `anyaigc.ai` | ¥0.03983 | $0.0059562 | 6.68752 | Special-Muse-1 | muse-image |
+| 37 | `sheepaiplus.top` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
+| 38 | `xiguapi.icu` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
+| 39 | `fluxapi.top` | ¥0.04132 | $0.0061768 | 6.68934 | Special-Muse-1 | muse-image |
+| 40 | `api.88api.chat` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 41 | `lanbuff.app` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 42 | `new.aigc2d.com` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 43 | `open.clai.click` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 44 | `oyy-ai.xyz` | ¥0.04427 | $0.006618 | 6.68934 | Special-Muse-1 | muse-image |
+| 45 | `api.videocaptioner.cn` | ¥0.04721 | $0.0070592 | 6.68752 | Special-Muse-1 | muse-image |
+| 46 | `wodapis.com` | ¥0.04868 | $0.0072798 | 6.68752 | Special-Muse-1 | muse-image |
+| 47 | `api.nixapi.com` | ¥0.04986 | $0.00745628 | 6.68752 | Special-Muse-1 | muse-image |
+| 48 | `api.levogat.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
+| 49 | `apiniuma.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
+| 50 | `aiwuje.com` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
 
-> 另有 25 站未列出。
+> 另有 27 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

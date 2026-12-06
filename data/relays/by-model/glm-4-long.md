@@ -1,6 +1,6 @@
 # glm-4-long
 
-> 148 站提供 · 正常价 94 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.1701**/1M 输入（91 站公开充值价） · 推算，未对账
+> 150 站提供 · 正常价 96 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.1701**/1M 输入（93 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -41,27 +41,27 @@
 | 29 | `gptapi.top` | ¥0.133 | $0.019875 / $0.0795 | 6.68934 | Self-Deployed-1 | glm-4-long |
 | 30 | `moliapi.com` | ¥0.134 | $0.020034 / $0.080136 | 6.68752 | Self-Deployed-1 | glm-4-long |
 | 31 | `newapi.link` | ¥0.137 | $0.136986 / $0.136986 | 1 | 备用 | glm-4-long |
-| 32 | `ai-api.cc` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 33 | `sucloud.vip` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 34 | `nodapi.com` | ¥0.1404 | $0.020988 / $0.083952 | 6.68934 | Self-Deployed-1 | glm-4-long |
-| 35 | `kfcv50.link` | ¥0.142 | $0.142 / $0.142 | 1 | Domestic | glm-4-long |
-| 36 | `anyaigc.ai` | ¥0.1425 | $0.021306 / $0.085224 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 37 | `sheepaiplus.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 38 | `xiguapi.icu` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 39 | `fluxapi.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68934 | Self-Deployed-1 | glm-4-long |
-| 40 | `api.88api.chat` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 41 | `lanbuff.app` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 42 | `new.aigc2d.com` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 43 | `open.clai.click` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 44 | `oyy-ai.xyz` | ¥0.1595 | $0.02385 / $0.0954 | 6.68934 | Self-Deployed-1 | glm-4-long |
-| 45 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 46 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 47 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 48 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-long |
-| 49 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-long |
-| 50 | `gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-long |
+| 32 | `www.plusapi.cn` | ¥0.1381 | $0.02067 / $0.08268 | 6.68274 | Self-Deployed-1 | glm-4-long |
+| 33 | `ai-api.cc` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 34 | `sucloud.vip` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 35 | `nodapi.com` | ¥0.1404 | $0.020988 / $0.083952 | 6.68934 | Self-Deployed-1 | glm-4-long |
+| 36 | `kfcv50.link` | ¥0.142 | $0.142 / $0.142 | 1 | Domestic | glm-4-long |
+| 37 | `anyaigc.ai` | ¥0.1425 | $0.021306 / $0.085224 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 38 | `sheepaiplus.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 39 | `xiguapi.icu` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 40 | `fluxapi.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68934 | Self-Deployed-1 | glm-4-long |
+| 41 | `api.88api.chat` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 42 | `lanbuff.app` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 43 | `new.aigc2d.com` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 44 | `open.clai.click` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 45 | `oyy-ai.xyz` | ¥0.1595 | $0.02385 / $0.0954 | 6.68934 | Self-Deployed-1 | glm-4-long |
+| 46 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 47 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 48 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 49 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-long |
+| 50 | `goapi.gptnb.ai` | ¥0.18 | $0.18 / $0.18 | 1 | cn_official (官转) | glm-4-long |
 
-> 另有 41 站未列出。
+> 另有 43 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

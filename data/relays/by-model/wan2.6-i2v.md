@@ -1,6 +1,6 @@
 # wan2.6-i2v
 
-> 151 站提供 · 正常价 129 站 · 名义中位价 **$0.157688**/次 · 实付中位价 **¥0.6329**/次（77 站公开充值价） · 推算，未对账
+> 153 站提供 · 正常价 131 站 · 名义中位价 **$0.157688**/次 · 实付中位价 **¥0.6329**/次（79 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `supertoken.pro` | ¥0.6001 | $0.0822 | 7.3 | 万象 | wan2.6-i2v |
 | 34 | `moliapi.com` | ¥0.604 | $0.0903124 | 6.68752 | Alibaba-1 | wan2.6-i2v |
 | 35 | `layso.ai` | ¥0.6057 | $0.605666 | 1 | Alibaba-1 | wan2.6-i2v |
-| 36 | `ai-api.cc` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 37 | `sucloud.vip` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 38 | `kubernetes-test-api.apiqik.online` | ¥0.6256 | $0.0857 | 7.3 | default | wan2.6-i2v |
-| 39 | `nodapi.com` | ¥0.6329 | $0.094613 | 6.68934 | Alibaba-1 | wan2.6-i2v |
-| 40 | `anyaigc.ai` | ¥0.6471 | $0.0967633 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 41 | `sheepaiplus.top` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 42 | `xiguapi.icu` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 43 | `fluxapi.top` | ¥0.6713 | $0.100347 | 6.68934 | Alibaba-1 | wan2.6-i2v |
-| 44 | `api.88api.chat` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 45 | `infai.cc` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 46 | `lanbuff.app` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 47 | `new.aigc2d.com` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 48 | `open.clai.click` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
-| 49 | `oyy-ai.xyz` | ¥0.7192 | $0.107515 | 6.68934 | Alibaba-1 | wan2.6-i2v |
-| 50 | `test.yibuapi.com` | ¥0.765 | $0.51 | 1.5 | default | wan2.6-i2v |
+| 36 | `www.plusapi.cn` | ¥0.6227 | $0.0931795 | 6.68274 | Alibaba-1 | wan2.6-i2v |
+| 37 | `ai-api.cc` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 38 | `sucloud.vip` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 39 | `kubernetes-test-api.apiqik.online` | ¥0.6256 | $0.0857 | 7.3 | default | wan2.6-i2v |
+| 40 | `nodapi.com` | ¥0.6329 | $0.094613 | 6.68934 | Alibaba-1 | wan2.6-i2v |
+| 41 | `anyaigc.ai` | ¥0.6471 | $0.0967633 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 42 | `sheepaiplus.top` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 43 | `xiguapi.icu` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 44 | `fluxapi.top` | ¥0.6713 | $0.100347 | 6.68934 | Alibaba-1 | wan2.6-i2v |
+| 45 | `api.88api.chat` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 46 | `infai.cc` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 47 | `lanbuff.app` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 48 | `new.aigc2d.com` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 49 | `open.clai.click` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.6-i2v |
+| 50 | `oyy-ai.xyz` | ¥0.7192 | $0.107515 | 6.68934 | Alibaba-1 | wan2.6-i2v |
 
-> 另有 27 站未列出。
+> 另有 29 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

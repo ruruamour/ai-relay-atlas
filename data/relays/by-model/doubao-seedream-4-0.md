@@ -1,6 +1,6 @@
 # doubao-seedream-4-0
 
-> 204 站提供 · 正常价 168 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1505**/次（114 站公开充值价） · 推算，未对账
+> 206 站提供 · 正常价 170 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1505**/次（116 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `gptapi.top` | ¥0.1254 | $0.01875 | 6.68934 | Doubao-1 | doubao-seedream-4-0-250828 |
 | 39 | `open.xiaojingai.com` | ¥0.126 | $0.126 | 1 | Doubao_Premium | doubao-seedream-4-0-250828 |
 | 40 | `moliapi.com` | ¥0.1264 | $0.0189 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 41 | `ai-api.cc` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 42 | `infai.cc` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 43 | `sucloud.vip` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 44 | `nodapi.com` | ¥0.1324 | $0.0198 | 6.68934 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 45 | `anyaigc.ai` | ¥0.1354 | $0.02025 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 46 | `api.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
-| 47 | `apijing.com` | ¥0.14 | $0.14 | 1 | 生图模型 | doubao-seedream-4-0-250828 |
-| 48 | `apilio.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
-| 49 | `test-ssl.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
-| 50 | `sheepaiplus.top` | ¥0.1404 | $0.021 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 41 | `www.plusapi.cn` | ¥0.1303 | $0.0195 | 6.68274 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 42 | `ai-api.cc` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 43 | `infai.cc` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 44 | `sucloud.vip` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 45 | `nodapi.com` | ¥0.1324 | $0.0198 | 6.68934 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 46 | `anyaigc.ai` | ¥0.1354 | $0.02025 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 47 | `api.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
+| 48 | `apijing.com` | ¥0.14 | $0.14 | 1 | 生图模型 | doubao-seedream-4-0-250828 |
+| 49 | `apilio.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
+| 50 | `test-ssl.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
 
-> 另有 64 站未列出。
+> 另有 66 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

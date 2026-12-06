@@ -1,6 +1,6 @@
 # claude-haiku-4-5
 
-> 1799 站提供 · 正常价 1498 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1124 站公开充值价） · 推算，未对账
+> 1803 站提供 · 正常价 1502 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1126 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `aircola.top` | ¥0.1 | $0.1 / $0.5 | 1 | kiro (逆向) | claude-haiku-4-5-20251001 |
 | 50 | `api.duckcoding.ai` | ¥0.1 | $0.1 / $0.5 | 1 | CodeX转Claude Code | claude-haiku-4-5-20251001 |
 
-> 另有 1074 站未列出。
+> 另有 1076 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -109,15 +109,15 @@
 | 40 | `hetune.top` | $0.1 / $0.5 | Krio稳定 | 0.1 | claude-haiku-4-5 |
 | 41 | `llm-coding.space` | $0.1 / $0.5 | kiro (逆向) | 0.1 | claude-haiku-4-5 |
 | 42 | `pureai.ink` | $0.1 / $0.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-haiku-4-5 |
-| 43 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
-| 44 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
-| 45 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 46 | `www.largechestnut.com` | $0.1 / $0.5 | claude-kiro (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 47 | `www.nmoon.cc` | $0.1 / $0.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 48 | `yyds.chybenzun.top` | $0.1 / $0.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-haiku-4-5 |
-| 49 | `77api.top` | $0.12 / $0.6 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-haiku-4-5-20251001 |
-| 50 | `api.ofapp.cn` | $0.12 / $0.6 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-haiku-4-5 |
+| 43 | `redapi.vip` | $0.1 / $0.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-haiku-4-5 |
+| 44 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
+| 45 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
+| 46 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 47 | `www.largechestnut.com` | $0.1 / $0.5 | claude-kiro (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 48 | `www.nmoon.cc` | $0.1 / $0.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 49 | `yyds.chybenzun.top` | $0.1 / $0.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-haiku-4-5 |
+| 50 | `77api.top` | $0.12 / $0.6 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-haiku-4-5-20251001 |
 
-> 另有 324 站未列出。
+> 另有 326 站未列出。
 
 > 301 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

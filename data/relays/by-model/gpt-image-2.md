@@ -1,6 +1,6 @@
 # gpt-image-2
 
-> 1872 站提供 · 正常价 1151 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（943 站公开充值价） · 推算，未对账
+> 1877 站提供 · 正常价 1152 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（943 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,53 +71,53 @@
 | 2 | `sub.pikaqiu.shop` | $0.0048 | team | 0.06 | gpt-image-2 |
 | 3 | `kukuai.ai` | $0.00496324 | 线路7 - 推荐 | 1 | gpt-image-2-1k |
 | 4 | `api.999555999.com` | $0.005 | gpt-绘画 | 1 | gpt-image-2 |
-| 5 | `api.hzapi.vip` | $0.008 | ChatGPT 生图 1K 2K 4K 超分 跳楼价 | 1 | gpt-image-2 |
-| 6 | `www.largechestnut.com` | $0.0096 | gpt-plus | 0.12 | gpt-image-2 |
-| 7 | `api.hud.im` | $0.01 | 【生图】gpt-image-0.01 | 1 | gpt-image-2 |
-| 8 | `emooo.cc` | $0.01 | 【图片模型】GPT Image 2 / 2.5 · 1K | 1 | gpt-image-2 |
-| 9 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2 |
-| 10 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2 |
-| 11 | `new.984275579.xyz` | $0.01 | image生图超分 4K | 1 | gpt-image-2 |
-| 12 | `xinyue.mom` | $0.01 | 生图【GPT】 | 1 | gpt-image-2 |
-| 13 | `yyds.chybenzun.top` | $0.01 | 【GPT 网页端 逆向生图】Image 2.0/2.5 · 1K 对接专用 | 1 | gpt-image-2 |
-| 14 | `2api.app` | $0.010609 | 生图分组（稳定版） | 1.03 | gpt-image-2 |
-| 15 | `api.apiz.vn` | $0.0115385 | Image | 0.062 | gpt-image-2 |
-| 16 | `ai.aicca.cc` | $0.012 | openai-gpt-稳定 | 0.2 | gpt-image-2 |
-| 17 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | gpt-image-2 |
-| 18 | `tokai.cc` | $0.012 | gpt-image-原生 | 0.1 | gpt-image-2 |
-| 19 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2 |
-| 20 | `api.heartyuan.com` | $0.0134 | GPT-Image | 0.1 | gpt-image-2 |
-| 21 | `momoapi.cn` | $0.015 | OpenAI Plus | 0.15 | gpt-image-2 |
-| 22 | `wawazz.xyz` | $0.015 | 生图专用分组-反代 | 0.1 | gpt-image-2 |
-| 23 | `aigw.store` | $0.016 | GPT 【原生生图】 | 0.08 | gpt-image-2 |
-| 24 | `aixhub.shop` | $0.0198 | GPT IMAGE-2 生图 1k图0.045 2k图0.075 4k图0.15 | 0.22 | gpt-image-2 |
-| 25 | `ai.ruikon.com` | $0.02 | GPT Image | 0.02 | gpt-image-2 |
-| 26 | `aiapihub.cc` | $0.02 | 图片 2分/张 | 1 | gpt-image-2 |
-| 27 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2 |
-| 28 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
-| 29 | `hanhegufei.online` | $0.02 | codex生图 | 1 | gpt-image-2-1k |
-| 30 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2 |
-| 31 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2 |
-| 32 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2 |
-| 33 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
-| 34 | `api.jiangxinmao.com` | $0.0216 | GPT img2.5+2.6生图【原生 4k超清 】 | 0.18 | gpt-image-2 |
-| 35 | `unifyllm.ai` | $0.022 | default | 1 | gpt-image-2 |
-| 36 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2 |
-| 37 | `api.aicatstudios.com` | $0.025 | GPT SVIP分组(不降智） | 0.25 | gpt-image-2 |
-| 38 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2 |
-| 39 | `www.shitapi.cn` | $0.028 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-image-2 |
-| 40 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2 |
-| 41 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2 |
-| 42 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2 |
-| 43 | `api.tyasai.com` | $0.03 | image 3分 | 1 | gpt-image-2 |
-| 44 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2 |
-| 45 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2 |
-| 46 | `sub.jui87.com` | $0.03 | 灵铉组 | 1 | gpt-image-2 |
-| 47 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2 |
-| 48 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2 |
-| 49 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2 |
-| 50 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2 |
+| 5 | `vibeloop.cc` | $0.006 | ChatGPT-Pro 主力分组 | 0.2 | gpt-image-2 |
+| 6 | `api.hzapi.vip` | $0.008 | ChatGPT 生图 1K 2K 4K 超分 跳楼价 | 1 | gpt-image-2 |
+| 7 | `www.largechestnut.com` | $0.0096 | gpt-plus | 0.12 | gpt-image-2 |
+| 8 | `api.hud.im` | $0.01 | 【生图】gpt-image-0.01 | 1 | gpt-image-2 |
+| 9 | `emooo.cc` | $0.01 | 【图片模型】GPT Image 2 / 2.5 · 1K | 1 | gpt-image-2 |
+| 10 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2 |
+| 11 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2 |
+| 12 | `new.984275579.xyz` | $0.01 | image生图超分 4K | 1 | gpt-image-2 |
+| 13 | `xinyue.mom` | $0.01 | 生图【GPT】 | 1 | gpt-image-2 |
+| 14 | `yyds.chybenzun.top` | $0.01 | 【GPT 网页端 逆向生图】Image 2.0/2.5 · 1K 对接专用 | 1 | gpt-image-2 |
+| 15 | `2api.app` | $0.010609 | 生图分组（稳定版） | 1.03 | gpt-image-2 |
+| 16 | `api.apiz.vn` | $0.0115385 | Image | 0.062 | gpt-image-2 |
+| 17 | `ai.aicca.cc` | $0.012 | openai-gpt-稳定 | 0.2 | gpt-image-2 |
+| 18 | `luckyapi.online` | $0.012 | LuckyAPI | 0.8 | gpt-image-2 |
+| 19 | `tokai.cc` | $0.012 | gpt-image-原生 | 0.1 | gpt-image-2 |
+| 20 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2 |
+| 21 | `api.heartyuan.com` | $0.0134 | GPT-Image | 0.1 | gpt-image-2 |
+| 22 | `momoapi.cn` | $0.015 | OpenAI Plus | 0.15 | gpt-image-2 |
+| 23 | `wawazz.xyz` | $0.015 | 生图专用分组-反代 | 0.1 | gpt-image-2 |
+| 24 | `aigw.store` | $0.016 | GPT 【原生生图】 | 0.08 | gpt-image-2 |
+| 25 | `aixhub.shop` | $0.0198 | GPT IMAGE-2 生图 1k图0.045 2k图0.075 4k图0.15 | 0.22 | gpt-image-2 |
+| 26 | `ai.ruikon.com` | $0.02 | GPT Image | 0.02 | gpt-image-2 |
+| 27 | `aiapihub.cc` | $0.02 | 图片 2分/张 | 1 | gpt-image-2 |
+| 28 | `api.aixhub.vip` | $0.02 | 图片 2分/张 | 1 | gpt-image-2 |
+| 29 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
+| 30 | `hanhegufei.online` | $0.02 | codex生图 | 1 | gpt-image-2-1k |
+| 31 | `kakouai.com` | $0.02 | 国模-标准版-官方 2 折（已支持DeepSeek-1017、GLM 高速连接-性价比首选） (官转) | 0.2 | gpt-image-2 |
+| 32 | `kktyh.com` | $0.02 | ChatGPT 生图 1K 2K 4K 超分通道 企业级高并发通道 (官转) | 1 | gpt-image-2 |
+| 33 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2 |
+| 34 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2 |
+| 35 | `api.jiangxinmao.com` | $0.0216 | GPT img2.5+2.6生图【原生 4k超清 】 | 0.18 | gpt-image-2 |
+| 36 | `unifyllm.ai` | $0.022 | default | 1 | gpt-image-2 |
+| 37 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2 |
+| 38 | `api.aicatstudios.com` | $0.025 | GPT SVIP分组(不降智） | 0.25 | gpt-image-2 |
+| 39 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2 |
+| 40 | `www.shitapi.cn` | $0.028 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-image-2 |
+| 41 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2 |
+| 42 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2 |
+| 43 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2 |
+| 44 | `api.tyasai.com` | $0.03 | image 3分 | 1 | gpt-image-2 |
+| 45 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2 |
+| 46 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2 |
+| 47 | `sub.jui87.com` | $0.03 | 灵铉组 | 1 | gpt-image-2 |
+| 48 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2 |
+| 49 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2 |
+| 50 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2 |
 
-> 另有 158 站未列出。
+> 另有 159 站未列出。
 
-> 721 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 725 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

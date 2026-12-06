@@ -1,6 +1,6 @@
 # speech-2.8-hd
 
-> 153 站提供 · 正常价 125 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.0118**/次（72 站公开充值价） · 推算，未对账
+> 155 站提供 · 正常价 127 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.0118**/次（74 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -37,31 +37,31 @@
 | 25 | `makerend.com` | ¥0.009835 | $0.0014706 | 6.68752 | Hailuo-1 | speech-2.8-hd |
 | 26 | `gptapi.top` | ¥0.009837 | $0.0014706 | 6.68934 | Hailuo-1 | speech-2.8-hd |
 | 27 | `moliapi.com` | ¥0.009913 | $0.00148236 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 28 | `ai-api.cc` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 29 | `infai.cc` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 30 | `sucloud.vip` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 31 | `nodapi.com` | ¥0.01039 | $0.00155295 | 6.68934 | Hailuo-1 | speech-2.8-hd |
-| 32 | `anyaigc.ai` | ¥0.01062 | $0.00158825 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 33 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 34 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 35 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Hailuo-1 | speech-2.8-hd |
-| 36 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 37 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 38 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 39 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 40 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | speech-2.8-hd |
-| 41 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 42 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 43 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 44 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-2.8-hd |
-| 45 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 46 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 47 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 48 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 49 | `api.quickrouter.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
-| 50 | `llm-api.net` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 28 | `www.plusapi.cn` | ¥0.01022 | $0.00152942 | 6.68274 | Hailuo-1 | speech-2.8-hd |
+| 29 | `ai-api.cc` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 30 | `infai.cc` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 31 | `sucloud.vip` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 32 | `nodapi.com` | ¥0.01039 | $0.00155295 | 6.68934 | Hailuo-1 | speech-2.8-hd |
+| 33 | `anyaigc.ai` | ¥0.01062 | $0.00158825 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 34 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 35 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 36 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Hailuo-1 | speech-2.8-hd |
+| 37 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 38 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 39 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 40 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 41 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | speech-2.8-hd |
+| 42 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 43 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 44 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 45 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-2.8-hd |
+| 46 | `apiniuma.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-2.8-hd |
+| 47 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 48 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 49 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
+| 50 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-2.8-hd |
 
-> 另有 22 站未列出。
+> 另有 24 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # grok-build-0.1
 
-> 420 站提供 · 正常价 319 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7376**/1M 输入（177 站公开充值价） · 推算，未对账
+> 421 站提供 · 正常价 320 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7376**/1M 输入（177 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -111,13 +111,13 @@
 | 42 | `cfjwlpro.com` | $0.2 / $0.4 | grok | 0.2 | grok-build-0.1 |
 | 43 | `llmp.cc` | $0.2 / $0.4 | SuperGrok 0.2倍率 | 0.2 | grok-build-0.1 |
 | 44 | `ovo1.vip` | $0.2 / $0.4 | Grok Heavy+ | 0.2 | grok-build-0.1 |
-| 45 | `sub.pikaqiu.shop` | $0.2 / $0.4 | grok订阅 | 0.2 | grok-build-0.1 |
-| 46 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-build-0.1 |
-| 47 | `xindu.xyz` | $0.2 / $0.4 | Grok heavy 纯血 | 0.2 | grok-build-0.1 |
-| 48 | `api.milesai.pro` | $0.21 / $0.42 | SuperGrok | 0.21 | grok-build-0.1 |
-| 49 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-build-0.1 |
-| 50 | `aixlau.me` | $0.25 / $0.5 | Grok Heavy | 0.25 | grok-build-0.1 |
+| 45 | `redapi.vip` | $0.2 / $0.4 | grok ultra | 0.2 | grok-build-0.1 |
+| 46 | `sub.pikaqiu.shop` | $0.2 / $0.4 | grok订阅 | 0.2 | grok-build-0.1 |
+| 47 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-build-0.1 |
+| 48 | `xindu.xyz` | $0.2 / $0.4 | Grok heavy 纯血 | 0.2 | grok-build-0.1 |
+| 49 | `api.milesai.pro` | $0.21 / $0.42 | SuperGrok | 0.21 | grok-build-0.1 |
+| 50 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-build-0.1 |
 
-> 另有 92 站未列出。
+> 另有 93 站未列出。
 
 > 101 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # mj-describe
 
-> 104 站提供 · 正常价 100 站 · 名义中位价 **$0.0441**/次 · 实付中位价 **¥0.2032**/次（98 站公开充值价） · 推算，未对账
+> 106 站提供 · 正常价 102 站 · 名义中位价 **$0.0441**/次 · 实付中位价 **¥0.2032**/次（100 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `makerend.com` | ¥0.1843 | $0.0275625 | 6.68752 | MJ-3 | mj_describe |
 | 42 | `gptapi.top` | ¥0.1844 | $0.0275625 | 6.68934 | MJ-3 | mj_describe |
 | 43 | `moliapi.com` | ¥0.1858 | $0.027783 | 6.68752 | MJ-3 | mj_describe |
-| 44 | `ai-api.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
-| 45 | `infai.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
-| 46 | `sucloud.vip` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
-| 47 | `nodapi.com` | ¥0.1947 | $0.029106 | 6.68934 | MJ-3 | mj_describe |
-| 48 | `anyaigc.ai` | ¥0.1991 | $0.0297675 | 6.68752 | MJ-3 | mj_describe |
-| 49 | `wolfai.top` | ¥0.2 | $0.1 | 2 | default | mj_describe |
-| 50 | `sheepaiplus.top` | ¥0.2064 | $0.03087 | 6.68752 | MJ-3 | mj_describe |
+| 44 | `www.plusapi.cn` | ¥0.1916 | $0.028665 | 6.68274 | MJ-3 | mj_describe |
+| 45 | `ai-api.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
+| 46 | `infai.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
+| 47 | `sucloud.vip` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_describe |
+| 48 | `nodapi.com` | ¥0.1947 | $0.029106 | 6.68934 | MJ-3 | mj_describe |
+| 49 | `anyaigc.ai` | ¥0.1991 | $0.0297675 | 6.68752 | MJ-3 | mj_describe |
+| 50 | `wolfai.top` | ¥0.2 | $0.1 | 2 | default | mj_describe |
 
-> 另有 48 站未列出。
+> 另有 50 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

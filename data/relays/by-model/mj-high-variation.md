@@ -1,6 +1,6 @@
 # mj-high-variation
 
-> 102 站提供 · 正常价 98 站 · 名义中位价 **$0.0866**/次 · 实付中位价 **¥0.3864**/次（96 站公开充值价） · 推算，未对账
+> 104 站提供 · 正常价 100 站 · 名义中位价 **$0.0866**/次 · 实付中位价 **¥0.3864**/次（98 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `makerend.com` | ¥0.3686 | $0.055125 | 6.68752 | MJ-3 | mj_high_variation |
 | 44 | `gptapi.top` | ¥0.3687 | $0.055125 | 6.68934 | MJ-3 | mj_high_variation |
 | 45 | `moliapi.com` | ¥0.3716 | $0.055566 | 6.68752 | MJ-3 | mj_high_variation |
-| 46 | `ai-api.cc` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
-| 47 | `infai.cc` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
-| 48 | `sucloud.vip` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
-| 49 | `nodapi.com` | ¥0.3894 | $0.058212 | 6.68934 | MJ-3 | mj_high_variation |
-| 50 | `anyaigc.ai` | ¥0.3981 | $0.059535 | 6.68752 | MJ-3 | mj_high_variation |
+| 46 | `www.plusapi.cn` | ¥0.3831 | $0.05733 | 6.68274 | MJ-3 | mj_high_variation |
+| 47 | `ai-api.cc` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
+| 48 | `infai.cc` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
+| 49 | `sucloud.vip` | ¥0.3834 | $0.05733 | 6.68752 | MJ-3 | mj_high_variation |
+| 50 | `nodapi.com` | ¥0.3894 | $0.058212 | 6.68934 | MJ-3 | mj_high_variation |
 
-> 另有 46 站未列出。
+> 另有 48 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

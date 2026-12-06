@@ -1,6 +1,6 @@
 # gemini-3.1-flash
 
-> 22 站提供 · 正常价 6 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（5 站公开充值价） · 推算，未对账
+> 23 站提供 · 正常价 7 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4375**/1M 输入（6 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -12,9 +12,10 @@
 |---|---|---|---|---|---|---|
 | 1 | `www.youzi11.com` | ¥0.175 | $0.175 / $1.05 | 1 | gemini | gemini-3.1-flash |
 | 2 | `liangxinapi.top` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini-cli (逆向) | gemini-3.1-flash |
-| 3 | `cc.anyroute.io` | ¥0.5 | $0.5 / $3 | 1 | Gemini 企业渠道 (官转) | gemini-3.1-flash |
-| 4 | `api.zhengmi.org` | ¥1.46 | $0.2 / $1.2 | 7.3 | Gemini-cli (逆向) | gemini-3.1-flash |
-| 5 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.1-flash |
+| 3 | `zeroshell.top` | ¥0.375 | $0.375 / $2.25 | 1 | 稳定 | gemini-3.1-flash |
+| 4 | `cc.anyroute.io` | ¥0.5 | $0.5 / $3 | 1 | Gemini 企业渠道 (官转) | gemini-3.1-flash |
+| 5 | `api.zhengmi.org` | ¥1.46 | $0.2 / $1.2 | 7.3 | Gemini-cli (逆向) | gemini-3.1-flash |
+| 6 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.1-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

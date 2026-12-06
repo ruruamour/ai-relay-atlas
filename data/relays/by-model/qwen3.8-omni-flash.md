@@ -1,6 +1,6 @@
 # qwen3.8-omni-flash
 
-> 122 站提供 · 正常价 90 站 · 名义中位价 **$0.113393**/1M 输入 · 实付中位价 **¥0.652**/1M 输入（89 站公开充值价） · 推算，未对账
+> 125 站提供 · 正常价 93 站 · 名义中位价 **$0.114286**/1M 输入 · 实付中位价 **¥0.652**/1M 输入（91 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,21 +52,22 @@
 | 40 | `moliapi.com` | ¥0.632 | $0.0945 / $0.2961 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
 | 41 | `beeroute.ai` | ¥0.632 | $0.632 / $2.133 | 1 | CN-Model-Special​ | qwen3.8-omni-flash |
 | 42 | `xa.infra.apigw-prod-hmirz2dd.lingyaai.cn` | ¥0.632 | $0.632 / $2.133 | 1 | CN-Model-Special​ | qwen3.8-omni-flash |
-| 43 | `ai-api.cc` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 44 | `infai.cc` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 45 | `sucloud.vip` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 46 | `nodapi.com` | ¥0.6622 | $0.099 / $0.3102 | 6.68934 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 47 | `anyaigc.ai` | ¥0.6771 | $0.10125 / $0.31725 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 48 | `sheepaiplus.top` | ¥0.7022 | $0.105 / $0.329 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 49 | `xiguapi.icu` | ¥0.7022 | $0.105 / $0.329 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
-| 50 | `fluxapi.top` | ¥0.7024 | $0.105 / $0.329 | 6.68934 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 43 | `www.plusapi.cn` | ¥0.6516 | $0.0975 / $0.3055 | 6.68274 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 44 | `ai-api.cc` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 45 | `infai.cc` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 46 | `sucloud.vip` | ¥0.652 | $0.0975 / $0.3055 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 47 | `nodapi.com` | ¥0.6622 | $0.099 / $0.3102 | 6.68934 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 48 | `anyaigc.ai` | ¥0.6771 | $0.10125 / $0.31725 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 49 | `sheepaiplus.top` | ¥0.7022 | $0.105 / $0.329 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
+| 50 | `xiguapi.icu` | ¥0.7022 | $0.105 / $0.329 | 6.68752 | Self-Deployed-2 | qwen3.8-omni-flash |
 
-> 另有 39 站未列出。
+> 另有 41 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `nodeai.cc` | $0.4 / $1.35 | Qwen | 0.5 | Qwen3.8-Omni-Flash |
+| 1 | `redapi.vip` | $0.168 / $0.567 | Qwen【满血-阿里渠道】 | 0.21 | qwen3.8-omni-flash |
+| 2 | `nodeai.cc` | $0.4 / $1.35 | Qwen | 0.5 | Qwen3.8-Omni-Flash |
 
 > 32 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

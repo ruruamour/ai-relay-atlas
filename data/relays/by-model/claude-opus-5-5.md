@@ -1,6 +1,6 @@
 # claude-opus-5-5
 
-> 1914 站提供 · 正常价 1269 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.995**/1M 输入（920 站公开充值价） · 推算，未对账
+> 1921 站提供 · 正常价 1276 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4**/1M 输入（923 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `1.cnmz.de` | ¥0.48 | $0.48 / $2.4 | 1 | 企业级kiro高缓 (逆向) | claude-opus-5-5 |
 | 50 | `ai.cangyuansuanli.cn` | ¥0.48 | $0.48 / $2.4 | 1 | LLM-Claude-kiro (逆向) | claude-opus-5-5 |
 
-> 另有 870 站未列出。
+> 另有 873 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -109,15 +109,15 @@
 | 40 | `jinglin.cc` | $0.4 / $2 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-5-5 |
 | 41 | `llm-coding.space` | $0.4 / $2 | kiro (逆向) | 0.1 | claude-opus-5-5 |
 | 42 | `pureai.ink` | $0.4 / $2 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-5-5 |
-| 43 | `sub.sixoner.com` | $0.4 / $2 | kiro 高缓 (逆向) | 0.1 | claude-opus-5-5 |
-| 44 | `sub2api.luchikey.com` | $0.4 / $2 | kiro反代普通 (逆向) | 0.1 | claude-opus-5-5 |
-| 45 | `supercodes.vip` | $0.4 / $2 | notion反代 | 0.1 | claude-opus-5-5 |
-| 46 | `www.deponia.me` | $0.4 / $2 | Kiro90缓 (逆向) | 0.1 | claude-opus-5-5 |
-| 47 | `www.nmoon.cc` | $0.4 / $2 | kiro 华强北定制版 (逆向) | 0.1 | claude-opus-5-5 |
-| 48 | `yyds.chybenzun.top` | $0.4 / $2 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-opus-5-5 |
-| 49 | `yzstudio.vip` | $0.4 / $2 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-opus-5-5 |
-| 50 | `api.apiz.vn` | $0.423077 / $2.11538 | Claude | 0.0625 | claude-opus-5-5 |
+| 43 | `redapi.vip` | $0.4 / $2 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-5-5 |
+| 44 | `sub.sixoner.com` | $0.4 / $2 | kiro 高缓 (逆向) | 0.1 | claude-opus-5-5 |
+| 45 | `sub2api.luchikey.com` | $0.4 / $2 | kiro反代普通 (逆向) | 0.1 | claude-opus-5-5 |
+| 46 | `supercodes.vip` | $0.4 / $2 | notion反代 | 0.1 | claude-opus-5-5 |
+| 47 | `www.deponia.me` | $0.4 / $2 | Kiro90缓 (逆向) | 0.1 | claude-opus-5-5 |
+| 48 | `www.nmoon.cc` | $0.4 / $2 | kiro 华强北定制版 (逆向) | 0.1 | claude-opus-5-5 |
+| 49 | `yyds.chybenzun.top` | $0.4 / $2 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-opus-5-5 |
+| 50 | `yzstudio.vip` | $0.4 / $2 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-opus-5-5 |
 
-> 另有 299 站未列出。
+> 另有 303 站未列出。
 
 > 645 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

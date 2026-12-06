@@ -1,6 +1,6 @@
 # kling-advanced-custom-elements
 
-> 71 站提供 · 正常价 64 站 · 名义中位价 **$0.00166876**/次 · 实付中位价 **¥0.01116**/次（64 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 66 站 · 名义中位价 **$0.00166876**/次 · 实付中位价 **¥0.01116**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,29 +38,29 @@
 | 26 | `makerend.com` | ¥0.01045 | $0.00156251 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
 | 27 | `gptapi.top` | ¥0.01045 | $0.00156251 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
 | 28 | `moliapi.com` | ¥0.01053 | $0.00157501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 29 | `ai-api.cc` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 30 | `infai.cc` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 31 | `sucloud.vip` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 32 | `nodapi.com` | ¥0.01104 | $0.00165001 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
-| 33 | `anyaigc.ai` | ¥0.01129 | $0.00168751 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 34 | `sheepaiplus.top` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 35 | `xiguapi.icu` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 36 | `fluxapi.top` | ¥0.01171 | $0.00175001 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
-| 37 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 38 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 39 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 40 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
-| 41 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 42 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 43 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 44 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-advanced-custom-elements |
-| 45 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 46 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 47 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 48 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 49 | `api.quickrouter.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
-| 50 | `llm-api.net` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 29 | `www.plusapi.cn` | ¥0.01086 | $0.00162501 | 6.68274 | Kling-2 | kling-advanced-custom-elements |
+| 30 | `ai-api.cc` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 31 | `infai.cc` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 32 | `sucloud.vip` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 33 | `nodapi.com` | ¥0.01104 | $0.00165001 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
+| 34 | `anyaigc.ai` | ¥0.01129 | $0.00168751 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 35 | `sheepaiplus.top` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 36 | `xiguapi.icu` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 37 | `fluxapi.top` | ¥0.01171 | $0.00175001 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
+| 38 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 39 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 40 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 41 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-advanced-custom-elements |
+| 42 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 43 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 44 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 45 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-advanced-custom-elements |
+| 46 | `apiniuma.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-advanced-custom-elements |
+| 47 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 48 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 49 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
+| 50 | `api.n1n.ai` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-advanced-custom-elements |
 
-> 另有 14 站未列出。
+> 另有 16 站未列出。
 
 > 7 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

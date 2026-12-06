@@ -1,6 +1,6 @@
 # claude-3-5-sonnet
 
-> 211 站提供 · 正常价 176 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（137 站公开充值价） · 推算，未对账
+> 212 站提供 · 正常价 177 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（137 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -103,8 +103,9 @@
 | 34 | `loveapi.top` | $4.8 / $24 | Claude Code 1.6x ccmax | 1.6 | claude-3-5-sonnet-20240620 |
 | 35 | `api.openai.fans` | $6 / $30 | cc-max | 2 | claude-3-5-sonnet-20240620 |
 | 36 | `g.openai365.top` | $6 / $30 | default | 1 | claude-3-5-sonnet-20240620 |
-| 37 | `big-model.smart-agi.com` | $30 / $150 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-sonnet-20240620 |
-| 38 | `tokenlab.pro` | $43.2 / $216 | Claude Max余额 | 9.6 | claude-3-5-sonnet-20240620 |
-| 39 | `liangjiewis.com` | $60 / $300 | default | 1 | claude-3-5-sonnet-20241022 |
+| 37 | `vibeloop.cc` | $6 / $30 | Claude ccmax反代 只能使用claudecode！！！禁止探针！！！ | 2 | claude-3-5-sonnet-20240620 |
+| 38 | `big-model.smart-agi.com` | $30 / $150 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-3-5-sonnet-20240620 |
+| 39 | `tokenlab.pro` | $43.2 / $216 | Claude Max余额 | 9.6 | claude-3-5-sonnet-20240620 |
+| 40 | `liangjiewis.com` | $60 / $300 | default | 1 | claude-3-5-sonnet-20241022 |
 
 > 35 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

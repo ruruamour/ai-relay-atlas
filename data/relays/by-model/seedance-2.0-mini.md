@@ -1,6 +1,6 @@
 # seedance-2.0-mini
 
-> 57 站提供 · 正常价 26 站 · 名义中位价 **$0.35**/次 · 实付中位价 **¥0.8**/次（21 站公开充值价） · 推算，未对账
+> 58 站提供 · 正常价 27 站 · 名义中位价 **$0.4**/次 · 实付中位价 **¥0.8265**/次（22 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,12 +25,13 @@
 | 13 | `www.apiqd.com` | ¥0.853 | $0.853 | 1 | 图片视频分组 | seedance-2.0-mini |
 | 14 | `gpt.qinnaonao.com` | ¥1 | $1 | 1 | 视频模型 | seedance-2.0-mini |
 | 15 | `shendun.vip` | ¥1.1 | $1.1 | 1 | 视频按次计费 | seedance-2.0-mini |
-| 16 | `codeyy.top` | ¥1.679 | $0.23 | 7.3 | sd-sec | seedance-2.0-mini |
-| 17 | `hhcoding.top` | ¥2.52 | $2.52 | 1 | default | seedance-2.0-mini |
-| 18 | `api.lingzhouai.com` | ¥2.8 | $0.4 | 7 | 视频 | seedance-2.0-mini |
-| 19 | `sub.linkrun.org` | ¥3.12 | $3.12 | 1 | default | seedance-2.0-mini |
-| 20 | `api.zq4i.com` | ¥3.4 | $3.4 | 1 | 视频渠道 | seedance-2.0-mini |
-| 21 | `tokhubs.com` | ¥8.76 | $1.2 | 7.3 | auto | seedance-2.0-mini |
+| 16 | `zeroshell.top` | ¥1.35 | $1.35 | 1 | 媒体 | seedance-2.0-mini-cc |
+| 17 | `codeyy.top` | ¥1.679 | $0.23 | 7.3 | sd-sec | seedance-2.0-mini |
+| 18 | `hhcoding.top` | ¥2.52 | $2.52 | 1 | default | seedance-2.0-mini |
+| 19 | `api.lingzhouai.com` | ¥2.8 | $0.4 | 7 | 视频 | seedance-2.0-mini |
+| 20 | `sub.linkrun.org` | ¥3.12 | $3.12 | 1 | default | seedance-2.0-mini |
+| 21 | `api.zq4i.com` | ¥3.4 | $3.4 | 1 | 视频渠道 | seedance-2.0-mini |
+| 22 | `tokhubs.com` | ¥8.76 | $1.2 | 7.3 | auto | seedance-2.0-mini |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # eleven-flash-v2
 
-> 65 站提供 · 正常价 64 站 · 名义中位价 **$33**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（64 站公开充值价） · 推算，未对账
+> 67 站提供 · 正常价 66 站 · 名义中位价 **$33**/1M 输入 · 实付中位价 **¥208.7**/1M 输入（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,27 +40,27 @@
 | 28 | `makerend.com` | ¥200.6 | $30 / $30 | 6.68752 | Eleven-1 | eleven_flash_v2 |
 | 29 | `gptapi.top` | ¥200.7 | $30 / $30 | 6.68934 | Eleven-1 | eleven_flash_v2 |
 | 30 | `moliapi.com` | ¥202.2 | $30.24 / $30.24 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 31 | `ai-api.cc` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 32 | `infai.cc` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 33 | `sucloud.vip` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 34 | `nodapi.com` | ¥211.9 | $31.68 / $31.68 | 6.68934 | Eleven-1 | eleven_flash_v2 |
-| 35 | `anyaigc.ai` | ¥216.7 | $32.4 / $32.4 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 36 | `sheepaiplus.top` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 37 | `xiguapi.icu` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 38 | `fluxapi.top` | ¥224.8 | $33.6 / $33.6 | 6.68934 | Eleven-1 | eleven_flash_v2 |
-| 39 | `api.88api.chat` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 40 | `lanbuff.app` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 41 | `new.aigc2d.com` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 42 | `open.clai.click` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 43 | `oyy-ai.xyz` | ¥240.8 | $36 / $36 | 6.68934 | Eleven-1 | eleven_flash_v2 |
-| 44 | `api.videocaptioner.cn` | ¥256.8 | $38.4 / $38.4 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 45 | `wodapis.com` | ¥264.8 | $39.6 / $39.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 46 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_flash_v2 |
-| 47 | `zx1.deepwl.net` | ¥268 | $268 / $268 | 1 | default | eleven_flash_v2 |
-| 48 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_flash_v2 |
-| 49 | `api.levogat.com` | ¥320.8 | $48 / $48 | 6.68274 | Eleven-1 | eleven_flash_v2 |
-| 50 | `aiwuje.com` | ¥321 | $48 / $48 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 31 | `www.plusapi.cn` | ¥208.5 | $31.2 / $31.2 | 6.68274 | Eleven-1 | eleven_flash_v2 |
+| 32 | `ai-api.cc` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 33 | `infai.cc` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 34 | `sucloud.vip` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 35 | `nodapi.com` | ¥211.9 | $31.68 / $31.68 | 6.68934 | Eleven-1 | eleven_flash_v2 |
+| 36 | `anyaigc.ai` | ¥216.7 | $32.4 / $32.4 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 37 | `sheepaiplus.top` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 38 | `xiguapi.icu` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 39 | `fluxapi.top` | ¥224.8 | $33.6 / $33.6 | 6.68934 | Eleven-1 | eleven_flash_v2 |
+| 40 | `api.88api.chat` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 41 | `lanbuff.app` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 42 | `new.aigc2d.com` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 43 | `open.clai.click` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 44 | `oyy-ai.xyz` | ¥240.8 | $36 / $36 | 6.68934 | Eleven-1 | eleven_flash_v2 |
+| 45 | `api.videocaptioner.cn` | ¥256.8 | $38.4 / $38.4 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 46 | `wodapis.com` | ¥264.8 | $39.6 / $39.6 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 47 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_flash_v2 |
+| 48 | `zx1.deepwl.net` | ¥268 | $268 / $268 | 1 | default | eleven_flash_v2 |
+| 49 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_flash_v2 |
+| 50 | `api.levogat.com` | ¥320.8 | $48 / $48 | 6.68274 | Eleven-1 | eleven_flash_v2 |
 
-> 另有 14 站未列出。
+> 另有 16 站未列出。
 
 > 1 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

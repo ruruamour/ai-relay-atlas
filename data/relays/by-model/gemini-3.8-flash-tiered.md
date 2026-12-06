@@ -1,6 +1,6 @@
 # gemini-3.8-flash-tiered
 
-> 168 站提供 · 正常价 97 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.2625**/1M 输入（57 站公开充值价） · 推算，未对账
+> 169 站提供 · 正常价 98 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.2625**/1M 输入（57 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -102,10 +102,11 @@
 | 33 | `www.xmapi.cc` | $0.3375 / $1.6875 | + Gemini--ultra gemini-4-argon | 0.45 | gemini-3.8-flash-tiered |
 | 34 | `llmp.cc` | $0.375 / $1.875 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.8-flash-tiered |
 | 35 | `pincc.flowapi.fun` | $0.375 / $1.875 | Gemini 原生专线 | 0.5 | gemini-3.8-flash-tiered |
-| 36 | `openclawroot.com` | $1.125 / $5.625 | gemini按量 | 0.12 | gemini-3.8-flash-tiered |
-| 37 | `big-model.smart-agi.com` | $1.5 / $7.5 | Gemini Pro 【长期-稳定】 | 2 | gemini-3.8-flash-tiered |
-| 38 | `api.chuangxiangai.asia` | $2.25 / $11.25 | gemini 稳定 0.3x | 3 | gemini-3.8-flash-tiered |
-| 39 | `ccmaxshop.de5.net` | $3.75 / $18.75 | gemini反重力 | 5 | gemini-3.8-flash-tiered |
-| 40 | `rurout.online` | $4 / $20 | RuRout | 1 | gemini-3.8-flash-tiered |
+| 36 | `redapi.vip` | $0.375 / $1.875 | gemini Ultra | 0.5 | gemini-3.8-flash-tiered |
+| 37 | `openclawroot.com` | $1.125 / $5.625 | gemini按量 | 0.12 | gemini-3.8-flash-tiered |
+| 38 | `big-model.smart-agi.com` | $1.5 / $7.5 | Gemini Pro 【长期-稳定】 | 2 | gemini-3.8-flash-tiered |
+| 39 | `api.chuangxiangai.asia` | $2.25 / $11.25 | gemini 稳定 0.3x | 3 | gemini-3.8-flash-tiered |
+| 40 | `ccmaxshop.de5.net` | $3.75 / $18.75 | gemini反重力 | 5 | gemini-3.8-flash-tiered |
+| 41 | `rurout.online` | $4 / $20 | RuRout | 1 | gemini-3.8-flash-tiered |
 
 > 71 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

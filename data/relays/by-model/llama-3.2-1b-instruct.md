@@ -1,6 +1,6 @@
 # llama-3.2-1b-instruct
 
-> 159 站提供 · 正常价 134 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.973**/1M 输入（82 站公开充值价） · 推算，未对账
+> 161 站提供 · 正常价 136 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥2.023**/1M 输入（84 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `makerend.com` | ¥2.09 | $0.3125 / $0.078125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
 | 46 | `gptapi.top` | ¥2.09 | $0.3125 / $0.078125 | 6.68934 | Self-Deployed-2 | llama-3.2-1b-instruct |
 | 47 | `moliapi.com` | ¥2.107 | $0.315 / $0.07875 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
-| 48 | `ai-api.cc` | ¥2.173 | $0.325 / $0.08125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
-| 49 | `infai.cc` | ¥2.173 | $0.325 / $0.08125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
-| 50 | `sucloud.vip` | ¥2.173 | $0.325 / $0.08125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
+| 48 | `www.plusapi.cn` | ¥2.172 | $0.325 / $0.08125 | 6.68274 | Self-Deployed-2 | llama-3.2-1b-instruct |
+| 49 | `ai-api.cc` | ¥2.173 | $0.325 / $0.08125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
+| 50 | `infai.cc` | ¥2.173 | $0.325 / $0.08125 | 6.68752 | Self-Deployed-2 | llama-3.2-1b-instruct |
 
-> 另有 32 站未列出。
+> 另有 34 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

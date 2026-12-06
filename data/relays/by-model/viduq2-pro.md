@@ -1,6 +1,6 @@
 # viduq2-pro
 
-> 139 站提供 · 正常价 127 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.008851**/次（74 站公开充值价） · 推算，未对账
+> 141 站提供 · 正常价 129 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.008851**/次（76 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,30 +38,30 @@
 | 26 | `gptapi.top` | ¥0.007378 | $0.00110295 | 6.68934 | Vidu-1 | viduq2-pro |
 | 27 | `moliapi.com` | ¥0.007435 | $0.00111177 | 6.68752 | Vidu-1 | viduq2-pro |
 | 28 | `layso.ai` | ¥0.007647 | $0.00764712 | 1 | Vidu-1 | viduq2-pro |
-| 29 | `ai-api.cc` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
-| 30 | `infai.cc` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
-| 31 | `sucloud.vip` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
-| 32 | `nodapi.com` | ¥0.007791 | $0.00116472 | 6.68934 | Vidu-1 | viduq2-pro |
-| 33 | `anyaigc.ai` | ¥0.007966 | $0.00119119 | 6.68752 | Vidu-1 | viduq2-pro |
-| 34 | `sheepaiplus.top` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-pro |
-| 35 | `xiguapi.icu` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-pro |
-| 36 | `fluxapi.top` | ¥0.008263 | $0.0012353 | 6.68934 | Vidu-1 | viduq2-pro |
-| 37 | `api.88api.chat` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
-| 38 | `lanbuff.app` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
-| 39 | `new.aigc2d.com` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
-| 40 | `open.clai.click` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
-| 41 | `oyy-ai.xyz` | ¥0.008854 | $0.00132354 | 6.68934 | Vidu-1 | viduq2-pro |
-| 42 | `api.videocaptioner.cn` | ¥0.009441 | $0.00141178 | 6.68752 | Vidu-1 | viduq2-pro |
-| 43 | `wodapis.com` | ¥0.009736 | $0.00145589 | 6.68752 | Vidu-1 | viduq2-pro |
-| 44 | `api.nixapi.com` | ¥0.009972 | $0.00149119 | 6.68752 | Vidu-1 | viduq2-pro |
-| 45 | `api.levogat.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-pro |
-| 46 | `aiwuje.com` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
-| 47 | `api.cursorai.art` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
-| 48 | `api.echoflowai.cc` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
-| 49 | `api.n1n.ai` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
-| 50 | `api.quickrouter.ai` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
+| 29 | `www.plusapi.cn` | ¥0.007666 | $0.00114707 | 6.68274 | Vidu-1 | viduq2-pro |
+| 30 | `ai-api.cc` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
+| 31 | `infai.cc` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
+| 32 | `sucloud.vip` | ¥0.007671 | $0.00114707 | 6.68752 | Vidu-1 | viduq2-pro |
+| 33 | `nodapi.com` | ¥0.007791 | $0.00116472 | 6.68934 | Vidu-1 | viduq2-pro |
+| 34 | `anyaigc.ai` | ¥0.007966 | $0.00119119 | 6.68752 | Vidu-1 | viduq2-pro |
+| 35 | `sheepaiplus.top` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-pro |
+| 36 | `xiguapi.icu` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-pro |
+| 37 | `fluxapi.top` | ¥0.008263 | $0.0012353 | 6.68934 | Vidu-1 | viduq2-pro |
+| 38 | `api.88api.chat` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
+| 39 | `lanbuff.app` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
+| 40 | `new.aigc2d.com` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
+| 41 | `open.clai.click` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-pro |
+| 42 | `oyy-ai.xyz` | ¥0.008854 | $0.00132354 | 6.68934 | Vidu-1 | viduq2-pro |
+| 43 | `api.videocaptioner.cn` | ¥0.009441 | $0.00141178 | 6.68752 | Vidu-1 | viduq2-pro |
+| 44 | `wodapis.com` | ¥0.009736 | $0.00145589 | 6.68752 | Vidu-1 | viduq2-pro |
+| 45 | `api.nixapi.com` | ¥0.009972 | $0.00149119 | 6.68752 | Vidu-1 | viduq2-pro |
+| 46 | `api.levogat.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-pro |
+| 47 | `apiniuma.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-pro |
+| 48 | `aiwuje.com` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
+| 49 | `api.cursorai.art` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
+| 50 | `api.echoflowai.cc` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-pro |
 
-> 另有 24 站未列出。
+> 另有 26 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

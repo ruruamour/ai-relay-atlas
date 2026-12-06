@@ -1,6 +1,6 @@
 # mj-upscale
 
-> 97 站提供 · 正常价 92 站 · 名义中位价 **$0.0441**/次 · 实付中位价 **¥0.2**/次（90 站公开充值价） · 推算，未对账
+> 99 站提供 · 正常价 94 站 · 名义中位价 **$0.0441**/次 · 实付中位价 **¥0.2**/次（92 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `open-test.xiaojingai.com` | ¥0.1825 | $0.025 | 7.3 | codex2 | mj_upscale |
 | 39 | `ciyuan.today` | ¥0.1843 | $0.0275625 | 6.68752 | MJ-3 | mj_upscale |
 | 40 | `moliapi.com` | ¥0.1858 | $0.027783 | 6.68752 | MJ-3 | mj_upscale |
-| 41 | `ai-api.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
-| 42 | `infai.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
-| 43 | `sucloud.vip` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
-| 44 | `anyaigc.ai` | ¥0.1991 | $0.0297675 | 6.68752 | MJ-3 | mj_upscale |
-| 45 | `api.annyun.cn` | ¥0.2 | $0.2 | 1 | default | mj_upscale |
-| 46 | `wolfai.top` | ¥0.2 | $0.1 | 2 | default | mj_upscale |
-| 47 | `sheepaiplus.top` | ¥0.2064 | $0.03087 | 6.68752 | MJ-3 | mj_upscale |
-| 48 | `xiguapi.icu` | ¥0.2064 | $0.03087 | 6.68752 | MJ-3 | mj_upscale |
-| 49 | `api.88api.chat` | ¥0.2212 | $0.033075 | 6.68752 | MJ-3 | mj_upscale |
-| 50 | `lanbuff.app` | ¥0.2212 | $0.033075 | 6.68752 | MJ-3 | mj_upscale |
+| 41 | `www.plusapi.cn` | ¥0.1916 | $0.028665 | 6.68274 | MJ-3 | mj_upscale |
+| 42 | `ai-api.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
+| 43 | `infai.cc` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
+| 44 | `sucloud.vip` | ¥0.1917 | $0.028665 | 6.68752 | MJ-3 | mj_upscale |
+| 45 | `anyaigc.ai` | ¥0.1991 | $0.0297675 | 6.68752 | MJ-3 | mj_upscale |
+| 46 | `api.annyun.cn` | ¥0.2 | $0.2 | 1 | default | mj_upscale |
+| 47 | `wolfai.top` | ¥0.2 | $0.1 | 2 | default | mj_upscale |
+| 48 | `sheepaiplus.top` | ¥0.2064 | $0.03087 | 6.68752 | MJ-3 | mj_upscale |
+| 49 | `xiguapi.icu` | ¥0.2064 | $0.03087 | 6.68752 | MJ-3 | mj_upscale |
+| 50 | `api.88api.chat` | ¥0.2212 | $0.033075 | 6.68752 | MJ-3 | mj_upscale |
 
-> 另有 40 站未列出。
+> 另有 42 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

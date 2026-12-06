@@ -1,6 +1,6 @@
 # aigc-video-hailuo
 
-> 61 站提供 · 正常价 61 站 · 名义中位价 **$0.01188**/次 · 实付中位价 **¥0.07824**/次（61 站公开充值价） · 推算，未对账
+> 63 站提供 · 正常价 63 站 · 名义中位价 **$0.01188**/次 · 实付中位价 **¥0.07824**/次（63 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,28 +38,28 @@
 | 26 | `makerend.com` | ¥0.07523 | $0.01125 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
 | 27 | `gptapi.top` | ¥0.07526 | $0.01125 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
 | 28 | `moliapi.com` | ¥0.07584 | $0.01134 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 29 | `ai-api.cc` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 30 | `infai.cc` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 31 | `sucloud.vip` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 32 | `nodapi.com` | ¥0.07947 | $0.01188 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
-| 33 | `anyaigc.ai` | ¥0.08125 | $0.01215 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 34 | `sheepaiplus.top` | ¥0.08426 | $0.0126 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 35 | `xiguapi.icu` | ¥0.08426 | $0.0126 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 36 | `fluxapi.top` | ¥0.08429 | $0.0126 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
-| 37 | `api.88api.chat` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 38 | `lanbuff.app` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 39 | `new.aigc2d.com` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 40 | `open.clai.click` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 41 | `oyy-ai.xyz` | ¥0.09031 | $0.0135 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
-| 42 | `api.videocaptioner.cn` | ¥0.0963 | $0.0144 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 43 | `wodapis.com` | ¥0.09931 | $0.01485 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 44 | `api.nixapi.com` | ¥0.1017 | $0.01521 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 45 | `api.levogat.com` | ¥0.1203 | $0.018 | 6.68274 | Aigc-Video-1 | aigc-video-hailuo |
-| 46 | `aiwuje.com` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 47 | `api.cursorai.art` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 48 | `api.echoflowai.cc` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 49 | `api.n1n.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
-| 50 | `api.quickrouter.ai` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 29 | `www.plusapi.cn` | ¥0.07819 | $0.0117 | 6.68274 | Aigc-Video-1 | aigc-video-hailuo |
+| 30 | `ai-api.cc` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 31 | `infai.cc` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 32 | `sucloud.vip` | ¥0.07824 | $0.0117 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 33 | `nodapi.com` | ¥0.07947 | $0.01188 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
+| 34 | `anyaigc.ai` | ¥0.08125 | $0.01215 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 35 | `sheepaiplus.top` | ¥0.08426 | $0.0126 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 36 | `xiguapi.icu` | ¥0.08426 | $0.0126 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 37 | `fluxapi.top` | ¥0.08429 | $0.0126 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
+| 38 | `api.88api.chat` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 39 | `lanbuff.app` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 40 | `new.aigc2d.com` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 41 | `open.clai.click` | ¥0.09028 | $0.0135 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 42 | `oyy-ai.xyz` | ¥0.09031 | $0.0135 | 6.68934 | Aigc-Video-1 | aigc-video-hailuo |
+| 43 | `api.videocaptioner.cn` | ¥0.0963 | $0.0144 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 44 | `wodapis.com` | ¥0.09931 | $0.01485 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 45 | `api.nixapi.com` | ¥0.1017 | $0.01521 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 46 | `api.levogat.com` | ¥0.1203 | $0.018 | 6.68274 | Aigc-Video-1 | aigc-video-hailuo |
+| 47 | `apiniuma.com` | ¥0.1203 | $0.018 | 6.68274 | Aigc-Video-1 | aigc-video-hailuo |
+| 48 | `aiwuje.com` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 49 | `api.cursorai.art` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
+| 50 | `api.echoflowai.cc` | ¥0.1204 | $0.018 | 6.68752 | Aigc-Video-1 | aigc-video-hailuo |
 
-> 另有 11 站未列出。
+> 另有 13 站未列出。
 

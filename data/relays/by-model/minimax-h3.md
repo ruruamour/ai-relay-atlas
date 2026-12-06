@@ -1,6 +1,6 @@
 # minimax-h3
 
-> 329 站提供 · 正常价 189 站 · 名义中位价 **$0.105156**/次 · 实付中位价 **¥0.2**/次（173 站公开充值价） · 推算，未对账
+> 331 站提供 · 正常价 191 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.2**/次（175 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,28 @@
 | 28 | `gptapi.top` | ¥0.06271 | $0.009375 | 6.68934 | Hailuo-2 | MiniMax-H3 |
 | 29 | `moliapi.com` | ¥0.0632 | $0.00945 | 6.68752 | Hailuo-2 | MiniMax-H3 |
 | 30 | `api-sub.ip233.com` | ¥0.065 | $0.065 | 1 | default | minimax-h3 |
-| 31 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 32 | `infai.cc` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 33 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 34 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Hailuo-2 | MiniMax-H3 |
-| 35 | `api.e6t.cn` | ¥0.07 | $0.07 | 1 | Video | minimax-h3 |
-| 36 | `pay.magic666.top` | ¥0.07 | $0.07 | 1 | default | MiniMax-H3 |
-| 37 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 38 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 39 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Hailuo-2 | MiniMax-H3 |
-| 40 | `allrouter.ai` | ¥0.074 | $0.074 | 1 | default | MiniMax-H3 |
-| 41 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 42 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 43 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 44 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 45 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Hailuo-2 | MiniMax-H3 |
-| 46 | `api.aiyxgaw.com` | ¥0.08 | $0.0109589 | 7.3 | 批量 | minimax-h3 |
-| 47 | `api.memeapi.top` | ¥0.08 | $0.08 | 1 | MiniMax-H3 | MiniMax-H3 |
-| 48 | `api.shisuanai.com` | ¥0.08 | $0.08 | 1 | 视频 | minimax-h3 |
-| 49 | `api.xtokenmirror.com` | ¥0.08 | $0.08 | 1 | default | MiniMax-H3 |
-| 50 | `api.videocaptioner.cn` | ¥0.08025 | $0.012 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 31 | `www.plusapi.cn` | ¥0.06516 | $0.00975 | 6.68274 | Hailuo-2 | MiniMax-H3 |
+| 32 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 33 | `infai.cc` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 34 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 35 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Hailuo-2 | MiniMax-H3 |
+| 36 | `api.e6t.cn` | ¥0.07 | $0.07 | 1 | Video | minimax-h3 |
+| 37 | `pay.magic666.top` | ¥0.07 | $0.07 | 1 | default | MiniMax-H3 |
+| 38 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 39 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 40 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Hailuo-2 | MiniMax-H3 |
+| 41 | `allrouter.ai` | ¥0.074 | $0.074 | 1 | default | MiniMax-H3 |
+| 42 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 43 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 44 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 45 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 46 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Hailuo-2 | MiniMax-H3 |
+| 47 | `api.aiyxgaw.com` | ¥0.08 | $0.0109589 | 7.3 | 批量 | minimax-h3 |
+| 48 | `api.memeapi.top` | ¥0.08 | $0.08 | 1 | MiniMax-H3 | MiniMax-H3 |
+| 49 | `api.shisuanai.com` | ¥0.08 | $0.08 | 1 | 视频 | minimax-h3 |
+| 50 | `api.xtokenmirror.com` | ¥0.08 | $0.08 | 1 | default | MiniMax-H3 |
 
-> 另有 123 站未列出。
+> 另有 125 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

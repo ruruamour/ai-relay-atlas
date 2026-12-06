@@ -1,6 +1,6 @@
 # glm-4-airx
 
-> 153 站提供 · 正常价 97 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2063**/1M 输入（94 站公开充值价） · 推算，未对账
+> 155 站提供 · 正常价 99 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2063**/1M 输入（96 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -39,29 +39,29 @@
 | 27 | `makerend.com` | ¥0.1329 | $0.019875 / $0.0795 | 6.68752 | Self-Deployed-1 | glm-4-airx |
 | 28 | `gptapi.top` | ¥0.133 | $0.019875 / $0.0795 | 6.68934 | Self-Deployed-1 | glm-4-airx |
 | 29 | `moliapi.com` | ¥0.134 | $0.020034 / $0.080136 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 30 | `ai-api.cc` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 31 | `sucloud.vip` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 32 | `nodapi.com` | ¥0.1404 | $0.020988 / $0.083952 | 6.68934 | Self-Deployed-1 | glm-4-airx |
-| 33 | `anyaigc.ai` | ¥0.1425 | $0.021306 / $0.085224 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 34 | `sheepaiplus.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 35 | `xiguapi.icu` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 36 | `fluxapi.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68934 | Self-Deployed-1 | glm-4-airx |
-| 37 | `api.88api.chat` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 38 | `lanbuff.app` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 39 | `new.aigc2d.com` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 40 | `open.clai.click` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 41 | `oyy-ai.xyz` | ¥0.1595 | $0.02385 / $0.0954 | 6.68934 | Self-Deployed-1 | glm-4-airx |
-| 42 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 43 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 44 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 45 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 46 | `api.xgapi.top` | ¥0.2 | $0.2 / $0.6 | 1 | default | glm-4-airx |
-| 47 | `proaiapi.tech` | ¥0.2 | $0.2 / $1.2 | 1 | default | glm-4-airx |
-| 48 | `api.levogat.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
-| 49 | `aiwuje.com` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 50 | `api.cursorai.art` | ¥0.2127 | $0.0318 / $0.1272 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 30 | `www.plusapi.cn` | ¥0.1381 | $0.02067 / $0.08268 | 6.68274 | Self-Deployed-1 | glm-4-airx |
+| 31 | `ai-api.cc` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 32 | `sucloud.vip` | ¥0.1382 | $0.02067 / $0.08268 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 33 | `nodapi.com` | ¥0.1404 | $0.020988 / $0.083952 | 6.68934 | Self-Deployed-1 | glm-4-airx |
+| 34 | `anyaigc.ai` | ¥0.1425 | $0.021306 / $0.085224 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 35 | `sheepaiplus.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 36 | `xiguapi.icu` | ¥0.1489 | $0.02226 / $0.08904 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 37 | `fluxapi.top` | ¥0.1489 | $0.02226 / $0.08904 | 6.68934 | Self-Deployed-1 | glm-4-airx |
+| 38 | `api.88api.chat` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 39 | `lanbuff.app` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 40 | `new.aigc2d.com` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 41 | `open.clai.click` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 42 | `oyy-ai.xyz` | ¥0.1595 | $0.02385 / $0.0954 | 6.68934 | Self-Deployed-1 | glm-4-airx |
+| 43 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 44 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 45 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 46 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 47 | `api.xgapi.top` | ¥0.2 | $0.2 / $0.6 | 1 | default | glm-4-airx |
+| 48 | `proaiapi.tech` | ¥0.2 | $0.2 / $1.2 | 1 | default | glm-4-airx |
+| 49 | `api.levogat.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
+| 50 | `apiniuma.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
 
-> 另有 44 站未列出。
+> 另有 46 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # kimi-k2.6
 
-> 744 站提供 · 正常价 581 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（413 站公开充值价） · 推算，未对账
+> 747 站提供 · 正常价 584 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（415 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `tokenflux.cloud` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
 | 50 | `tokens1688.cn` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
 
-> 另有 363 站未列出。
+> 另有 365 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -105,19 +105,19 @@
 | 36 | `api.chuangxiangai.asia` | $0.6678 / $2.7727 | kimi 0.07x | 0.7 | kimi-k2.6 |
 | 37 | `officesai.top` | $0.75 / $3 | 基础普及通道 | 0.15 | kimi-k2.6 |
 | 38 | `luckyapi.online` | $0.76 / $3.2 | LuckyAPI | 0.8 | kimi-k2.6 |
-| 39 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.6 |
-| 40 | `maxapi.tech` | $0.95 / $4 | Default | 1 | moonshotai/kimi-k2.6 |
-| 41 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.6 |
-| 42 | `8888.name` | $0.954 / $3.961 | 国模 | 1 | kimi-k2.6 |
-| 43 | `api.clawhud.com` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
-| 44 | `inferaichat.com` | $0.954 / $3.961 | auto分组 | 1 | kimi-k2.6 |
-| 45 | `joyda.store` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
-| 46 | `sub2api.hyl2api.com` | $0.954 / $3.961 | Az-K3 (AZ) | 1 | kimi-k2.6 |
-| 47 | `xclaude.cn` | $0.954 / $3.961 | kimi-按量计费 | 1 | kimi-k2.6 |
-| 48 | `88.scxai.top` | $0.975 / $4.05 | 创世の鑫元 | 0.15 | kimi-k2.6 |
-| 49 | `api.123uq.com` | $0.975 / $4.05 | 国产模型 | 0.15 | kimi-k2.6 |
-| 50 | `mzeapi.top` | $0.975 / $4.05 | 国模-【KIMI】 | 0.15 | kimi-k2.6 |
+| 39 | `redapi.vip` | $0.78 / $3.24 | 国模按量分组 | 0.12 | kimi-k2.6 |
+| 40 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.6 |
+| 41 | `maxapi.tech` | $0.95 / $4 | Default | 1 | moonshotai/kimi-k2.6 |
+| 42 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.6 |
+| 43 | `8888.name` | $0.954 / $3.961 | 国模 | 1 | kimi-k2.6 |
+| 44 | `api.clawhud.com` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
+| 45 | `inferaichat.com` | $0.954 / $3.961 | auto分组 | 1 | kimi-k2.6 |
+| 46 | `joyda.store` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
+| 47 | `sub2api.hyl2api.com` | $0.954 / $3.961 | Az-K3 (AZ) | 1 | kimi-k2.6 |
+| 48 | `xclaude.cn` | $0.954 / $3.961 | kimi-按量计费 | 1 | kimi-k2.6 |
+| 49 | `88.scxai.top` | $0.975 / $4.05 | 创世の鑫元 | 0.15 | kimi-k2.6 |
+| 50 | `api.123uq.com` | $0.975 / $4.05 | 国产模型 | 0.15 | kimi-k2.6 |
 
-> 另有 118 站未列出。
+> 另有 119 站未列出。
 
 > 163 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

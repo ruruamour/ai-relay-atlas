@@ -1,6 +1,6 @@
 # doubao-seed-2-0-code-preview
 
-> 182 站提供 · 正常价 147 站 · 名义中位价 **$1.28**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（93 站公开充值价） · 推算，未对账
+> 184 站提供 · 正常价 149 站 · 名义中位价 **$0.80625**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（95 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `makerend.com` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 41 | `gptapi.top` | ¥3.01 | $0.45 / $2.25 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 42 | `moliapi.com` | ¥3.033 | $0.4536 / $2.268 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 43 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 44 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 45 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 46 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 47 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
-| 48 | `proaiapi.tech` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
-| 49 | `ssvip.dmxapi.com` | ¥3.2 | $0.43836 / $2.1918 | 7.3 | default | doubao-seed-2-0-code-preview-260215 |
-| 50 | `anyaigc.ai` | ¥3.25 | $0.486 / $2.43 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 43 | `www.plusapi.cn` | ¥3.128 | $0.468 / $2.34 | 6.68274 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 44 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 45 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 46 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 47 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 48 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
+| 49 | `proaiapi.tech` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
+| 50 | `ssvip.dmxapi.com` | ¥3.2 | $0.43836 / $2.1918 | 7.3 | default | doubao-seed-2-0-code-preview-260215 |
 
-> 另有 43 站未列出。
+> 另有 45 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # qwen4-max
 
-> 99 站提供 · 正常价 59 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥8.276**/1M 输入（57 站公开充值价） · 推算，未对账
+> 102 站提供 · 正常价 62 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥8.276**/1M 输入（59 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,44 +30,45 @@
 | 18 | `8stoken.com` | ¥6 | $6 / $18 | 1 | 国产模型聚合专区 | qwen4-max |
 | 19 | `api.zyai.online` | ¥6 | $6 / $18 | 1 | AaLI | qwen4-max |
 | 20 | `jiujiuapi.com` | ¥6.5 | $6.5 / $19.5 | 1 | Qwen | qwen4-max |
-| 21 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | qwen4-max |
-| 22 | `hk.hbapis.com` | ¥7 | $1.02941 / $3.08823 | 6.8 | Ali-Top | qwen4-max |
-| 23 | `xinglianapi.com` | ¥7 | $7 / $21 | 1 | qwen | qwen4-max |
-| 24 | `openlux.zhongzhuan.chat` | ¥7.523 | $1.125 / $3.375 | 6.68752 | Alibaba-2 | qwen4-max |
-| 25 | `beeroute.ai` | ¥7.9 | $7.9 / $23.7 | 1 | CN-Model-Special​ | qwen4-max |
-| 26 | `xa.infra.apigw-prod-hmirz2dd.lingyaai.cn` | ¥7.9 | $7.9 / $23.7 | 1 | CN-Model-Special​ | qwen4-max |
-| 27 | `api.zcloudapi.com` | ¥8 | $1.09589 / $3.28767 | 7.3 | rg_f523a468da2f4113aef961448bb04797 | qwen4-max |
-| 28 | `4sapi.com` | ¥8 | $8 / $24 | 1 | 国产全模型 | qwen4-max |
-| 29 | `tiantoken.cn` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
-| 30 | `token.kkdmx.com` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
-| 31 | `www.vectronode.com` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
-| 32 | `www.xiaoruiera.top` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
-| 33 | `yunwu.org` | ¥8.426 | $1.26 / $3.78 | 6.68752 | Alibaba-2 | qwen4-max |
-| 34 | `www.openseer.ai` | ¥8.5 | $8.5 / $25.5 | 1 | Qwen官方直采-New (官转) | qwen4-max |
-| 35 | `v2.cloudmist.cloud` | ¥8.652 | $1.29375 / $3.88125 | 6.68752 | Alibaba-2 | qwen4-max |
-| 36 | `newapi.xueai.me` | ¥9.103 | $1.36125 / $4.08375 | 6.68752 | Alibaba-2 | qwen4-max |
-| 37 | `moliapi.com` | ¥9.48 | $1.4175 / $4.2525 | 6.68752 | Alibaba-2 | qwen4-max |
-| 38 | `synthapi.cloud` | ¥9.5 | $1.30137 / $3.90411 | 7.3 | default | qwen4-max |
-| 39 | `sucloud.vip` | ¥9.78 | $1.4625 / $4.3875 | 6.68752 | Alibaba-2 | qwen4-max |
-| 40 | `api.apiyi.com` | ¥9.975 | $1.425 / $4.275 | 7 | ClaudeCode | qwen4-max |
-| 41 | `ai-model.chinaz.net` | ¥10 | $1.36986 / $4.10959 | 7.3 | default | qwen4-max |
-| 42 | `zjrua.top` | ¥10 | $1.36986 / $4.10959 | 7.3 | svip | qwen4-max |
-| 43 | `api.laozhang.ai` | ¥10 | $1.42857 / $4.28571 | 7 | default | qwen4-max |
-| 44 | `zx1.deepwl.net` | ¥10 | $10 / $30 | 1 | Qwen-云厂商 | qwen4-max |
-| 45 | `api.levogat.com` | ¥10.02 | $1.5 / $4.5 | 6.68274 | Self-Deployed-2 | qwen4-max |
-| 46 | `api.tokenrouter.com` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen/qwen-4-max |
-| 47 | `tokeness.io` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen4-max |
-| 48 | `sheepaiplus.top` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
-| 49 | `xiguapi.icu` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
-| 50 | `api.kkdmx.com` | ¥10.8 | $10.8 / $31.8 | 1 | default | qwen4-max |
+| 21 | `www.plusapi.cn` | ¥6.516 | $0.975 / $2.925 | 6.68274 | Self-Deployed-2 | qwen4-max |
+| 22 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | qwen4-max |
+| 23 | `hk.hbapis.com` | ¥7 | $1.02941 / $3.08823 | 6.8 | Ali-Top | qwen4-max |
+| 24 | `xinglianapi.com` | ¥7 | $7 / $21 | 1 | qwen | qwen4-max |
+| 25 | `openlux.zhongzhuan.chat` | ¥7.523 | $1.125 / $3.375 | 6.68752 | Alibaba-2 | qwen4-max |
+| 26 | `beeroute.ai` | ¥7.9 | $7.9 / $23.7 | 1 | CN-Model-Special​ | qwen4-max |
+| 27 | `xa.infra.apigw-prod-hmirz2dd.lingyaai.cn` | ¥7.9 | $7.9 / $23.7 | 1 | CN-Model-Special​ | qwen4-max |
+| 28 | `api.zcloudapi.com` | ¥8 | $1.09589 / $3.28767 | 7.3 | rg_f523a468da2f4113aef961448bb04797 | qwen4-max |
+| 29 | `4sapi.com` | ¥8 | $8 / $24 | 1 | 国产全模型 | qwen4-max |
+| 30 | `tiantoken.cn` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
+| 31 | `token.kkdmx.com` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
+| 32 | `www.vectronode.com` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
+| 33 | `www.xiaoruiera.top` | ¥8.276 | $1.2375 / $3.7125 | 6.68752 | Alibaba-2 | qwen4-max |
+| 34 | `yunwu.org` | ¥8.426 | $1.26 / $3.78 | 6.68752 | Alibaba-2 | qwen4-max |
+| 35 | `www.openseer.ai` | ¥8.5 | $8.5 / $25.5 | 1 | Qwen官方直采-New (官转) | qwen4-max |
+| 36 | `v2.cloudmist.cloud` | ¥8.652 | $1.29375 / $3.88125 | 6.68752 | Alibaba-2 | qwen4-max |
+| 37 | `newapi.xueai.me` | ¥9.103 | $1.36125 / $4.08375 | 6.68752 | Alibaba-2 | qwen4-max |
+| 38 | `moliapi.com` | ¥9.48 | $1.4175 / $4.2525 | 6.68752 | Alibaba-2 | qwen4-max |
+| 39 | `synthapi.cloud` | ¥9.5 | $1.30137 / $3.90411 | 7.3 | default | qwen4-max |
+| 40 | `sucloud.vip` | ¥9.78 | $1.4625 / $4.3875 | 6.68752 | Alibaba-2 | qwen4-max |
+| 41 | `api.apiyi.com` | ¥9.975 | $1.425 / $4.275 | 7 | ClaudeCode | qwen4-max |
+| 42 | `ai-model.chinaz.net` | ¥10 | $1.36986 / $4.10959 | 7.3 | default | qwen4-max |
+| 43 | `zjrua.top` | ¥10 | $1.36986 / $4.10959 | 7.3 | svip | qwen4-max |
+| 44 | `api.laozhang.ai` | ¥10 | $1.42857 / $4.28571 | 7 | default | qwen4-max |
+| 45 | `zx1.deepwl.net` | ¥10 | $10 / $30 | 1 | Qwen-云厂商 | qwen4-max |
+| 46 | `api.levogat.com` | ¥10.02 | $1.5 / $4.5 | 6.68274 | Self-Deployed-2 | qwen4-max |
+| 47 | `apiniuma.com` | ¥10.02 | $1.5 / $4.5 | 6.68274 | Self-Deployed-2 | qwen4-max |
+| 48 | `api.tokenrouter.com` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen/qwen-4-max |
+| 49 | `tokeness.io` | ¥10.5 | $1.5 / $4.5 | 7 | default | qwen4-max |
+| 50 | `sheepaiplus.top` | ¥10.53 | $1.575 / $4.725 | 6.68752 | Alibaba-2 | qwen4-max |
 
-> 另有 7 站未列出。
+> 另有 9 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `wahaapi.top` | $1.2 / $3.6 | 国模-自营 | 0.12 | qwen4-max |
-| 2 | `api.lmuai.ai` | $8 / $24 | 阿里Qwen(Anthropic协议) | 0.8 | qwen4-max |
+| 1 | `redapi.vip` | $0.315 / $0.945 | Qwen【满血-阿里渠道】 | 0.21 | qwen4-max |
+| 2 | `wahaapi.top` | $1.2 / $3.6 | 国模-自营 | 0.12 | qwen4-max |
+| 3 | `api.lmuai.ai` | $8 / $24 | 阿里Qwen(Anthropic协议) | 0.8 | qwen4-max |
 
 > 40 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

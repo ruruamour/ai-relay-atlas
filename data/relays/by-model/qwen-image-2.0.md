@@ -1,6 +1,6 @@
 # qwen-image-2.0
 
-> 174 站提供 · 正常价 152 站 · 名义中位价 **$0.0922275**/次 · 实付中位价 **¥0.19**/次（97 站公开充值价） · 推算，未对账
+> 176 站提供 · 正常价 154 站 · 名义中位价 **$0.0682275**/次 · 实付中位价 **¥0.19**/次（99 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `makerend.com` | ¥0.1598 | $0.0238973 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 | 33 | `gptapi.top` | ¥0.1599 | $0.0238973 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 | 34 | `moliapi.com` | ¥0.1611 | $0.0240884 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 35 | `ai-api.cc` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 36 | `infai.cc` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 37 | `sucloud.vip` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 38 | `synthapi.asia` | ¥0.1679 | $0.023 | 7.3 | 视频模型聚合 | qwen-image-2.0 |
-| 39 | `nodapi.com` | ¥0.1688 | $0.0252355 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 40 | `layso.ai` | ¥0.1721 | $0.17206 | 1 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 41 | `anyaigc.ai` | ¥0.1726 | $0.025809 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 42 | `sheepaiplus.top` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 43 | `xiguapi.icu` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 44 | `fluxapi.top` | ¥0.179 | $0.0267649 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 45 | `api.ifopen.ai` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
-| 46 | `api.wanapis.com` | ¥0.182 | $0.182 | 1 | default | qwen-image-2.0 |
-| 47 | `api2.aigcbest.top` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
-| 48 | `open.cherryin.ai` | ¥0.1858 | $0.0273973 | 6.78 | default | qwen/qwen-image-2.0 |
-| 49 | `synthapi.cloud` | ¥0.19 | $0.0260274 | 7.3 | default | qwen-image-2.0 |
-| 50 | `api.88api.chat` | ¥0.1918 | $0.0286767 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 35 | `www.plusapi.cn` | ¥0.1661 | $0.0248531 | 6.68274 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 36 | `ai-api.cc` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 37 | `infai.cc` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 38 | `sucloud.vip` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 39 | `synthapi.asia` | ¥0.1679 | $0.023 | 7.3 | 视频模型聚合 | qwen-image-2.0 |
+| 40 | `nodapi.com` | ¥0.1688 | $0.0252355 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 41 | `layso.ai` | ¥0.1721 | $0.17206 | 1 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 42 | `anyaigc.ai` | ¥0.1726 | $0.025809 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 43 | `sheepaiplus.top` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 44 | `xiguapi.icu` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 45 | `fluxapi.top` | ¥0.179 | $0.0267649 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 46 | `api.ifopen.ai` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
+| 47 | `api.wanapis.com` | ¥0.182 | $0.182 | 1 | default | qwen-image-2.0 |
+| 48 | `api2.aigcbest.top` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
+| 49 | `open.cherryin.ai` | ¥0.1858 | $0.0273973 | 6.78 | default | qwen/qwen-image-2.0 |
+| 50 | `synthapi.cloud` | ¥0.19 | $0.0260274 | 7.3 | default | qwen-image-2.0 |
 
-> 另有 47 站未列出。
+> 另有 49 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

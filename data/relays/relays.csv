@@ -14,6 +14,7 @@ domain,api_host,name,system,version,topup_cny_per_usd,discovered_via,veridrop_sc
 1024token.club,,1024Token,Sub2API,0.2.19,,veridrop,,0,,3,,200,8285,2026-11-19,,,,
 118.ink,,118 API,Sub2API,0.2.19,7.3,veridrop,,0,,4,,200,3874,2026-11-19,,,,
 118api.cn,,,New-API,,,veridrop,88,125,openai/claude/gemini/grok/deepseek,1,,200,518,2026-11-19,,,,
+11book.ai,api.11book.ai,11book,New-API,,,directory,,33,openai/claude,0,,200,507,2026-12-06,,1sh1ro 名单；官网及文档说明提供 OpenAI/Anthropic 兼容多模型按量 API（api.11book.ai/v1），公开 /api/pricing 列出 33 个模型,0,Y
 123ai.ai-wx.cn,joyoai.ai-wx.cn,AIX API,New-API,v0.12.6,1,veridrop,,104,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/media/other,9,,200,549,2026-11-19,,,,
 123api.ai,www.123api.ai,123API.AI,New-API,v1.0.0-rc.25,7.3,scan,,3,qwen/glm,1,,200,1356,2026-11-19,,,,
 123api.co,,BossAPI,New-API,v1.0.0-rc.48,1,veridrop,,168,openai/claude/gemini/other,0,,200,1318,2026-11-19,,,,
@@ -1861,6 +1862,7 @@ apimux.app,,apimux,New-API,,7.3,scan,,29,claude/other,1,,200,7259,2026-11-19,,,,
 apimux.cc,,Api Mux,Sub2API,0.2.23,,scan,,0,,0,,200,2807,2026-11-19,,,,
 apinebula.ai,codex.apinebula.com,Nebula API,New-API,,1,veridrop,84,53,openai/claude/gemini/grok/glm/kimi,9,B062,200,623,2026-11-19,,,,
 apinexus.dpdns.org,,,New-API,v0.0.0-redemption-limit5-20261113-r3,,veridrop,,25,openai/claude/deepseek,0,,200,3439,2026-11-19,,,,
+apiniuma.com,,"超稳API (API牛马) - 满血AI模型,绝不降智",New-API,20261205-215545,6.68274,directory,,290,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,,200,1262,2026-12-06,,,0,Y
 apinode.ltd,,APINode,Sub2API,main,,veridrop,,0,,0,,200,1050,2026-11-19,,,,
 apiok.cc,,APIOK,New-API,v1.0.0-rc.44,1,github-list,,55,openai/claude/gemini/grok/kimi/doubao/other,1,,200,3873,2026-11-19,,,,
 apiok.me,,APIOK.ME,New-API,v1.0.0-rc.5,1,scan,,4,openai,0,,200,7086,2026-11-19,,,,
@@ -2791,6 +2793,7 @@ hrouter.net,,HRouter,Sub2API,0.2.15-h.13,,veridrop,,22,openai/claude,1,,403,2593
 hs.ai.easyart.cc,,HS-ModelHub,New-API,v0.0.0,1,scan,,10,doubao/media,0,,200,277,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 huablog.org,huablog.xyz,Vector,New-API,v1.0.0-rc.47+huablog.20261028,1,veridrop,,169,openai/claude/gemini/grok/mimo/deepseek/glm/kimi/doubao/hunyuan/other,5,,200,4139,2026-11-19,,,,
 huanling.cc,www.huanling.cc,幻灵 API,New-API,1.0.26,7.3,scan,,169,openai/claude/gemini/grok/deepseek/glm/kimi/minimax/other,2,B080,200,4444,2026-11-19,,,,
+huanvel.com,api.huanvel.com,huanvel · Claude拼车 / Codex拼车,Sub2API,0.2.43,,directory,,28,openai/claude/gemini/grok/other,0,,200,462,2026-12-06,,,0,Y
 huanyuf.top,api.huanyuf.top,寰宇智连,Sub2API,0.2.19,,veridrop,,57,openai/claude/grok/deepseek/glm/kimi,1,,200,3872,2026-11-19,,,,
 hub.ccttt99.com,,青蛙中转,Sub2API,0.2.21-plus.5,,veridrop,,0,,0,,200,1211,2026-11-19,,,,
 hub.comptc.com,,Sy,Sub2API,0.2.16,,veridrop,,0,,0,,200,3971,2026-11-19,,,,
@@ -3156,6 +3159,7 @@ manyou.ink,,ManyouAPI,New-API/One-API,manyou-20260918-selector,7.3,veridrop,,0,,
 maoapis.com,,猫猫API,Sub2API,0.2.17,,veridrop,,25,openai/claude/grok/deepseek/glm/kimi/other,0,,403,6944,2026-11-19,,,,
 maolaoapi.com,cnapi.maolaoapi.com,MaoLaoAPI,New-API,v1.0.0-rc.10.1.10.370-localefix.1,1.03,veridrop,,38,openai/claude/gemini/grok/deepseek/glm/kimi/other,2,,200,1324,2026-11-19,,,,
 mario.sandbox.dogrouter.ai,,Dog Router,New-API,635d8d0bb,7.3,scan,,10,openai/qwen/media/other,0,,200,7853,2026-11-19,,,,
+martllm.com,api.martllm.com,MartLLM,,,,directory,,0,,0,,200,831,2026-12-06,,1sh1ro 名单；官网、/llm-api-pricing（276 模型）及 /docs 说明提供 OpenAI/Anthropic 兼容多模态 API 市场（api.martllm.com/v1），另公开 /api/v1/public/prices 只读报价 JSON；未接入标准中转接口，本次未采集报价,0,Y
 matrix.000328.xyz,,,Sub2API,,,veridrop,,1,grok,0,,,,2026-11-19,,,,
 max.ai-zjl.cc,,织境,Sub2API,0.2.23-zjl.1118,,veridrop,,0,,0,,200,6566,2026-11-19,,,,
 max.openai365.top,,美团团 API,New-API,,7.3,veridrop,77,422,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/media/other,0,,200,1450,2026-11-19,,,,
@@ -3743,6 +3747,7 @@ rambai.online,,RambAI,New-API,,1,veridrop,,26,openai/mimo/deepseek/glm,1,,200,27
 rapidapi.cc,direct.rapidapi.cc,RapidApi,Sub2API,0.2.23,,veridrop,,86,openai/gemini/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/other,2,,200,1142,2026-11-19,,,,
 rayplus.site,,Yiyong AI,Sub2API,2.22.0,,veridrop,,0,,0,,200,1992,2026-11-19,,,,
 realmrouter.cn,,RealmRouter,New-API,,6.78,github-list,,7,deepseek/glm/kimi/doubao,0,,200,58,2026-11-19,,,,
+redapi.vip,,红联 API,Sub2API,2.27.0,,directory,,124,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,,200,342,2026-12-06,,,0,Y
 redumbrellacloudlink.himscp.top,,伞云智联,New-API,v1.0.0-rc.51,1,veridrop,50,86,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/llama/other,0,,200,685,2026-11-19,,,,
 rehdasu.cn,,OpenRouter ICU,Sub2API,0.2.23,,veridrop,,0,,1,,200,1144,2026-11-19,,,,
 relay.fast,,relay.fast,New-API,,1,veridrop,,82,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,B093,200,3274,2026-11-19,,,,
@@ -3758,6 +3763,7 @@ relaydance.com,,Relaydance,New-API,,6.8,github-list,,52,openai/claude/grok/douba
 relaynest.top,,RelayNest,Sub2API,0.2.17,,veridrop,,0,,1,,200,6999,2026-11-19,,,,
 relayrax.com,test.relayrax.com,Relayrax,New-API,weekly-checkin-a855690,1,veridrop,96,59,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/other,2,,200,2104,2026-11-19,,,,
 relayrouter.io,,RelayRouter,Sub2API,0.2.23,,scan,,0,,0,,200,867,2026-11-19,,,,
+relayswitch.io,api.relayswitch.io,RelaySwitch,,,,directory,,0,,0,,200,185,2026-12-06,,API中转站；官网、/models（481 模型）及 /docs 说明提供 OpenAI 与 Anthropic 兼容代理（api.relayswitch.io/v1），覆盖 Claude、DeepSeek、Gemini、Grok、GLM 等多厂商；本次未采集报价,0,Y
 remix.codes,,RemixCode,New-API/One-API,v1.0.0-rc.31,1,veridrop,,0,,2,,,,2026-11-19,,,,
 renai.uno,,RenRen AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,12658,2026-11-19,,,,
 reverix.ai,www.reverix.cloud,空想云,New-API,0.2.4,1,veridrop,,31,openai/claude/grok/deepseek/qwen/glm/kimi,16,,200,986,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
@@ -4398,6 +4404,7 @@ vibe.supai.app,,空白AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,1522,2026-11-19,,,,
 vibeai.tech,,VibeAI,Sub2API,0.2.23-VibeAI-subfix.3,,veridrop,,0,,0,,200,6723,2026-11-19,,,,
 vibeapi.cc,,VibeAPI,New-API,Release-v1.4.3,1,veridrop,,39,openai/claude/gemini/deepseek/kimi/other,0,,200,949,2026-11-19,,,,
 vibecodingapi.ai,,lionCC狮子API,New-API,0.4.35,1,github-list,,29,openai/claude/gemini,0,,200,2356,2026-11-19,,,,
+vibeloop.cc,api.vibeloop.cc,Loop.Ai,Sub2API,0.2.20,,directory,,62,openai/claude/gemini/grok/deepseek,0,,200,571,2026-12-06,,,0,Y
 vibetoken.cn,,VibeToken —— 国产大模型统一 API 平台,New-API,,,scan,,50,deepseek/qwen/glm/kimi/doubao/minimax/media/other,0,,200,307,2026-11-19,,,,
 vibetoken.top,new.vibetoken.top,Vibetoken,New-API,v0.0.0,7.3,veridrop,,3,openai/doubao,1,,200,4475,2026-11-19,,,,
 video.1route.dev,,1 Route（视频生成）,New-API,v0.0.0,1,scan,,91,gemini/grok/qwen/doubao/minimax/media/other,0,,200,7332,2026-11-19,,,,
@@ -4777,6 +4784,7 @@ www.oyy-ai.com,,佰创 · 让 AI 创造更多可能,New-API,,,veridrop,,4,grok/m
 www.packyapi.com,packyapi.ai,PackyAPI,New-API,v1.0.262,1,veridrop,82,80,openai/claude/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,3,,200,618,2026-11-19,,,,
 www.piteai.com,,PiteToken.hub,New-API,0.2.48,7.3,veridrop,,22,openai/claude/gemini/grok/deepseek,0,B029,200,2004,2026-11-19,,,,
 www.plinero.com,,Plinero API,New-API/One-API,v1.0.0-rc.49-plinero-20261117,1,veridrop,,0,,1,,200,4293,2026-11-19,,,,
+www.plusapi.cn,,千流API,New-API,20261205-215545,6.68274,directory,,290,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,,200,1082,2026-12-06,,,0,Y
 www.poke2api.com,,Poke API,Sub2API,2.428.403,,veridrop,,0,,0,,200,5850,2026-11-19,,,,
 www.pokeapi.top,,Poke API,Sub2API,2.428.403,,veridrop,,0,,0,,200,4192,2026-11-19,,,,
 www.portixapi.com,,Portix,,,,veridrop,,0,,0,,200,,2026-11-21,,目录与服务方公开页实核。首页介绍兼容 OpenAI 的统一模型接口，列出 OpenAI、Anthropic、Google 和 xAI。 本次未采集报价。,,
@@ -5125,6 +5133,7 @@ zendigikey.shop,www.zendigikey.shop,Zen API,New-API,,7.3,veridrop,,15,openai/cla
 zenmux.ai,,"ZenMux — Unified API for 100+ AI Models | Claude, GPT, Gemini",,,,veridrop,96,0,,0,,200,1356,2026-11-19,,,,
 zero.cat,,ZeroCat,New-API,v1.0.0-rc.48,1,veridrop,,68,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/hunyuan,1,,200,1574,2026-11-19,,,,
 zerocode.kaynlab.com,,ZeroCode,Sub2API,,,veridrop,,0,,0,,200,1089,2026-11-19,,,,
+zeroshell.top,,ZeroShell,New-API,,1,directory,,73,openai/claude/gemini/grok/deepseek/glm/kimi/doubao/minimax/media/other,0,,200,208,2026-12-06,,,0,Y
 zeroteamo.com,,USA-零,Sub2API,1.0.33,,veridrop,,0,,0,,200,2274,2026-11-19,,,,
 zeus.zwnorz.com,,Zeus-API,Sub2API,0.1.114,,veridrop,,0,,0,,200,4625,2026-11-19,,,,
 zeusnorun.com,,Zeus-API,Sub2API,0.1.114,,veridrop,,0,,0,,200,3433,2026-11-19,,,,

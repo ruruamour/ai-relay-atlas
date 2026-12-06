@@ -1,6 +1,6 @@
 # grok-composer
 
-> 41 站提供 · 正常价 31 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（19 站公开充值价） · 推算，未对账
+> 42 站提供 · 正常价 32 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（19 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -36,15 +36,16 @@
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-composer |
 | 2 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-composer |
-| 3 | `sub.hotapi.top` | $0.14 / $0.28 | grok heavy | 0.14 | grok-composer |
-| 4 | `api.lumenai.cc` | $0.15 / $0.3 | Grok 分组 | 0.15 | grok-composer |
-| 5 | `chat.aiprox.net` | $0.15 / $0.3 | grok | 0.15 | grok-composer |
-| 6 | `create.99ai.club` | $0.15 / $0.3 | Grok Heavy | 0.15 | grok-composer |
-| 7 | `cfjwlpro.com` | $0.2 / $0.4 | grok | 0.2 | grok-composer |
-| 8 | `llmp.cc` | $0.2 / $0.4 | SuperGrok 0.2倍率 | 0.2 | grok-composer |
-| 9 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-composer |
-| 10 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-composer |
-| 11 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | grok-composer |
-| 12 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-composer |
+| 3 | `huanvel.com` | $0.1 / $0.2 | grok | 0.1 | grok-composer |
+| 4 | `sub.hotapi.top` | $0.14 / $0.28 | grok heavy | 0.14 | grok-composer |
+| 5 | `api.lumenai.cc` | $0.15 / $0.3 | Grok 分组 | 0.15 | grok-composer |
+| 6 | `chat.aiprox.net` | $0.15 / $0.3 | grok | 0.15 | grok-composer |
+| 7 | `create.99ai.club` | $0.15 / $0.3 | Grok Heavy | 0.15 | grok-composer |
+| 8 | `cfjwlpro.com` | $0.2 / $0.4 | grok | 0.2 | grok-composer |
+| 9 | `llmp.cc` | $0.2 / $0.4 | SuperGrok 0.2倍率 | 0.2 | grok-composer |
+| 10 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-composer |
+| 11 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-composer |
+| 12 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | grok-composer |
+| 13 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-composer |
 
 > 10 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

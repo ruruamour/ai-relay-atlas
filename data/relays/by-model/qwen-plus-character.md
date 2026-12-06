@@ -1,6 +1,6 @@
 # qwen-plus-character
 
-> 122 站提供 · 正常价 122 站 · 名义中位价 **$0.55**/1M 输入 · 实付中位价 **¥2.09**/1M 输入（70 站公开充值价） · 推算，未对账
+> 124 站提供 · 正常价 124 站 · 名义中位价 **$0.55**/1M 输入 · 实付中位价 **¥2.098**/1M 输入（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `makerend.com` | ¥2.09 | $0.3125 / $0.875 | 6.68752 | Alibaba-1 | qwen-plus-character |
 | 36 | `gptapi.top` | ¥2.09 | $0.3125 / $0.875 | 6.68934 | Alibaba-1 | qwen-plus-character |
 | 37 | `moliapi.com` | ¥2.107 | $0.315 / $0.882 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 38 | `ai-api.cc` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 39 | `sucloud.vip` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 40 | `nodapi.com` | ¥2.207 | $0.33 / $0.924 | 6.68934 | Alibaba-1 | qwen-plus-character |
-| 41 | `anyaigc.ai` | ¥2.257 | $0.3375 / $0.945 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 42 | `sheepaiplus.top` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 43 | `xiguapi.icu` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 44 | `fluxapi.top` | ¥2.341 | $0.35 / $0.98 | 6.68934 | Alibaba-1 | qwen-plus-character |
-| 45 | `api.88api.chat` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 46 | `infai.cc` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 47 | `lanbuff.app` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 48 | `new.aigc2d.com` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 49 | `open.clai.click` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 50 | `oyy-ai.xyz` | ¥2.509 | $0.375 / $1.05 | 6.68934 | Alibaba-1 | qwen-plus-character |
+| 38 | `www.plusapi.cn` | ¥2.172 | $0.325 / $0.91 | 6.68274 | Alibaba-1 | qwen-plus-character |
+| 39 | `ai-api.cc` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 40 | `sucloud.vip` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 41 | `nodapi.com` | ¥2.207 | $0.33 / $0.924 | 6.68934 | Alibaba-1 | qwen-plus-character |
+| 42 | `anyaigc.ai` | ¥2.257 | $0.3375 / $0.945 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 43 | `sheepaiplus.top` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 44 | `xiguapi.icu` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 45 | `fluxapi.top` | ¥2.341 | $0.35 / $0.98 | 6.68934 | Alibaba-1 | qwen-plus-character |
+| 46 | `api.88api.chat` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 47 | `infai.cc` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 48 | `lanbuff.app` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 49 | `new.aigc2d.com` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 50 | `open.clai.click` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
 
-> 另有 20 站未列出。
+> 另有 22 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

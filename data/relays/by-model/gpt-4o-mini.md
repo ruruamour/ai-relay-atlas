@@ -1,6 +1,6 @@
 # gpt-4o-mini
 
-> 507 站提供 · 正常价 378 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（336 站公开充值价） · 推算，未对账
+> 509 站提供 · 正常价 380 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（338 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -28,40 +28,40 @@
 | 16 | `makerend.com` | ¥0.05517 | $0.00825 / $0.033 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
 | 17 | `gptapi.top` | ¥0.05519 | $0.00825 / $0.033 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
 | 18 | `moliapi.com` | ¥0.05561 | $0.008316 / $0.033264 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 19 | `ai-api.cc` | ¥0.05738 | $0.00858 / $0.03432 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 20 | `sucloud.vip` | ¥0.05738 | $0.00858 / $0.03432 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 21 | `nodapi.com` | ¥0.05828 | $0.008712 / $0.034848 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 22 | `anyaigc.ai` | ¥0.05959 | $0.00891 / $0.03564 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 23 | `api.tccxy.top` | ¥0.06 | $0.06 / $0.24 | 1 | [对接]GPT官Key | gpt-4o-mini |
-| 24 | `sheepaiplus.top` | ¥0.06179 | $0.00924 / $0.03696 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 25 | `xiguapi.icu` | ¥0.06179 | $0.00924 / $0.03696 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 26 | `fluxapi.top` | ¥0.06181 | $0.00924 / $0.03696 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 27 | `api.88api.chat` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 28 | `lanbuff.app` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 29 | `new.aigc2d.com` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 30 | `open.clai.click` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 31 | `oyy-ai.xyz` | ¥0.06622 | $0.0099 / $0.0396 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 32 | `infai.cc` | ¥0.06974 | $0.010428 / $0.041712 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 33 | `api.videocaptioner.cn` | ¥0.07062 | $0.01056 / $0.04224 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 34 | `big.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-0.4 (AZ) | gpt-4o-mini |
-| 35 | `go.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-3 (AZ) | gpt-4o-mini |
-| 36 | `wodapis.com` | ¥0.07283 | $0.01089 / $0.04356 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 37 | `api.nixapi.com` | ¥0.07459 | $0.011154 / $0.044616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 38 | `api.aliyunfuwu.top` | ¥0.075 | $0.075 / $0.3 | 1 | relay | gpt-4o-mini |
-| 39 | `api.xingnian.vip` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini |
-| 40 | `api.zyai.online` | ¥0.075 | $0.075 / $0.3 | 1 | mini | gpt-4o-mini |
-| 41 | `cn.liantongapi.com` | ¥0.075 | $0.075 / $0.3 | 1 | gpt | gpt-4o-mini |
-| 42 | `kfcv50.link` | ¥0.075 | $0.075 / $0.3 | 1 | az_act05 | gpt-4o-mini |
-| 43 | `linkapi.ai` | ¥0.075 | $0.075 / $0.3 | 1 | azureopenai (AZ) | gpt-4o-mini |
-| 44 | `n.lconai.com` | ¥0.075 | $0.075 / $0.3 | 1 | A1 | gpt-4o-mini |
-| 45 | `newapi.link` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini |
-| 46 | `xiaoma.best` | ¥0.075 | $0.075 / $0.3 | 1 | gpt | gpt-4o-mini |
-| 47 | `proaiapi.tech` | ¥0.078 | $0.078 / $0.312 | 1 | default | gpt-4o-mini |
-| 48 | `api.levogat.com` | ¥0.08821 | $0.0132 / $0.0528 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 49 | `aiwuje.com` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
-| 50 | `api.cursorai.art` | ¥0.08828 | $0.0132 / $0.0528 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 19 | `www.plusapi.cn` | ¥0.05734 | $0.00858 / $0.03432 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o-mini-2024-07-18 |
+| 20 | `ai-api.cc` | ¥0.05738 | $0.00858 / $0.03432 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 21 | `sucloud.vip` | ¥0.05738 | $0.00858 / $0.03432 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 22 | `nodapi.com` | ¥0.05828 | $0.008712 / $0.034848 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 23 | `anyaigc.ai` | ¥0.05959 | $0.00891 / $0.03564 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 24 | `api.tccxy.top` | ¥0.06 | $0.06 / $0.24 | 1 | [对接]GPT官Key | gpt-4o-mini |
+| 25 | `sheepaiplus.top` | ¥0.06179 | $0.00924 / $0.03696 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 26 | `xiguapi.icu` | ¥0.06179 | $0.00924 / $0.03696 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 27 | `fluxapi.top` | ¥0.06181 | $0.00924 / $0.03696 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 28 | `api.88api.chat` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 29 | `lanbuff.app` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 30 | `new.aigc2d.com` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 31 | `open.clai.click` | ¥0.06621 | $0.0099 / $0.0396 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 32 | `oyy-ai.xyz` | ¥0.06622 | $0.0099 / $0.0396 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 33 | `infai.cc` | ¥0.06974 | $0.010428 / $0.041712 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 34 | `api.videocaptioner.cn` | ¥0.07062 | $0.01056 / $0.04224 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 35 | `big.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-0.4 (AZ) | gpt-4o-mini |
+| 36 | `go.sbgpt.site` | ¥0.072 | $0.072 / $0.288 | 1 | az-3 (AZ) | gpt-4o-mini |
+| 37 | `wodapis.com` | ¥0.07283 | $0.01089 / $0.04356 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 38 | `api.nixapi.com` | ¥0.07459 | $0.011154 / $0.044616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 39 | `api.aliyunfuwu.top` | ¥0.075 | $0.075 / $0.3 | 1 | relay | gpt-4o-mini |
+| 40 | `api.xingnian.vip` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini |
+| 41 | `api.zyai.online` | ¥0.075 | $0.075 / $0.3 | 1 | mini | gpt-4o-mini |
+| 42 | `cn.liantongapi.com` | ¥0.075 | $0.075 / $0.3 | 1 | gpt | gpt-4o-mini |
+| 43 | `kfcv50.link` | ¥0.075 | $0.075 / $0.3 | 1 | az_act05 | gpt-4o-mini |
+| 44 | `linkapi.ai` | ¥0.075 | $0.075 / $0.3 | 1 | azureopenai (AZ) | gpt-4o-mini |
+| 45 | `n.lconai.com` | ¥0.075 | $0.075 / $0.3 | 1 | A1 | gpt-4o-mini |
+| 46 | `newapi.link` | ¥0.075 | $0.075 / $0.3 | 1 | default | gpt-4o-mini |
+| 47 | `xiaoma.best` | ¥0.075 | $0.075 / $0.3 | 1 | gpt | gpt-4o-mini |
+| 48 | `proaiapi.tech` | ¥0.078 | $0.078 / $0.312 | 1 | default | gpt-4o-mini |
+| 49 | `api.levogat.com` | ¥0.08821 | $0.0132 / $0.0528 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o-mini |
+| 50 | `apiniuma.com` | ¥0.08821 | $0.0132 / $0.0528 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o-mini-2024-07-18 |
 
-> 另有 286 站未列出。
+> 另有 288 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

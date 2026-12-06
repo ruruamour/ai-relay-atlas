@@ -1,6 +1,6 @@
 # deepseek-v4-flash
 
-> 1277 站提供 · 正常价 923 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（663 站公开充值价） · 推算，未对账
+> 1282 站提供 · 正常价 928 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（666 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `e.fishxcode.com` | ¥0.1429 | $0.142857 / $0.285714 | 1 | default | deepseek-v4-flash-0731 |
 | 50 | `ai.38yun.cn` | ¥0.147 | $0.147 / $0.294 | 1 | 官方全系稳定渠道 (官转) | deepseek/deepseek-v4-flash |
 
-> 另有 613 站未列出。
+> 另有 616 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -98,26 +98,26 @@
 | 29 | `sub.exmc.cn` | $0.105 / $0.42 | Deepseek | 0.7 | deepseek-v4-flash |
 | 30 | `www.qianweikeji.fun` | $0.105 / $0.42 | kimi 65%off | 0.35 | deepseek-v4-flash |
 | 31 | `api.123uq.com` | $0.12 / $0.48 | 低价deepseek | 0.12 | deepseek-v4-flash |
-| 32 | `www.kk-vibe.top` | $0.12 / $0.36 | 国产大模型 0.08倍率 | 0.08 | deepseek-v4-flash |
-| 33 | `sub.geiliapi.com` | $0.125 / $0.5 | 国模 Flex | 0.25 | deepseek-v4-flash |
-| 34 | `ai.mggoo.com` | $0.13 / $0.52 | deepseek-兼容（爱断开用这个） | 0.13 | deepseek-v4-flash |
-| 35 | `hetune.top` | $0.13 / $0.52 | 国模统一分组 | 1 | deepseek-v4-flash |
-| 36 | `mgoole.com` | $0.13 / $0.52 | deepseek-兼容（爱断开用这个） | 0.13 | deepseek-v4-flash |
-| 37 | `api.168box.xyz` | $0.135 / $0.54 | china | 0.45 | deepseek-v4-flash |
-| 38 | `api.luciferai.cc` | $0.14 / $0.56 | deepseek | 0.07 | deepseek-v4-flash |
-| 39 | `api.www-cx-api.cn.mt` | $0.14 / $0.56 | 国模 0.07 | 0.07 | deepseek-v4-flash |
-| 40 | `codexauv.com` | $0.14 / $0.56 | Workbuddy渠道-满血国模聚合【严禁破甲】 | 0.14 | deepseek-v4-flash |
-| 41 | `sub2.molytea.ccwu.cc` | $0.1408 / $0.4224 | Deepseek 分组 | 0.32 | DeepSeek-V4-Flash-0731 |
-| 42 | `www.alaiapi.top` | $0.143 / $0.429 | DeepSeek全能按量组 | 0.65 | deepseek-v4-flash |
-| 43 | `tken.lol` | $0.1484 / $0.2968 | 官方全系稳定渠道 (官转) | 1.06 | deepseek/deepseek-v4-flash |
-| 44 | `api.nornless.com` | $0.15 / $0.6 | 国产模型 按量 | 1 | deepseek-v4-flash-0731 |
-| 45 | `api.xiaojue.cloud` | $0.15 / $0.6 | 国模 | 0.15 | deepseek-v4-flash |
-| 46 | `business.starway.lol` | $0.15 / $0.6 | 国模大杂烩-P1组 | 0.15 | deepseek-v4-flash-0731 |
-| 47 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-v4-flash |
-| 48 | `pro.fan142.top` | $0.15 / $0.6 | coding api | 1 | deepseek/deepseek-v4-flash |
-| 49 | `sub.flashcode.cc` | $0.15 / $0.6 | DeepSeek 官转 | 0.15 | deepseek-v4-flash |
-| 50 | `ttapi123.xyz` | $0.15 / $0.6 | DeepSeek-v4.1-flash最新版 | 0.15 | deepseek-v4-flash |
+| 32 | `redapi.vip` | $0.12 / $0.48 | 国模按量分组 | 0.12 | deepseek-v4-flash-0731 |
+| 33 | `www.kk-vibe.top` | $0.12 / $0.36 | 国产大模型 0.08倍率 | 0.08 | deepseek-v4-flash |
+| 34 | `sub.geiliapi.com` | $0.125 / $0.5 | 国模 Flex | 0.25 | deepseek-v4-flash |
+| 35 | `ai.mggoo.com` | $0.13 / $0.52 | deepseek-兼容（爱断开用这个） | 0.13 | deepseek-v4-flash |
+| 36 | `hetune.top` | $0.13 / $0.52 | 国模统一分组 | 1 | deepseek-v4-flash |
+| 37 | `mgoole.com` | $0.13 / $0.52 | deepseek-兼容（爱断开用这个） | 0.13 | deepseek-v4-flash |
+| 38 | `api.168box.xyz` | $0.135 / $0.54 | china | 0.45 | deepseek-v4-flash |
+| 39 | `api.luciferai.cc` | $0.14 / $0.56 | deepseek | 0.07 | deepseek-v4-flash |
+| 40 | `api.www-cx-api.cn.mt` | $0.14 / $0.56 | 国模 0.07 | 0.07 | deepseek-v4-flash |
+| 41 | `codexauv.com` | $0.14 / $0.56 | Workbuddy渠道-满血国模聚合【严禁破甲】 | 0.14 | deepseek-v4-flash |
+| 42 | `sub2.molytea.ccwu.cc` | $0.1408 / $0.4224 | Deepseek 分组 | 0.32 | DeepSeek-V4-Flash-0731 |
+| 43 | `www.alaiapi.top` | $0.143 / $0.429 | DeepSeek全能按量组 | 0.65 | deepseek-v4-flash |
+| 44 | `tken.lol` | $0.1484 / $0.2968 | 官方全系稳定渠道 (官转) | 1.06 | deepseek/deepseek-v4-flash |
+| 45 | `api.nornless.com` | $0.15 / $0.6 | 国产模型 按量 | 1 | deepseek-v4-flash-0731 |
+| 46 | `api.xiaojue.cloud` | $0.15 / $0.6 | 国模 | 0.15 | deepseek-v4-flash |
+| 47 | `business.starway.lol` | $0.15 / $0.6 | 国模大杂烩-P1组 | 0.15 | deepseek-v4-flash-0731 |
+| 48 | `cdn.hanhanai.cc` | $0.15 / $0.6 | deepseek | 1 | deepseek-v4-flash |
+| 49 | `pro.fan142.top` | $0.15 / $0.6 | coding api | 1 | deepseek/deepseek-v4-flash |
+| 50 | `sub.flashcode.cc` | $0.15 / $0.6 | DeepSeek 官转 | 0.15 | deepseek-v4-flash |
 
-> 另有 210 站未列出。
+> 另有 212 站未列出。
 
 > 354 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

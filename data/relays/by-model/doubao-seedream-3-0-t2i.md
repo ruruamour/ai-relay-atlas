@@ -1,6 +1,6 @@
 # doubao-seedream-3-0-t2i
 
-> 142 站提供 · 正常价 137 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.07523**/次（84 站公开充值价） · 推算，未对账
+> 144 站提供 · 正常价 139 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.07523**/次（86 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `makerend.com` | ¥0.0627 | $0.009375 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
 | 31 | `gptapi.top` | ¥0.06271 | $0.009375 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
 | 32 | `moliapi.com` | ¥0.0632 | $0.00945 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 33 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 34 | `infai.cc` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 35 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 36 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 37 | `anyaigc.ai` | ¥0.06771 | $0.010125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 38 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 39 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 40 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 41 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 42 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 43 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 44 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 45 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 46 | `api.videocaptioner.cn` | ¥0.08025 | $0.012 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 47 | `wodapis.com` | ¥0.08276 | $0.012375 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 48 | `api.nixapi.com` | ¥0.08476 | $0.012675 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 49 | `api.bltcy.ai` | ¥0.1 | $0.1 | 1 | default | doubao-seedream-3-0-t2i-250415 |
-| 50 | `apilio.ai` | ¥0.1 | $0.1 | 1 | default | doubao-seedream-3-0-t2i-250415 |
+| 33 | `www.plusapi.cn` | ¥0.06516 | $0.00975 | 6.68274 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 34 | `ai-api.cc` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 35 | `infai.cc` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 36 | `sucloud.vip` | ¥0.0652 | $0.00975 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 37 | `nodapi.com` | ¥0.06622 | $0.0099 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 38 | `anyaigc.ai` | ¥0.06771 | $0.010125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 39 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 40 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 41 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 42 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 43 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 44 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 45 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 46 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 47 | `api.videocaptioner.cn` | ¥0.08025 | $0.012 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 48 | `wodapis.com` | ¥0.08276 | $0.012375 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 49 | `api.nixapi.com` | ¥0.08476 | $0.012675 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 50 | `api.bltcy.ai` | ¥0.1 | $0.1 | 1 | default | doubao-seedream-3-0-t2i-250415 |
 
-> 另有 34 站未列出。
+> 另有 36 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

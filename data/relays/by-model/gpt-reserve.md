@@ -1,6 +1,6 @@
 # gpt-reserve
 
-> 138 站提供 · 正常价 43 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.25**/1M 输入（11 站公开充值价） · 推算，未对账
+> 139 站提供 · 正常价 44 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.25**/1M 输入（11 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,7 +56,8 @@
 | 28 | `api-hub.asia` | $0.6 / $3.6 | openAI宝宝分组 | 0.24 | gpt-reserve |
 | 29 | `api.gohok.top` | $0.75 / $4.5 | gpt-pro订阅 | 0.3 | gpt-reserve |
 | 30 | `momoapi.cn` | $0.75 / $4.5 | OpenAI Plus | 0.15 | gpt-reserve |
-| 31 | `ent.mmkg.cloud` | $2.5 / $15 | Codex Plus | 1 | gpt-reserve |
-| 32 | `ciyuan.fast` | $3.25 / $19.5 | GPT-Pro不降智 | 1.3 | gpt-reserve |
+| 31 | `vibeloop.cc` | $1 / $6 | ChatGPT-Pro【企业】 (官转) | 0.4 | gpt-reserve |
+| 32 | `ent.mmkg.cloud` | $2.5 / $15 | Codex Plus | 1 | gpt-reserve |
+| 33 | `ciyuan.fast` | $3.25 / $19.5 | GPT-Pro不降智 | 1.3 | gpt-reserve |
 
 > 95 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

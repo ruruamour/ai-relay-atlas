@@ -1,6 +1,6 @@
 # deepseek-v4-pro
 
-> 1559 站提供 · 正常价 1151 站 · 名义中位价 **$1.65**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（813 站公开充值价） · 推算，未对账
+> 1564 站提供 · 正常价 1156 站 · 名义中位价 **$1.65**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（816 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `www.tokenbuy.shop` | ¥0.435 | $0.435 / $0.87 | 1 | 国产模型大全 | deepseek-v4-pro |
 | 50 | `aipipe.link` | ¥0.448 | $0.448 / $0.8955 | 1 | DeepSeek | deepseek-v4-pro |
 
-> 另有 763 站未列出。
+> 另有 766 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -76,48 +76,48 @@
 | 7 | `kedaya.ai` | $0.0924 / $0.2772 | GLM | 0.14 | deepseek-v4-pro |
 | 8 | `sub.jui87.com` | $0.099 / $0.297 | 国模分组 | 0.15 | deepseek-v4-pro-0813 |
 | 9 | `newapi.relayport17.asia` | $0.1188 / $0.3564 | 不降智分组 | 0.09 | deepseek-v4-pro |
-| 10 | `api-hub.asia` | $0.1584 / $0.4752 | deepseek-支持蒸馏 | 0.12 | deepseek-v4-pro |
-| 11 | `subapi.ishuhang.top` | $0.165 / $0.66 | 国模-新渠道（0.27倍率） | 1.1 | deepseek-v4-pro-0813 |
-| 12 | `corealgos.com` | $0.172059 / $0.516176 | DeepSeek 计量分组（余额消费） | 0.2 | deepseek-v4-pro |
-| 13 | `api.apiz.vn` | $0.173077 / $0.519231 | DeepSeek | 0.05 | deepseek-v4-pro |
-| 14 | `nexapi.store` | $0.18 / $0.54 | dpv4.1-对接 | 0.04 | deepseek-v4-pro |
-| 15 | `api.maixun.icu` | $0.1914 / $0.5742 | 国模（多模型） | 0.145 | deepseek-v4-pro |
-| 16 | `aigw.store` | $0.198 / $0.594 | DeepSeek | 0.15 | deepseek-v4-pro-0813 |
-| 17 | `api.qiuming-ai.com` | $0.2112 / $0.6336 | Kimi | 0.32 | deepseek-v4-pro |
-| 18 | `api.qiuming-web.com` | $0.2112 / $0.6336 | Kimi | 0.32 | deepseek-v4-pro |
-| 19 | `sub2.molytea.ccwu.cc` | $0.2112 / $0.6336 | Deepseek 分组 | 0.32 | deepseek-v4-pro |
-| 20 | `77api.top` | $0.225 / $0.675 | DeepSeek【高并发-1017】 | 0.05 | deepseek-v4-pro |
-| 21 | `api.inktandwkx.top` | $0.225 / $0.675 | 国模 | 0.05 | deepseek-v4-pro |
-| 22 | `api.tmiaow.cn` | $0.225 / $0.675 | DeepSeek【高并发-1017】 | 0.05 | deepseek-v4-pro |
-| 23 | `www.ohmycodex.cn` | $0.23 / $0.92 | DeepSeek | 0.23 | deepseek-v4-pro |
-| 24 | `ican-gpt.com` | $0.25 / $0.75 | DeepSeek | 0.4 | deepseek-v4-pro |
-| 25 | `api.boluomiapi.cc` | $0.264 / $0.792 | Z02-国模GLM | 0.2 | deepseek-v4-pro-0813 |
-| 26 | `88.scxai.top` | $0.27 / $0.81 | Deepseek | 0.06 | deepseek-v4-pro-0813 |
-| 27 | `xinyue.mom` | $0.27 / $0.81 | Deepseek | 0.06 | deepseek-v4-pro |
-| 28 | `z30.top` | $0.27 / $0.81 | DeepSeek | 0.06 | deepseek-v4-pro |
-| 29 | `mzeapi.top` | $0.306 / $0.918 | 国模-【DEEPSEEK】 | 0.068 | deepseek-v4-pro-0813 |
-| 30 | `ai.lazymo.qzz.io` | $0.36 / $1.08 | 【Deepseek】-按量 | 0.08 | deepseek-v4-pro |
-| 31 | `api.linkcode.site` | $0.36 / $1.08 | 国模百亿补贴-高缓存 | 0.08 | deepseek-v4-pro |
-| 32 | `ciyuan.fast` | $0.36 / $1.44 | DeepSeek-低价渠道 | 1.2 | deepseek-v4-pro |
-| 33 | `flashcoding.ai` | $0.36 / $1.08 | 国产低价-均价0.1x | 1 | deepseek-v4-pro-0813 |
-| 34 | `hongai.co` | $0.36 / $1.08 | 国模 牛逼渠道【超级源头】 | 0.04 | deepseek-v4-pro |
-| 35 | `www.kk-vibe.top` | $0.36 / $1.08 | 国产大模型 0.08倍率 | 0.08 | deepseek-v4-pro |
-| 36 | `goforai.top` | $0.396 / $1.188 | DeepSeek统一入口（推荐） | 0.6 | deepseek-v4-pro |
-| 37 | `api.hud.im` | $0.4 / $1.35 | 【国模】非常稳定-高速 | 0.1 | deepseek-v4-pro |
-| 38 | `sub-lax.autorouter.io` | $0.4 / $0.8 | DeepSeek | 0.4 | deepseek-v4-pro |
-| 39 | `kimera.cc` | $0.405 / $1.215 | Deepseek-v4.1-flash | 0.045 | deepseek-v4-pro |
-| 40 | `api.chi-yu-ai.com` | $0.4095 / $1.2285 | DeepSeek【分组】① | 0.091 | deepseek-v4-pro |
-| 41 | `2btocken.xyz` | $0.42 / $1.68 | Devin 全模型 | 1.4 | deepseek-v4-pro |
-| 42 | `api.dshapi.icu` | $0.4275 / $1.2825 | 国模分组 (单独号池极速-推荐) | 0.095 | deepseek-v4-pro |
-| 43 | `www.alaiapi.top` | $0.429 / $1.287 | DeepSeek全能按量组 | 0.65 | deepseek-v4-pro |
-| 44 | `ai.dyc.im` | $0.45 / $1.35 | DeepSeek | 0.1 | deepseek-v4-pro |
-| 45 | `ai.websee.top` | $0.45 / $1.35 | DeepSeek | 0.1 | deepseek-v4-pro |
-| 46 | `aicat.api.sumnece.com` | $0.45 / $1.35 | 国模 | 1 | deepseek-v4-pro |
-| 47 | `aixhub.shop` | $0.45 / $1.35 | deepseek | 0.1 | deepseek-v4-pro |
-| 48 | `api.aiportx.com` | $0.45 / $1.35 | Deepseek | 0.1 | deepseek-v4-pro |
-| 49 | `api.clawhud.com` | $0.45 / $1.35 | Nvidia | 0.1 | deepseek-v4-pro |
-| 50 | `api.deepspacecode.chat` | $0.45 / $1.35 | 国模 | 0.1 | deepseek-v4-pro |
+| 10 | `redapi.vip` | $0.132 / $0.396 | DeepSeek【满血-阿里渠道】 | 0.2 | deepseek-v4-pro |
+| 11 | `api-hub.asia` | $0.1584 / $0.4752 | deepseek-支持蒸馏 | 0.12 | deepseek-v4-pro |
+| 12 | `subapi.ishuhang.top` | $0.165 / $0.66 | 国模-新渠道（0.27倍率） | 1.1 | deepseek-v4-pro-0813 |
+| 13 | `corealgos.com` | $0.172059 / $0.516176 | DeepSeek 计量分组（余额消费） | 0.2 | deepseek-v4-pro |
+| 14 | `api.apiz.vn` | $0.173077 / $0.519231 | DeepSeek | 0.05 | deepseek-v4-pro |
+| 15 | `nexapi.store` | $0.18 / $0.54 | dpv4.1-对接 | 0.04 | deepseek-v4-pro |
+| 16 | `api.maixun.icu` | $0.1914 / $0.5742 | 国模（多模型） | 0.145 | deepseek-v4-pro |
+| 17 | `aigw.store` | $0.198 / $0.594 | DeepSeek | 0.15 | deepseek-v4-pro-0813 |
+| 18 | `api.qiuming-ai.com` | $0.2112 / $0.6336 | Kimi | 0.32 | deepseek-v4-pro |
+| 19 | `api.qiuming-web.com` | $0.2112 / $0.6336 | Kimi | 0.32 | deepseek-v4-pro |
+| 20 | `sub2.molytea.ccwu.cc` | $0.2112 / $0.6336 | Deepseek 分组 | 0.32 | deepseek-v4-pro |
+| 21 | `77api.top` | $0.225 / $0.675 | DeepSeek【高并发-1017】 | 0.05 | deepseek-v4-pro |
+| 22 | `api.inktandwkx.top` | $0.225 / $0.675 | 国模 | 0.05 | deepseek-v4-pro |
+| 23 | `api.tmiaow.cn` | $0.225 / $0.675 | DeepSeek【高并发-1017】 | 0.05 | deepseek-v4-pro |
+| 24 | `www.ohmycodex.cn` | $0.23 / $0.92 | DeepSeek | 0.23 | deepseek-v4-pro |
+| 25 | `ican-gpt.com` | $0.25 / $0.75 | DeepSeek | 0.4 | deepseek-v4-pro |
+| 26 | `api.boluomiapi.cc` | $0.264 / $0.792 | Z02-国模GLM | 0.2 | deepseek-v4-pro-0813 |
+| 27 | `88.scxai.top` | $0.27 / $0.81 | Deepseek | 0.06 | deepseek-v4-pro-0813 |
+| 28 | `xinyue.mom` | $0.27 / $0.81 | Deepseek | 0.06 | deepseek-v4-pro |
+| 29 | `z30.top` | $0.27 / $0.81 | DeepSeek | 0.06 | deepseek-v4-pro |
+| 30 | `mzeapi.top` | $0.306 / $0.918 | 国模-【DEEPSEEK】 | 0.068 | deepseek-v4-pro-0813 |
+| 31 | `ai.lazymo.qzz.io` | $0.36 / $1.08 | 【Deepseek】-按量 | 0.08 | deepseek-v4-pro |
+| 32 | `api.linkcode.site` | $0.36 / $1.08 | 国模百亿补贴-高缓存 | 0.08 | deepseek-v4-pro |
+| 33 | `ciyuan.fast` | $0.36 / $1.44 | DeepSeek-低价渠道 | 1.2 | deepseek-v4-pro |
+| 34 | `flashcoding.ai` | $0.36 / $1.08 | 国产低价-均价0.1x | 1 | deepseek-v4-pro-0813 |
+| 35 | `hongai.co` | $0.36 / $1.08 | 国模 牛逼渠道【超级源头】 | 0.04 | deepseek-v4-pro |
+| 36 | `www.kk-vibe.top` | $0.36 / $1.08 | 国产大模型 0.08倍率 | 0.08 | deepseek-v4-pro |
+| 37 | `goforai.top` | $0.396 / $1.188 | DeepSeek统一入口（推荐） | 0.6 | deepseek-v4-pro |
+| 38 | `api.hud.im` | $0.4 / $1.35 | 【国模】非常稳定-高速 | 0.1 | deepseek-v4-pro |
+| 39 | `sub-lax.autorouter.io` | $0.4 / $0.8 | DeepSeek | 0.4 | deepseek-v4-pro |
+| 40 | `kimera.cc` | $0.405 / $1.215 | Deepseek-v4.1-flash | 0.045 | deepseek-v4-pro |
+| 41 | `api.chi-yu-ai.com` | $0.4095 / $1.2285 | DeepSeek【分组】① | 0.091 | deepseek-v4-pro |
+| 42 | `2btocken.xyz` | $0.42 / $1.68 | Devin 全模型 | 1.4 | deepseek-v4-pro |
+| 43 | `api.dshapi.icu` | $0.4275 / $1.2825 | 国模分组 (单独号池极速-推荐) | 0.095 | deepseek-v4-pro |
+| 44 | `www.alaiapi.top` | $0.429 / $1.287 | DeepSeek全能按量组 | 0.65 | deepseek-v4-pro |
+| 45 | `ai.dyc.im` | $0.45 / $1.35 | DeepSeek | 0.1 | deepseek-v4-pro |
+| 46 | `ai.websee.top` | $0.45 / $1.35 | DeepSeek | 0.1 | deepseek-v4-pro |
+| 47 | `aicat.api.sumnece.com` | $0.45 / $1.35 | 国模 | 1 | deepseek-v4-pro |
+| 48 | `aixhub.shop` | $0.45 / $1.35 | deepseek | 0.1 | deepseek-v4-pro |
+| 49 | `api.aiportx.com` | $0.45 / $1.35 | Deepseek | 0.1 | deepseek-v4-pro |
+| 50 | `api.clawhud.com` | $0.45 / $1.35 | Nvidia | 0.1 | deepseek-v4-pro |
 
-> 另有 288 站未列出。
+> 另有 290 站未列出。
 
 > 408 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

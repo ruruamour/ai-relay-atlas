@@ -1,6 +1,6 @@
 # doubao-seed-2-0-pro
 
-> 240 站提供 · 正常价 169 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（113 站公开充值价） · 推算，未对账
+> 242 站提供 · 正常价 171 站 · 名义中位价 **$1.92**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（115 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `makerend.com` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
 | 43 | `gptapi.top` | ¥3.01 | $0.45 / $2.25 | 6.68934 | Doubao-2 | doubao-seed-2-0-pro-260215 |
 | 44 | `moliapi.com` | ¥3.033 | $0.4536 / $2.268 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
-| 45 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
-| 46 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
-| 47 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
-| 48 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-pro-260215 |
-| 49 | `hk.moleapi.com` | ¥3.196 | $0.47 / $2.36 | 6.8 | default | doubao-seed-2-0-pro-260215 |
-| 50 | `coneverse.com` | ¥3.2 | $3.2 / $15.9999 | 1 | 国产优选 | doubao-seed-2-0-pro-260215 |
+| 45 | `www.plusapi.cn` | ¥3.128 | $0.468 / $2.34 | 6.68274 | Doubao-2 | doubao-seed-2-0-pro-260215 |
+| 46 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
+| 47 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
+| 48 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-pro-260215 |
+| 49 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-pro-260215 |
+| 50 | `hk.moleapi.com` | ¥3.196 | $0.47 / $2.36 | 6.8 | default | doubao-seed-2-0-pro-260215 |
 
-> 另有 63 站未列出。
+> 另有 65 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

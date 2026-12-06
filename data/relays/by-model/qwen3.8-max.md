@@ -1,6 +1,6 @@
 # qwen3.8-max
 
-> 823 站提供 · 正常价 629 站 · 名义中位价 **$3.6**/1M 输入 · 实付中位价 **¥7.104**/1M 输入（470 站公开充值价） · 推算，未对账
+> 826 站提供 · 正常价 632 站 · 名义中位价 **$3.515**/1M 输入 · 实付中位价 **¥7.104**/1M 输入（472 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `apiflux.ai` | ¥1.7 | $1.7 / $5.1 | 1 | default | qwen3.8-max |
 | 50 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.8-max |
 
-> 另有 420 站未列出。
+> 另有 422 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -82,42 +82,42 @@
 | 13 | `new.zwaca.ggff.net` | $0.9 / $3.6 | deeseek | 0.3 | qwen3.8-max |
 | 14 | `api.linkcode.site` | $0.96 / $2.88 | 国模百亿补贴-高缓存 | 0.08 | qwen3.8-max |
 | 15 | `api.tcvps.cn` | $0.96 / $2.88 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | qwen3.8-max |
-| 16 | `www.kk-vibe.top` | $0.96 / $2.88 | 国产大模型 0.08倍率 | 0.08 | qwen3.8-max |
-| 17 | `rapidapi.cc` | $1.125 / $4.125 | 国模二组（官key） | 0.15 | qwen-3.8-max |
-| 18 | `flashcoding.ai` | $1.16 / $3.46 | 国产低价-均价0.1x | 1 | qwen3.8-max |
-| 19 | `api.deepspacecode.chat` | $1.2 / $3.6 | 国模 | 0.1 | qwen3.8-max |
-| 20 | `codexpert.top` | $1.2 / $3.6 | 国模分组 | 0.1 | qwen-3.8-max |
-| 21 | `hongai.co` | $1.2 / $3.6 | 国模-缓存正常 | 0.1 | qwen3.8-max |
-| 22 | `lingzhanai.top` | $1.2 / $3.6 | 国模（华为渠道） | 0.1 | qwen3.8-max |
-| 23 | `sub.pikaqiu.shop` | $1.2 / $3.6 | 国模大杂烩 | 0.1 | qwen3.8-max |
-| 24 | `api.zayuapi.com` | $1.44 / $4.32 | Qwen-自部署 | 0.12 | qwen3.8-max |
-| 25 | `sub.flashcode.cc` | $1.44 / $4.32 | GPT Plus | 0.12 | qwen3.8-max |
-| 26 | `wahaapi.top` | $1.44 / $4.32 | 国模-自营 | 0.12 | qwen3.8-max |
-| 27 | `luckyapi.online` | $1.6 / $4.8 | LuckyAPI | 0.8 | qwen3.8-max |
-| 28 | `hetune.top` | $1.69 / $5.2 | 国模统一分组 | 1 | qwen3.8-max |
-| 29 | `api.maixun.icu` | $1.74 / $5.22 | 国模（多模型） | 0.145 | Qwen3.8-Max |
-| 30 | `unifyllm.ai` | $1.7647 / $5.2941 | default | 1 | qwen3.8-max |
-| 31 | `88.scxai.top` | $1.8 / $5.4 | 创世の鑫元 | 0.15 | qwen3.8-max |
-| 32 | `api.123uq.com` | $1.8 / $5.4 | 国产模型 | 0.15 | qwen3.8-max |
-| 33 | `business.starway.lol` | $1.8 / $5.4 | 国模大杂烩-P1组 | 0.15 | qwen3.8-max |
-| 34 | `codexauv.com` | $1.8 / $5.4 | 三方自部署渠道-满血国模聚合 | 0.15 | qwen3.8-max |
-| 35 | `emooo.cc` | $1.8 / $5.4 | 【国模】反代★★★ | 0.15 | qwen3.8-max |
-| 36 | `zhiyuanapis.top` | $1.8 / $5.4 | 国内模型 | 0.15 | qwen3.8-max |
-| 37 | `api.xiaojue.cloud` | $1.95 / $6 | 国模 | 0.15 | qwen3.8-max |
-| 38 | `fugui.im` | $1.95 / $6 | 【极速】Qwen-智谱-自部-无侵权 | 0.15 | qwen3.8-max |
-| 39 | `subapi.ishuhang.top` | $1.969 / $5.907 | 国模-新渠道（0.27倍率） | 1.1 | qwen3.8-max |
-| 40 | `api.hy88.my` | $2 / $6 | qwen | 1 | qwen3.8-max |
-| 41 | `crs.comalot.nyc.mn` | $2 / $6 | 消融 | 1 | qwen3.8-max |
-| 42 | `pro.fan142.top` | $2 / $6 | coding api | 1 | Qwen/Qwen3.8-Max |
-| 43 | `sub.hookai.shop` | $2 / $2 | default | 1 | qwen3.8-max |
-| 44 | `xclaude.cn` | $2 / $8 | 按量计费-claude | 1 | qwen3.8-max |
-| 45 | `api.binzzz.xyz` | $2.04 / $6.12 | Qwen【满血】 | 0.17 | qwen3.8-max |
-| 46 | `api.nornless.com` | $2.04 / $6.12 | 国产模型 按量 | 1 | qwen3.8-max |
-| 47 | `ltgpt.xyz` | $2.16 / $6.48 | 国模分组A 0.18 | 0.18 | qwen3.8-max |
-| 48 | `sub.skypoem.top` | $2.16 / $6.48 | qwen-自部署 | 0.18 | qwen3.8-max |
-| 49 | `www.starapi.cc` | $2.16 / $6.48 | Qwen Cheap | 0.18 | qwen3.8-max |
-| 50 | `genshin.darkprometheus.top` | $2.196 / $6.588 | Doubao | 0.183 | Qwen3.8-Max |
+| 16 | `redapi.vip` | $0.96 / $3.84 | 国模按量分组 | 0.12 | qwen3.8-max |
+| 17 | `www.kk-vibe.top` | $0.96 / $2.88 | 国产大模型 0.08倍率 | 0.08 | qwen3.8-max |
+| 18 | `rapidapi.cc` | $1.125 / $4.125 | 国模二组（官key） | 0.15 | qwen-3.8-max |
+| 19 | `flashcoding.ai` | $1.16 / $3.46 | 国产低价-均价0.1x | 1 | qwen3.8-max |
+| 20 | `api.deepspacecode.chat` | $1.2 / $3.6 | 国模 | 0.1 | qwen3.8-max |
+| 21 | `codexpert.top` | $1.2 / $3.6 | 国模分组 | 0.1 | qwen-3.8-max |
+| 22 | `hongai.co` | $1.2 / $3.6 | 国模-缓存正常 | 0.1 | qwen3.8-max |
+| 23 | `lingzhanai.top` | $1.2 / $3.6 | 国模（华为渠道） | 0.1 | qwen3.8-max |
+| 24 | `sub.pikaqiu.shop` | $1.2 / $3.6 | 国模大杂烩 | 0.1 | qwen3.8-max |
+| 25 | `api.zayuapi.com` | $1.44 / $4.32 | Qwen-自部署 | 0.12 | qwen3.8-max |
+| 26 | `sub.flashcode.cc` | $1.44 / $4.32 | GPT Plus | 0.12 | qwen3.8-max |
+| 27 | `wahaapi.top` | $1.44 / $4.32 | 国模-自营 | 0.12 | qwen3.8-max |
+| 28 | `luckyapi.online` | $1.6 / $4.8 | LuckyAPI | 0.8 | qwen3.8-max |
+| 29 | `hetune.top` | $1.69 / $5.2 | 国模统一分组 | 1 | qwen3.8-max |
+| 30 | `api.maixun.icu` | $1.74 / $5.22 | 国模（多模型） | 0.145 | Qwen3.8-Max |
+| 31 | `unifyllm.ai` | $1.7647 / $5.2941 | default | 1 | qwen3.8-max |
+| 32 | `88.scxai.top` | $1.8 / $5.4 | 创世の鑫元 | 0.15 | qwen3.8-max |
+| 33 | `api.123uq.com` | $1.8 / $5.4 | 国产模型 | 0.15 | qwen3.8-max |
+| 34 | `business.starway.lol` | $1.8 / $5.4 | 国模大杂烩-P1组 | 0.15 | qwen3.8-max |
+| 35 | `codexauv.com` | $1.8 / $5.4 | 三方自部署渠道-满血国模聚合 | 0.15 | qwen3.8-max |
+| 36 | `emooo.cc` | $1.8 / $5.4 | 【国模】反代★★★ | 0.15 | qwen3.8-max |
+| 37 | `zhiyuanapis.top` | $1.8 / $5.4 | 国内模型 | 0.15 | qwen3.8-max |
+| 38 | `api.xiaojue.cloud` | $1.95 / $6 | 国模 | 0.15 | qwen3.8-max |
+| 39 | `fugui.im` | $1.95 / $6 | 【极速】Qwen-智谱-自部-无侵权 | 0.15 | qwen3.8-max |
+| 40 | `subapi.ishuhang.top` | $1.969 / $5.907 | 国模-新渠道（0.27倍率） | 1.1 | qwen3.8-max |
+| 41 | `api.hy88.my` | $2 / $6 | qwen | 1 | qwen3.8-max |
+| 42 | `crs.comalot.nyc.mn` | $2 / $6 | 消融 | 1 | qwen3.8-max |
+| 43 | `pro.fan142.top` | $2 / $6 | coding api | 1 | Qwen/Qwen3.8-Max |
+| 44 | `sub.hookai.shop` | $2 / $2 | default | 1 | qwen3.8-max |
+| 45 | `xclaude.cn` | $2 / $8 | 按量计费-claude | 1 | qwen3.8-max |
+| 46 | `api.binzzz.xyz` | $2.04 / $6.12 | Qwen【满血】 | 0.17 | qwen3.8-max |
+| 47 | `api.nornless.com` | $2.04 / $6.12 | 国产模型 按量 | 1 | qwen3.8-max |
+| 48 | `ltgpt.xyz` | $2.16 / $6.48 | 国模分组A 0.18 | 0.18 | qwen3.8-max |
+| 49 | `sub.skypoem.top` | $2.16 / $6.48 | qwen-自部署 | 0.18 | qwen3.8-max |
+| 50 | `www.starapi.cc` | $2.16 / $6.48 | Qwen Cheap | 0.18 | qwen3.8-max |
 
-> 另有 109 站未列出。
+> 另有 110 站未列出。
 
 > 194 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

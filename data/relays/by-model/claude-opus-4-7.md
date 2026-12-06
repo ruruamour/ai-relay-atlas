@@ -1,6 +1,6 @@
 # claude-opus-4-7
 
-> 2051 站提供 · 正常价 1676 站 · 名义中位价 **$2.75**/1M 输入 · 实付中位价 **¥5**/1M 输入（1264 站公开充值价） · 推算，未对账
+> 2057 站提供 · 正常价 1682 站 · 名义中位价 **$2.75**/1M 输入 · 实付中位价 **¥5**/1M 输入（1267 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `nova.vcrauo.com` | ¥0.45 | $0.45 / $2.25 | 1 | Claude--kiro·稳定高缓渠道 (逆向) | claude-opus-4-7 |
 | 50 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-4-7 |
 
-> 另有 1214 站未列出。
+> 另有 1217 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -110,14 +110,14 @@
 | 41 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-7 |
 | 42 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-7 |
 | 43 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-7 |
-| 44 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 45 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-7 |
-| 46 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 47 | `www.largechestnut.com` | $0.5 / $2.5 | claude-kiro (逆向) | 0.1 | claude-opus-4-7 |
-| 48 | `www.nmoon.cc` | $0.5 / $2.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-opus-4-7 |
-| 49 | `yyds.chybenzun.top` | $0.5 / $2.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-opus-4-7 |
-| 50 | `yzstudio.vip` | $0.5 / $2.5 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 44 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-4-7 |
+| 45 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 46 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-7 |
+| 47 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 48 | `www.largechestnut.com` | $0.5 / $2.5 | claude-kiro (逆向) | 0.1 | claude-opus-4-7 |
+| 49 | `www.nmoon.cc` | $0.5 / $2.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-opus-4-7 |
+| 50 | `yyds.chybenzun.top` | $0.5 / $2.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-opus-4-7 |
 
-> 另有 362 站未列出。
+> 另有 365 站未列出。
 
 > 375 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

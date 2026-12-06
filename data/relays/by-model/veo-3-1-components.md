@@ -1,6 +1,6 @@
 # veo-3-1-components
 
-> 69 站提供 · 正常价 68 站 · 名义中位价 **$0.154409**/次 · 实付中位价 **¥0.9664**/次（68 站公开充值价） · 推算，未对账
+> 71 站提供 · 正常价 70 站 · 名义中位价 **$0.154409**/次 · 实付中位价 **¥0.9664**/次（70 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -41,26 +41,26 @@
 | 29 | `gptapi.top` | ¥0.9222 | $0.137866 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
 | 30 | `moliapi.com` | ¥0.9294 | $0.138969 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
 | 31 | `api.34ku.com` | ¥0.949 | $0.949 | 1 | default | veo_3_1-components |
-| 32 | `ai-api.cc` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 33 | `infai.cc` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 34 | `sucloud.vip` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 35 | `nodapi.com` | ¥0.9739 | $0.145586 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
-| 36 | `anyaigc.ai` | ¥0.9957 | $0.148895 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 37 | `sheepaiplus.top` | ¥1.033 | $0.154409 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 38 | `xiguapi.icu` | ¥1.033 | $0.154409 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 39 | `fluxapi.top` | ¥1.033 | $0.154409 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
-| 40 | `api.88api.chat` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 41 | `lanbuff.app` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 42 | `new.aigc2d.com` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 43 | `open.clai.click` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 44 | `oyy-ai.xyz` | ¥1.107 | $0.165439 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
-| 45 | `api.videocaptioner.cn` | ¥1.18 | $0.176468 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 46 | `wodapis.com` | ¥1.217 | $0.181983 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 47 | `api.nixapi.com` | ¥1.247 | $0.186394 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
-| 48 | `api.gptzzz.xyz` | ¥1.3 | $1.3 | 1 | videos | veo_3_1-components |
-| 49 | `www.fastapi.ltd` | ¥1.3 | $1.3 | 1 | 5-gemini | veo_3_1-components |
-| 50 | `api.levogat.com` | ¥1.474 | $0.220585 | 6.68274 | Discounted-Gemini-2 | veo_3_1-components |
+| 32 | `www.plusapi.cn` | ¥0.9582 | $0.14338 | 6.68274 | Discounted-Gemini-2 | veo_3_1-components |
+| 33 | `ai-api.cc` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 34 | `infai.cc` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 35 | `sucloud.vip` | ¥0.9589 | $0.14338 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 36 | `nodapi.com` | ¥0.9739 | $0.145586 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
+| 37 | `anyaigc.ai` | ¥0.9957 | $0.148895 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 38 | `sheepaiplus.top` | ¥1.033 | $0.154409 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 39 | `xiguapi.icu` | ¥1.033 | $0.154409 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 40 | `fluxapi.top` | ¥1.033 | $0.154409 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
+| 41 | `api.88api.chat` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 42 | `lanbuff.app` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 43 | `new.aigc2d.com` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 44 | `open.clai.click` | ¥1.106 | $0.165439 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 45 | `oyy-ai.xyz` | ¥1.107 | $0.165439 | 6.68934 | Discounted-Gemini-2 | veo_3_1-components |
+| 46 | `api.videocaptioner.cn` | ¥1.18 | $0.176468 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 47 | `wodapis.com` | ¥1.217 | $0.181983 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 48 | `api.nixapi.com` | ¥1.247 | $0.186394 | 6.68752 | Discounted-Gemini-2 | veo_3_1-components |
+| 49 | `api.gptzzz.xyz` | ¥1.3 | $1.3 | 1 | videos | veo_3_1-components |
+| 50 | `www.fastapi.ltd` | ¥1.3 | $1.3 | 1 | 5-gemini | veo_3_1-components |
 
-> 另有 18 站未列出。
+> 另有 20 站未列出。
 
 > 1 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

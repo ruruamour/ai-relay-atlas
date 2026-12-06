@@ -1,6 +1,6 @@
 # mj-upload
 
-> 71 站提供 · 正常价 67 站 · 名义中位价 **$0.000882**/次 · 实付中位价 **¥0.004925**/次（66 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 69 站 · 名义中位价 **$0.000882**/次 · 实付中位价 **¥0.004925**/次（68 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,36 +32,36 @@
 | 20 | `newapi.xueai.me` | ¥0.003569 | $0.00053361 | 6.68752 | MJ-3 | mj_upload |
 | 21 | `ciyuan.today` | ¥0.003686 | $0.00055125 | 6.68752 | MJ-3 | mj_upload |
 | 22 | `moliapi.com` | ¥0.003716 | $0.00055566 | 6.68752 | MJ-3 | mj_upload |
-| 23 | `ai-api.cc` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
-| 24 | `infai.cc` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
-| 25 | `sucloud.vip` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
-| 26 | `anyaigc.ai` | ¥0.003981 | $0.00059535 | 6.68752 | MJ-3 | mj_upload |
-| 27 | `sheepaiplus.top` | ¥0.004129 | $0.0006174 | 6.68752 | MJ-3 | mj_upload |
-| 28 | `xiguapi.icu` | ¥0.004129 | $0.0006174 | 6.68752 | MJ-3 | mj_upload |
-| 29 | `api.88api.chat` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
-| 30 | `lanbuff.app` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
-| 31 | `open.clai.click` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
-| 32 | `api.videocaptioner.cn` | ¥0.004719 | $0.0007056 | 6.68752 | MJ-3 | mj_upload |
-| 33 | `wodapis.com` | ¥0.004866 | $0.00072765 | 6.68752 | MJ-3 | mj_upload |
-| 34 | `api.nixapi.com` | ¥0.004984 | $0.00074529 | 6.68752 | MJ-3 | mj_upload |
-| 35 | `api.levogat.com` | ¥0.005894 | $0.000882 | 6.68274 | MJ-3 | mj_upload |
-| 36 | `aiwuje.com` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 37 | `api.cursorai.art` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 38 | `api.echoflowai.cc` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 39 | `api.quickrouter.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 40 | `llm-api.net` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 41 | `wellapi.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
-| 42 | `thousandengine.com` | ¥0.006002 | $0.000897435 | 6.68752 | MJ-3 | mj_upload |
-| 43 | `jeniya.cn` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
-| 44 | `quanzil.com` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
-| 45 | `apipro.maynor1024.live` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 46 | `linoapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 47 | `linoroute.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 48 | `tryallapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
-| 49 | `api.wukong.support` | ¥0.009 | $0.009 | 1 | gemini官渠 (官转) | mj_upload |
-| 50 | `nbapi.net` | ¥0.0219 | $0.003 | 7.3 | default | mj_upload |
+| 23 | `www.plusapi.cn` | ¥0.003831 | $0.0005733 | 6.68274 | MJ-3 | mj_upload |
+| 24 | `ai-api.cc` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
+| 25 | `infai.cc` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
+| 26 | `sucloud.vip` | ¥0.003834 | $0.0005733 | 6.68752 | MJ-3 | mj_upload |
+| 27 | `anyaigc.ai` | ¥0.003981 | $0.00059535 | 6.68752 | MJ-3 | mj_upload |
+| 28 | `sheepaiplus.top` | ¥0.004129 | $0.0006174 | 6.68752 | MJ-3 | mj_upload |
+| 29 | `xiguapi.icu` | ¥0.004129 | $0.0006174 | 6.68752 | MJ-3 | mj_upload |
+| 30 | `api.88api.chat` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
+| 31 | `lanbuff.app` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
+| 32 | `open.clai.click` | ¥0.004424 | $0.0006615 | 6.68752 | MJ-3 | mj_upload |
+| 33 | `api.videocaptioner.cn` | ¥0.004719 | $0.0007056 | 6.68752 | MJ-3 | mj_upload |
+| 34 | `wodapis.com` | ¥0.004866 | $0.00072765 | 6.68752 | MJ-3 | mj_upload |
+| 35 | `api.nixapi.com` | ¥0.004984 | $0.00074529 | 6.68752 | MJ-3 | mj_upload |
+| 36 | `api.levogat.com` | ¥0.005894 | $0.000882 | 6.68274 | MJ-3 | mj_upload |
+| 37 | `apiniuma.com` | ¥0.005894 | $0.000882 | 6.68274 | MJ-3 | mj_upload |
+| 38 | `aiwuje.com` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 39 | `api.cursorai.art` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 40 | `api.echoflowai.cc` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 41 | `api.quickrouter.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 42 | `llm-api.net` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 43 | `wellapi.ai` | ¥0.005898 | $0.000882 | 6.68752 | MJ-3 | mj_upload |
+| 44 | `thousandengine.com` | ¥0.006002 | $0.000897435 | 6.68752 | MJ-3 | mj_upload |
+| 45 | `jeniya.cn` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
+| 46 | `quanzil.com` | ¥0.006193 | $0.0009261 | 6.68752 | MJ-3 | mj_upload |
+| 47 | `apipro.maynor1024.live` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 48 | `linoapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 49 | `linoroute.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
+| 50 | `tryallapi.com` | ¥0.006488 | $0.0009702 | 6.68752 | MJ-3 | mj_upload |
 
-> 另有 16 站未列出。
+> 另有 18 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

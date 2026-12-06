@@ -1,6 +1,6 @@
 # claude-opus-5
 
-> 2064 站提供 · 正常价 1547 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.927**/1M 输入（1164 站公开充值价） · 推算，未对账
+> 2070 站提供 · 正常价 1553 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.986**/1M 输入（1167 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `www.dxlingxiapi.top` | ¥0.45 | $0.45 / $2.25 | 1 | Claude kiro (逆向) | claude-opus-5 |
 | 50 | `api.aisz.mom` | ¥0.495 | $0.495 / $2.475 | 1 | claude-3 | claude-opus-5 |
 
-> 另有 1114 站未列出。
+> 另有 1117 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -113,11 +113,11 @@
 | 44 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-5 |
 | 45 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-5 |
 | 46 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-5 |
-| 47 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
-| 48 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-5 |
-| 49 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-5 |
-| 50 | `www.largechestnut.com` | $0.5 / $2.5 | claude-kiro (逆向) | 0.1 | claude-opus-5 |
+| 47 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-5 |
+| 48 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
+| 49 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-5 |
+| 50 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-5 |
 
-> 另有 333 站未列出。
+> 另有 336 站未列出。
 
 > 517 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

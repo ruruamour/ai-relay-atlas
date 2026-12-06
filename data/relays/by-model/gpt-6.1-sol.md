@@ -1,6 +1,6 @@
 # gpt-6.1-sol
 
-> 2032 站提供 · 正常价 892 站 · 名义中位价 **$0.49**/1M 输入 · 实付中位价 **¥1**/1M 输入（625 站公开充值价） · 推算，未对账
+> 2039 站提供 · 正常价 898 站 · 名义中位价 **$0.46**/1M 输入 · 实付中位价 **¥1**/1M 输入（628 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `llm-api.aigw2.cn` | ¥0.16 | $0.16 / $0.8 | 1 | GPT Plus | gpt-6.1-sol |
 | 50 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6.1-sol |
 
-> 另有 575 站未列出。
+> 另有 578 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -112,12 +112,12 @@
 | 43 | `sub.rkshadow.com` | $0.12 / $0.6 | PLUS不降智 | 0.06 | gpt-6.1-sol |
 | 44 | `supercodes.vip` | $0.12 / $0.6 | GPT Plus | 0.06 | gpt-6.1-sol |
 | 45 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.1-sol |
-| 46 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.1-sol |
-| 47 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.1-sol |
-| 48 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.1-sol |
-| 49 | `ai.blue1.top` | $0.14 / $0.7 | Plus 优惠组（不能用就切） | 0.07 | gpt-6.1-sol |
-| 50 | `ovo1.vip` | $0.14 / $0.7 | Codex Plus | 0.07 | gpt-6.1-sol |
+| 46 | `11book.ai` | $0.13 / $0.65 | codex | 0.065 | gpt-6.1-sol |
+| 47 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.1-sol |
+| 48 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.1-sol |
+| 49 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.1-sol |
+| 50 | `ai.blue1.top` | $0.14 / $0.7 | Plus 优惠组（不能用就切） | 0.07 | gpt-6.1-sol |
 
-> 另有 217 站未列出。
+> 另有 220 站未列出。
 
-> 1140 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 1141 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # hy4-preview
 
-> 317 站提供 · 正常价 213 站 · 名义中位价 **$0.869565**/1M 输入 · 实付中位价 **¥2.371**/1M 输入（172 站公开充值价） · 推算，未对账
+> 320 站提供 · 正常价 216 站 · 名义中位价 **$0.84855**/1M 输入 · 实付中位价 **¥2.371**/1M 输入（174 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `tsohbcwjd6in7jpw.eihhu.com` | ¥1.2 | $1.2 / $3.6 | 1 | hunyuan | hy4-preview |
 | 50 | `www.fastapi.ltd` | ¥1.24 | $1.24 / $2.88 | 1 | 2-国产混合 | hy4-preview |
 
-> 另有 122 站未列出。
+> 另有 124 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -70,43 +70,44 @@
 | 1 | `kukuai.ai` | $0.248164 / $0.744487 | 线路14 | 1 | hy4-preview |
 | 2 | `api.inktandwkx.top` | $0.3 / $0.9 | 国模 | 0.05 | hy4-preview |
 | 3 | `qwer069.com` | $0.3 / $0.9 | plus | 0.05 | hy4-preview |
-| 4 | `api.chi-yu-ai.com` | $0.48 / $1.44 | Hunyuan-【分组】 | 0.08 | hy4-preview |
-| 5 | `api.linkcode.site` | $0.48 / $1.44 | 国模百亿补贴-高缓存 | 0.08 | hy4-preview |
-| 6 | `www.kk-vibe.top` | $0.48 / $1.44 | 国产大模型 0.08倍率 | 0.08 | hy4-preview |
-| 7 | `api.xiebc.cc` | $0.6 / $2.4 | 国模【全家桶】 | 0.6 | hy4-preview |
-| 8 | `codexpert.top` | $0.6 / $1.8 | 国模分组 | 0.1 | hy4-preview |
-| 9 | `lingzhanai.top` | $0.6 / $1.8 | 国模 | 0.1 | hy4-preview |
-| 10 | `sub.pikaqiu.shop` | $0.6 / $1.8 | 国模大杂烩 | 0.1 | hy4-preview |
-| 11 | `wahaapi.top` | $0.72 / $2.16 | 国模-自营 | 0.12 | hy4-preview |
-| 12 | `ai.mggoo.com` | $0.78 / $2.34 | 国模(聚合分组) | 0.13 | hy4-preview |
-| 13 | `hetune.top` | $0.78 / $2.34 | 国模统一分组 | 1 | hy4-preview |
-| 14 | `mgoole.com` | $0.78 / $2.34 | 国模(聚合分组) | 0.13 | hy4-preview |
-| 15 | `pro.fan142.top` | $0.834 / $2.501 | coding api | 1 | tencent/hy4-preview |
-| 16 | `codexauv.com` | $0.84 / $2.52 | Workbuddy渠道-满血国模聚合【严禁破甲】 | 0.14 | hy4-preview |
-| 17 | `unifyllm.ai` | $0.882354 / $2.64706 | default | 1 | hy4-preview |
-| 18 | `88.scxai.top` | $0.9 / $2.7 | 创世の鑫元 | 0.15 | hy4-preview |
-| 19 | `api.123uq.com` | $0.9 / $2.7 | 国产模型 | 0.15 | hy4-preview |
-| 20 | `api.xiaojue.cloud` | $0.9 / $2.7 | 国模 | 0.15 | hy4-preview |
-| 21 | `business.starway.lol` | $0.9 / $2.7 | 国模大杂烩-P1组 | 0.15 | hy4-preview |
-| 22 | `emooo.cc` | $0.9 / $2.7 | 【国模】反代★★★ | 0.15 | hy4-preview |
-| 23 | `tokenkey.vip` | $0.928 / $2.8 | 【国模大全分组】 | 1 | hy4-preview |
-| 24 | `api.maixun.icu` | $0.96 / $2.88 | 混元HY - 官转 | 0.16 | hy4-preview |
-| 25 | `subapi.ishuhang.top` | $0.99 / $2.97 | 国模-新渠道（0.27倍率） | 1.1 | hy4-preview |
-| 26 | `www.starapi.cc` | $1.08 / $3.24 | Hunyuan Cheap | 0.18 | hy4-preview |
-| 27 | `okmcode.com` | $1.16 / $3.5 | 国模cc兼容 | 0.2 | hy4-preview |
-| 28 | `api.kcne.top` | $1.1676 / $3.5014 | 国模组 | 1.4 | hy4-preview |
-| 29 | `8888.name` | $1.2 / $3.6 | 国模 | 1 | hy4-preview |
-| 30 | `api.8888.name` | $1.2 / $3.6 | 国模 | 1 | hy4-preview |
-| 31 | `api.relaylink.cloud` | $1.2 / $3.6 | 国模分组 | 0.2 | hy4-preview |
-| 32 | `sub.rkshadow.com` | $1.2 / $3.6 | 国模-高质量 | 0.2 | hy4-preview |
-| 33 | `tokai.cc` | $1.2 / $3.6 | 国模 | 0.2 | hy4-preview |
-| 34 | `xindu.xyz` | $1.2 / $3.6 | 国模全系列 | 0.2 | hy4-preview |
-| 35 | `api.boluomiapi.cc` | $1.5 / $4.5 | Z04-其他国模 | 0.25 | hy4-preview |
-| 36 | `new.zwaca.ggff.net` | $1.8 / $5.4 | deeseek | 0.3 | hy4-preview |
-| 37 | `oapi.shop` | $2.4 / $7.2 | 国模/非GPT模型汇总 | 0.4 | tencent/hy4-preview |
-| 38 | `pureai.ink` | $2.4 / $7.2 | A-国产模型-量-国家超算平台 | 0.4 | hy4-preview |
-| 39 | `api.ylai.xyz` | $3 / $9 | 国内模型 | 0.5 | hy4-preview |
-| 40 | `api.bestai.chat` | $3.6 / $10.8 | 国产模型（Anthropic协议） | 0.6 | hy4-preview |
-| 41 | `vip.zen-ai.top` | $24 / $72 | deepseek | 4 | hy4-preview |
+| 4 | `redapi.vip` | $0.36 / $1.08 | 国模按量分组 | 0.12 | hy4-preview |
+| 5 | `api.chi-yu-ai.com` | $0.48 / $1.44 | Hunyuan-【分组】 | 0.08 | hy4-preview |
+| 6 | `api.linkcode.site` | $0.48 / $1.44 | 国模百亿补贴-高缓存 | 0.08 | hy4-preview |
+| 7 | `www.kk-vibe.top` | $0.48 / $1.44 | 国产大模型 0.08倍率 | 0.08 | hy4-preview |
+| 8 | `api.xiebc.cc` | $0.6 / $2.4 | 国模【全家桶】 | 0.6 | hy4-preview |
+| 9 | `codexpert.top` | $0.6 / $1.8 | 国模分组 | 0.1 | hy4-preview |
+| 10 | `lingzhanai.top` | $0.6 / $1.8 | 国模 | 0.1 | hy4-preview |
+| 11 | `sub.pikaqiu.shop` | $0.6 / $1.8 | 国模大杂烩 | 0.1 | hy4-preview |
+| 12 | `wahaapi.top` | $0.72 / $2.16 | 国模-自营 | 0.12 | hy4-preview |
+| 13 | `ai.mggoo.com` | $0.78 / $2.34 | 国模(聚合分组) | 0.13 | hy4-preview |
+| 14 | `hetune.top` | $0.78 / $2.34 | 国模统一分组 | 1 | hy4-preview |
+| 15 | `mgoole.com` | $0.78 / $2.34 | 国模(聚合分组) | 0.13 | hy4-preview |
+| 16 | `pro.fan142.top` | $0.834 / $2.501 | coding api | 1 | tencent/hy4-preview |
+| 17 | `codexauv.com` | $0.84 / $2.52 | Workbuddy渠道-满血国模聚合【严禁破甲】 | 0.14 | hy4-preview |
+| 18 | `unifyllm.ai` | $0.882354 / $2.64706 | default | 1 | hy4-preview |
+| 19 | `88.scxai.top` | $0.9 / $2.7 | 创世の鑫元 | 0.15 | hy4-preview |
+| 20 | `api.123uq.com` | $0.9 / $2.7 | 国产模型 | 0.15 | hy4-preview |
+| 21 | `api.xiaojue.cloud` | $0.9 / $2.7 | 国模 | 0.15 | hy4-preview |
+| 22 | `business.starway.lol` | $0.9 / $2.7 | 国模大杂烩-P1组 | 0.15 | hy4-preview |
+| 23 | `emooo.cc` | $0.9 / $2.7 | 【国模】反代★★★ | 0.15 | hy4-preview |
+| 24 | `tokenkey.vip` | $0.928 / $2.8 | 【国模大全分组】 | 1 | hy4-preview |
+| 25 | `api.maixun.icu` | $0.96 / $2.88 | 混元HY - 官转 | 0.16 | hy4-preview |
+| 26 | `subapi.ishuhang.top` | $0.99 / $2.97 | 国模-新渠道（0.27倍率） | 1.1 | hy4-preview |
+| 27 | `www.starapi.cc` | $1.08 / $3.24 | Hunyuan Cheap | 0.18 | hy4-preview |
+| 28 | `okmcode.com` | $1.16 / $3.5 | 国模cc兼容 | 0.2 | hy4-preview |
+| 29 | `api.kcne.top` | $1.1676 / $3.5014 | 国模组 | 1.4 | hy4-preview |
+| 30 | `8888.name` | $1.2 / $3.6 | 国模 | 1 | hy4-preview |
+| 31 | `api.8888.name` | $1.2 / $3.6 | 国模 | 1 | hy4-preview |
+| 32 | `api.relaylink.cloud` | $1.2 / $3.6 | 国模分组 | 0.2 | hy4-preview |
+| 33 | `sub.rkshadow.com` | $1.2 / $3.6 | 国模-高质量 | 0.2 | hy4-preview |
+| 34 | `tokai.cc` | $1.2 / $3.6 | 国模 | 0.2 | hy4-preview |
+| 35 | `xindu.xyz` | $1.2 / $3.6 | 国模全系列 | 0.2 | hy4-preview |
+| 36 | `api.boluomiapi.cc` | $1.5 / $4.5 | Z04-其他国模 | 0.25 | hy4-preview |
+| 37 | `new.zwaca.ggff.net` | $1.8 / $5.4 | deeseek | 0.3 | hy4-preview |
+| 38 | `oapi.shop` | $2.4 / $7.2 | 国模/非GPT模型汇总 | 0.4 | tencent/hy4-preview |
+| 39 | `pureai.ink` | $2.4 / $7.2 | A-国产模型-量-国家超算平台 | 0.4 | hy4-preview |
+| 40 | `api.ylai.xyz` | $3 / $9 | 国内模型 | 0.5 | hy4-preview |
+| 41 | `api.bestai.chat` | $3.6 / $10.8 | 国产模型（Anthropic协议） | 0.6 | hy4-preview |
+| 42 | `vip.zen-ai.top` | $24 / $72 | deepseek | 4 | hy4-preview |
 
 > 104 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

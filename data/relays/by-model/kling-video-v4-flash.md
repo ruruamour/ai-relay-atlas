@@ -1,6 +1,6 @@
 # kling-video-v4-flash
 
-> 60 站提供 · 正常价 60 站 · 名义中位价 **$0.01235**/次 · 实付中位价 **¥0.08259**/次（60 站公开充值价） · 推算，未对账
+> 62 站提供 · 正常价 62 站 · 名义中位价 **$0.01235**/次 · 实付中位价 **¥0.08259**/次（62 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,34 +32,34 @@
 | 20 | `api.antmoo.cc` | ¥0.07306 | $0.010925 | 6.68752 | Kling-3 | kling-video-v4-flash |
 | 21 | `v2.cloudmist.cloud` | ¥0.07306 | $0.010925 | 6.68752 | Kling-3 | kling-video-v4-flash |
 | 22 | `open.clai.click` | ¥0.0737 | $0.01102 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 23 | `apiclaw.cn` | ¥0.07687 | $0.011495 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 24 | `newapi.xueai.me` | ¥0.07687 | $0.011495 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 25 | `ciyuan.today` | ¥0.07941 | $0.011875 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 26 | `makerend.com` | ¥0.07941 | $0.011875 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 27 | `gptapi.top` | ¥0.07944 | $0.011875 | 6.68934 | Kling-3 | kling-video-v4-flash |
-| 28 | `moliapi.com` | ¥0.08005 | $0.01197 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 29 | `ai-api.cc` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 30 | `infai.cc` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 31 | `sucloud.vip` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 32 | `nodapi.com` | ¥0.08388 | $0.01254 | 6.68934 | Kling-3 | kling-video-v4-flash |
-| 33 | `anyaigc.ai` | ¥0.08577 | $0.012825 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 34 | `sheepaiplus.top` | ¥0.08894 | $0.0133 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 35 | `xiguapi.icu` | ¥0.08894 | $0.0133 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 36 | `fluxapi.top` | ¥0.08897 | $0.0133 | 6.68934 | Kling-3 | kling-video-v4-flash |
-| 37 | `api.88api.chat` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 38 | `lanbuff.app` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 39 | `new.aigc2d.com` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 40 | `oyy-ai.xyz` | ¥0.09532 | $0.01425 | 6.68934 | Kling-3 | kling-video-v4-flash |
-| 41 | `api.videocaptioner.cn` | ¥0.1017 | $0.0152 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 42 | `wodapis.com` | ¥0.1048 | $0.015675 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 43 | `api.nixapi.com` | ¥0.1074 | $0.016055 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 44 | `api.levogat.com` | ¥0.1136 | $0.017 | 6.68274 | Kling-2 | kling-video-v4-flash |
-| 45 | `aiwuje.com` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 46 | `api.cursorai.art` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 47 | `api.echoflowai.cc` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 48 | `api.n1n.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 49 | `api.quickrouter.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
-| 50 | `llm-api.net` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 23 | `www.plusapi.cn` | ¥0.07384 | $0.01105 | 6.68274 | Kling-2 | kling-video-v4-flash |
+| 24 | `apiclaw.cn` | ¥0.07687 | $0.011495 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 25 | `newapi.xueai.me` | ¥0.07687 | $0.011495 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 26 | `ciyuan.today` | ¥0.07941 | $0.011875 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 27 | `makerend.com` | ¥0.07941 | $0.011875 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 28 | `gptapi.top` | ¥0.07944 | $0.011875 | 6.68934 | Kling-3 | kling-video-v4-flash |
+| 29 | `moliapi.com` | ¥0.08005 | $0.01197 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 30 | `ai-api.cc` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 31 | `infai.cc` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 32 | `sucloud.vip` | ¥0.08259 | $0.01235 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 33 | `nodapi.com` | ¥0.08388 | $0.01254 | 6.68934 | Kling-3 | kling-video-v4-flash |
+| 34 | `anyaigc.ai` | ¥0.08577 | $0.012825 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 35 | `sheepaiplus.top` | ¥0.08894 | $0.0133 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 36 | `xiguapi.icu` | ¥0.08894 | $0.0133 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 37 | `fluxapi.top` | ¥0.08897 | $0.0133 | 6.68934 | Kling-3 | kling-video-v4-flash |
+| 38 | `api.88api.chat` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 39 | `lanbuff.app` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 40 | `new.aigc2d.com` | ¥0.0953 | $0.01425 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 41 | `oyy-ai.xyz` | ¥0.09532 | $0.01425 | 6.68934 | Kling-3 | kling-video-v4-flash |
+| 42 | `api.videocaptioner.cn` | ¥0.1017 | $0.0152 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 43 | `wodapis.com` | ¥0.1048 | $0.015675 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 44 | `api.nixapi.com` | ¥0.1074 | $0.016055 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 45 | `api.levogat.com` | ¥0.1136 | $0.017 | 6.68274 | Kling-2 | kling-video-v4-flash |
+| 46 | `apiniuma.com` | ¥0.1136 | $0.017 | 6.68274 | Kling-2 | kling-video-v4-flash |
+| 47 | `aiwuje.com` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 48 | `api.cursorai.art` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 49 | `api.echoflowai.cc` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
+| 50 | `api.n1n.ai` | ¥0.1271 | $0.019 | 6.68752 | Kling-3 | kling-video-v4-flash |
 
-> 另有 10 站未列出。
+> 另有 12 站未列出。
 

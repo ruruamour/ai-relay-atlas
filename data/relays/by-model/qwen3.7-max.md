@@ -1,6 +1,6 @@
 # qwen3.7-max
 
-> 634 站提供 · 正常价 455 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.433**/1M 输入（378 站公开充值价） · 推算，未对账
+> 637 站提供 · 正常价 458 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.48**/1M 输入（380 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `api.dogrouter.ai` | ¥2.375 | $2.375 / $7.125 | 1 | default | qwen3.7-max |
 | 50 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
 
-> 另有 328 站未列出。
+> 另有 330 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -72,52 +72,52 @@
 | 3 | `newapi.relayport17.asia` | $0.25 / $0.75 | 国产模型 | 0.1 | qwen3.7-max |
 | 4 | `kukuai.ai` | $0.288862 / $0.866583 | 线路22 | 1 | qwen3.7-max |
 | 5 | `kimera.cc` | $0.6 / $1.8 | 国模稳定分组 | 0.05 | qwen3.7-max |
-| 6 | `wahaapi.top` | $0.72 / $2.16 | 国模-自营 | 0.12 | qwen3.7-max |
-| 7 | `api4.baobaodns.com` | $0.75 / $2.25 | Kimi+Qwen+Deepseek | 0.3 | qwen3.7-max |
-| 8 | `api.linkcode.site` | $0.96 / $2.88 | 国模百亿补贴-高缓存 | 0.08 | qwen3.7-max |
-| 9 | `api.tcvps.cn` | $0.96 / $2.88 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | qwen3.7-max |
-| 10 | `www.kk-vibe.top` | $0.96 / $2.88 | 国产大模型 0.08倍率 | 0.08 | qwen3.7-max |
-| 11 | `api.binzzz.xyz` | $1.02 / $3.06 | Qwen【满血】 | 0.17 | qwen3.7-max |
-| 12 | `flashcoding.ai` | $1.16 / $3.46 | 国产低价-均价0.1x | 1 | qwen3.7-max |
-| 13 | `hongai.co` | $1.2 / $3.6 | 国模-缓存正常 | 0.1 | qwen3.7-max |
-| 14 | `mzeapi.top` | $1.2 / $3.6 | 国模-【QWEN】 | 0.2 | qwen3.7-max |
-| 15 | `nuoapi.net` | $1.2 / $3.6 | 国模 (Chinese LLMs) | 0.2 | qwen3.7-max |
-| 16 | `sub.pikaqiu.shop` | $1.2 / $3.6 | 国模大杂烩 | 0.1 | qwen3.7-max |
-| 17 | `sub.rkshadow.com` | $1.2 / $3.6 | 国模-高质量 | 0.2 | qwen3.7-max |
-| 18 | `tuzkiapi.tuzki.online` | $1.2 / $3.6 | 国模兜底 | 0.1 | qwen3.7-max |
-| 19 | `tken.lol` | $1.325 / $3.975 | 官方全系稳定渠道 (官转) | 1.06 | qwen/qwen3.7-max |
-| 20 | `api.zayuapi.com` | $1.44 / $4.32 | Qwen-自部署 | 0.12 | qwen3.7-max |
-| 21 | `sub.flashcode.cc` | $1.44 / $4.32 | GPT Plus | 0.12 | qwen3.7-max |
-| 22 | `88.scxai.top` | $1.8 / $5.4 | 创世の鑫元 | 0.15 | qwen3.7-max |
-| 23 | `api.123uq.com` | $1.8 / $5.4 | 国产模型 | 0.15 | qwen3.7-max |
-| 24 | `business.starway.lol` | $1.8 / $5.4 | 国模大杂烩-P1组 | 0.15 | qwen3.7-max |
-| 25 | `emooo.cc` | $1.8 / $5.4 | 【国模】反代★★★ | 0.15 | qwen3.7-max |
-| 26 | `zhiyuanapis.top` | $1.8 / $5.4 | 国内模型 | 0.15 | qwen3.7-max |
-| 27 | `codexauv.com` | $1.98 / $5.94 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | qwen3.7-max |
-| 28 | `tokenshengsheng.com` | $2 / $6 | 国产模型Max | 0.8 | qwen3.7-max |
-| 29 | `api.nornless.com` | $2.04 / $6.12 | 国产模型 按量 | 1 | qwen3.7-max |
-| 30 | `inferaichat.com` | $2.071 / $6.207 | auto分组 | 1 | qwen3.7-max |
-| 31 | `ltgpt.xyz` | $2.16 / $6.48 | 国模分组A 0.18 | 0.18 | qwen3.7-max |
-| 32 | `sub.skypoem.top` | $2.16 / $6.48 | qwen-自部署 | 0.18 | qwen3.7-max |
-| 33 | `8888.name` | $2.4 / $7.2 | 国模 | 1 | qwen3.7-max |
-| 34 | `api.8888.name` | $2.4 / $7.2 | 国模 | 1 | qwen3.7-max |
-| 35 | `api.relaylink.cloud` | $2.4 / $7.2 | 国模分组 | 0.2 | qwen3.7-max |
-| 36 | `goforai.top` | $2.4 / $7.2 | Kimi K3 | 0.4 | qwen3.7-max |
-| 37 | `sub.onetopai.com` | $2.4 / $7.2 | 国模分组 | 0.2 | qwen3.7-max |
-| 38 | `www.likeai520.cc` | $2.4 / $7.2 | 国模分组 | 0.4 | qwen3.7-max |
-| 39 | `api.hy88.my` | $2.5 / $7.5 | qwen | 1 | qwen3.7-max |
-| 40 | `pincc.flowapi.fun` | $2.5 / $7.5 | Qwen专线 | 1 | qwen3.7-max |
-| 41 | `pro.fan142.top` | $2.5 / $7.5 | coding api | 1 | Qwen/Qwen3.7-Max |
-| 42 | `tokenkey.vip` | $2.8 / $8.4 | 【国模大全分组】 | 1 | qwen3.7-max |
-| 43 | `api.jucode.cn` | $3 / $9 | 国产模型 · 自部署 | 0.25 | qwen3.7-max |
-| 44 | `token.54421666.xyz` | $3 / $9 | Qwen | 0.25 | qwen3.7-max |
-| 45 | `xclaude.cn` | $3 / $12 | 按量计费-claude | 1 | qwen3.7-max |
-| 46 | `api.kcne.top` | $3.5 / $10.5 | 国模组 | 1.4 | qwen3.7-max |
-| 47 | `levelup.mom` | $3.5 / $10.5 | OpenCode Go满血号池 | 0.2 | qwen3.7-max |
-| 48 | `okmcode.com` | $3.5 / $10.5 | 国模cc兼容 | 0.2 | qwen3.7-max |
-| 49 | `www.nmoon.cc` | $3.5 / $10.5 | Qwen | 0.2 | qwen3.7-max |
-| 50 | `api.bestai.chat` | $3.6 / $10.8 | 国产模型（Anthropic协议） | 0.6 | qwen3.7-max |
+| 6 | `redapi.vip` | $0.72 / $2.88 | 国模按量分组 | 0.12 | qwen3.7-max |
+| 7 | `wahaapi.top` | $0.72 / $2.16 | 国模-自营 | 0.12 | qwen3.7-max |
+| 8 | `api4.baobaodns.com` | $0.75 / $2.25 | Kimi+Qwen+Deepseek | 0.3 | qwen3.7-max |
+| 9 | `api.linkcode.site` | $0.96 / $2.88 | 国模百亿补贴-高缓存 | 0.08 | qwen3.7-max |
+| 10 | `api.tcvps.cn` | $0.96 / $2.88 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | qwen3.7-max |
+| 11 | `www.kk-vibe.top` | $0.96 / $2.88 | 国产大模型 0.08倍率 | 0.08 | qwen3.7-max |
+| 12 | `api.binzzz.xyz` | $1.02 / $3.06 | Qwen【满血】 | 0.17 | qwen3.7-max |
+| 13 | `flashcoding.ai` | $1.16 / $3.46 | 国产低价-均价0.1x | 1 | qwen3.7-max |
+| 14 | `hongai.co` | $1.2 / $3.6 | 国模-缓存正常 | 0.1 | qwen3.7-max |
+| 15 | `mzeapi.top` | $1.2 / $3.6 | 国模-【QWEN】 | 0.2 | qwen3.7-max |
+| 16 | `nuoapi.net` | $1.2 / $3.6 | 国模 (Chinese LLMs) | 0.2 | qwen3.7-max |
+| 17 | `sub.pikaqiu.shop` | $1.2 / $3.6 | 国模大杂烩 | 0.1 | qwen3.7-max |
+| 18 | `sub.rkshadow.com` | $1.2 / $3.6 | 国模-高质量 | 0.2 | qwen3.7-max |
+| 19 | `tuzkiapi.tuzki.online` | $1.2 / $3.6 | 国模兜底 | 0.1 | qwen3.7-max |
+| 20 | `tken.lol` | $1.325 / $3.975 | 官方全系稳定渠道 (官转) | 1.06 | qwen/qwen3.7-max |
+| 21 | `api.zayuapi.com` | $1.44 / $4.32 | Qwen-自部署 | 0.12 | qwen3.7-max |
+| 22 | `sub.flashcode.cc` | $1.44 / $4.32 | GPT Plus | 0.12 | qwen3.7-max |
+| 23 | `88.scxai.top` | $1.8 / $5.4 | 创世の鑫元 | 0.15 | qwen3.7-max |
+| 24 | `api.123uq.com` | $1.8 / $5.4 | 国产模型 | 0.15 | qwen3.7-max |
+| 25 | `business.starway.lol` | $1.8 / $5.4 | 国模大杂烩-P1组 | 0.15 | qwen3.7-max |
+| 26 | `emooo.cc` | $1.8 / $5.4 | 【国模】反代★★★ | 0.15 | qwen3.7-max |
+| 27 | `zhiyuanapis.top` | $1.8 / $5.4 | 国内模型 | 0.15 | qwen3.7-max |
+| 28 | `codexauv.com` | $1.98 / $5.94 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | qwen3.7-max |
+| 29 | `tokenshengsheng.com` | $2 / $6 | 国产模型Max | 0.8 | qwen3.7-max |
+| 30 | `api.nornless.com` | $2.04 / $6.12 | 国产模型 按量 | 1 | qwen3.7-max |
+| 31 | `inferaichat.com` | $2.071 / $6.207 | auto分组 | 1 | qwen3.7-max |
+| 32 | `ltgpt.xyz` | $2.16 / $6.48 | 国模分组A 0.18 | 0.18 | qwen3.7-max |
+| 33 | `sub.skypoem.top` | $2.16 / $6.48 | qwen-自部署 | 0.18 | qwen3.7-max |
+| 34 | `8888.name` | $2.4 / $7.2 | 国模 | 1 | qwen3.7-max |
+| 35 | `api.8888.name` | $2.4 / $7.2 | 国模 | 1 | qwen3.7-max |
+| 36 | `api.relaylink.cloud` | $2.4 / $7.2 | 国模分组 | 0.2 | qwen3.7-max |
+| 37 | `goforai.top` | $2.4 / $7.2 | Kimi K3 | 0.4 | qwen3.7-max |
+| 38 | `sub.onetopai.com` | $2.4 / $7.2 | 国模分组 | 0.2 | qwen3.7-max |
+| 39 | `www.likeai520.cc` | $2.4 / $7.2 | 国模分组 | 0.4 | qwen3.7-max |
+| 40 | `api.hy88.my` | $2.5 / $7.5 | qwen | 1 | qwen3.7-max |
+| 41 | `pincc.flowapi.fun` | $2.5 / $7.5 | Qwen专线 | 1 | qwen3.7-max |
+| 42 | `pro.fan142.top` | $2.5 / $7.5 | coding api | 1 | Qwen/Qwen3.7-Max |
+| 43 | `tokenkey.vip` | $2.8 / $8.4 | 【国模大全分组】 | 1 | qwen3.7-max |
+| 44 | `api.jucode.cn` | $3 / $9 | 国产模型 · 自部署 | 0.25 | qwen3.7-max |
+| 45 | `token.54421666.xyz` | $3 / $9 | Qwen | 0.25 | qwen3.7-max |
+| 46 | `xclaude.cn` | $3 / $12 | 按量计费-claude | 1 | qwen3.7-max |
+| 47 | `api.kcne.top` | $3.5 / $10.5 | 国模组 | 1.4 | qwen3.7-max |
+| 48 | `levelup.mom` | $3.5 / $10.5 | OpenCode Go满血号池 | 0.2 | qwen3.7-max |
+| 49 | `okmcode.com` | $3.5 / $10.5 | 国模cc兼容 | 0.2 | qwen3.7-max |
+| 50 | `www.nmoon.cc` | $3.5 / $10.5 | Qwen | 0.2 | qwen3.7-max |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 > 179 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

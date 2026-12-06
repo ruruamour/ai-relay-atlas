@@ -1,6 +1,6 @@
 # gpt-5
 
-> 480 站提供 · 正常价 366 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（331 站公开充值价） · 推算，未对账
+> 482 站提供 · 正常价 368 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（333 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -31,37 +31,37 @@
 | 19 | `makerend.com` | ¥0.4598 | $0.06875 / $0.55 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
 | 20 | `gptapi.top` | ¥0.4599 | $0.06875 / $0.55 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
 | 21 | `moliapi.com` | ¥0.4634 | $0.0693 / $0.5544 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 22 | `ai-api.cc` | ¥0.4782 | $0.0715 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 23 | `sucloud.vip` | ¥0.4782 | $0.0715 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 24 | `nodapi.com` | ¥0.4856 | $0.0726 / $0.5808 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 25 | `anyaigc.ai` | ¥0.4965 | $0.07425 / $0.594 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 26 | `aizzz.vip` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5 |
-| 27 | `kuaipao.ai` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5 |
-| 28 | `open.xiaojingai.com` | ¥0.5 | $0.5 / $4 | 1 | Reverse (逆向) | gpt-5 |
-| 29 | `www.daleai.shop` | ¥0.5 | $0.5 / $4 | 1 | default | gpt-5 |
-| 30 | `sheepaiplus.top` | ¥0.5149 | $0.077 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 31 | `xiguapi.icu` | ¥0.5149 | $0.077 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 32 | `fluxapi.top` | ¥0.5151 | $0.077 / $0.616 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 33 | `tokenwenwen.com` | ¥0.525 | $0.525 / $4.2 | 1 | GPT模型Plus | gpt-5 |
-| 34 | `apijing.com` | ¥0.55 | $0.55 / $4.4 | 1 | azude带图片 | gpt-5-minimal |
-| 35 | `wyh.apijing.com` | ¥0.55 | $0.55 / $4.4 | 1 | azude带图片 | gpt-5-minimal |
-| 36 | `api.88api.chat` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 37 | `lanbuff.app` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 38 | `new.aigc2d.com` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 39 | `open.clai.click` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 40 | `oyy-ai.xyz` | ¥0.5519 | $0.0825 / $0.66 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 41 | `infai.cc` | ¥0.5811 | $0.0869 / $0.6952 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 42 | `api.videocaptioner.cn` | ¥0.5885 | $0.088 / $0.704 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 43 | `go.sbgpt.site` | ¥0.6 | $0.6 / $4.8 | 1 | 无审核az-0.38 | gpt-5 |
-| 44 | `wodapis.com` | ¥0.6069 | $0.09075 / $0.726 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 45 | `api.nixapi.com` | ¥0.6216 | $0.09295 / $0.7436 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
-| 46 | `ai-one.vip` | ¥0.625 | $1.25 / $10 | 0.5 | default | gpt-5 |
-| 47 | `api.xingnian.vip` | ¥0.625 | $0.625 / $5 | 1 | default | gpt-5 |
-| 48 | `api.zyai.online` | ¥0.625 | $0.625 / $5 | 1 | mini | gpt-5-low |
-| 49 | `kfcv50.link` | ¥0.625 | $0.625 / $5 | 1 | az_act05 | gpt-5-2025-08-07 |
-| 50 | `n.lconai.com` | ¥0.625 | $0.625 / $5 | 1 | A1 | gpt-5 |
+| 22 | `www.plusapi.cn` | ¥0.4778 | $0.0715 / $0.572 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 23 | `ai-api.cc` | ¥0.4782 | $0.0715 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 24 | `sucloud.vip` | ¥0.4782 | $0.0715 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 25 | `nodapi.com` | ¥0.4856 | $0.0726 / $0.5808 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 26 | `anyaigc.ai` | ¥0.4965 | $0.07425 / $0.594 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 27 | `aizzz.vip` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5 |
+| 28 | `kuaipao.ai` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5 |
+| 29 | `open.xiaojingai.com` | ¥0.5 | $0.5 / $4 | 1 | Reverse (逆向) | gpt-5 |
+| 30 | `www.daleai.shop` | ¥0.5 | $0.5 / $4 | 1 | default | gpt-5 |
+| 31 | `sheepaiplus.top` | ¥0.5149 | $0.077 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 32 | `xiguapi.icu` | ¥0.5149 | $0.077 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 33 | `fluxapi.top` | ¥0.5151 | $0.077 / $0.616 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 34 | `tokenwenwen.com` | ¥0.525 | $0.525 / $4.2 | 1 | GPT模型Plus | gpt-5 |
+| 35 | `apijing.com` | ¥0.55 | $0.55 / $4.4 | 1 | azude带图片 | gpt-5-minimal |
+| 36 | `wyh.apijing.com` | ¥0.55 | $0.55 / $4.4 | 1 | azude带图片 | gpt-5-minimal |
+| 37 | `api.88api.chat` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 38 | `lanbuff.app` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 39 | `new.aigc2d.com` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 40 | `open.clai.click` | ¥0.5517 | $0.0825 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 41 | `oyy-ai.xyz` | ¥0.5519 | $0.0825 / $0.66 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 42 | `infai.cc` | ¥0.5811 | $0.0869 / $0.6952 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 43 | `api.videocaptioner.cn` | ¥0.5885 | $0.088 / $0.704 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 44 | `go.sbgpt.site` | ¥0.6 | $0.6 / $4.8 | 1 | 无审核az-0.38 | gpt-5 |
+| 45 | `wodapis.com` | ¥0.6069 | $0.09075 / $0.726 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 46 | `api.nixapi.com` | ¥0.6216 | $0.09295 / $0.7436 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-5 |
+| 47 | `ai-one.vip` | ¥0.625 | $1.25 / $10 | 0.5 | default | gpt-5 |
+| 48 | `api.xingnian.vip` | ¥0.625 | $0.625 / $5 | 1 | default | gpt-5 |
+| 49 | `api.zyai.online` | ¥0.625 | $0.625 / $5 | 1 | mini | gpt-5-low |
+| 50 | `kfcv50.link` | ¥0.625 | $0.625 / $5 | 1 | az_act05 | gpt-5-2025-08-07 |
 
-> 另有 281 站未列出。
+> 另有 283 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
