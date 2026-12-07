@@ -2643,6 +2643,7 @@ ggapi.xyz,,ggapi.xyz,Sub2API,0.2.7,,scan,,0,,0,,,,2026-11-19,,,,
 ggb.gg,,ggb,Sub2API,2.21.2,,veridrop,,0,,1,,200,4781,2026-11-19,,,,
 ggniao.com,,咕咕鸟,New-API,v0.0.0,1,veridrop,,36,openai/claude/grok/qwen/glm/kimi/other,1,,200,2069,2026-11-19,,,,
 giaolink.online,,Giao,Sub2API,0.2.20,,veridrop,,0,,2,,200,2589,2026-11-19,,,,
+gikyapi.com,,Giky API,,,,directory,,0,,0,,200,514,2026-12-07,,Issue #8 站方自荐；官网、/docs/、/pricing/ 与 /openapi.json 说明提供跨 7 家厂商的图像/视频生成异步 REST 与 MCP API（/v1/tasks），另公开只读 /api/catalog（20 模型、USD 计价，按张/按秒计费）；非标准中转报价接口，本次未采集报价,0,Y
 glmclaude.com,www.glmclaude.com,智码 GLM Tokens,New-API,,1,veridrop,,27,openai/claude/gemini/grok/deepseek/glm,1,,200,4726,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 global-infra.net,,Global Infra,Sub2API,0.7.0,,veridrop,,0,,0,,200,5421,2026-11-19,,,,
 global.bgpup.com,,BGPUP,Sub2API,0.2.21-mod,,veridrop,,0,,1,,200,1319,2026-11-19,,,,
