@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2026-12-09 每日候选（PR #10）逐站核验](batches/2026-12-09/README.md) | [每日候选队列增量 3 域](daily-candidates.jsonl) | [3 条逐域记录](batches/2026-12-09/directory-review.jsonl) | 站点主表 +2，别名 +1，报价 +106 条 |
 | [2026-12-08 每日候选（PR #9）逐站核验](batches/2026-12-08/README.md) | [每日候选队列增量 1 域](daily-candidates.jsonl) | [1 条逐域记录](batches/2026-12-08/directory-review.jsonl) | 站点主表 +1（`n_models=0`） |
 | [2026-12-07 社区收录 Issue #8（Giky API）核验](batches/2026-12-07/README.md) | Issue #8 | [1 条逐域记录](batches/2026-12-07/directory-review.jsonl) | 站点主表 +1（`n_models=0`），候选索引 +1 |
 | [2026-12-06 每日候选（PR #7）逐站核验](batches/2026-12-06/README.md) | [每日候选队列增量 11 域](daily-candidates.jsonl) | [11 条逐域记录](batches/2026-12-06/directory-review.jsonl) | 站点主表 +9，暂缓 2，报价 +900 条 |

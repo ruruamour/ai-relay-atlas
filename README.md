@@ -18,7 +18,7 @@
 <a id="stats"></a>
 ## 数据概览
 
-- 中转站主表有 **5,196 站**，另有 4,331 个别名。共收集 **273,830 条报价**。`n_models=0` 表示仓库暂无该站报价。
+- 中转站主表有 **5,198 站**，另有 4,332 个别名。共收集 **273,936 条报价**。`n_models=0` 表示仓库暂无该站报价。
 - 候选索引涉及 29,293 个域名，其中包含已收录站点。第三方目录中的条目要经核实才会进入主表。
 - 店铺表收录 430 家，含 16,786 条商品报价。另有 191 条[店铺待审线索](data/shops/candidates.csv)。
 
@@ -39,7 +39,7 @@ python3 tools/query.py group cursor --field any --model claude --call --n 10
 ## 报告与数据说明
 
 - <a id="backend"></a><a id="shop-platforms"></a><a id="中转站--疑似同后端"></a><a id="卡网--平台与系统"></a>[报告总览](reports/README.md)收录[模型家族覆盖](reports/relays.md#family-coverage)、[疑似同后端分组](reports/relays.md#suspected-backends)及[店铺平台与系统](reports/shops.md#platforms-and-systems)。
-- [数据统计](data/stats.md)汇总覆盖和价格分布。[943 个模型榜单](data/relays/by-model/index.md)保留各站明细。
+- [数据统计](data/stats.md)汇总覆盖和价格分布。[944 个模型榜单](data/relays/by-model/index.md)保留各站明细。
 - [文档索引](docs/README.md)分为使用和维护两部分。更新数据后，在仓库根目录运行 `bash tools/build.sh`。
 
 <a id="license"></a><a id="safety"></a><a id="授权"></a>

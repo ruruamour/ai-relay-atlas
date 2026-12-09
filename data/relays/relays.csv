@@ -71,7 +71,7 @@ domain,api_host,name,system,version,topup_cny_per_usd,discovered_via,veridrop_sc
 51kik.com,,连连智枢,,,,browser,,0,,0,,200,637,2026-11-19,,首页实核：首页为 OpenAI 兼容 LLM 网关，含价格与充值入口（浏览器打开确认，无公开价格/状态接口）,,
 5202828.xyz,,鹊桥,New-API/One-API,v1.0.0-rc.22,1,veridrop,,0,,0,,200,2667,2026-11-19,,,,
 5208.ai,,小扳手AI,New-API,v1.0.0-rc.47,1,urlscan,,63,openai/claude/gemini/grok/deepseek/doubao/minimax/other,0,,200,2190,2026-11-19,,,,
-555codex.xyz,,555,New-API,,1,veridrop,,39,openai/claude/deepseek/qwen/glm/kimi,1,,200,4289,2026-11-19,,,,
+555codex.xyz,,555,New-API,,1,veridrop,,39,openai/claude/deepseek/qwen/glm/kimi,2,,200,723,2026-12-09,,,0,Y
 55ai.xyz,,55AI VibeCoding,Sub2API,55ai-anthropic-strict-20261117,,veridrop,,0,,0,,200,10175,2026-11-19,,,,
 56api.cc,,56API,Sub2API,0.2.20,,veridrop,,0,,1,,200,1680,2026-11-19,,,,
 580.4sapi.com,,POLO 中国,New-API,v1.0.0-rc.51,1,scan,,36,deepseek/qwen/glm/kimi/doubao/minimax,0,B020,200,1080,2026-11-19,,,,
@@ -2727,6 +2727,7 @@ hahacode.com,,HaHa Code,Sub2API,0.2.21,,directory,,38,openai/claude/grok/deepsee
 hairfree.work,,Hair Free,Sub2API,0.2.17-egress,,veridrop,,0,,1,,200,6612,2026-11-19,,,,
 hajimi.chat,,哈基米,Sub2API,0.2.21,,veridrop,,0,,2,,200,1015,2026-11-19,,,,
 hajimi.choccy.space,,哈基咪API,New-API,v1.0.0-rc.41,7.3,scan,,7,claude/gemini,0,,200,4019,2026-11-19,,,,
+hajimi.men,api.hajimi.men,哈吉米 API,New-API,,,directory,,0,,0,,200,1067,2026-12-09,,API中转站；官网、docs.hajimi.men 与公开 /api/status 确认主域为 hajimi.men、推荐接口主机为 api.hajimi.men，提供 OpenAI/Anthropic 兼容多厂商接口；公开 /api/pricing 含 83 模型（81 项为 tiered_expr 表达式且 82 项 model_ratio 为占位值 37.5），本次未采集报价,0,Y
 halion.asia,,哈利恩API总站,Sub2API,0.2.16,,veridrop,,50,openai/claude/gemini/grok/deepseek/glm/kimi/other,0,,200,2404,2026-11-19,,,,
 hanhaoshuai.dpdns.org,,竹盾API,Sub2API,0.2.19,,veridrop,,0,,0,,200,5779,2026-11-19,,,,
 hanhegufei.online,panel.hanhegufei.online,寒鹤的小破站,Sub2API,0.2.21-cwg.20261111,,veridrop,70,69,openai/claude/gemini/grok/deepseek/doubao/media/other,5,,502,1436,2026-11-19,,,,
@@ -5121,6 +5122,7 @@ yyds.215.im,,小辣椒 公益站～(～￣▽￣)～,New-API/One-API,alpha-20260
 yyds.chybenzun.top,,YM2API 0号机,Sub2API,0.1.218-dashboard-live-account-cost-v1,,veridrop,,73,openai/claude/gemini/grok/other,0,,200,5252,2026-11-19,,,,
 yyikuapi.top,,一酷API,Sub2API,0.2.16,,veridrop,,0,,1,,200,6167,2026-11-19,,,,
 yzai.pro,,柚子API,Sub2API,0.2.23,,veridrop,,0,,0,,200,1495,2026-11-19,,,,
+yzapi.dev,api.yzapi.dev,云舟API,New-API,,1,directory,,106,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/hunyuan/media,0,,200,609,2026-12-09,,API中转站；官网（CloudArkAPI）、/docs、/faq 与 /api/v1/settings/public（Sub2API 0.2.28）确认主域为 yzapi.dev、推荐接口主机为 api.yzapi.dev，采用 ¥1=$1 结算；同时提供 New-API 兼容 /api/status 与 /api/pricing（106 模型已按 7.2 汇率统一折算为美元额度口径，按此采集报价）；与库内 www.yunzhouapi.com、cli.999554.xyz 品牌及部署独立,0,Y
 yzstudio.vip,www.yzstudio.vip,YZStudio【源头站】,Sub2API,0.2.22-yz51-ultrafast6,,veridrop,,55,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/other,1,,200,2360,2026-11-19,,,,
 z-code.eu.cc,,z-code,New-API,custom-v2026.11.07.5,7.3,veridrop,,54,openai/claude/gemini/grok/deepseek/qwen/glm/kimi,0,,200,4800,2026-11-19,,,,
 z0000api.site,,Z0oAPI,Sub2API,0.2.21,,veridrop,,25,openai/claude/other,1,,200,2406,2026-11-19,,,,

@@ -1,6 +1,6 @@
 # glm-5.2
 
-> 1190 站提供 · 正常价 906 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4.8**/1M 输入（654 站公开充值价） · 推算，未对账
+> 1191 站提供 · 正常价 907 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4.8**/1M 输入（655 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,55 +13,55 @@
 | 1 | `cc.yzzt.top` | ¥0.1 | $0.1 / $0.1 | 1 | 国产模型 | glm-5.2 |
 | 2 | `liliapi.siphot.com` | ¥0.14 | $0.14 / $0.44 | 1 | GLM | glm-5.2 |
 | 3 | `moliapi.cloud` | ¥0.14 | $0.14 / $0.44 | 1 | 国产model-glm5.2 | glm-5.2 |
-| 4 | `open.selart.cc` | ¥0.18 | $0.18 / $0.63 | 1 | default | [白羊]Glm-5.2 |
-| 5 | `routerra.ai` | ¥0.18 | $0.18 / $3.2 | 1 | default | glm-5.2 |
-| 6 | `ainzy.net` | ¥0.21 | $0.21 / $0.66 | 1 | chinese-model-3 | glm-5.2 |
-| 7 | `newapi.ailyyzdk.xyz` | ¥0.24 | $0.24 / $0.84 | 1 | 国模0.03 | glm-5.2 |
-| 8 | `api.aliyunfuwu.top` | ¥0.3 | $0.3 / $1.101 | 1 | relay | glm-5.2 |
-| 9 | `uselink.cn` | ¥0.3 | $0.3 / $1.05 | 1 | default | glm-5.2 |
-| 10 | `yunshuapi.wiki` | ¥0.3 | $0.3 / $1.32 | 1 | 国模 | glm-5.2 |
-| 11 | `api.mcapple.top` | ¥0.32 | $0.32 / $1.12 | 1 | workbuddy | glm-5.2 |
-| 12 | `codeworksta.com` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 13 | `codex101.cf-cdn.site` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 14 | `new-cdn.dg8.site` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 15 | `synai996.space` | ¥0.3429 | $0.342857 / $1.2 | 1 | default | glm-5.2 |
-| 16 | `codex-relay.codes` | ¥0.35 | $0.35 / $1.1 | 1 | default | glm-5.2 |
-| 17 | `xckjj.com` | ¥0.35 | $0.35 / $1.1 | 1 | 国模 | glm-5.2 |
-| 18 | `apiflux.ai` | ¥0.3534 | $0.353388 / $1.11095 | 1 | default | glm-5.2 |
-| 19 | `api.886365.xyz` | ¥0.392 | $0.392 / $1.372 | 1 | 国模C3 | glm-5.2 |
-| 20 | `hk.chenmoai.cn` | ¥0.4 | $0.4 / $1.4 | 1 | default | [量4]glm-5.2 |
-| 21 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | glm-5.2 |
-| 22 | `allrouter.cc` | ¥0.42 | $0.42 / $1.32 | 1 | glm | glm-5.2 |
-| 23 | `api.tokenfreeperday.com` | ¥0.42 | $0.42 / $1.32 | 1 | ALL | glm-5.2 |
-| 24 | `api.unorouter.com` | ¥0.4424 | $0.4424 / $1.39042 | 1 | ih-cb-glm-5.2 | glm-5.2 |
-| 25 | `aierxin.cc` | ¥0.48 | $0.48 / $3.2 | 1 | 国模 | glm-5.2 |
-| 26 | `ymeng.cc` | ¥0.48 | $0.48 / $1.68 | 1 | 国模遥遥领先 | glm-5.2 |
-| 27 | `api.lyjxka.top` | ¥0.5 | $0.5 / $2.2 | 1 | vip | glm-5.2 |
-| 28 | `ai.zhongygod.com` | ¥0.56 | $0.56 / $1.96 | 1 | Glm/Kimi | glm-5.2 |
-| 29 | `ai.zyyun.xyz` | ¥0.56 | $0.56 / $1.96 | 1 | Glm/Kimi | glm-5.2 |
-| 30 | `fanrenapi.com` | ¥0.56 | $0.56 / $1.76 | 1 | 国模 | glm-5.2 |
-| 31 | `laysoai.com` | ¥0.56 | $0.56 / $1.76 | 1 | Glm-1 | glm-5.2 |
-| 32 | `model-probe.jbbtoken.cn` | ¥0.56 | $0.56 / $1.76 | 1 | 国产模型 | glm-5.2 |
-| 33 | `tuokeapi.com` | ¥0.56 | $0.56 / $1.96 | 1 | glm | glm-5.2 |
-| 34 | `router.hctopup.com` | ¥0.6 | $0.6 / $2.1 | 1 | Default | glm-5.2 |
-| 35 | `ai.sofurry.cloud` | ¥0.64 | $0.64 / $2.24 | 1 | GPT 独立池+混合池 | glm-5.2 |
-| 36 | `cf.rule91.wtf` | ¥0.64 | $0.64 / $2.24 | 1 | GLM分组 | glm-5.2 |
-| 37 | `grok101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 38 | `huablog.org` | ¥0.64 | $0.64 / $2.24 | 1 | aaaa建材批发(自营国模) | glm-5.2 |
-| 39 | `llm-all.pro` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 40 | `model101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 41 | `momoapi.xin` | ¥0.64 | $0.64 / $2.24 | 1 | 自部署国模合集 | glm-5.2 |
-| 42 | `moyuu.cc` | ¥0.64 | $0.64 / $2.24 | 1 | go_2 | glm-5.2 |
-| 43 | `o-ai.me` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 44 | `token101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 45 | `u-ai.me` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
-| 46 | `www.xpivot.top` | ¥0.64 | $0.64 / $2.24 | 1 | 其他国模 | glm-5.2 |
-| 47 | `www.fuxingapi.com` | ¥0.6592 | $0.64 / $2.24 | 1.03 | GLM02 | glm-5.2 |
-| 48 | `newapi.qwqtao.com` | ¥0.7 | $0.7 / $2.2 | 1 | SiliconFlow | zai-org/GLM-5.2 |
-| 49 | `ai.furry.vg` | ¥0.72 | $0.72 / $2.52 | 1 | default | glm-5.2 |
-| 50 | `ai.wegoo.site` | ¥0.72 | $0.72 / $2.52 | 1 | GLM Lite | glm-5.2 |
+| 4 | `yzapi.dev` | ¥0.1556 | $0.155556 / $0.544445 | 1 | Z002-GLM【常规组】【全系特供】【Chat协议】 | glm-5.2 |
+| 5 | `open.selart.cc` | ¥0.18 | $0.18 / $0.63 | 1 | default | [白羊]Glm-5.2 |
+| 6 | `routerra.ai` | ¥0.18 | $0.18 / $3.2 | 1 | default | glm-5.2 |
+| 7 | `ainzy.net` | ¥0.21 | $0.21 / $0.66 | 1 | chinese-model-3 | glm-5.2 |
+| 8 | `newapi.ailyyzdk.xyz` | ¥0.24 | $0.24 / $0.84 | 1 | 国模0.03 | glm-5.2 |
+| 9 | `api.aliyunfuwu.top` | ¥0.3 | $0.3 / $1.101 | 1 | relay | glm-5.2 |
+| 10 | `uselink.cn` | ¥0.3 | $0.3 / $1.05 | 1 | default | glm-5.2 |
+| 11 | `yunshuapi.wiki` | ¥0.3 | $0.3 / $1.32 | 1 | 国模 | glm-5.2 |
+| 12 | `api.mcapple.top` | ¥0.32 | $0.32 / $1.12 | 1 | workbuddy | glm-5.2 |
+| 13 | `codeworksta.com` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 14 | `codex101.cf-cdn.site` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 15 | `new-cdn.dg8.site` | ¥0.32 | $0.32 / $1.12 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 16 | `synai996.space` | ¥0.3429 | $0.342857 / $1.2 | 1 | default | glm-5.2 |
+| 17 | `codex-relay.codes` | ¥0.35 | $0.35 / $1.1 | 1 | default | glm-5.2 |
+| 18 | `xckjj.com` | ¥0.35 | $0.35 / $1.1 | 1 | 国模 | glm-5.2 |
+| 19 | `apiflux.ai` | ¥0.3534 | $0.353388 / $1.11095 | 1 | default | glm-5.2 |
+| 20 | `api.886365.xyz` | ¥0.392 | $0.392 / $1.372 | 1 | 国模C3 | glm-5.2 |
+| 21 | `hk.chenmoai.cn` | ¥0.4 | $0.4 / $1.4 | 1 | default | [量4]glm-5.2 |
+| 22 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | glm-5.2 |
+| 23 | `allrouter.cc` | ¥0.42 | $0.42 / $1.32 | 1 | glm | glm-5.2 |
+| 24 | `api.tokenfreeperday.com` | ¥0.42 | $0.42 / $1.32 | 1 | ALL | glm-5.2 |
+| 25 | `api.unorouter.com` | ¥0.4424 | $0.4424 / $1.39042 | 1 | ih-cb-glm-5.2 | glm-5.2 |
+| 26 | `aierxin.cc` | ¥0.48 | $0.48 / $3.2 | 1 | 国模 | glm-5.2 |
+| 27 | `ymeng.cc` | ¥0.48 | $0.48 / $1.68 | 1 | 国模遥遥领先 | glm-5.2 |
+| 28 | `api.lyjxka.top` | ¥0.5 | $0.5 / $2.2 | 1 | vip | glm-5.2 |
+| 29 | `ai.zhongygod.com` | ¥0.56 | $0.56 / $1.96 | 1 | Glm/Kimi | glm-5.2 |
+| 30 | `ai.zyyun.xyz` | ¥0.56 | $0.56 / $1.96 | 1 | Glm/Kimi | glm-5.2 |
+| 31 | `fanrenapi.com` | ¥0.56 | $0.56 / $1.76 | 1 | 国模 | glm-5.2 |
+| 32 | `laysoai.com` | ¥0.56 | $0.56 / $1.76 | 1 | Glm-1 | glm-5.2 |
+| 33 | `model-probe.jbbtoken.cn` | ¥0.56 | $0.56 / $1.76 | 1 | 国产模型 | glm-5.2 |
+| 34 | `tuokeapi.com` | ¥0.56 | $0.56 / $1.96 | 1 | glm | glm-5.2 |
+| 35 | `router.hctopup.com` | ¥0.6 | $0.6 / $2.1 | 1 | Default | glm-5.2 |
+| 36 | `ai.sofurry.cloud` | ¥0.64 | $0.64 / $2.24 | 1 | GPT 独立池+混合池 | glm-5.2 |
+| 37 | `cf.rule91.wtf` | ¥0.64 | $0.64 / $2.24 | 1 | GLM分组 | glm-5.2 |
+| 38 | `grok101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 39 | `huablog.org` | ¥0.64 | $0.64 / $2.24 | 1 | aaaa建材批发(自营国模) | glm-5.2 |
+| 40 | `llm-all.pro` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 41 | `model101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 42 | `momoapi.xin` | ¥0.64 | $0.64 / $2.24 | 1 | 自部署国模合集 | glm-5.2 |
+| 43 | `moyuu.cc` | ¥0.64 | $0.64 / $2.24 | 1 | go_2 | glm-5.2 |
+| 44 | `o-ai.me` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 45 | `token101.site` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 46 | `u-ai.me` | ¥0.64 | $0.64 / $2.24 | 1 | 国产模型-折扣分组 | glm-5.2 |
+| 47 | `www.xpivot.top` | ¥0.64 | $0.64 / $2.24 | 1 | 其他国模 | glm-5.2 |
+| 48 | `www.fuxingapi.com` | ¥0.6592 | $0.64 / $2.24 | 1.03 | GLM02 | glm-5.2 |
+| 49 | `newapi.qwqtao.com` | ¥0.7 | $0.7 / $2.2 | 1 | SiliconFlow | zai-org/GLM-5.2 |
+| 50 | `ai.furry.vg` | ¥0.72 | $0.72 / $2.52 | 1 | default | glm-5.2 |
 
-> 另有 604 站未列出。
+> 另有 605 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # nano-banana-2
 
-> 244 站提供 · 正常价 180 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.2**/次（156 站公开充值价） · 推算，未对账
+> 245 站提供 · 正常价 181 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.2**/次（157 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `api-top.com` | ¥0.105 | $0.015 | 7 | 夯爆了【图】 | nano-banana-2 |
 | 39 | `topapi.io` | ¥0.105 | $0.015 | 7 | 夯爆了【图】 | nano-banana-2 |
 | 40 | `cooper-api.net` | ¥0.1057 | $0.0151 | 7 | banana【图】 | nano-banana-2 |
-| 41 | `ai.hwdrama.com` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
-| 42 | `api.right.codes` | ¥0.12 | $0.12 | 1 | image | nano-banana-2 |
-| 43 | `api.rightapi.ai` | ¥0.12 | $0.12 | 1 | image | nano-banana-2 |
-| 44 | `api.wanapis.com` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
-| 45 | `code28.ccwu.cc` | ¥0.12 | $0.12 | 1 | 生图分组-nanobanana | nano-banana-2 |
-| 46 | `deepkey.top` | ¥0.12 | $0.12 | 1 | gemini-image | nano-banana-2 |
-| 47 | `gravityrouter.com` | ¥0.12 | $0.12 | 1 | Nano-Banana | nano-banana-2 |
-| 48 | `hoapi.top` | ¥0.12 | $0.12 | 1 | 默认分组 | nano-banana-2 |
-| 49 | `suanliai.top` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
-| 50 | `video.open-codex.com` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
+| 41 | `yzapi.dev` | ¥0.11 | $0.11 | 1 | P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】 | Nano-banana-2 |
+| 42 | `ai.hwdrama.com` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
+| 43 | `api.right.codes` | ¥0.12 | $0.12 | 1 | image | nano-banana-2 |
+| 44 | `api.rightapi.ai` | ¥0.12 | $0.12 | 1 | image | nano-banana-2 |
+| 45 | `api.wanapis.com` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
+| 46 | `code28.ccwu.cc` | ¥0.12 | $0.12 | 1 | 生图分组-nanobanana | nano-banana-2 |
+| 47 | `deepkey.top` | ¥0.12 | $0.12 | 1 | gemini-image | nano-banana-2 |
+| 48 | `gravityrouter.com` | ¥0.12 | $0.12 | 1 | Nano-Banana | nano-banana-2 |
+| 49 | `hoapi.top` | ¥0.12 | $0.12 | 1 | 默认分组 | nano-banana-2 |
+| 50 | `suanliai.top` | ¥0.12 | $0.12 | 1 | default | nano-banana-2 |
 
-> 另有 106 站未列出。
+> 另有 107 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

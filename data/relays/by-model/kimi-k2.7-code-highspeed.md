@@ -1,6 +1,6 @@
 # kimi-k2.7-code-highspeed
 
-> 167 站提供 · 正常价 133 站 · 名义中位价 **$11.7**/1M 输入 · 实付中位价 **¥8.711**/1M 输入（58 站公开充值价） · 推算，未对账
+> 168 站提供 · 正常价 134 站 · 名义中位价 **$11.05**/1M 输入 · 实付中位价 **¥8.322**/1M 输入（59 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,57 +11,57 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.arithcore.com` | ¥0.627 | $0.627 / $2.64 | 1 | 国模分组全有 | kimi-k2.7-code-highspeed |
-| 2 | `dragon3api.com` | ¥0.855 | $0.855 / $3.6 | 1 | 国模-原厂 | kimi-k2.7-code-highspeed |
-| 3 | `codex-relay.codes` | ¥1.045 | $1.045 / $4.4 | 1 | default | kimi-k2.7-code-highspeed |
-| 4 | `coneverse.com` | ¥1.781 | $1.78082 / $7.39726 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.7-code-highspeed |
-| 5 | `infistar.ai` | ¥1.781 | $1.78082 / $7.39726 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.7-code-highspeed |
-| 6 | `e.fishxcode.com` | ¥1.857 | $1.85714 / $7.71429 | 1 | default | kimi/kimi-k2.7-code-highspeed |
-| 7 | `otoken.pro` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
-| 8 | `relay.fast` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
-| 9 | `router.cheap` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
-| 10 | `tokens1688.cn` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
-| 11 | `fluxapi.vip` | ¥1.95 | $1.95 / $8.1 | 1 | Kimi-k3 0.15x | kimi-k2.7-code-highspeed |
-| 12 | `api.dawclaudecode.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
-| 13 | `dawcode.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
-| 14 | `dawvip.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
-| 15 | `api.yjs.im` | ¥2.6 | $2.6 / $10.8 | 1 | DeepSeek-Official (官转) | kimi-k2.7-code-highspeed |
-| 16 | `bearlab.ai` | ¥3.9 | $3.9 / $16.2 | 1 | 【国模】官Key分组 | kimi-k2.7-code-highspeed |
-| 17 | `newapi.prorisehub.com` | ¥3.9 | $3.9 / $16.2 | 1 | kimi-claw-中转 | kimi-k2.7-code-highspeed |
-| 18 | `api.shuaiapi.com` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
-| 19 | `cdn.hlool.top` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
-| 20 | `oai.sb` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
-| 21 | `8yes.cc` | ¥5.2 | $5.2 / $21.6 | 1 | kimi官key | kimi-k2.7-code-highspeed |
-| 22 | `api.dli.li` | ¥5.2 | $5.2 / $21.6 | 1 | kimi | kimi-k2.7-code-highspeed |
-| 23 | `apipaths.com` | ¥5.2 | $5.2 / $21.6 | 1 | 国模【官key】 | kimi-k2.7-code-highspeed |
-| 24 | `new.tianluo.ccwu.cc` | ¥5.2 | $5.2 / $21.6 | 1 | 国产-官KEY | kimi-k2.7-code-highspeed |
-| 25 | `newapi.akiyo.fun` | ¥5.2 | $5.2 / $21.6 | 1 | Akiyo自有国模 | kimi-k2.7-code-highspeed |
-| 26 | `tokeness.cn` | ¥5.72 | $5.72 / $23.76 | 1 | Kimi | kimi-k2.7-code-highspeed |
-| 27 | `llm.kagu.one` | ¥6.935 | $0.95 / $4 | 7.3 | 大杂烩 | kimi-k2.7-code-highspeed |
-| 28 | `comput.chat` | ¥7.5 | $7.5 / $7.5 | 1 | default | moonshotai/Kimi-K2.7-Code-Highspeed |
-| 29 | `api.shqbb.com` | ¥8.322 | $1.14 / $4.8 | 7.3 | kimi | kimi-k2.7-code-highspeed |
-| 30 | `ff.zwenooo.link` | ¥9.1 | $9.1 / $39.2 | 1 | 国模 | kimi-k2.7-code-highspeed |
-| 31 | `ccoo.ai` | ¥9.69 | $1.425 / $6 | 6.8 | Moonshot 官方 (官转) | kimi-k2.7-code-highspeed |
-| 32 | `api.lingyaai.cn` | ¥10.27 | $10.27 / $42.66 | 1 | 国产普惠·源力计划 | kimi-k2.7-code-highspeed |
-| 33 | `fishxcode.com` | ¥10.4 | $10.4 / $43.2 | 1 | china | kimi-k2.7-code-highspeed |
-| 34 | `gpt777.top` | ¥10.4 | $10.4 / $43.2 | 1 | opensource | kimi-k2.7-code-highspeed |
-| 35 | `kfcv50.link` | ¥10.4 | $10.4 / $43.264 | 1 | Domestic_act_08 | kimi-k2.7-code-highspeed |
-| 36 | `modelport.shop` | ¥10.85 | $1.4857 / $6.1714 | 7.3 | default | kimi-k2.7-code-highspeed |
-| 37 | `guaihub.com` | ¥11.7 | $11.7 / $48.6 | 1 | Kimi-officially (官转) | kimi-k2.7-code-highspeed |
-| 38 | `api.ifopen.ai` | ¥11.83 | $3.38 / $14.04 | 3.5 | 通用大模型 | kimi-k2.7-code-highspeed |
-| 39 | `api2.aigcbest.top` | ¥11.83 | $3.38 / $14.04 | 3.5 | 通用大模型 | kimi-k2.7-code-highspeed |
-| 40 | `api.iksvip.cc` | ¥12.35 | $12.35 / $51.3 | 1 | kimi | kimi-k2.7-code-highspeed |
-| 41 | `ai.mowen.vip` | ¥12.7 | $1.9 / $8 | 6.68494 | default | kimi-k2.7-code-highspeed |
-| 42 | `aliapi.org` | ¥13 | $1.92 / $7.976 | 6.77 | vip | kimi-k2.7-code-highspeed |
-| 43 | `api.xi-ai.cn` | ¥13 | $13 / $54 | 1 | 国产模型 | kimi-k2.7-code-highspeed |
-| 44 | `crazyrouter.com` | ¥13.19 | $1.88406 / $7.82609 | 7 | default | kimi-k2.7-code-highspeed |
-| 45 | `cn.gptapi.asia` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
-| 46 | `yutoapi.com` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
-| 47 | `api.witflow.ai` | ¥13.87 | $1.9 / $8 | 7.3 | default | kimi-k2.7-code-highspeed |
-| 48 | `router.aionclaw.ai` | ¥13.87 | $1.9 / $8 | 7.3 | Standard | kimi-k2.7-code-highspeed |
-| 49 | `new.foxi-api.cn` | ¥19.5 | $19.5 / $81 | 1 | 纯AZ | kimi-k2.7-code-highspeed |
-| 50 | `tokenworldapi.com` | ¥19.5 | $19.5 / $81 | 1 | kimi官key | kimi-k2.7-code-highspeed |
+| 2 | `yzapi.dev` | ¥0.65 | $0.65 / $2.7 | 1 | K002-Kimi【满血组】【官Key】 | kimi-k2.7-code-highspeed |
+| 3 | `dragon3api.com` | ¥0.855 | $0.855 / $3.6 | 1 | 国模-原厂 | kimi-k2.7-code-highspeed |
+| 4 | `codex-relay.codes` | ¥1.045 | $1.045 / $4.4 | 1 | default | kimi-k2.7-code-highspeed |
+| 5 | `coneverse.com` | ¥1.781 | $1.78082 / $7.39726 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.7-code-highspeed |
+| 6 | `infistar.ai` | ¥1.781 | $1.78082 / $7.39726 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.7-code-highspeed |
+| 7 | `e.fishxcode.com` | ¥1.857 | $1.85714 / $7.71429 | 1 | default | kimi/kimi-k2.7-code-highspeed |
+| 8 | `otoken.pro` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
+| 9 | `relay.fast` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
+| 10 | `router.cheap` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
+| 11 | `tokens1688.cn` | ¥1.9 | $1.9 / $8 | 1 | default | kimi-k2.7-code-highspeed |
+| 12 | `fluxapi.vip` | ¥1.95 | $1.95 / $8.1 | 1 | Kimi-k3 0.15x | kimi-k2.7-code-highspeed |
+| 13 | `api.dawclaudecode.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
+| 14 | `dawcode.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
+| 15 | `dawvip.com` | ¥2.071 | $2.07093 / $8.71972 | 1 | 国模-进阶 | kimi-k2.7-code-highspeed |
+| 16 | `api.yjs.im` | ¥2.6 | $2.6 / $10.8 | 1 | DeepSeek-Official (官转) | kimi-k2.7-code-highspeed |
+| 17 | `bearlab.ai` | ¥3.9 | $3.9 / $16.2 | 1 | 【国模】官Key分组 | kimi-k2.7-code-highspeed |
+| 18 | `newapi.prorisehub.com` | ¥3.9 | $3.9 / $16.2 | 1 | kimi-claw-中转 | kimi-k2.7-code-highspeed |
+| 19 | `api.shuaiapi.com` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
+| 20 | `cdn.hlool.top` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
+| 21 | `oai.sb` | ¥4.55 | $4.55 / $18.9 | 1 | 【短期国模优惠渠道】【非自营】 | kimi-k2.7-code-highspeed |
+| 22 | `8yes.cc` | ¥5.2 | $5.2 / $21.6 | 1 | kimi官key | kimi-k2.7-code-highspeed |
+| 23 | `api.dli.li` | ¥5.2 | $5.2 / $21.6 | 1 | kimi | kimi-k2.7-code-highspeed |
+| 24 | `apipaths.com` | ¥5.2 | $5.2 / $21.6 | 1 | 国模【官key】 | kimi-k2.7-code-highspeed |
+| 25 | `new.tianluo.ccwu.cc` | ¥5.2 | $5.2 / $21.6 | 1 | 国产-官KEY | kimi-k2.7-code-highspeed |
+| 26 | `newapi.akiyo.fun` | ¥5.2 | $5.2 / $21.6 | 1 | Akiyo自有国模 | kimi-k2.7-code-highspeed |
+| 27 | `tokeness.cn` | ¥5.72 | $5.72 / $23.76 | 1 | Kimi | kimi-k2.7-code-highspeed |
+| 28 | `llm.kagu.one` | ¥6.935 | $0.95 / $4 | 7.3 | 大杂烩 | kimi-k2.7-code-highspeed |
+| 29 | `comput.chat` | ¥7.5 | $7.5 / $7.5 | 1 | default | moonshotai/Kimi-K2.7-Code-Highspeed |
+| 30 | `api.shqbb.com` | ¥8.322 | $1.14 / $4.8 | 7.3 | kimi | kimi-k2.7-code-highspeed |
+| 31 | `ff.zwenooo.link` | ¥9.1 | $9.1 / $39.2 | 1 | 国模 | kimi-k2.7-code-highspeed |
+| 32 | `ccoo.ai` | ¥9.69 | $1.425 / $6 | 6.8 | Moonshot 官方 (官转) | kimi-k2.7-code-highspeed |
+| 33 | `api.lingyaai.cn` | ¥10.27 | $10.27 / $42.66 | 1 | 国产普惠·源力计划 | kimi-k2.7-code-highspeed |
+| 34 | `fishxcode.com` | ¥10.4 | $10.4 / $43.2 | 1 | china | kimi-k2.7-code-highspeed |
+| 35 | `gpt777.top` | ¥10.4 | $10.4 / $43.2 | 1 | opensource | kimi-k2.7-code-highspeed |
+| 36 | `kfcv50.link` | ¥10.4 | $10.4 / $43.264 | 1 | Domestic_act_08 | kimi-k2.7-code-highspeed |
+| 37 | `modelport.shop` | ¥10.85 | $1.4857 / $6.1714 | 7.3 | default | kimi-k2.7-code-highspeed |
+| 38 | `guaihub.com` | ¥11.7 | $11.7 / $48.6 | 1 | Kimi-officially (官转) | kimi-k2.7-code-highspeed |
+| 39 | `api.ifopen.ai` | ¥11.83 | $3.38 / $14.04 | 3.5 | 通用大模型 | kimi-k2.7-code-highspeed |
+| 40 | `api2.aigcbest.top` | ¥11.83 | $3.38 / $14.04 | 3.5 | 通用大模型 | kimi-k2.7-code-highspeed |
+| 41 | `api.iksvip.cc` | ¥12.35 | $12.35 / $51.3 | 1 | kimi | kimi-k2.7-code-highspeed |
+| 42 | `ai.mowen.vip` | ¥12.7 | $1.9 / $8 | 6.68494 | default | kimi-k2.7-code-highspeed |
+| 43 | `aliapi.org` | ¥13 | $1.92 / $7.976 | 6.77 | vip | kimi-k2.7-code-highspeed |
+| 44 | `api.xi-ai.cn` | ¥13 | $13 / $54 | 1 | 国产模型 | kimi-k2.7-code-highspeed |
+| 45 | `crazyrouter.com` | ¥13.19 | $1.88406 / $7.82609 | 7 | default | kimi-k2.7-code-highspeed |
+| 46 | `cn.gptapi.asia` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
+| 47 | `yutoapi.com` | ¥13.3 | $13.3 / $55.993 | 1 | enterprise (官转) | kimi-k2.7-code-highspeed |
+| 48 | `api.witflow.ai` | ¥13.87 | $1.9 / $8 | 7.3 | default | kimi-k2.7-code-highspeed |
+| 49 | `router.aionclaw.ai` | ¥13.87 | $1.9 / $8 | 7.3 | Standard | kimi-k2.7-code-highspeed |
+| 50 | `new.foxi-api.cn` | ¥19.5 | $19.5 / $81 | 1 | 纯AZ | kimi-k2.7-code-highspeed |
 
-> 另有 8 站未列出。
+> 另有 9 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

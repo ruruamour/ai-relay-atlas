@@ -1,6 +1,6 @@
 # claude-haiku-5-5
 
-> 1313 站提供 · 正常价 614 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（415 站公开充值价） · 推算，未对账
+> 1314 站提供 · 正常价 615 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（416 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `9527code.com` | ¥0.035 | $0.035 / $0.175 | 1 | claude-kiro(满缓存) (逆向) | claude-haiku-5-5 |
 | 31 | `autorouter.top` | ¥0.035 | $0.035 / $0.175 | 1 | claude-max | claude-haiku-5-5 |
 | 32 | `llmhub.ltd` | ¥0.035 | $0.035 / $0.175 | 1 | Claude-Max-Kiro (逆向) | claude-haiku-5-5 |
-| 33 | `aipaiai.cn` | ¥0.036 | $0.036 / $0.18 | 1 | Claude（Amazon Bedrock渠道） (AWS) | claude-haiku-5-5 |
-| 34 | `api.mxwell.ai` | ¥0.04 | $0.04 / $0.2 | 1 | Kiro-正价-power池 (逆向) | claude-haiku-5-5 |
-| 35 | `ccdox.0755.click` | ¥0.04 | $0.04 / $0.2 | 1 | KIRO (逆向) | claude-haiku-5-5 |
-| 36 | `mv88.cn` | ¥0.04 | $0.04 / $0.2 | 1 | Claude特殊渠道 | claude-haiku-5-5 |
-| 37 | `www.omniroute.cc` | ¥0.042 | $0.042 / $0.21 | 1 | Claude-kiro 【正价池】 (逆向) | claude-haiku-5-5 |
-| 38 | `cortexlane.cloud` | ¥0.045 | $0.045 / $0.225 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-haiku-5-5 |
-| 39 | `shangyou.zhuozaiya.top` | ¥0.045 | $0.045 / $0.225 | 1 | CC【华强北】 | claude-haiku-5-5 |
-| 40 | `ai.lgdfort.com` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-kiro (逆向) | claude-haiku-5-5 |
-| 41 | `anylink.top` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 42 | `claude360.xyz` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
-| 43 | `new2.ailjf.cc` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
-| 44 | `newapi.aiopus.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 45 | `newapi.aisonnet.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 46 | `routerra.ai` | ¥0.05 | $0.05 / $0.25 | 1 | default | claude-haiku-5-5 |
-| 47 | `tokencount.aigemini.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 48 | `api.linktoagi.com` | ¥0.06 | $0.06 / $0.3 | 1 | Claude-Cursor逆向 | claude-haiku-5-5 |
-| 49 | `bearlab.ai` | ¥0.06 | $0.06 / $0.3 | 1 | claude max | claude-haiku-5-5 |
-| 50 | `claudeagent.com.cn` | ¥0.06 | $0.06 / $0.3 | 1 | claude顶级华强北 | claude-haiku-5-5 |
+| 33 | `yzapi.dev` | ¥0.035 | $0.035 / $0.175 | 1 | C002-Claude【品质组】【Kiro企业】【中缓】【高智商】 (逆向) | claude-haiku-5-5 |
+| 34 | `aipaiai.cn` | ¥0.036 | $0.036 / $0.18 | 1 | Claude（Amazon Bedrock渠道） (AWS) | claude-haiku-5-5 |
+| 35 | `api.mxwell.ai` | ¥0.04 | $0.04 / $0.2 | 1 | Kiro-正价-power池 (逆向) | claude-haiku-5-5 |
+| 36 | `ccdox.0755.click` | ¥0.04 | $0.04 / $0.2 | 1 | KIRO (逆向) | claude-haiku-5-5 |
+| 37 | `mv88.cn` | ¥0.04 | $0.04 / $0.2 | 1 | Claude特殊渠道 | claude-haiku-5-5 |
+| 38 | `www.omniroute.cc` | ¥0.042 | $0.042 / $0.21 | 1 | Claude-kiro 【正价池】 (逆向) | claude-haiku-5-5 |
+| 39 | `cortexlane.cloud` | ¥0.045 | $0.045 / $0.225 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-haiku-5-5 |
+| 40 | `shangyou.zhuozaiya.top` | ¥0.045 | $0.045 / $0.225 | 1 | CC【华强北】 | claude-haiku-5-5 |
+| 41 | `ai.lgdfort.com` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-kiro (逆向) | claude-haiku-5-5 |
+| 42 | `anylink.top` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 43 | `claude360.xyz` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
+| 44 | `new2.ailjf.cc` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
+| 45 | `newapi.aiopus.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 46 | `newapi.aisonnet.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 47 | `routerra.ai` | ¥0.05 | $0.05 / $0.25 | 1 | default | claude-haiku-5-5 |
+| 48 | `tokencount.aigemini.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 49 | `api.linktoagi.com` | ¥0.06 | $0.06 / $0.3 | 1 | Claude-Cursor逆向 | claude-haiku-5-5 |
+| 50 | `bearlab.ai` | ¥0.06 | $0.06 / $0.3 | 1 | claude max | claude-haiku-5-5 |
 
-> 另有 365 站未列出。
+> 另有 366 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

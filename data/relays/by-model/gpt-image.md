@@ -1,6 +1,6 @@
 # gpt-image
 
-> 37 站提供 · 正常价 17 站 · 名义中位价 **$0.05184**/次 · 实付中位价 **¥0.06592**/次（14 站公开充值价） · 推算，未对账
+> 38 站提供 · 正常价 18 站 · 名义中位价 **$0.06592**/次 · 实付中位价 **¥0.08**/次（15 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,11 +19,12 @@
 | 7 | `via.8t.chat` | ¥0.05184 | $0.05184 | 1 | gpt-image-2 | gpt-image-2k |
 | 8 | `buliangrenai.com` | ¥0.08 | $0.08 | 1 | auto | gpt-image-4K |
 | 9 | `chrisapivip.com` | ¥0.1125 | $0.1125 | 1 | image-2-pro | gpt-image-high |
-| 10 | `gptch.cloud` | ¥0.15 | $0.15 | 1 | gpt-image-2 | gpt-image-4K |
-| 11 | `www.371181668.xyz` | ¥0.15 | $0.15 | 1 | default | gpt-image-medium |
-| 12 | `api.manbeihu.top` | ¥0.18 | $0.18 | 1 | image生图原生2/4K | gpt-image-medium |
-| 13 | `ai.hebox.net` | ¥0.2 | $0.0273973 | 7.3 | gpt-image原生4K | gpt-image |
-| 14 | `api.3365api.cn` | ¥3.285 | $0.45 | 7.3 | image-2稳定生图 | gpt-image-4K |
+| 10 | `yzapi.dev` | ¥0.12 | $0.12 | 1 | P004-Adobe Image【品质组】【原生】【满血】【参考0.12/张】 | gpt-image |
+| 11 | `gptch.cloud` | ¥0.15 | $0.15 | 1 | gpt-image-2 | gpt-image-4K |
+| 12 | `www.371181668.xyz` | ¥0.15 | $0.15 | 1 | default | gpt-image-medium |
+| 13 | `api.manbeihu.top` | ¥0.18 | $0.18 | 1 | image生图原生2/4K | gpt-image-medium |
+| 14 | `ai.hebox.net` | ¥0.2 | $0.0273973 | 7.3 | gpt-image原生4K | gpt-image |
+| 15 | `api.3365api.cn` | ¥3.285 | $0.45 | 7.3 | image-2稳定生图 | gpt-image-4K |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

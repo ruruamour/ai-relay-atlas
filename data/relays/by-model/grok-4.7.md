@@ -1,6 +1,6 @@
 # grok-4.7
 
-> 1216 站提供 · 正常价 685 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.082**/1M 输入（456 站公开充值价） · 推算，未对账
+> 1217 站提供 · 正常价 686 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.082**/1M 输入（457 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `api.maoapi.org` | ¥0.24 | $0.24 / $0.72 | 1 | grok | grok-4.7 |
 | 40 | `api.zhehentiaohe.cn` | ¥0.24 | $0.24 / $0.72 | 1 | grok | grok-4.7 |
 | 41 | `codex-relay.codes` | ¥0.24 | $0.24 / $0.72 | 1 | default | grok-4.7 |
-| 42 | `aigame.nervers.com` | ¥0.256 | $0.256 / $0.768 | 1 | s26:grok-heavy | grok-4.7 |
-| 43 | `ai.cangyuansuanli.cn` | ¥0.26 | $0.26 / $0.78 | 1 | LLM-Grok-heavy | grok-4.7 |
-| 44 | `ai.sggai.site` | ¥0.26 | $0.26 / $0.78 | 1 | Grok-Heavy | grok-4.7 |
-| 45 | `deepseaapi.top` | ¥0.26 | $0.26 / $0.78 | 1 | Grok Heavy | grok-4.7 |
-| 46 | `fluxapi.vip` | ¥0.27 | $0.27 / $0.81 | 1 | Grok-Ultra 0.135x | grok-4.7 |
-| 47 | `byesu.com` | ¥0.2752 | $0.04 / $0.12 | 6.88 | Grok | grok-4.7 |
-| 48 | `new.vbcoding.cc` | ¥0.28 | $0.28 / $0.84 | 1 | Gock分组 | grok-4.7 |
-| 49 | `988665.xyz` | ¥0.292 | $0.04 / $0.12 | 7.3 | grok | grok-4.7 |
-| 50 | `8yes.cc` | ¥0.3 | $0.3 / $0.9 | 1 | grok heavy | grok-4.7 |
+| 42 | `yzapi.dev` | ¥0.25 | $0.25 / $0.75 | 1 | X001-Grok【主力组】【自营】【Heavy】 | grok-4.7 |
+| 43 | `aigame.nervers.com` | ¥0.256 | $0.256 / $0.768 | 1 | s26:grok-heavy | grok-4.7 |
+| 44 | `ai.cangyuansuanli.cn` | ¥0.26 | $0.26 / $0.78 | 1 | LLM-Grok-heavy | grok-4.7 |
+| 45 | `ai.sggai.site` | ¥0.26 | $0.26 / $0.78 | 1 | Grok-Heavy | grok-4.7 |
+| 46 | `deepseaapi.top` | ¥0.26 | $0.26 / $0.78 | 1 | Grok Heavy | grok-4.7 |
+| 47 | `fluxapi.vip` | ¥0.27 | $0.27 / $0.81 | 1 | Grok-Ultra 0.135x | grok-4.7 |
+| 48 | `byesu.com` | ¥0.2752 | $0.04 / $0.12 | 6.88 | Grok | grok-4.7 |
+| 49 | `new.vbcoding.cc` | ¥0.28 | $0.28 / $0.84 | 1 | Gock分组 | grok-4.7 |
+| 50 | `988665.xyz` | ¥0.292 | $0.04 / $0.12 | 7.3 | grok | grok-4.7 |
 
-> 另有 406 站未列出。
+> 另有 407 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

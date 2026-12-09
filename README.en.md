@@ -17,7 +17,7 @@ Find AI API relays, compare model prices, and check shops and their listings aga
 
 ## Snapshot
 
-- The relay table lists **5,196 sites**, with 4,331 additional aliases and **273,830 price records**. `n_models=0` means the atlas has no quotes for that site.
+- The relay table lists **5,198 sites**, with 4,332 additional aliases and **273,936 price records**. `n_models=0` means the atlas has no quotes for that site.
 - The evidence index covers 29,293 domains, including sites already listed. A third-party directory entry needs verification before it can become a relay listing.
 - The shop table lists 430 shops and 16,786 product price records. Another 191 [shop candidates](data/shops/candidates.csv) are in a separate review queue.
 
@@ -37,7 +37,7 @@ Use `--token` to compare prices per million input tokens or `--call` for per-cal
 ## Reports and data
 
 - <a id="backend"></a><a id="shop-platforms"></a>The [report hub](reports/README.md) links to [model-family coverage](reports/relays.md#family-coverage), [possible shared backends](reports/relays.md#suspected-backends), and [shop platforms and software](reports/shops.md#platforms-and-systems).
-- [Statistics](data/stats.md) summarize coverage and prices. The [943 model rankings](data/relays/by-model/index.md) show prices by site.
+- [Statistics](data/stats.md) summarize coverage and prices. The [944 model rankings](data/relays/by-model/index.md) show prices by site.
 - The [documentation index](docs/README.en.md) separates using the data from maintaining it. After updating inputs, rebuild from the repository root with `bash tools/build.sh`.
 
 <a id="license"></a><a id="safety"></a><a id="license-and-contribution"></a>

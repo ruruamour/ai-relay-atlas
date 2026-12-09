@@ -1,6 +1,6 @@
 # kimi-k2.7-code
 
-> 755 站提供 · 正常价 603 站 · 名义中位价 **$1.7875**/1M 输入 · 实付中位价 **¥3.484**/1M 输入（432 站公开充值价） · 推算，未对账
+> 756 站提供 · 正常价 604 站 · 名义中位价 **$1.75267**/1M 输入 · 实付中位价 **¥3.467**/1M 输入（433 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,54 +14,54 @@
 | 2 | `yunshuapi.wiki` | ¥0.165 | $0.165 / $0.66 | 1 | 国模 | kimi-k2.7-code |
 | 3 | `ahei.asia` | ¥0.1857 | $0.185714 / $0.771429 | 1 | 国产之光 | kimi-k2.7-code |
 | 4 | `xckjj.com` | ¥0.1875 | $0.1875 / $0.875 | 1 | 国模 | kimi-k2-7-code |
-| 5 | `www.kamiapi.top` | ¥0.19 | $0.19 / $0.8 | 1 | 国模分组 | kimi-k2.7-code |
-| 6 | `newapi.ailyyzdk.xyz` | ¥0.195 | $0.195 / $0.81 | 1 | 国模0.03 | kimi-k2.7-code |
-| 7 | `codex-relay.codes` | ¥0.2375 | $0.2375 / $1 | 1 | default | kimi-k2.7-code |
-| 8 | `claudeaihub.cloud` | ¥0.24 | $0.24 / $0.96 | 1 | Deepseek | kimi-k2.7-code |
-| 9 | `api.aliyunfuwu.top` | ¥0.252 | $0.252 / $1.008 | 1 | SiliconFlow | moonshotai/Kimi-K2.7-Code |
-| 10 | `codeworksta.com` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 11 | `codex101.cf-cdn.site` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 12 | `new-cdn.dg8.site` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 13 | `momoapi.xin` | ¥0.325 | $0.325 / $1.35 | 1 | kimi反代 | kimi-k2.7-code |
-| 14 | `apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.7-code |
-| 15 | `gpt.venlacy.com` | ¥0.38 | $0.38 / $1.6 | 1 | 国模 | kimi/kimi-k2.7-code |
-| 16 | `www.apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.7-code |
-| 17 | `zen-ai.top` | ¥0.38 | $0.38 / $1.59999 | 1 | 开源 | kimi-k2.7-code |
-| 18 | `api.ludies.best` | ¥0.39 | $0.39 / $1.62 | 1 | vip | kimi-k2.7-code |
-| 19 | `router.hctopup.com` | ¥0.39 | $0.39 / $1.61 | 1 | Default | kimi-k2.7-code |
-| 20 | `ymeng.cc` | ¥0.39 | $0.39 / $1.62 | 1 | 国模遥遥领先 | kimi-k2.7-code |
-| 21 | `api.996444.cn` | ¥0.475 | $0.475 / $2 | 1 | default | kimi-k2.7-code |
-| 22 | `newapi.qwqtao.com` | ¥0.475 | $0.475 / $2 | 1 | SiliconFlow | moonshotai/Kimi-K2.7-Code |
-| 23 | `grok101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 24 | `huablog.org` | ¥0.52 | $0.52 / $2.16 | 1 | aaaa建材批发(自营国模) | kimi-k2.7-code |
-| 25 | `llm-all.pro` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 26 | `model101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 27 | `o-ai.me` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 28 | `token101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 29 | `u-ai.me` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
-| 30 | `www.xpivot.top` | ¥0.52 | $0.52 / $2.16 | 1 | 其他国模 | kimi-k2.7-code |
-| 31 | `api.dawclaudecode.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
-| 32 | `dawcode.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
-| 33 | `dawvip.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
-| 34 | `api.openai-labs.com` | ¥0.57 | $0.57 / $2.4 | 1 | gcBusiness | kimi-k2.7-code |
-| 35 | `api.qfgapi.com` | ¥0.57 | $0.57 / $2.4 | 1 | China | kimi-k2.7-code |
-| 36 | `routerra.ai` | ¥0.5906 | $0.59058 / $2.77635 | 1 | default | kimi-k2.7-code |
-| 37 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.5 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.7-code |
-| 38 | `cpa057.meta-api.vip` | ¥0.65 | $0.65 / $2.7 | 1 | 5.1-国模跑量 | kimi-k2.7-code |
-| 39 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
-| 40 | `us-api.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（2号主力池） | kimi-k2.7-code |
-| 41 | `xixi.bjhuiqu.net` | ¥0.65 | $0.65 / $2.7 | 1 | site_34~506a15bbe535926d | kimi-k2.7-code |
-| 42 | `rockapi.ai` | ¥0.665 | $0.665 / $2.8 | 1 | 0.7x | kimi-k2.7-code |
-| 43 | `agentapi.xyz` | ¥0.6935 | $0.095 / $0.4 | 7.3 | default | kimi-k2.7-code |
-| 44 | `api.zeekai-cn.cc` | ¥0.6935 | $0.095 / $0.4 | 7.3 | cn_models 国模聚合按量 | kimi-k2.7-code |
-| 45 | `apijing.com` | ¥0.72 | $0.72 / $3.49 | 1 | default | moonshotai/kimi-k2.7-code |
-| 46 | `api.2slk.com` | ¥0.74 | $0.74 / $3.5 | 1 | 官转 | kimi-k2.7-code |
-| 47 | `moliapi.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | 国产model-kimi-k3 | kimi-k2.7-code |
-| 48 | `cn.gptapi.asia` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
-| 49 | `yutoapi.com` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
-| 50 | `beiluoxi.top` | ¥0.78 | $0.78 / $3.24 | 1 | Kimi-全系列专供 | kimi-k2.7-code |
+| 5 | `yzapi.dev` | ¥0.1896 | $0.189583 / $0.7875 | 1 | K001-Kimi【性价比组】【全系列】 | kimi-k2.7-code |
+| 6 | `www.kamiapi.top` | ¥0.19 | $0.19 / $0.8 | 1 | 国模分组 | kimi-k2.7-code |
+| 7 | `newapi.ailyyzdk.xyz` | ¥0.195 | $0.195 / $0.81 | 1 | 国模0.03 | kimi-k2.7-code |
+| 8 | `codex-relay.codes` | ¥0.2375 | $0.2375 / $1 | 1 | default | kimi-k2.7-code |
+| 9 | `claudeaihub.cloud` | ¥0.24 | $0.24 / $0.96 | 1 | Deepseek | kimi-k2.7-code |
+| 10 | `api.aliyunfuwu.top` | ¥0.252 | $0.252 / $1.008 | 1 | SiliconFlow | moonshotai/Kimi-K2.7-Code |
+| 11 | `codeworksta.com` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 12 | `codex101.cf-cdn.site` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 13 | `new-cdn.dg8.site` | ¥0.26 | $0.26 / $1.08 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 14 | `momoapi.xin` | ¥0.325 | $0.325 / $1.35 | 1 | kimi反代 | kimi-k2.7-code |
+| 15 | `apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.7-code |
+| 16 | `gpt.venlacy.com` | ¥0.38 | $0.38 / $1.6 | 1 | 国模 | kimi/kimi-k2.7-code |
+| 17 | `www.apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.7-code |
+| 18 | `zen-ai.top` | ¥0.38 | $0.38 / $1.59999 | 1 | 开源 | kimi-k2.7-code |
+| 19 | `api.ludies.best` | ¥0.39 | $0.39 / $1.62 | 1 | vip | kimi-k2.7-code |
+| 20 | `router.hctopup.com` | ¥0.39 | $0.39 / $1.61 | 1 | Default | kimi-k2.7-code |
+| 21 | `ymeng.cc` | ¥0.39 | $0.39 / $1.62 | 1 | 国模遥遥领先 | kimi-k2.7-code |
+| 22 | `api.996444.cn` | ¥0.475 | $0.475 / $2 | 1 | default | kimi-k2.7-code |
+| 23 | `newapi.qwqtao.com` | ¥0.475 | $0.475 / $2 | 1 | SiliconFlow | moonshotai/Kimi-K2.7-Code |
+| 24 | `grok101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 25 | `huablog.org` | ¥0.52 | $0.52 / $2.16 | 1 | aaaa建材批发(自营国模) | kimi-k2.7-code |
+| 26 | `llm-all.pro` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 27 | `model101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 28 | `o-ai.me` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 29 | `token101.site` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 30 | `u-ai.me` | ¥0.52 | $0.52 / $2.16 | 1 | 国产模型-折扣分组 | kimi-k2.7-code |
+| 31 | `www.xpivot.top` | ¥0.52 | $0.52 / $2.16 | 1 | 其他国模 | kimi-k2.7-code |
+| 32 | `api.dawclaudecode.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
+| 33 | `dawcode.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
+| 34 | `dawvip.com` | ¥0.55 | $0.55 / $2.25 | 1 | 国模-标准 | kimi-k2.7-code |
+| 35 | `api.openai-labs.com` | ¥0.57 | $0.57 / $2.4 | 1 | gcBusiness | kimi-k2.7-code |
+| 36 | `api.qfgapi.com` | ¥0.57 | $0.57 / $2.4 | 1 | China | kimi-k2.7-code |
+| 37 | `routerra.ai` | ¥0.5906 | $0.59058 / $2.77635 | 1 | default | kimi-k2.7-code |
+| 38 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.5 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.7-code |
+| 39 | `cpa057.meta-api.vip` | ¥0.65 | $0.65 / $2.7 | 1 | 5.1-国模跑量 | kimi-k2.7-code |
+| 40 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
+| 41 | `us-api.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（2号主力池） | kimi-k2.7-code |
+| 42 | `xixi.bjhuiqu.net` | ¥0.65 | $0.65 / $2.7 | 1 | site_34~506a15bbe535926d | kimi-k2.7-code |
+| 43 | `rockapi.ai` | ¥0.665 | $0.665 / $2.8 | 1 | 0.7x | kimi-k2.7-code |
+| 44 | `agentapi.xyz` | ¥0.6935 | $0.095 / $0.4 | 7.3 | default | kimi-k2.7-code |
+| 45 | `api.zeekai-cn.cc` | ¥0.6935 | $0.095 / $0.4 | 7.3 | cn_models 国模聚合按量 | kimi-k2.7-code |
+| 46 | `apijing.com` | ¥0.72 | $0.72 / $3.49 | 1 | default | moonshotai/kimi-k2.7-code |
+| 47 | `api.2slk.com` | ¥0.74 | $0.74 / $3.5 | 1 | 官转 | kimi-k2.7-code |
+| 48 | `moliapi.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | 国产model-kimi-k3 | kimi-k2.7-code |
+| 49 | `cn.gptapi.asia` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
+| 50 | `yutoapi.com` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
 
-> 另有 382 站未列出。
+> 另有 383 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

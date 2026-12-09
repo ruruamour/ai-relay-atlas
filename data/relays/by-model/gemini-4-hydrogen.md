@@ -1,6 +1,6 @@
 # gemini-4-hydrogen
 
-> 727 站提供 · 正常价 418 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.475**/1M 输入（312 站公开充值价） · 推算，未对账
+> 728 站提供 · 正常价 419 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.475**/1M 输入（313 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `xxapi.info` | ¥0.45 | $0.45 / $2.25 | 1 | Gemini稳定 | gemini-4-hydrogen |
 | 31 | `beiluoxi.top` | ¥0.48 | $0.48 / $2.4 | 1 | Gemini-【反重力】 | gemini-4-hydrogen |
 | 32 | `cortexlane.cloud` | ¥0.5 | $0.5 / $2.5 | 1 | grp_8d6ab255-6684-4f07-b7f8-b66d356706d9 | gemini-4-hydrogen |
-| 33 | `ai.furry.vg` | ¥0.525 | $0.525 / $2.625 | 1 | GeminiUltra | gemini-4-hydrogen |
-| 34 | `ai.qunq.de` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Antigravity (逆向) | gemini-4-hydrogen |
-| 35 | `ai.zhongygod.com` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Ultra | gemini-4-hydrogen |
-| 36 | `ai.zyyun.xyz` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Ultra | gemini-4-hydrogen |
-| 37 | `ainzy.net` | ¥0.525 | $0.525 / $2.625 | 1 | gemini-turbo | gemini-4-hydrogen |
-| 38 | `api9.bjhuiqu.net` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini | gemini-4-hydrogen |
-| 39 | `jiujiuapi.com` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini argon | gemini-4-hydrogen |
-| 40 | `moeapi.cloud` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini argon | gemini-4-hydrogen |
-| 41 | `momoapi.xin` | ¥0.525 | $0.525 / $2.625 | 1 | gemini反重力 | gemini-4-hydrogen |
-| 42 | `newapi.prorisehub.com` | ¥0.525 | $0.525 / $2.625 | 1 | Ant-Gemini | gemini-4-hydrogen |
-| 43 | `yunmian.tech` | ¥0.525 | $0.525 / $2.625 | 1 | gemini-平价 | gemini-4-hydrogen |
-| 44 | `ai.kdysite.cloud` | ¥0.57 | $0.57 / $2.85 | 1 | Gemini-2 | gemini-4-hydrogen |
-| 45 | `1.cnmz.de` | ¥0.6 | $0.6 / $3 | 1 | Gemini | gemini-4-hydrogen |
-| 46 | `1yapi.com` | ¥0.6 | $0.6 / $3 | 1 | gemini | gemini-4-hydrogen |
-| 47 | `api.shuaiapi.com` | ¥0.6 | $0.6 / $3 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-hydrogen |
-| 48 | `cdn.hlool.top` | ¥0.6 | $0.6 / $3 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-hydrogen |
-| 49 | `cdn.sta1n.cn` | ¥0.6 | $0.6 / $3 | 1 | default | [AN]gemini-4-hydrogen-high |
-| 50 | `deepkey.top` | ¥0.6 | $0.6 / $3 | 1 | gemini-ultra | gemini-4-hydrogen |
+| 33 | `yzapi.dev` | ¥0.51 | $0.51 / $2.55 | 1 | G001-Gemini【自营】【chat协议】【无缓存】【主力】【报错请手动切分组】 | gemini-4-hydrogen |
+| 34 | `ai.furry.vg` | ¥0.525 | $0.525 / $2.625 | 1 | GeminiUltra | gemini-4-hydrogen |
+| 35 | `ai.qunq.de` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Antigravity (逆向) | gemini-4-hydrogen |
+| 36 | `ai.zhongygod.com` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Ultra | gemini-4-hydrogen |
+| 37 | `ai.zyyun.xyz` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini-Ultra | gemini-4-hydrogen |
+| 38 | `ainzy.net` | ¥0.525 | $0.525 / $2.625 | 1 | gemini-turbo | gemini-4-hydrogen |
+| 39 | `api9.bjhuiqu.net` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini | gemini-4-hydrogen |
+| 40 | `jiujiuapi.com` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini argon | gemini-4-hydrogen |
+| 41 | `moeapi.cloud` | ¥0.525 | $0.525 / $2.625 | 1 | Gemini argon | gemini-4-hydrogen |
+| 42 | `momoapi.xin` | ¥0.525 | $0.525 / $2.625 | 1 | gemini反重力 | gemini-4-hydrogen |
+| 43 | `newapi.prorisehub.com` | ¥0.525 | $0.525 / $2.625 | 1 | Ant-Gemini | gemini-4-hydrogen |
+| 44 | `yunmian.tech` | ¥0.525 | $0.525 / $2.625 | 1 | gemini-平价 | gemini-4-hydrogen |
+| 45 | `ai.kdysite.cloud` | ¥0.57 | $0.57 / $2.85 | 1 | Gemini-2 | gemini-4-hydrogen |
+| 46 | `1.cnmz.de` | ¥0.6 | $0.6 / $3 | 1 | Gemini | gemini-4-hydrogen |
+| 47 | `1yapi.com` | ¥0.6 | $0.6 / $3 | 1 | gemini | gemini-4-hydrogen |
+| 48 | `api.shuaiapi.com` | ¥0.6 | $0.6 / $3 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-hydrogen |
+| 49 | `cdn.hlool.top` | ¥0.6 | $0.6 / $3 | 1 | 【gemini】Ultra号池【非自营】 | gemini-4-hydrogen |
+| 50 | `cdn.sta1n.cn` | ¥0.6 | $0.6 / $3 | 1 | default | [AN]gemini-4-hydrogen-high |
 
-> 另有 262 站未列出。
+> 另有 263 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

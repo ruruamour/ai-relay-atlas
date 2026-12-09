@@ -1,6 +1,6 @@
 # hy4-preview
 
-> 320 站提供 · 正常价 216 站 · 名义中位价 **$0.84855**/1M 输入 · 实付中位价 **¥2.371**/1M 输入（174 站公开充值价） · 推算，未对账
+> 321 站提供 · 正常价 217 站 · 名义中位价 **$0.84**/1M 输入 · 实付中位价 **¥2.343**/1M 输入（175 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,57 +11,57 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.09 | $0.09 / $0.27 | 1 | SiliconFlow | tencent/Hy4-preview |
-| 2 | `ai.kdysite.cloud` | ¥0.18 | $0.18 / $0.51 | 1 | 数据处理 | hy4-preview |
-| 3 | `www.aicentos.com` | ¥0.2 | $0.2 / $0.8 | 1 | workbuddy | hy4-preview |
-| 4 | `oai2api.com` | ¥0.2085 | $0.2085 / $0.62525 | 1 | china_modal | hy4-preview |
-| 5 | `codeworksta.com` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 6 | `codex101.cf-cdn.site` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 7 | `new-cdn.dg8.site` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 8 | `fishxcode.com` | ¥0.3 | $0.3 / $1.2 | 1 | tencent-china | hy4-preview |
-| 9 | `api.toporeduce.cn` | ¥0.402 | $0.402 / $1.2 | 1 | 国产模型 | hy4-preview |
-| 10 | `aiapi.mjiutang.top` | ¥0.411 | $0.410959 / $1.23288 | 1 | 默认分组 | hy4-preview |
-| 11 | `newapi.prorisehub.com` | ¥0.417 | $0.417 / $1.2505 | 1 | 海外国产编程模 | hy4-preview |
-| 12 | `grok101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 13 | `huablog.org` | ¥0.48 | $0.48 / $1.44 | 1 | aaaa建材批发(自营国模) | hy4-preview |
-| 14 | `llm-all.pro` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 15 | `model101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 16 | `momoapi.xin` | ¥0.48 | $0.48 / $1.44 | 1 | 自部署国模合集 | hy4-preview |
-| 17 | `newapi.ailyyzdk.xyz` | ¥0.48 | $0.48 / $1.44 | 1 | 国模0.08 | hy4-preview |
-| 18 | `o-ai.me` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 19 | `token101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 20 | `u-ai.me` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
-| 21 | `www.xpivot.top` | ¥0.48 | $0.48 / $1.44 | 1 | 其他国模 | hy4-preview |
-| 22 | `zl.yyapi.cloud` | ¥0.48 | $0.48 / $1.44 | 1 | 国模分组 | hy4-preview |
-| 23 | `api.zyai.online` | ¥0.5004 | $0.5004 / $1.5006 | 1 | Guochan6 | hy4-preview |
-| 24 | `6666.sso.asia` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | hy4-preview |
-| 25 | `tok.sonetto.top` | ¥0.6 | $0.6 / $1.8 | 1 | 国模按量计费分组 | hy4-preview |
-| 26 | `cn.gptapi.asia` | ¥0.672 | $0.672 / $2.016 | 1 | default | hy4-preview |
-| 27 | `yutoapi.com` | ¥0.672 | $0.672 / $2.016 | 1 | default | hy4-preview |
-| 28 | `code4ai.top` | ¥0.7306 | $0.10008 / $0.30012 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | hy4-preview |
-| 29 | `api.aoenan.com` | ¥0.78 | $0.78 / $2.34 | 1 | 国模合集分组 | hy4-preview |
-| 30 | `crowllm.com` | ¥0.83 | $0.83 / $1.99 | 1 | pro | hy4-preview |
-| 31 | `easyrouter.io` | ¥0.834 | $0.834 / $2.501 | 1 | default | hy4-preview |
-| 32 | `xiaoqie.xyz` | ¥0.834 | $0.834 / $2.501 | 1 | OpenRouter官方线路 (官转) | tencent/hy4-preview |
-| 33 | `coneverse.com` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
-| 34 | `infistar.ai` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
-| 35 | `1.cnmz.de` | ¥0.9 | $0.9 / $2.7 | 1 | 国模精品极致速度分组 | hy4-preview |
-| 36 | `api.baorongxs.top` | ¥0.9 | $0.9 / $2.7 | 1 | F丨国产模型-3 | hy4-preview |
-| 37 | `api.yisama.asia` | ¥0.9 | $0.9 / $2.7 | 1 | 各种国模 | hy4-preview |
-| 38 | `dragon3api.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4-preview |
-| 39 | `getezo.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模精品极致速度分组 | hy4-preview |
-| 40 | `mzhcloud.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国产模型 | hy4-preview |
-| 41 | `www.yysc.top` | ¥0.9 | $0.9 / $2.7 | 1 | 国产模型 | hy4-preview |
-| 42 | `2api.me` | ¥0.949 | $0.13 / $0.18 | 7.3 | default | tencent/hy4-preview |
-| 43 | `new.weilai.chat` | ¥0.96 | $0.96 / $2.88 | 1 | 国模 | hy4-preview |
-| 44 | `tokenus.net` | ¥1.018 | $0.15 / $0.44982 | 6.79 | default | hy4-preview |
-| 45 | `ahei.asia` | ¥1.2 | $1.2 / $3.6 | 1 | 国产之光 | hy4-preview |
-| 46 | `api9.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | 国模特供 | hy4-preview |
-| 47 | `aruhub.com` | ¥1.2 | $1.2 / $3.6 | 1 | 国模分组 | hy4-preview |
-| 48 | `new2.ailjf.cc` | ¥1.2 | $1.2 / $3.6 | 1 | Hunyuan | hy4-preview |
-| 49 | `tsohbcwjd6in7jpw.eihhu.com` | ¥1.2 | $1.2 / $3.6 | 1 | hunyuan | hy4-preview |
-| 50 | `www.fastapi.ltd` | ¥1.24 | $1.24 / $2.88 | 1 | 2-国产混合 | hy4-preview |
+| 2 | `yzapi.dev` | ¥0.1 | $0.1 / $0.3 | 1 | CN006-国模【常规组】【全家桶】【高稳】【Max】 | hy4-preview |
+| 3 | `ai.kdysite.cloud` | ¥0.18 | $0.18 / $0.51 | 1 | 数据处理 | hy4-preview |
+| 4 | `www.aicentos.com` | ¥0.2 | $0.2 / $0.8 | 1 | workbuddy | hy4-preview |
+| 5 | `oai2api.com` | ¥0.2085 | $0.2085 / $0.62525 | 1 | china_modal | hy4-preview |
+| 6 | `codeworksta.com` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 7 | `codex101.cf-cdn.site` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 8 | `new-cdn.dg8.site` | ¥0.24 | $0.24 / $0.72 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 9 | `fishxcode.com` | ¥0.3 | $0.3 / $1.2 | 1 | tencent-china | hy4-preview |
+| 10 | `api.toporeduce.cn` | ¥0.402 | $0.402 / $1.2 | 1 | 国产模型 | hy4-preview |
+| 11 | `aiapi.mjiutang.top` | ¥0.411 | $0.410959 / $1.23288 | 1 | 默认分组 | hy4-preview |
+| 12 | `newapi.prorisehub.com` | ¥0.417 | $0.417 / $1.2505 | 1 | 海外国产编程模 | hy4-preview |
+| 13 | `grok101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 14 | `huablog.org` | ¥0.48 | $0.48 / $1.44 | 1 | aaaa建材批发(自营国模) | hy4-preview |
+| 15 | `llm-all.pro` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 16 | `model101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 17 | `momoapi.xin` | ¥0.48 | $0.48 / $1.44 | 1 | 自部署国模合集 | hy4-preview |
+| 18 | `newapi.ailyyzdk.xyz` | ¥0.48 | $0.48 / $1.44 | 1 | 国模0.08 | hy4-preview |
+| 19 | `o-ai.me` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 20 | `token101.site` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 21 | `u-ai.me` | ¥0.48 | $0.48 / $1.44 | 1 | 国产模型-折扣分组 | hy4-preview |
+| 22 | `www.xpivot.top` | ¥0.48 | $0.48 / $1.44 | 1 | 其他国模 | hy4-preview |
+| 23 | `zl.yyapi.cloud` | ¥0.48 | $0.48 / $1.44 | 1 | 国模分组 | hy4-preview |
+| 24 | `api.zyai.online` | ¥0.5004 | $0.5004 / $1.5006 | 1 | Guochan6 | hy4-preview |
+| 25 | `6666.sso.asia` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | hy4-preview |
+| 26 | `tok.sonetto.top` | ¥0.6 | $0.6 / $1.8 | 1 | 国模按量计费分组 | hy4-preview |
+| 27 | `cn.gptapi.asia` | ¥0.672 | $0.672 / $2.016 | 1 | default | hy4-preview |
+| 28 | `yutoapi.com` | ¥0.672 | $0.672 / $2.016 | 1 | default | hy4-preview |
+| 29 | `code4ai.top` | ¥0.7306 | $0.10008 / $0.30012 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | hy4-preview |
+| 30 | `api.aoenan.com` | ¥0.78 | $0.78 / $2.34 | 1 | 国模合集分组 | hy4-preview |
+| 31 | `crowllm.com` | ¥0.83 | $0.83 / $1.99 | 1 | pro | hy4-preview |
+| 32 | `easyrouter.io` | ¥0.834 | $0.834 / $2.501 | 1 | default | hy4-preview |
+| 33 | `xiaoqie.xyz` | ¥0.834 | $0.834 / $2.501 | 1 | OpenRouter官方线路 (官转) | tencent/hy4-preview |
+| 34 | `coneverse.com` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
+| 35 | `infistar.ai` | ¥0.8925 | $0.892505 / $2.67751 | 1 | supply-938eaece173408f4d89f6df2 | hy4-preview |
+| 36 | `1.cnmz.de` | ¥0.9 | $0.9 / $2.7 | 1 | 国模精品极致速度分组 | hy4-preview |
+| 37 | `api.baorongxs.top` | ¥0.9 | $0.9 / $2.7 | 1 | F丨国产模型-3 | hy4-preview |
+| 38 | `api.yisama.asia` | ¥0.9 | $0.9 / $2.7 | 1 | 各种国模 | hy4-preview |
+| 39 | `dragon3api.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4-preview |
+| 40 | `getezo.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模精品极致速度分组 | hy4-preview |
+| 41 | `mzhcloud.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国产模型 | hy4-preview |
+| 42 | `www.yysc.top` | ¥0.9 | $0.9 / $2.7 | 1 | 国产模型 | hy4-preview |
+| 43 | `2api.me` | ¥0.949 | $0.13 / $0.18 | 7.3 | default | tencent/hy4-preview |
+| 44 | `new.weilai.chat` | ¥0.96 | $0.96 / $2.88 | 1 | 国模 | hy4-preview |
+| 45 | `tokenus.net` | ¥1.018 | $0.15 / $0.44982 | 6.79 | default | hy4-preview |
+| 46 | `ahei.asia` | ¥1.2 | $1.2 / $3.6 | 1 | 国产之光 | hy4-preview |
+| 47 | `api9.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | 国模特供 | hy4-preview |
+| 48 | `aruhub.com` | ¥1.2 | $1.2 / $3.6 | 1 | 国模分组 | hy4-preview |
+| 49 | `new2.ailjf.cc` | ¥1.2 | $1.2 / $3.6 | 1 | Hunyuan | hy4-preview |
+| 50 | `tsohbcwjd6in7jpw.eihhu.com` | ¥1.2 | $1.2 / $3.6 | 1 | hunyuan | hy4-preview |
 
-> 另有 124 站未列出。
+> 另有 125 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

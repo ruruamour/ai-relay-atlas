@@ -1,6 +1,6 @@
 # kimi-k2.6
 
-> 747 站提供 · 正常价 584 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（415 站公开充值价） · 推算，未对账
+> 748 站提供 · 正常价 585 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（416 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `wyh.apijing.com` | ¥0.255 | $0.255 / $1.3965 | 1 | 海外国模逆向 | kimi-k2-6 |
 | 8 | `api.luoqianyi.qzz.io` | ¥0.265 | $0.53 / $2.73 | 0.5 | default | moonshotai/kimi-k2.6 |
 | 9 | `api.openai-hub.net` | ¥0.32 | $0.32 / $1.34 | 1 | cheap | kimi-k2.6 |
-| 10 | `gpt.venlacy.com` | ¥0.38 | $0.38 / $1.6 | 1 | 国模 | kimi/kimi-k2.6 |
-| 11 | `www.apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.6 |
-| 12 | `ymeng.cc` | ¥0.39 | $0.39 / $1.62 | 1 | 国模遥遥领先 | kimi-k2.6 |
-| 13 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | moonshotai/kimi-k2.6 |
-| 14 | `i-sh.v1api.cc` | ¥0.42 | $0.42 / $2.1 | 1 | china | moonshotai/kimi-k2.6 |
-| 15 | `i.v1api.cc` | ¥0.42 | $0.42 / $2.1 | 1 | deepseek | moonshotai/kimi-k2.6 |
-| 16 | `newapi.prorisehub.com` | ¥0.425 | $0.425 / $2.3275 | 1 | 海外国产编程模 | kimi-k2-6 |
-| 17 | `routerra.ai` | ¥0.4275 | $0.4275 / $2.205 | 1 | default | kimi-k2.6 |
-| 18 | `api.996444.cn` | ¥0.475 | $0.475 / $2 | 1 | default | kimi-k2.6 |
-| 19 | `api.zyai.online` | ¥0.475 | $0.475 / $2 | 1 | mini | kimi-k2.6 |
-| 20 | `tokengo.ai` | ¥0.475 | $0.475 / $1.975 | 1 | default | kimi-k2.6 |
-| 21 | `feiniu-ai.cn` | ¥0.5 | $0.5 / $1.99 | 1 | default | kimi-k2.6 |
-| 22 | `momoapi.xin` | ¥0.52 | $0.52 / $2.16 | 1 | 自部署国模合集 | kimi-k2.6 |
-| 23 | `api.qfgapi.com` | ¥0.57 | $0.57 / $2.4 | 1 | China | kimi-k2.6 |
-| 24 | `goapi.gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | cn_official (官转) | kimi-k2.6 |
-| 25 | `gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | cn_official (官转) | kimi-k2.6 |
-| 26 | `oneapi.gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | CN_discount | kimi-k2.6 |
-| 27 | `direct.mianyouyou.xyz` | ¥0.65 | $0.65 / $2.7 | 1 | KIMI超低 | kimi-k2.6 |
-| 28 | `newapi.akiyo.fun` | ¥0.65 | $0.65 / $2.7 | 1 | 新乌托邦-DeepSeek | kimi-k2.6 |
-| 29 | `xiaoqie.xyz` | ¥0.65 | $0.65 / $3.41 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.6 |
-| 30 | `apijing.com` | ¥0.66 | $0.66 / $3.41 | 1 | default | moonshotai/kimi-k2.6 |
-| 31 | `91token.ai` | ¥0.68 | $0.68 / $3.15 | 1 | 企业用户组 (官转) | Kimi-K2.6 |
-| 32 | `tokenspace.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | default_special_2 | kimi-k2.6 |
-| 33 | `beiluoxi.top` | ¥0.78 | $0.78 / $3.24 | 1 | Kimi-全系列专供 | kimi-k2.6 |
-| 34 | `laysoai.com` | ¥0.8075 | $0.8075 / $3.35427 | 1 | kimi-1 | kimi-k2.6 |
-| 35 | `feiniu-ai.xyz` | ¥0.81 | $0.81 / $3.54 | 1 | default | kimi-k2.6 |
-| 36 | `crowllm.com` | ¥0.85 | $0.85 / $2.49 | 1 | pro | kimi-k2.6 |
-| 37 | `api.dogrouter.ai` | ¥0.9025 | $0.9025 / $3.8 | 1 | default | kimi-k2.6 |
-| 38 | `www.mrouter.com` | ¥0.928 | $0.928 / $3.85477 | 1 | cn | kimi-k2.6 |
-| 39 | `e.fishxcode.com` | ¥0.9286 | $0.928571 / $3.85714 | 1 | default | kimi-k2.6 |
-| 40 | `tokensupply.ai` | ¥0.929 | $0.929 / $3.858 | 1 | default | kimi-k2.6 |
-| 41 | `www.mumuqiu.cyou` | ¥0.929 | $0.929 / $3.858 | 1 | Kimi | kimi-k2.6 |
-| 42 | `aipipe.link` | ¥0.95 | $0.95 / $4 | 1 | Kimi | kimi-k2.6 |
-| 43 | `api.2slk.com` | ¥0.95 | $0.95 / $4 | 1 | 官转 | kimi-k2.6 |
-| 44 | `api.tokenreply.com` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
-| 45 | `bridge.pulseneko.com` | ¥0.95 | $0.95 / $3.9995 | 1 | cloudflare | kimi-k2.6 |
-| 46 | `easyrouter.io` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
-| 47 | `globalai.to` | ¥0.95 | $0.95 / $4 | 1 | Moonshot Kimi | kimi-k2.6 |
-| 48 | `otoken.pro` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
-| 49 | `tokenflux.cloud` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
-| 50 | `tokens1688.cn` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
+| 10 | `yzapi.dev` | ¥0.325 | $0.325 / $1.35 | 1 | K002-Kimi【满血组】【官Key】 | kimi-k2.6 |
+| 11 | `gpt.venlacy.com` | ¥0.38 | $0.38 / $1.6 | 1 | 国模 | kimi/kimi-k2.6 |
+| 12 | `www.apiqd.com` | ¥0.38 | $0.38 / $1.6 | 1 | kimi | kimi-k2.6 |
+| 13 | `ymeng.cc` | ¥0.39 | $0.39 / $1.62 | 1 | 国模遥遥领先 | kimi-k2.6 |
+| 14 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | moonshotai/kimi-k2.6 |
+| 15 | `i-sh.v1api.cc` | ¥0.42 | $0.42 / $2.1 | 1 | china | moonshotai/kimi-k2.6 |
+| 16 | `i.v1api.cc` | ¥0.42 | $0.42 / $2.1 | 1 | deepseek | moonshotai/kimi-k2.6 |
+| 17 | `newapi.prorisehub.com` | ¥0.425 | $0.425 / $2.3275 | 1 | 海外国产编程模 | kimi-k2-6 |
+| 18 | `routerra.ai` | ¥0.4275 | $0.4275 / $2.205 | 1 | default | kimi-k2.6 |
+| 19 | `api.996444.cn` | ¥0.475 | $0.475 / $2 | 1 | default | kimi-k2.6 |
+| 20 | `api.zyai.online` | ¥0.475 | $0.475 / $2 | 1 | mini | kimi-k2.6 |
+| 21 | `tokengo.ai` | ¥0.475 | $0.475 / $1.975 | 1 | default | kimi-k2.6 |
+| 22 | `feiniu-ai.cn` | ¥0.5 | $0.5 / $1.99 | 1 | default | kimi-k2.6 |
+| 23 | `momoapi.xin` | ¥0.52 | $0.52 / $2.16 | 1 | 自部署国模合集 | kimi-k2.6 |
+| 24 | `api.qfgapi.com` | ¥0.57 | $0.57 / $2.4 | 1 | China | kimi-k2.6 |
+| 25 | `goapi.gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | cn_official (官转) | kimi-k2.6 |
+| 26 | `gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | cn_official (官转) | kimi-k2.6 |
+| 27 | `oneapi.gptnb.ai` | ¥0.57 | $0.57 / $2.4 | 1 | CN_discount | kimi-k2.6 |
+| 28 | `direct.mianyouyou.xyz` | ¥0.65 | $0.65 / $2.7 | 1 | KIMI超低 | kimi-k2.6 |
+| 29 | `newapi.akiyo.fun` | ¥0.65 | $0.65 / $2.7 | 1 | 新乌托邦-DeepSeek | kimi-k2.6 |
+| 30 | `xiaoqie.xyz` | ¥0.65 | $0.65 / $3.41 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.6 |
+| 31 | `apijing.com` | ¥0.66 | $0.66 / $3.41 | 1 | default | moonshotai/kimi-k2.6 |
+| 32 | `91token.ai` | ¥0.68 | $0.68 / $3.15 | 1 | 企业用户组 (官转) | Kimi-K2.6 |
+| 33 | `tokenspace.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | default_special_2 | kimi-k2.6 |
+| 34 | `beiluoxi.top` | ¥0.78 | $0.78 / $3.24 | 1 | Kimi-全系列专供 | kimi-k2.6 |
+| 35 | `laysoai.com` | ¥0.8075 | $0.8075 / $3.35427 | 1 | kimi-1 | kimi-k2.6 |
+| 36 | `feiniu-ai.xyz` | ¥0.81 | $0.81 / $3.54 | 1 | default | kimi-k2.6 |
+| 37 | `crowllm.com` | ¥0.85 | $0.85 / $2.49 | 1 | pro | kimi-k2.6 |
+| 38 | `api.dogrouter.ai` | ¥0.9025 | $0.9025 / $3.8 | 1 | default | kimi-k2.6 |
+| 39 | `www.mrouter.com` | ¥0.928 | $0.928 / $3.85477 | 1 | cn | kimi-k2.6 |
+| 40 | `e.fishxcode.com` | ¥0.9286 | $0.928571 / $3.85714 | 1 | default | kimi-k2.6 |
+| 41 | `tokensupply.ai` | ¥0.929 | $0.929 / $3.858 | 1 | default | kimi-k2.6 |
+| 42 | `www.mumuqiu.cyou` | ¥0.929 | $0.929 / $3.858 | 1 | Kimi | kimi-k2.6 |
+| 43 | `aipipe.link` | ¥0.95 | $0.95 / $4 | 1 | Kimi | kimi-k2.6 |
+| 44 | `api.2slk.com` | ¥0.95 | $0.95 / $4 | 1 | 官转 | kimi-k2.6 |
+| 45 | `api.tokenreply.com` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
+| 46 | `bridge.pulseneko.com` | ¥0.95 | $0.95 / $3.9995 | 1 | cloudflare | kimi-k2.6 |
+| 47 | `easyrouter.io` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
+| 48 | `globalai.to` | ¥0.95 | $0.95 / $4 | 1 | Moonshot Kimi | kimi-k2.6 |
+| 49 | `otoken.pro` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
+| 50 | `tokenflux.cloud` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.6 |
 
-> 另有 365 站未列出。
+> 另有 366 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

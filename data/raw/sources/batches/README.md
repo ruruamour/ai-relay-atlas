@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-09 每日候选（PR #10）逐站核验](2026-12-09/README.md) — 核验 PR #10 新增的 3 域：新增 `yzapi.dev`（含 106 条公开报价）与 `hajimi.men`（`tiered_expr` 暂不采集报价、`n_models=0`），并将 `555aiapi.com` 归入既有主站 `555codex.xyz` 别名；主表 +2，别名 +1，报价 +106 条。
 - [2026-12-08 每日候选（PR #9）逐站核验](2026-12-08/README.md) — 核验 PR #9 新增的 `dunduntoken.com`，确认规范主域与公开文档/接口（`tiered_expr` 与 `CUSTOM` 展示暂不采集报价），主表新增 1 站（`n_models=0`）。
 - [2026-12-07 社区收录 Issue #8（Giky API）核验](2026-12-07/README.md) — 核验 Issue #8 提交的 `gikyapi.com`，确认多厂商图像/视频 API 聚合服务及公开只读 `/api/catalog`，主表新增 1 站（`n_models=0`）。
 - [2026-12-06 每日候选（PR #7）逐站核验](2026-12-06/README.md) — 核验 PR #7 新增 11 域，主表新增 9 站（7 站含公开报价），暂缓 2 域，报价净增 900 条。

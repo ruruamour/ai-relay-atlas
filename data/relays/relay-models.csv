@@ -13510,7 +13510,7 @@ ai.juguang.chat,gpt-image-2.5,gpt-image-2.5,call,,,1.2,default,4,0,newapi:/api/p
 ai.juguang.chat,[次]gpt-image-2.6,gpt-image-2.6,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-14,,,,
 ai.juguang.chat,gpt-image-2.6,gpt-image-2.6,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-14,,,,
 ai.juguang.chat,gpt-image-2.6-c,gpt-image-2.6-c,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-14,,,,
-ai.juguang.chat,kimi-k2.6,kimi-k2.6,token,39,162,,default,4,4.875,newapi:/api/pricing,,2026-11-14,,,,
+ai.juguang.chat,kimi-k2.6,kimi-k2.6,token,39,162,,default,4,4.875,newapi:/api/pricing,high,2026-11-14,,,,
 ai.juguang.chat,kimi-k2.7-code,kimi-k2.7-code,token,39,162,,default,4,4.875,newapi:/api/pricing,high,2026-11-14,,,,
 ai.juguang.chat,[次]kimi-k3,kimi-k3,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-14,,,,
 ai.juguang.chat,kimi-k3,kimi-k3,token,120,600,,default,4,15,newapi:/api/pricing,high,2026-11-14,,,,
@@ -66040,7 +66040,7 @@ api.lingxiaihub.com,kimi-k2.6,kimi-k2.6,token,2.925,12.15,,【云厂官转】Kim
 api.lingxiaihub.com,kimi-k2.7-code,kimi-k2.7-code,token,2.871,12.096,,【云厂官转】Kimi-Stable,0.45,3.19,newapi:/api/pricing,,2026-11-19,,官转,,
 api.lingxiaihub.com,kimi-k3,kimi-k3,token,7,35,,【云厂官转】Kimi-Award,0.35,10,newapi:/api/pricing,promo,2026-11-19,,官转,,
 api.lingxiaihub.com,kimi-k3.1-pro,kimi-k3.1-pro,token,26.25,26.25,,【云厂官转】Kimi-Award,0.35,37.5,newapi:/api/pricing,promo+default,2026-11-19,,官转,,
-api.lingxiaihub.com,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,【云厂官转】Kimi-Stable,0.45,37.5,newapi:/api/pricing,,2026-11-19,,官转,,
+api.lingxiaihub.com,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,【云厂官转】Kimi-Stable,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,官转,,
 api.lingxiaihub.com,minimax-m2.5,minimax-m2.5,token,0.105,0.42,,【云厂官转】MiniMax,0.35,0.15,newapi:/api/pricing,,2026-11-19,,官转,,
 api.lingxiaihub.com,minimax-m2.7,minimax-m2.7,token,0.7,2.8,,【云厂官转】MiniMax,0.35,1,newapi:/api/pricing,,2026-11-19,,官转,,
 api.lingxiaihub.com,minimax-m3,minimax-m3,token,0.7,2.8,,【云厂官转】MiniMax,0.35,1,newapi:/api/pricing,,2026-11-19,,官转,,
@@ -96254,7 +96254,7 @@ api.yescale.io,gpt-5.6-luna,gpt-5.6-luna,token,0.2,1.6,,normal,1,0.1,newapi:/api
 api.yescale.io,gpt-5.6-sol,gpt-5.6-sol,token,5,40,,starter,1,2.5,newapi:/api/pricing,,2026-11-19,,,,
 api.yescale.io,gpt-5.6-terra,gpt-5.6-terra,token,2,16,,starter,1,1,newapi:/api/pricing,,2026-11-19,,,,
 api.yescale.io,gpt-6-astra,gpt-6-astra,token,10,50,,starter,1,5,newapi:/api/pricing,,2026-11-19,,,,
-api.yescale.io,gpt-image,gpt-image,call,,,1.25,task,1.25,0,newapi:/api/pricing,high,2026-11-19,,,,
+api.yescale.io,gpt-image,gpt-image,call,,,1.25,task,1.25,0,newapi:/api/pricing,,2026-11-19,,,,
 api.yescale.io,gpt-image-1.5,gpt-image-1.5,call,,,1.25,drawing,1.25,0,newapi:/api/pricing,,2026-11-19,,,,
 api.yescale.io,gpt-image-2,gpt-image-2,call,,,1.25,drawing,1.25,0,newapi:/api/pricing,,2026-11-19,,,,
 api.yescale.io,gpt-image-2.5,gpt-image-2.5,call,,,1.25,video,1.25,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -121075,7 +121075,7 @@ cheapi.cc,kimi-k2.7-code,kimi-k2.7-code,token,2.925,12.15,,kimi-海外,0.45,3.25
 cheapi.cc,kimi-k3,kimi-k3,token,9,45,,kimi-海外,0.45,10,newapi:/api/pricing,,2026-11-19,,,,
 cheapi.cc,kimi-k3-video,kimi-k3-video,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 cheapi.cc,kimi-k3.1-pro,kimi-k3.1-pro,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
-cheapi.cc,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,,2026-11-19,,,,
+cheapi.cc,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 cheapi.cc,kimi-k3.1-pro-highspeed-video,kimi-k3.1-pro-highspeed-video,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 cheapi.cc,kimi-k3.1-pro-video,kimi-k3.1-pro-video,token,33.75,33.75,,kimi-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 cheapi.cc,mimo-v2.6-flash,mimo-v2.6-flash,token,33.75,33.75,,mimo-海外,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
@@ -126095,7 +126095,7 @@ code.ciyuanapi.xyz,kimi-k2.7-code,kimi-k2.7-code,token,2.925,12.15,,国产模型
 code.ciyuanapi.xyz,kimi-k2.7-code-highspeed,kimi-k2.7-code-highspeed,token,33.75,33.75,,国产模型官key,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 code.ciyuanapi.xyz,kimi-k3,kimi-k3,token,2,10,,国产模型逆向反代,0.1,10,newapi:/api/pricing,,2026-11-19,,逆向,,
 code.ciyuanapi.xyz,kimi-k3.1-pro,kimi-k3.1-pro,token,7.5,7.5,,国产模型逆向反代,0.1,37.5,newapi:/api/pricing,default,2026-11-19,,逆向,,
-code.ciyuanapi.xyz,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,国产模型官key,0.45,37.5,newapi:/api/pricing,,2026-11-19,,,,
+code.ciyuanapi.xyz,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.75,33.75,,国产模型官key,0.45,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 code.ciyuanapi.xyz,MiniMax-H3,minimax-h3,call,,,0.18,视频模型分组,1,0,newapi:/api/pricing,,2026-11-19,,,,
 code.ciyuanapi.xyz,adobe/nano-banana-2,nano-banana-2,call,,,0.1,谷歌生图视频,1,0,newapi:/api/pricing,,2026-11-19,,,,
 code.ciyuanapi.xyz,as/nano-banana-2,nano-banana-2,call,,,0.1,谷歌生图视频,1,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -188866,7 +188866,7 @@ newapi.xingqiaoapi.cn,kimi-k2.8,kimi-k2.8,token,10.35,10.35,,国产 福利组,0.
 newapi.xingqiaoapi.cn,kimi-k2.8-preview,kimi-k2.8-preview,token,10.35,10.35,,国产 福利组,0.138,37.5,newapi:/api/pricing,promo+default,2026-12-01,,特价,,
 newapi.xingqiaoapi.cn,kimi-k3,kimi-k3,token,10.35,10.35,,国产 福利组,0.138,37.5,newapi:/api/pricing,promo,2026-12-01,,特价,,
 newapi.xingqiaoapi.cn,kimi-k3.1-pro,kimi-k3.1-pro,token,10.35,10.35,,国产 福利组,0.138,37.5,newapi:/api/pricing,promo+default,2026-12-01,,特价,,
-newapi.xingqiaoapi.cn,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.6375,33.6375,,国产 稳定组,0.4485,37.5,newapi:/api/pricing,,2026-12-01,,,,
+newapi.xingqiaoapi.cn,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,33.6375,33.6375,,国产 稳定组,0.4485,37.5,newapi:/api/pricing,default,2026-12-01,,,,
 newapi.xingqiaoapi.cn,mimo-v2.6-flash,mimo-v2.6-flash,token,17.25,17.25,,国产 标准组,0.23,37.5,newapi:/api/pricing,default,2026-12-01,,,,
 newapi.xingqiaoapi.cn,mimo-v2.6-pro,mimo-v2.6-pro,token,17.25,17.25,,国产 标准组,0.23,37.5,newapi:/api/pricing,default,2026-12-01,,,,
 newapi.xingqiaoapi.cn,MiniMax-M3,minimax-m3,token,33.6375,33.6375,,国产 稳定组,0.4485,37.5,newapi:/api/pricing,default,2026-12-01,,,,
@@ -252972,7 +252972,7 @@ www.redbox.ink,gpt-image-2.5,gpt-image-2.5,call,,,1.2,default,4,0,newapi:/api/pr
 www.redbox.ink,[次]gpt-image-2.6,gpt-image-2.6,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-19,,,,
 www.redbox.ink,gpt-image-2.6,gpt-image-2.6,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-19,,,,
 www.redbox.ink,gpt-image-2.6-c,gpt-image-2.6-c,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-19,,,,
-www.redbox.ink,kimi-k2.6,kimi-k2.6,token,39,162,,default,4,4.875,newapi:/api/pricing,,2026-11-19,,,,
+www.redbox.ink,kimi-k2.6,kimi-k2.6,token,39,162,,default,4,4.875,newapi:/api/pricing,high,2026-11-19,,,,
 www.redbox.ink,kimi-k2.7-code,kimi-k2.7-code,token,39,162,,default,4,4.875,newapi:/api/pricing,high,2026-11-19,,,,
 www.redbox.ink,[次]kimi-k3,kimi-k3,call,,,1.2,default,4,0,newapi:/api/pricing,,2026-11-19,,,,
 www.redbox.ink,kimi-k3,kimi-k3,token,120,600,,default,4,15,newapi:/api/pricing,high,2026-11-19,,,,
@@ -271550,6 +271550,112 @@ yyds.chybenzun.top,grok-composer,grok-composer,token,0.24,0.72,,【文本模型�
 yyds.chybenzun.top,nano-banana-2,nano-banana-2,call,,,0.04,【原生生图】Gemini Nanobana · 原生接口,1,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 yyds.chybenzun.top,nano-banana-pro,nano-banana-pro,call,,,0.055,【原生生图】Gemini Nanobana · 原生接口,1,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 yyds.chybenzun.top,nano-banana2,nano-banana2,call,,,0.04,【原生生图】Gemini Nanobana · 原生接口,1,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
+yzapi.dev,claude-fable-5,claude-fable-5,token,3.5,17.5,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,5,newapi:/api/pricing,,2026-12-09,0.35,逆向,11,17
+yzapi.dev,claude-fable-5-1,claude-fable-5-1,token,8.8,44,,C006-Claude【品质组】【Vertex官转逆向】【高缓】【高智商】【微注入】,0.88,5,newapi:/api/pricing,,2026-12-09,0.22,逆向,7,17
+yzapi.dev,claude-fable-5.1,claude-fable-5-1,token,3.5,17.5,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,5,newapi:/api/pricing,,2026-12-09,0.0875,逆向,1,
+yzapi.dev,claude-fable-5-2,claude-fable-5-2,token,4.8,24,,C003-Claude【性价比组】【华强北】【智商自测】【微注入】,0.6,4,newapi:/api/pricing,,2026-12-09,0.12,,9,13.6
+yzapi.dev,claude-fable-5.2,claude-fable-5-2,token,2.8,14,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,4,newapi:/api/pricing,,2026-12-09,0.07,逆向,1,
+yzapi.dev,claude-haiku-4-5,claude-haiku-4-5,token,0.35,1.75,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,0.5,newapi:/api/pricing,,2026-12-09,0.035,逆向,2,1.32
+yzapi.dev,claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.06,0.3,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,0.5,newapi:/api/pricing,promo,2026-12-09,0.006,逆向,11,1.7
+yzapi.dev,claude-haiku-5-5,claude-haiku-5-5,token,0.035,0.175,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,0.05,newapi:/api/pricing,,2026-12-09,0.0035,逆向,11,0.17
+yzapi.dev,claude-opus-4-5,claude-opus-4-5,token,1.75,8.75,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,2.5,newapi:/api/pricing,,2026-12-09,0.175,逆向,1,
+yzapi.dev,claude-opus-4-6,claude-opus-4-6,token,1.75,8.75,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,2.5,newapi:/api/pricing,,2026-12-09,0.175,逆向,9,8.5
+yzapi.dev,claude-opus-4-7,claude-opus-4-7,token,0.3,1.5,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,2.5,newapi:/api/pricing,promo,2026-12-09,0.03,逆向,10,8.5
+yzapi.dev,claude-opus-4-8,claude-opus-4-8,token,0.3,1.5,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,2.5,newapi:/api/pricing,promo,2026-12-09,0.03,逆向,10,8.5
+yzapi.dev,claude-opus-5,claude-opus-5,token,0.3,1.5,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,2.5,newapi:/api/pricing,promo,2026-12-09,0.03,逆向,12,8.5
+yzapi.dev,claude-opus-5-5,claude-opus-5-5,token,0.24,1.2,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,2,newapi:/api/pricing,promo,2026-12-09,0.012,逆向,12,6.8
+yzapi.dev,claude-sonnet-4-5,claude-sonnet-4-5,token,1.05,5.25,,C002-Claude【品质组】【Kiro企业】【中缓】【高智商】,0.35,1.5,newapi:/api/pricing,,2026-12-09,0.105,逆向,1,
+yzapi.dev,claude-sonnet-4-5-20250929,claude-sonnet-4-5,token,1.8,9,,C003-Claude【性价比组】【华强北】【智商自测】【微注入】,0.6,1.5,newapi:/api/pricing,,2026-12-09,0.18,,2,1.95
+yzapi.dev,claude-sonnet-4-6,claude-sonnet-4-6,token,0.18,0.9,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,1.5,newapi:/api/pricing,promo,2026-12-09,0.018,逆向,10,5.1
+yzapi.dev,claude-sonnet-5,claude-sonnet-5,token,0.12,0.6,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,1,newapi:/api/pricing,promo,2026-12-09,0.012,逆向,12,3.4
+yzapi.dev,claude-sonnet-5-5,claude-sonnet-5-5,token,0.12,0.6,,C001-Claude【福利组】【KiroFree】【低缓】【智商不稳】【有注入】,0.06,1,newapi:/api/pricing,promo,2026-12-09,0.006,逆向,12,3.4
+yzapi.dev,codex-auto-review,codex-auto-review,token,0.009,0.054,,A002-GPT【福利组】【高缓】【不降智】,0.045,0.1,newapi:/api/pricing,promo+low,2026-12-09,0.0009,特价,7,0.033
+yzapi.dev,deepseek-search,deepseek,call,,,0.000249998,D005-DeepSeek【满血组】【官Key】,0.36,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,deepseek-fetch,deepseek-fetch,call,,,0.000249998,D005-DeepSeek【满血组】【官Key】,0.36,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,deepseek-flash,deepseek-flash,token,0.1,0.4,,D005-DeepSeek【满血组】【官Key】,0.36,0.138889,newapi:/api/pricing,,2026-12-09,0.002,,1,
+yzapi.dev,deepseek-v3.2,deepseek-v3.2,token,0.0333334,0.05,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.138889,newapi:/api/pricing,low,2026-12-09,0.00333334,,1,
+yzapi.dev,deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,token,0.0333334,0.133333,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.138889,newapi:/api/pricing,,2026-12-09,0.000666667,,1,
+yzapi.dev,deepseek-v4-pro,deepseek-v4-pro,token,0.08125,0.24375,,D001-DeepSeek【特价组】【仅4.1-Flash】【Responses协议】,0.065,0.625,newapi:/api/pricing,promo,2026-12-09,0.00270831,特价,4,0.45
+yzapi.dev,deepseek-v4-pro-0813,deepseek-v4-pro,token,0.15,0.45,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.625,newapi:/api/pricing,,2026-12-09,0.00499995,,1,
+yzapi.dev,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.0111111,0.0444445,,CN001-国模【福利组】【仅Chat协议】,0.04,0.138889,newapi:/api/pricing,promo+low,2026-12-09,0.000222222,特价,8,0.1
+yzapi.dev,deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,0.0111111,0.0444445,,CN001-国模【福利组】【仅Chat协议】,0.04,0.138889,newapi:/api/pricing,promo+low,2026-12-09,0.000222222,特价,10,0.0638889
+yzapi.dev,deepseek-v4.1-flash-1017-economy-peak,deepseek-v4.1-flash-1017-economy-peak,token,0.02,0.0800001,,D002-DeepSeek【常规组】【字节部署】【高速】,0.072,0.138889,newapi:/api/pricing,,2026-12-09,0.0004,,1,
+yzapi.dev,deepseek-v4.1-flash-abliterated,deepseek-v4.1-flash-abliterated,token,0.121528,0.520832,,CN007-国模【专用组】【特殊审查】【独立定价】,1.25,0.048611,newapi:/api/pricing,,2026-12-09,0.0182291,,1,
+yzapi.dev,deepseek-v4.1-flash-uncensored,deepseek-v4.1-flash-uncensored,token,0.112847,0.486112,,CN007-国模【专用组】【特殊审查】【独立定价】,1.25,0.045139,newapi:/api/pricing,,2026-12-09,0.014757,,1,
+yzapi.dev,gemini-3-pro-image,gemini-3-pro-image,call,,,0.15,P005-Nano Banana【常规组】【人像】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gemini-3-pro-image-preview,gemini-3-pro-image-preview,call,,,0.15,P005-Nano Banana【常规组】【人像】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gemini-3.1-flash-image,gemini-3.1-flash-image,call,,,0.15,P005-Nano Banana【常规组】【人像】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview,call,,,0.15,P005-Nano Banana【常规组】【人像】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gemini-3.8-flash,gemini-3.8-flash,token,0.285,1.425,,G002-Gemini【外接】【chat协议】【无缓存】【稳定】【报错请手动切分组】,0.38,0.375,newapi:/api/pricing,,2026-12-09,0.0285,,8,0.4875
+yzapi.dev,gemini-4-argon,gemini-4-argon,token,1.52,7.6,,G003-Gemini【外接】【chat协议】【无缓存】【混合池】【报错请手动切分组】,0.38,2,newapi:/api/pricing,,2026-12-09,0.076,,5,2.4
+yzapi.dev,gemini-4-carbon,gemini-4-carbon,token,1.36,6.8,,G001-Gemini【自营】【chat协议】【无缓存】【主力】【报错请手动切分组】,0.34,2,newapi:/api/pricing,,2026-12-09,0.068,,7,2.6
+yzapi.dev,gemini-4-hydrogen,gemini-4-hydrogen,token,0.51,2.55,,G001-Gemini【自营】【chat协议】【无缓存】【主力】【报错请手动切分组】,0.34,0.75,newapi:/api/pricing,,2026-12-09,0.0255,,9,0.975
+yzapi.dev,gemini-4-hydrogen-high,gemini-4-hydrogen,token,0.57,2.85,,G003-Gemini【外接】【chat协议】【无缓存】【混合池】【报错请手动切分组】,0.38,0.75,newapi:/api/pricing,,2026-12-09,0.0285,,1,
+yzapi.dev,gemini-4-hydrogen-low,gemini-4-hydrogen,token,0.57,2.85,,G003-Gemini【外接】【chat协议】【无缓存】【混合池】【报错请手动切分组】,0.38,0.75,newapi:/api/pricing,,2026-12-09,0.0285,,1,
+yzapi.dev,gemini-4-neon,gemini-4-neon,token,1.02,5.1,,G001-Gemini【自营】【chat协议】【无缓存】【主力】【报错请手动切分组】,0.34,1.5,newapi:/api/pricing,,2026-12-09,0.051,,8,1.95
+yzapi.dev,gemini-4-neon-high,gemini-4-neon,token,1.14,5.7,,G003-Gemini【外接】【chat协议】【无缓存】【混合池】【报错请手动切分组】,0.38,1.5,newapi:/api/pricing,,2026-12-09,0.057,,4,1.95
+yzapi.dev,gemini-4-neon-low,gemini-4-neon,token,1.14,5.7,,G003-Gemini【外接】【chat协议】【无缓存】【混合池】【报错请手动切分组】,0.38,1.5,newapi:/api/pricing,,2026-12-09,0.057,,1,
+yzapi.dev,gemini-4-neon-xhigh,gemini-4-neon,token,1.68,8.4,,G007-Gemini【外接】【chat协议】【低缓存】【备用】【报错请手动切分组】,0.56,1.5,newapi:/api/pricing,,2026-12-09,0.084,,3,1.95
+yzapi.dev,gemini-nano-banana-2.1,gemini-nano-banana-2.1,call,,,0.15,P005-Nano Banana【常规组】【人像】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,glm-5.2,glm-5.2,token,0.155556,0.544445,,Z002-GLM【常规组】【全系特供】【Chat协议】,0.14,0.555556,newapi:/api/pricing,,2026-12-09,0.0388889,,1,
+yzapi.dev,glm-5.3,glm-5.3,token,0.0777778,0.272222,,CN002-国模【品质组】【WB反代】【加强版】,0.07,0.555556,newapi:/api/pricing,low,2026-12-09,0.0194445,,5,0.4
+yzapi.dev,glm-5.3-abliterated,glm-5.3-abliterated,token,1.21528,2.43056,,CN007-国模【专用组】【特殊审查】【独立定价】,1.25,0.486111,newapi:/api/pricing,,2026-12-09,0.208334,,1,
+yzapi.dev,glm-5.3-flash,glm-5.3-flash,token,0.00444448,0.0155557,,CN001-国模【福利组】【仅Chat协议】,0.04,0.055556,newapi:/api/pricing,promo+low,2026-12-09,0.00127779,特价,9,0.0400003
+yzapi.dev,glm-5.3-flash-abliterated,glm-5.3-flash-abliterated,token,0.121528,0.520832,,CN007-国模【专用组】【特殊审查】【独立定价】,1.25,0.048611,newapi:/api/pricing,,2026-12-09,0.0182291,,1,
+yzapi.dev,glm-5.3-flashx,glm-5.3-flashx,token,0.0333334,0.116667,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.138889,newapi:/api/pricing,,2026-12-09,0.00950001,,2,0.1
+yzapi.dev,glm-5.3-flashx-legal,glm-5.3-flashx-legal,token,0.1,0.35,,Z003-GLM【满血组】【官Key】,0.36,0.138889,newapi:/api/pricing,,2026-12-09,0.0285,,1,
+yzapi.dev,glm-5.3-prime,glm-5.3-prime,token,0.8,2.8,,Z003-GLM【满血组】【官Key】,0.36,1.11111,newapi:/api/pricing,,2026-12-09,0.2,,1,
+yzapi.dev,glm-5.4,glm-5.4,token,0.4,1.4,,Z003-GLM【满血组】【官Key】,0.36,0.555556,newapi:/api/pricing,,2026-12-09,0.1,,1,
+yzapi.dev,gpt-5.6-luna,gpt-5.6-luna,token,0.012,0.072,,A004-GPT【品质组】【Pro20x退款流】【超高缓】【不降智】,0.06,0.1,newapi:/api/pricing,,2026-12-09,0.0012,,1,
+yzapi.dev,gpt-5.6-sol,gpt-5.6-sol,token,0.14,0.84,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,2.5,newapi:/api/pricing,promo,2026-12-09,0.014,特价,12,0.825
+yzapi.dev,gpt-5.6-terra,gpt-5.6-terra,token,0.12,0.72,,A004-GPT【品质组】【Pro20x退款流】【超高缓】【不降智】,0.06,1,newapi:/api/pricing,,2026-12-09,0.012,,6,0.24
+yzapi.dev,gpt-6-astra,gpt-6-astra,token,0.28,1.4,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,5,newapi:/api/pricing,promo,2026-12-09,0.028,特价,16,12
+yzapi.dev,gpt-6-sol,gpt-6-sol,token,0.056,0.28,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,1,newapi:/api/pricing,promo,2026-12-09,0.0056,特价,13,0.33
+yzapi.dev,gpt-6.1-sol,gpt-6.1-sol,token,0.056,0.28,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,1,newapi:/api/pricing,promo,2026-12-09,0.0028,特价,16,2.4
+yzapi.dev,gpt-6.1-terra,gpt-6.1-terra,token,0.06,0.3,,A004-GPT【品质组】【Pro20x退款流】【超高缓】【不降智】,0.06,0.5,newapi:/api/pricing,,2026-12-09,0.003,,5,0.12
+yzapi.dev,gpt-6.2-astra,gpt-6.2-astra,token,0.224,1.12,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,4,newapi:/api/pricing,promo,2026-12-09,0.0112,特价,16,9.6
+yzapi.dev,gpt-6.2-sol,gpt-6.2-sol,token,0.056,0.28,,A000-GPT【福利组】【有概率降智】【13-15点不降智】,0.028,1,newapi:/api/pricing,promo,2026-12-09,0.0028,特价,16,2.4
+yzapi.dev,gpt-image,gpt-image,call,,,0.12,P004-Adobe Image【品质组】【原生】【满血】【参考0.12/张】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2,gpt-image-2,call,,,0.12,P001-GPT生图【性价比组】【1K】【参考0.007/张】,1,1,newapi:/api/pricing,,2026-12-09,,,4,
+yzapi.dev,gpt-image-2.0,gpt-image-2.0,call,,,0.01,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.0-不超分,gpt-image-2.0-不超分,call,,,0.015,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.0-原生,gpt-image-2.0-原生,call,,,0.14,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.5,gpt-image-2.5,call,,,0.11,P001-GPT生图【性价比组】【1K】【参考0.007/张】,1,1,newapi:/api/pricing,,2026-12-09,,,3,
+yzapi.dev,gpt-image-2.5-flare,gpt-image-2.5-flare,call,,,0.12,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,5,
+yzapi.dev,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,call,,,0.12,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,5,
+yzapi.dev,gpt-image-2.5-sunburst原生,gpt-image-2.5-sunburst原生,call,,,0.12,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.5-不超分,gpt-image-2.5-不超分,call,,,0.015,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.6,gpt-image-2.6,call,,,0.11,P001-GPT生图【性价比组】【1K】【参考0.007/张】,1,1,newapi:/api/pricing,,2026-12-09,,,2,
+yzapi.dev,gpt-image-2.6-flare,gpt-image-2.6-flare,call,,,0.11,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,4,
+yzapi.dev,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,call,,,0.11,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,4,
+yzapi.dev,gpt-image-2.6-sunburst原生,gpt-image-2.6-sunburst原生,call,,,0.12,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,gpt-image-2.6-不超分,gpt-image-2.6-不超分,call,,,0.015,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,grok-4.5,grok-4.5,token,0.3,0.9,,X003-Grok【备用组】【外接】【高稳】,0.15,1,newapi:/api/pricing,,2026-12-09,0.045,,1,
+yzapi.dev,grok-4.6,grok-4.6,token,0.25,0.75,,X001-Grok【主力组】【自营】【Heavy】,0.125,1,newapi:/api/pricing,,2026-12-09,0.0625,,3,0.3
+yzapi.dev,grok-4.6-latest,grok-4.6,token,0.3,0.9,,X002-Grok【常规组】【优选池】【Heavy】,0.15,1,newapi:/api/pricing,,2026-12-09,0.075,,1,
+yzapi.dev,grok-4.7,grok-4.7,token,0.25,0.75,,X001-Grok【主力组】【自营】【Heavy】,0.125,1,newapi:/api/pricing,,2026-12-09,0.0625,,3,0.3
+yzapi.dev,grok-4.7-latest,grok-4.7,token,0.25,0.75,,X001-Grok【主力组】【自营】【Heavy】,0.125,1,newapi:/api/pricing,,2026-12-09,0.0625,,1,
+yzapi.dev,grok-4.7-build-fast,grok-4.7-build-fast,token,0.5,1.5,,X001-Grok【主力组】【自营】【Heavy】,0.125,2,newapi:/api/pricing,,2026-12-09,0.125,,2,0.6
+yzapi.dev,Grok-image-2.0,grok-image-2.0,call,,,0.14,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,Grok-image-2.0-4K,grok-image-2.0,call,,,0.2,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,hy4,hy4,token,0.1,0.3,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.416667,newapi:/api/pricing,,2026-12-09,0.005,,1,
+yzapi.dev,hy4-preview,hy4-preview,token,0.1,0.3,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.416667,newapi:/api/pricing,,2026-12-09,0.005,,1,
+yzapi.dev,kimi-k2.6,kimi-k2.6,token,0.325,1.35,,K002-Kimi【满血组】【官Key】,0.36,0.451389,newapi:/api/pricing,,2026-12-09,0.0550001,,1,
+yzapi.dev,kimi-k2.7-code,kimi-k2.7-code,token,0.189583,0.7875,,K001-Kimi【性价比组】【全系列】,0.21,0.451389,newapi:/api/pricing,,2026-12-09,0.0379167,,2,0.325
+yzapi.dev,kimi-k2.7-code-highspeed,kimi-k2.7-code-highspeed,token,0.65,2.7,,K002-Kimi【满血组】【官Key】,0.36,0.902778,newapi:/api/pricing,,2026-12-09,0.13,,1,
+yzapi.dev,kimi-k3,kimi-k3,token,0.233333,1.16667,,CN004-国模【常规组】【全家桶】【高缓】【高稳】【大杯】,0.084,1.38889,newapi:/api/pricing,,2026-12-09,0.0233333,,5,1
+yzapi.dev,kimi-k3.1-pro,kimi-k3.1-pro,token,0.126389,0.661111,,CN002-国模【品质组】【WB反代】【加强版】,0.07,0.902778,newapi:/api/pricing,,2026-12-09,0.0126389,,7,0.65
+yzapi.dev,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,1.3,6.8,,K002-Kimi【满血组】【官Key】,0.36,1.80556,newapi:/api/pricing,,2026-12-09,0.065,,1,
+yzapi.dev,Midjourney v8.2,midjourney-v8.2,call,,,0.2,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,Midjourney v8.2-2K,midjourney-v8.2,call,,,0.2,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,MiniMax-M3,minimax-m3,token,0.0437499,0.175,,M001-MiniMax【常规组】【高缓】【极速】,0.15,0.145833,newapi:/api/pricing,,2026-12-09,0.00874998,,2,0.105
+yzapi.dev,MiniMax-M3.1-Flash,minimax-m3.1-flash,token,0.0208332,0.0833328,,M001-MiniMax【常规组】【高缓】【极速】,0.15,0.069444,newapi:/api/pricing,,2026-12-09,0.00208332,,2,0.0499997
+yzapi.dev,MiniMax-M4,minimax-m4,token,0.104167,0.416666,,M001-MiniMax【常规组】【高缓】【极速】,0.15,0.347222,newapi:/api/pricing,,2026-12-09,0.00625,,2,0.25
+yzapi.dev,Nano-banana-2,nano-banana-2,call,,,0.11,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,Nano-banana-2.1,nano-banana-2.1,call,,,0.11,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,Nano-banana-Pro,nano-banana-pro,call,,,0.14,P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】,1,1,newapi:/api/pricing,,2026-12-09,,,1,
+yzapi.dev,qwen3.8-max-0902,qwen3.8-max,token,0.2,0.6,,CN006-国模【常规组】【全家桶】【高稳】【Max】,0.12,0.833333,newapi:/api/pricing,,2026-12-09,0.025,,1,
+yzapi.dev,qwen4-max,qwen4-max,token,0.0972222,0.291666,,CN002-国模【品质组】【WB反代】【加强版】,0.07,0.694444,newapi:/api/pricing,,2026-12-09,0.00486111,,2,0.166667
 yzstudio.vip,claude-fable-5,claude-fable-5,token,1,5,,Claude kiro反代 95缓,0.1,,sub2api:/api/v1/model-plaza,,2026-11-19,,逆向,,
 yzstudio.vip,claude-fable-5-1,claude-fable-5-1,token,1,5,,Claude kiro反代 95缓,0.1,,sub2api:/api/v1/model-plaza,,2026-11-19,,逆向,,
 yzstudio.vip,claude-fable-5-2,claude-fable-5-2,token,0.8,4,,Claude kiro反代 95缓,0.1,,sub2api:/api/v1/model-plaza,,2026-11-19,,逆向,,
