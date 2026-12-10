@@ -3011,6 +3011,7 @@ lanxiu.cc,,哈基米 API,New-API,,7.3,veridrop,98,24,openai/gemini/grok/deepseek
 lanyiapi.com,,蓝移 API,New-API,v0.0.0,7.3,directory,,77,openai/claude/gemini/deepseek/glm/kimi/minimax,0,,200,1228,2026-11-19,,,,
 laodaai.com,,LAODAAI,New-API,user-invitation-details-20261119,7.3,veridrop,,55,openai/claude/deepseek/kimi/other,3,,200,1329,2026-11-19,,,,
 laoliu.co,,老六ai,New-API/One-API,v0.0.0,1,veridrop,,0,,4,,200,7499,2026-11-19,,,,
+laomiaoai.com,,老喵AI,New-API,v1.0.0-rc.50-21-g6a4021a53-trialbind1,1,directory,,0,,0,,200,5336,2026-12-10,,API中转站；官网、/about、docs.laomiaoai.com/zh/ 与公开 /api/status 确认主域与调用主机均为 laomiaoai.com，提供 OpenAI/Anthropic/Gemini 兼容多厂商接口，按 ¥1=$1 结算；公开 /api/pricing 含 66 模型（55 项为 tiered_expr 表达式且 57 项 model_ratio 为占位值 37.5），本次未采集报价,0,Y
 laoni.cloud,,老尼API中转站,New-API/One-API,v1.0.0-rc.21,7.3,veridrop,,0,,0,,200,5498,2026-11-19,,,,
 last-api.ai,,Last API,New-API,v0.10.7,1,github-list,,59,openai/claude/gemini/deepseek/qwen/glm/kimi/minimax,2,,200,3918,2026-11-19,,,,
 lave8.com,,lave,Sub2API,2.22.0,,veridrop,,0,,1,,200,1247,2026-11-19,,,,
@@ -5029,6 +5030,7 @@ xzg.app,,小诸葛AI研习社,New-API,v1.0.0-rc.43-budget.28,7.3,urlscan,,8,open
 yancc.cloud,,CC中转,New-API,v1.0.0-rc.47-bonuswallet,7.3,veridrop,,31,openai/claude/grok/deepseek/qwen/glm,0,,200,1712,2026-11-19,,,,
 yangye.pw,,小羊,Sub2API,0.2.15,,urlscan,,0,,0,,200,154,2026-11-19,,,,
 yansd666.com,,烟神殿AI,New-API,20261018-160411,,github-list,,378,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/llama/media/other,1,B001,502,301,2026-11-19,,,,
+yanzhouapi.com,,砚舟API,New-API,v0.9.8,1,directory,,12,openai/claude/gemini,0,,200,2994,2026-12-10,,API中转站；官网、/pricing、/docs 与公开 /api/status（v0.9.8）确认主域与调用主机均为 yanzhouapi.com，提供 OpenAI/Anthropic/Gemini 兼容接口并声明 充值 1 元 = $1 额度；公开 /api/pricing 12 模型单档 tiered_expr 与 model_ratio 及官网价格页一致，按此采集全部 12 条报价；与库内「云舟API」各站独立,0,Y
 yaoshanapi.com,,耀闪API,Sub2API,0.2.15,,veridrop,,0,,3,,200,1630,2026-11-19,,,,
 yaoxing.best,,遥星AI,New-API/One-API,v1.0.0-rc.41-local.38ab6728a,7.3,veridrop,,0,,1,,200,6671,2026-11-19,,,,
 yaoyaozzz.com,,耀耀中转站 (newapi-compat),New-API,0.1.0,,veridrop,,232,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,2,,200,3286,2026-11-19,,,,

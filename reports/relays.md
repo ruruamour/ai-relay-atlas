@@ -4,7 +4,7 @@
 
 > ⚠️ 这是公开信息目录，不是推荐榜或购买入口。站点状态、模型目录和价格会变化；价格为推算值，未对账。
 
-当前主表有 **5198** 个去重中转站（首页 HTTP 200：4609），4332 个别名/镜像，273936 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
+当前主表有 **5200** 个去重中转站（首页 HTTP 200：4611），4332 个别名/镜像，273948 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
 
 <a id="top-100-sites"></a>
 ## 综合名单 · 前 100 站
@@ -124,9 +124,9 @@
 
 | 家族 | 基础模型数 | 覆盖站点 | 覆盖最广的模型 |
 |---|---|---|---|
-| OpenAI | 1691 | 2637 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
-| Claude | 1051 | 2381 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
-| Gemini | 1605 | 1951 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
+| OpenAI | 1691 | 2638 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
+| Claude | 1051 | 2382 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
+| Gemini | 1605 | 1952 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
 | Grok | 329 | 1727 | [grok-4.5](../data/relays/by-model/grok-4.5.md) · [grok-4.6](../data/relays/by-model/grok-4.6.md) · [grok-4.7](../data/relays/by-model/grok-4.7.md) |
 | MiMo | 40 | 687 | [mimo-v2.5-pro](../data/relays/by-model/mimo-v2.5-pro.md) · [mimo-v2.6-pro](../data/relays/by-model/mimo-v2.6-pro.md) · [mimo-v2.5](../data/relays/by-model/mimo-v2.5.md) |
 | DeepSeek | 327 | 1950 | [deepseek-v4-pro](../data/relays/by-model/deepseek-v4-pro.md) · [deepseek-v4.1-flash](../data/relays/by-model/deepseek-v4.1-flash.md) · [deepseek-v4-flash](../data/relays/by-model/deepseek-v4-flash.md) |
