@@ -1,6 +1,6 @@
 # hy4
 
-> 199 站提供 · 正常价 143 站 · 名义中位价 **$0.55044**/1M 输入 · 实付中位价 **¥2.777**/1M 输入（122 站公开充值价） · 推算，未对账
+> 200 站提供 · 正常价 144 站 · 名义中位价 **$0.55044**/1M 输入 · 实付中位价 **¥2.761**/1M 输入（123 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,48 +20,48 @@
 | 8 | `xiaoqie.xyz` | ¥0.417 | $0.417 / $1.2505 | 1 | OpenRouter官方线路 (官转) | tencent/hy4 |
 | 9 | `ai.furry.vg` | ¥0.54 | $0.54 / $1.62 | 1 | default | hy4 |
 | 10 | `ikik.net` | ¥0.5838 | $0.5838 / $1.7507 | 1 | 7折 | hy4 |
-| 11 | `easyrouter.io` | ¥0.834 | $0.834 / $2.5 | 1 | default | hy4 |
-| 12 | `coneverse.com` | ¥0.8982 | $0.898229 / $2.69469 | 1 | supply-c8b615a9916b720126c045d3 | hy4 |
-| 13 | `infistar.ai` | ¥0.8982 | $0.898229 / $2.69469 | 1 | supply-c8b615a9916b720126c045d3 | hy4 |
-| 14 | `ai.zhongygod.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4 |
-| 15 | `ai.zyyun.xyz` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4 |
-| 16 | `www.xpivot.top` | ¥0.9 | $0.9 / $2.7 | 1 | 国模二梯队 | hy4 |
-| 17 | `tokenus.net` | ¥1.018 | $0.15 / $0.449846 | 6.79 | default | hy4 |
-| 18 | `ai.hebox.net` | ¥1.04 | $0.1425 / $0.1425 | 7.3 | 订阅_专属 | hy4 |
-| 19 | `cortexlane.cloud` | ¥1.2 | $1.2 / $3.6 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | hy4 |
-| 20 | `new2.ailjf.cc` | ¥1.2 | $1.2 / $3.6 | 1 | Hunyuan | hy4 |
-| 21 | `tokens1688.cn` | ¥1.4 | $1.4 / $4.4 | 1 | default | hy4 |
-| 22 | `api.mcapple.top` | ¥1.5 | $1.5 / $1.5 | 1 | ds | hy4 |
-| 23 | `code.oai1.online` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型 | hy4 |
-| 24 | `codeworksta.com` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
-| 25 | `codex101.cf-cdn.site` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
-| 26 | `new-cdn.dg8.site` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
-| 27 | `api.hohai.eu.org` | ¥1.668 | $1.668 / $5.002 | 1 | default | hy4 |
-| 28 | `api.openlux.ai` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
-| 29 | `api.relayrouter.ai` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
-| 30 | `openlux.zhongzhuan.chat` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
-| 31 | `4zapi.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 32 | `aiopus.top` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 33 | `aipipe.site` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 34 | `api.anthropicricardo.club` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 35 | `api.modelyard.cc` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 36 | `api.tidewhisper-ai.xyz` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 37 | `apistudio.vip` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 38 | `tiantoken.cn` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 39 | `token.kkdmx.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 40 | `www.vectronode.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 41 | `www.xiaoruiera.top` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
-| 42 | `yunwu.org` | ¥1.874 | $0.280224 / $0.840336 | 6.68752 | Self-Deployed-1 | hy4 |
-| 43 | `v2.cloudmist.cloud` | ¥1.924 | $0.28773 / $0.862845 | 6.68752 | Self-Deployed-1 | hy4 |
-| 44 | `apiclaw.cn` | ¥2.025 | $0.302742 / $0.907863 | 6.68752 | Self-Deployed-1 | hy4 |
-| 45 | `newapi.xueai.me` | ¥2.025 | $0.302742 / $0.907863 | 6.68752 | Self-Deployed-1 | hy4 |
-| 46 | `ciyuan.today` | ¥2.092 | $0.31275 / $0.937875 | 6.68752 | Self-Deployed-1 | hy4 |
-| 47 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | hy4 |
-| 48 | `moliapi.com` | ¥2.108 | $0.315252 / $0.945378 | 6.68752 | Self-Deployed-1 | hy4 |
-| 49 | `www.plusapi.cn` | ¥2.174 | $0.32526 / $0.97539 | 6.68274 | Self-Deployed-1 | hy4 |
-| 50 | `ai-api.cc` | ¥2.175 | $0.32526 / $0.97539 | 6.68752 | Self-Deployed-1 | hy4 |
+| 11 | `api.cingsi.xyz` | ¥0.6 | $0.6 / $1.8 | 1 | 国模 | hy4 |
+| 12 | `easyrouter.io` | ¥0.834 | $0.834 / $2.5 | 1 | default | hy4 |
+| 13 | `coneverse.com` | ¥0.8982 | $0.898229 / $2.69469 | 1 | supply-c8b615a9916b720126c045d3 | hy4 |
+| 14 | `infistar.ai` | ¥0.8982 | $0.898229 / $2.69469 | 1 | supply-c8b615a9916b720126c045d3 | hy4 |
+| 15 | `ai.zhongygod.com` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4 |
+| 16 | `ai.zyyun.xyz` | ¥0.9 | $0.9 / $2.7 | 1 | 国模 | hy4 |
+| 17 | `www.xpivot.top` | ¥0.9 | $0.9 / $2.7 | 1 | 国模二梯队 | hy4 |
+| 18 | `tokenus.net` | ¥1.018 | $0.15 / $0.449846 | 6.79 | default | hy4 |
+| 19 | `ai.hebox.net` | ¥1.04 | $0.1425 / $0.1425 | 7.3 | 订阅_专属 | hy4 |
+| 20 | `cortexlane.cloud` | ¥1.2 | $1.2 / $3.6 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | hy4 |
+| 21 | `new2.ailjf.cc` | ¥1.2 | $1.2 / $3.6 | 1 | Hunyuan | hy4 |
+| 22 | `tokens1688.cn` | ¥1.4 | $1.4 / $4.4 | 1 | default | hy4 |
+| 23 | `api.mcapple.top` | ¥1.5 | $1.5 / $1.5 | 1 | ds | hy4 |
+| 24 | `code.oai1.online` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型 | hy4 |
+| 25 | `codeworksta.com` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
+| 26 | `codex101.cf-cdn.site` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
+| 27 | `new-cdn.dg8.site` | ¥1.5 | $1.5 / $4.5 | 1 | 国产模型-额度计费 | hy4 |
+| 28 | `api.hohai.eu.org` | ¥1.668 | $1.668 / $5.002 | 1 | default | hy4 |
+| 29 | `api.openlux.ai` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
+| 30 | `api.relayrouter.ai` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
+| 31 | `openlux.zhongzhuan.chat` | ¥1.673 | $0.2502 / $0.7503 | 6.68752 | Self-Deployed-1 | hy4 |
+| 32 | `4zapi.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 33 | `aiopus.top` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 34 | `aipipe.site` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 35 | `api.anthropicricardo.club` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 36 | `api.modelyard.cc` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 37 | `api.tidewhisper-ai.xyz` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 38 | `apistudio.vip` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 39 | `tiantoken.cn` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 40 | `token.kkdmx.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 41 | `www.vectronode.com` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 42 | `www.xiaoruiera.top` | ¥1.841 | $0.27522 / $0.82533 | 6.68752 | Self-Deployed-1 | hy4 |
+| 43 | `yunwu.org` | ¥1.874 | $0.280224 / $0.840336 | 6.68752 | Self-Deployed-1 | hy4 |
+| 44 | `v2.cloudmist.cloud` | ¥1.924 | $0.28773 / $0.862845 | 6.68752 | Self-Deployed-1 | hy4 |
+| 45 | `apiclaw.cn` | ¥2.025 | $0.302742 / $0.907863 | 6.68752 | Self-Deployed-1 | hy4 |
+| 46 | `newapi.xueai.me` | ¥2.025 | $0.302742 / $0.907863 | 6.68752 | Self-Deployed-1 | hy4 |
+| 47 | `ciyuan.today` | ¥2.092 | $0.31275 / $0.937875 | 6.68752 | Self-Deployed-1 | hy4 |
+| 48 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | hy4 |
+| 49 | `moliapi.com` | ¥2.108 | $0.315252 / $0.945378 | 6.68752 | Self-Deployed-1 | hy4 |
+| 50 | `www.plusapi.cn` | ¥2.174 | $0.32526 / $0.97539 | 6.68274 | Self-Deployed-1 | hy4 |
 
-> 另有 72 站未列出。
+> 另有 73 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

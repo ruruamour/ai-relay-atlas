@@ -1,6 +1,6 @@
 # kimi-k3.1
 
-> 85 站提供 · 正常价 45 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.65**/1M 输入（9 站公开充值价） · 推算，未对账
+> 86 站提供 · 正常价 46 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.325**/1M 输入（10 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,11 +14,12 @@
 | 2 | `code4ai.top` | ¥1.752 | $0.24 / $0.24 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | kimi-k3-1 |
 | 3 | `cc.yzzt.top` | ¥2 | $2 / $10 | 1 | 国产模型 | kimi-k3-1 |
 | 4 | `sub.sablequay.cc` | ¥2 | $2 / $10 | 1 | default | kimi-k3.1 |
-| 5 | `token123.cfd` | ¥3.65 | $0.5 / $2.5 | 7.3 | 国模分组 | kimi-k3-1 |
-| 6 | `cortexlane.cloud` | ¥4 | $4 / $20 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | kimi-k3-1 |
-| 7 | `pipio.io` | ¥4 | $4 / $20 | 1 | 国模 | kimi-k3-1 |
-| 8 | `www.manbouapi.com` | ¥4.68 | $4.68 / $24.48 | 1 | kimi | kimi-k3-1 |
-| 9 | `api.labapi.work` | ¥8.4 | $8.4 / $42 | 1 | default | kimi-k3-1 |
+| 5 | `api.cingsi.xyz` | ¥3 | $3 / $15 | 1 | Kimi-全系列模型 | cn:kimi-k3-1 |
+| 6 | `token123.cfd` | ¥3.65 | $0.5 / $2.5 | 7.3 | 国模分组 | kimi-k3-1 |
+| 7 | `cortexlane.cloud` | ¥4 | $4 / $20 | 1 | grp_6cc22fde-d902-49d1-8d64-8adf3c8242d4 | kimi-k3-1 |
+| 8 | `pipio.io` | ¥4 | $4 / $20 | 1 | 国模 | kimi-k3-1 |
+| 9 | `www.manbouapi.com` | ¥4.68 | $4.68 / $24.48 | 1 | kimi | kimi-k3-1 |
+| 10 | `api.labapi.work` | ¥8.4 | $8.4 / $42 | 1 | default | kimi-k3-1 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

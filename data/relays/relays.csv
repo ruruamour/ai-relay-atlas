@@ -527,6 +527,7 @@ aimlapi.com,,AI/ML API,,,,directory,,0,,0,,,,2026-11-21,,目录与服务方公�
 aimoniker.top,direct.aimoniker.top,Moniker,New-API,v1.0.0-rc.49-1ac6b91,1,veridrop,,79,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/other,1,,200,5701,2026-11-19,,,,
 aimover.cc,,AI Mover,Sub2API,0.2.21,,veridrop,,0,,1,,200,3717,2026-11-19,,,,
 aimy.sheep1x.top,,Aimy 艾米中转站,New-API/One-API,dev-644d6eb,,npm,,0,,0,,200,759,2026-11-19,,,,
+ainb.plus,,NEXUS AI,New-API,v0.1.0-nexus.1,1,directory,,0,,0,,200,1200,2026-12-11,,API中转站；官网、docs.coolhs.com（docs.ainb.plus 重定向）与公开 /api/status 确认规范主域为 ainb.plus，提供 OpenAI/Anthropic/Gemini 兼容多厂商接口，按 ¥1=$1 结算；公开 /api/pricing 含 46 模型（9 项 tiered_expr 且 14 项 model_ratio 为占位值 37.5），本次未采集报价,0,Y
 ainb.space,,王中王API,New-API,v1.0.0-rc.36,1,scan,,76,openai/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/other,0,,200,2375,2026-11-19,,,,
 ainb.top,,AINB,Sub2API,0.2.23,,veridrop,,0,,2,,200,2345,2026-11-19,,,,
 aineapi.com,,Yusr.ai,New-API,dev,6.8,scan,,44,openai/claude/gemini/grok,0,,200,2216,2026-11-19,,,,
@@ -927,6 +928,7 @@ api.chr1.com,,小忆API开放平台,New-API,,,veridrop,84,36,gemini,0,B042,200,1
 api.chr6.com,,小忆API开放平台,New-API,,,veridrop,82,36,gemini,1,B042,200,3899,2026-11-19,,,,
 api.chuangxiangai.asia,vapi.chuangxiangai.asia,创想AI,Sub2API,v0.2.23-cx,,veridrop,,198,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/media/other,3,,200,3361,2026-11-19,,,,
 api.cicadas.top,,cicadas,Sub2API,0.2.22,,veridrop,,0,,4,,200,1244,2026-11-19,,,,
+api.cingsi.xyz,,辞思 API,Sub2API,0.2.28,1,browser,,25,openai/deepseek/glm/kimi/minimax/hunyuan,0,,200,655,2026-12-11,,Issue #12 提交；官网、/intro、/v1/models（401）与公开 Sub2API /api/v1/settings/public、/api/v1/model-plaza 确认规范主域与接口主机均为 api.cingsi.xyz，提供 OpenAI 兼容多厂商接口（25 模型），按人民币 1:1 计价结算（保留实付人民币原值）,0,Y
 api.ciyuanapis.xyz,ciyuanapis.xyz,词元API,New-API,0.2.1,1,veridrop,,81,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax,2,,200,3584,2026-11-19,,,,
 api.ciyuanshen.top,,词元神 - 全球AI聚合平台,New-API,v1.0.0-rc.51,1,veridrop,,182,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/media/other,0,,200,1455,2026-11-19,,,,
 api.clai.click,,CLAI API,New-API,20261119-154554,,veridrop,,378,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/llama/media/other,0,B001,200,3617,2026-11-19,,,,
@@ -4728,6 +4730,7 @@ www.lingtrue.com,,LingtrueAPI,New-API,,1,github-list,,27,openai/claude/gemini/gr
 www.lingxiapi.com,lingxiapi.com,灵犀API,New-API,v1.0.0-rc.47-48-gba5f73677,1,veridrop,,46,openai/claude/gemini/mimo/deepseek/glm/kimi/minimax/other,2,,200,3767,2026-11-19,,,,
 www.lingzhan.top,lingzhan.top,灵栈AI,Sub2API,0.2.23,,veridrop,,73,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,2,,200,7123,2026-11-19,,,,
 www.linkbus.net,jp.linkbus.net,linkbus,New-API,v0.0.0,,veridrop,,77,openai/claude/gemini/grok/deepseek/doubao/media/other,2,,200,5908,2026-11-19,,,,
+www.litehub.cc,,LiteHub API,New-API,v0.0.0,1,directory,,0,,0,,200,1091,2026-12-11,,Issue #14 社区提交；官网、/pricing、/v1/models（401）与公开 /api/status 确认主域与接口主机为 www.litehub.cc，提供 OpenAI 兼容多厂商接口，按 ¥1=$1 结算；公开 /api/pricing 含 33 模型（全部 6 个 GPT 对话模型采用 tiered_expr 且 model_ratio 为占位值 37.5 或与表达式不一致），本次未采集报价,0,Y
 www.llmhub.me,,Model Gate,New-API,0765365b,1,scan,,17,openai/claude/gemini,0,B086,,,2026-11-19,,,,
 www.lnmbq.icu,,TURING,Sub2API,0.2.23,,veridrop,,0,,2,,200,4627,2026-11-19,,,,
 www.loomex.top,,Loomex,Sub2API,0.2.23.2,,veridrop,,0,,0,,200,4913,2026-11-19,,,,

@@ -1,6 +1,6 @@
 # kimi-k2.8
 
-> 123 站提供 · 正常价 50 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥0.9875**/1M 输入（26 站公开充值价） · 推算，未对账
+> 124 站提供 · 正常价 51 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥1**/1M 输入（27 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -27,15 +27,16 @@
 | 15 | `tokenus.net` | ¥1.018 | $0.15 / $0.6 | 6.79 | default | kimi-k2.8 |
 | 16 | `ai.zhongygod.com` | ¥1.5 | $1.5 / $1.5 | 1 | 国模-按次 | t-kimi-k2.8 |
 | 17 | `ai.zyyun.xyz` | ¥1.5 | $1.5 / $1.5 | 1 | 国模-按次 | t-kimi-k2.8 |
-| 18 | `api.zcloudapi.com` | ¥3.25 | $0.445205 / $1.84932 | 7.3 | 国产模型 | kimi-k2.8 |
-| 19 | `api.rua.chat` | ¥3.25 | $3.25 / $13.5 | 1 | 国模 | [按量]kimi-k2.8 |
-| 20 | `metarouters.org` | ¥5.85 | $5.85 / $24.3 | 1 | Moonshot 官方 (官转) | kimi-k2.8 |
-| 21 | `api.lcapi.online` | ¥6 | $6 / $30 | 1 | neuro-evil | kimi-k2.8 |
-| 22 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | kimi-k2.8 |
-| 23 | `itkk.lol` | ¥7.56 | $1.125 / $1.125 | 6.72 | China-Ai-次卡 | t-kimi-k2.8 |
-| 24 | `api.llm-token.cn` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |
-| 25 | `gpt-agent.cc` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |
-| 26 | `api.passionapi.com` | ¥94.9 | $13 / $54 | 7.3 | 国产模型-按量 | kimi-k2.8 |
+| 18 | `api.cingsi.xyz` | ¥3 | $3 / $15 | 1 | Kimi-全系列模型 | kimi-k2.8 |
+| 19 | `api.zcloudapi.com` | ¥3.25 | $0.445205 / $1.84932 | 7.3 | 国产模型 | kimi-k2.8 |
+| 20 | `api.rua.chat` | ¥3.25 | $3.25 / $13.5 | 1 | 国模 | [按量]kimi-k2.8 |
+| 21 | `metarouters.org` | ¥5.85 | $5.85 / $24.3 | 1 | Moonshot 官方 (官转) | kimi-k2.8 |
+| 22 | `api.lcapi.online` | ¥6 | $6 / $30 | 1 | neuro-evil | kimi-k2.8 |
+| 23 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | kimi-k2.8 |
+| 24 | `itkk.lol` | ¥7.56 | $1.125 / $1.125 | 6.72 | China-Ai-次卡 | t-kimi-k2.8 |
+| 25 | `api.llm-token.cn` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |
+| 26 | `gpt-agent.cc` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |
+| 27 | `api.passionapi.com` | ¥94.9 | $13 / $54 | 7.3 | 国产模型-按量 | kimi-k2.8 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

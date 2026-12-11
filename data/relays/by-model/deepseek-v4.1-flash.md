@@ -1,6 +1,6 @@
 # deepseek-v4.1-flash
 
-> 1513 站提供 · 正常价 976 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7555**/1M 输入（674 站公开充值价） · 推算，未对账
+> 1514 站提供 · 正常价 977 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7526**/1M 输入（675 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `www.token.me.uk` | ¥0.09 | $0.09 / $0.36 | 1 | DeepSeek 稳定-海外版 | deepseek-v4.1-flash |
 | 34 | `router.hctopup.com` | ¥0.097 | $0.097 / $0.388 | 1 | Default | deepseek-v4.1-flash |
 | 35 | `api.arithcore.com` | ¥0.099 | $0.099 / $0.396 | 1 | deepseek专属 | deepseek-v4.1-flash |
-| 36 | `nikoapi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 海外国模-openai协议 | deepseek-v4.1-flash |
-| 37 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4.1-flash |
-| 38 | `hk.moleapi.com` | ¥0.102 | $0.015 / $0.06 | 6.8 | temp | deepseek-v4.1-flash |
-| 39 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4.1-flash |
-| 40 | `nezhai.vip` | ¥0.104 | $0.104 / $1.04 | 1 | 【Deespeek】 | deepseek-v4.1-flash |
-| 41 | `api.token-hacker.com` | ¥0.105 | $0.105 / $0.35 | 1 | 国产热门模型 | deepseek-v4.1-flash |
-| 42 | `api.yunnet.top` | ¥0.105 | $0.105 / $0.42 | 1 | DeepSeek | deepseek-v4.1-flash |
-| 43 | `coneverse.com` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
-| 44 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
-| 45 | `tokeasy.ai` | ¥0.105 | $0.10503 / $0.42012 | 1 | Claude Code | deepseek-v4.1-flash |
-| 46 | `openrouter.cloud` | ¥0.1095 | $0.015 / $0.06 | 7.3 | default | deepseek-v4.1-flash |
-| 47 | `ai.ikvv.cn` | ¥0.12 | $0.12 / $0.48 | 1 | ds1017 | deepseek-v4.1-flash |
-| 48 | `allrouter.cc` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek | deepseek-v4.1-flash |
-| 49 | `api.ethancode.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | 各种国模 | deepseek-v4.1-flash |
-| 50 | `api.hlool.top` | ¥0.12 | $0.04 / $0.08 | 3 | default | deepseek-v4.1-flash |
+| 36 | `api.cingsi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 国模 | cn:deepseek-v4.1-flash |
+| 37 | `nikoapi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 海外国模-openai协议 | deepseek-v4.1-flash |
+| 38 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4.1-flash |
+| 39 | `hk.moleapi.com` | ¥0.102 | $0.015 / $0.06 | 6.8 | temp | deepseek-v4.1-flash |
+| 40 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4.1-flash |
+| 41 | `nezhai.vip` | ¥0.104 | $0.104 / $1.04 | 1 | 【Deespeek】 | deepseek-v4.1-flash |
+| 42 | `api.token-hacker.com` | ¥0.105 | $0.105 / $0.35 | 1 | 国产热门模型 | deepseek-v4.1-flash |
+| 43 | `api.yunnet.top` | ¥0.105 | $0.105 / $0.42 | 1 | DeepSeek | deepseek-v4.1-flash |
+| 44 | `coneverse.com` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
+| 45 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
+| 46 | `tokeasy.ai` | ¥0.105 | $0.10503 / $0.42012 | 1 | Claude Code | deepseek-v4.1-flash |
+| 47 | `openrouter.cloud` | ¥0.1095 | $0.015 / $0.06 | 7.3 | default | deepseek-v4.1-flash |
+| 48 | `ai.ikvv.cn` | ¥0.12 | $0.12 / $0.48 | 1 | ds1017 | deepseek-v4.1-flash |
+| 49 | `allrouter.cc` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek | deepseek-v4.1-flash |
+| 50 | `api.ethancode.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | 各种国模 | deepseek-v4.1-flash |
 
-> 另有 624 站未列出。
+> 另有 625 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

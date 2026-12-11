@@ -1,6 +1,6 @@
 # minimax-m3
 
-> 806 站提供 · 正常价 516 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.304**/1M 输入（348 站公开充值价） · 推算，未对账
+> 807 站提供 · 正常价 517 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.304**/1M 输入（349 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `ai.furry.vg` | ¥0.189 | $0.189 / $0.756 | 1 | default | minimax-m3 |
 | 23 | `api.aliyunfuwu.top` | ¥0.2 | $0.2 / $0.8 | 1 | relay | minimax-m3 |
 | 24 | `ai.kdysite.cloud` | ¥0.21 | $0.21 / $0.42 | 1 | 国产经济区 | minimax-m3 |
-| 25 | `nexaxis.ai` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | MiniMax-M3 |
-| 26 | `us-api.x5m5x.com` | ¥0.21 | $0.21 / $0.84 | 1 | 国模自营（2号主力池） | minimax-m3 |
-| 27 | `www.kamiapi.top` | ¥0.21 | $0.21 / $0.84 | 1 | 国模分组 | minimax-m3 |
-| 28 | `agentapi.xyz` | ¥0.219 | $0.03 / $0.12 | 7.3 | default | minimax-m3 |
-| 29 | `api.zeekai-cn.cc` | ¥0.219 | $0.03 / $0.12 | 7.3 | cn_models 国模聚合按量 | MiniMax-M3 |
-| 30 | `api.zdzui.xyz` | ¥0.228 | $0.228 / $0.912 | 1 | 国模 | minimax-m3 |
-| 31 | `api.huitex.top` | ¥0.2485 | $0.2485 / $1.2425 | 1 | default | minimax-m3 |
-| 32 | `apipaths.com` | ¥0.252 | $0.252 / $1.008 | 1 | 国产模型 | MiniMax-M3 |
-| 33 | `ymeng.cc` | ¥0.252 | $0.252 / $1.008 | 1 | 国模遥遥领先 | minimax-m3 |
-| 34 | `ai.goodfly.space` | ¥0.2591 | $0.0355 / $0.1775 | 7.3 | 国产模型-稳定 | minimax-m3 |
-| 35 | `api.liangrekui.com` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国模合集-自部署 | MiniMax-M3 |
-| 36 | `api.aoenan.com` | ¥0.273 | $0.273 / $1.092 | 1 | 国模合集分组 | minimax-m3 |
-| 37 | `coneverse.com` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
-| 38 | `infistar.ai` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
-| 39 | `api-cn.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | 通用 · CCS线路 | MiniMax-M3 |
-| 40 | `api.tokenreply.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 41 | `apijing.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax/minimax-m3 |
-| 42 | `crowllm.com` | ¥0.3 | $0.3 / $1.25 | 1 | pro | minimax-m3 |
-| 43 | `dev.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | MiniMax · 线路01 | MiniMax-M3 |
-| 44 | `easyrouter.io` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
-| 45 | `kapibala.asia` | ¥0.3 | $1 / $3 | 0.3 | default | MiniMax-M3 |
-| 46 | `otoken.pro` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
-| 47 | `tok.sonetto.top` | ¥0.3 | $0.3 / $1.26 | 1 | 国模按量计费分组 | MiniMax-M3 |
-| 48 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 49 | `tokensupply.ai` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 50 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3 |
+| 25 | `api.cingsi.xyz` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | minimax-m3 |
+| 26 | `nexaxis.ai` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | MiniMax-M3 |
+| 27 | `us-api.x5m5x.com` | ¥0.21 | $0.21 / $0.84 | 1 | 国模自营（2号主力池） | minimax-m3 |
+| 28 | `www.kamiapi.top` | ¥0.21 | $0.21 / $0.84 | 1 | 国模分组 | minimax-m3 |
+| 29 | `agentapi.xyz` | ¥0.219 | $0.03 / $0.12 | 7.3 | default | minimax-m3 |
+| 30 | `api.zeekai-cn.cc` | ¥0.219 | $0.03 / $0.12 | 7.3 | cn_models 国模聚合按量 | MiniMax-M3 |
+| 31 | `api.zdzui.xyz` | ¥0.228 | $0.228 / $0.912 | 1 | 国模 | minimax-m3 |
+| 32 | `api.huitex.top` | ¥0.2485 | $0.2485 / $1.2425 | 1 | default | minimax-m3 |
+| 33 | `apipaths.com` | ¥0.252 | $0.252 / $1.008 | 1 | 国产模型 | MiniMax-M3 |
+| 34 | `ymeng.cc` | ¥0.252 | $0.252 / $1.008 | 1 | 国模遥遥领先 | minimax-m3 |
+| 35 | `ai.goodfly.space` | ¥0.2591 | $0.0355 / $0.1775 | 7.3 | 国产模型-稳定 | minimax-m3 |
+| 36 | `api.liangrekui.com` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国模合集-自部署 | MiniMax-M3 |
+| 37 | `api.aoenan.com` | ¥0.273 | $0.273 / $1.092 | 1 | 国模合集分组 | minimax-m3 |
+| 38 | `coneverse.com` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
+| 39 | `infistar.ai` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
+| 40 | `api-cn.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | 通用 · CCS线路 | MiniMax-M3 |
+| 41 | `api.tokenreply.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 42 | `apijing.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax/minimax-m3 |
+| 43 | `crowllm.com` | ¥0.3 | $0.3 / $1.25 | 1 | pro | minimax-m3 |
+| 44 | `dev.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | MiniMax · 线路01 | MiniMax-M3 |
+| 45 | `easyrouter.io` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
+| 46 | `kapibala.asia` | ¥0.3 | $1 / $3 | 0.3 | default | MiniMax-M3 |
+| 47 | `otoken.pro` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
+| 48 | `tok.sonetto.top` | ¥0.3 | $0.3 / $1.26 | 1 | 国模按量计费分组 | MiniMax-M3 |
+| 49 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 50 | `tokensupply.ai` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
 
-> 另有 298 站未列出。
+> 另有 299 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
