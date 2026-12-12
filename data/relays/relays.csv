@@ -2028,6 +2028,7 @@ byeapi.top,,柏API,Sub2API,0.2.21-c1.1.144,,veridrop,,0,,1,,200,4168,2026-11-19,
 byesu.com,,Byesu API,New-API,v1.0.0-rc.50-byesu.3,6.88,veridrop,,65,openai/claude/gemini/grok/deepseek/glm/kimi,3,,200,5554,2026-11-19,,泛解析，已去掉 2 个扫描生成的子域,,
 bytecat.lamclod.cn,,bytecat,New-API/One-API,,1,veridrop,,0,,0,,200,731,2026-11-19,,,,
 byteclaude.io,,ByteClaude,New-API,,1,veridrop,,43,claude/gemini,0,,502,2343,2026-11-19,,,,
+byterill.com,api.byterill.com,词流,New-API/One-API,v1.0.0-rc.52,7.3,directory,,0,,0,,200,665,2026-12-12,,API中转站；官网、/about、/v1/models（401）与公开 /api/status（v1.0.0-rc.52，server_address=https://byterill.com）确认主域为 byterill.com、推荐调用主机为 api.byterill.com（api_info 列出 Claude/Codex 端点），按 usd_exchange_rate=7.3 结算；公开 /api/pricing 含 65 模型（37 项为 tiered_expr 表达式且 19 项 model_ratio 为占位值 37.5），本次未采集报价,0,Y
 c-api.cc,,C-API.CC,Sub2API,0.2.15,,veridrop,,0,,0,,200,1962,2026-11-19,,,,
 c.937ai.chat,,ModelPort Global,New-API,v1.0.0-rc.48-modelport.2,1,scan,,8,openai,0,,200,5334,2026-11-19,,,,
 c.mux.la,,,New-API,20260716-194834-5-g1419c7588,7.3,scan,,16,openai/claude,0,,200,3901,2026-11-19,,,,
@@ -3163,6 +3164,7 @@ mali.wspapis.com,,Mali API,Sub2API,0.2.23,,veridrop,,0,,0,,200,4485,2026-11-19,,
 mamo.goooood.xyz,,Goooood,New-API,,7.3,veridrop,,16,openai/claude/gemini/grok,0,,200,2225,2026-11-19,,,,
 manyou.ink,,ManyouAPI,New-API/One-API,manyou-20260918-selector,7.3,veridrop,,0,,1,,200,2606,2026-11-19,,,,
 maoapis.com,,猫猫API,Sub2API,0.2.17,,veridrop,,25,openai/claude/grok/deepseek/glm/kimi/other,0,,403,6944,2026-11-19,,,,
+maodouapi.cc,,毛豆API,New-API/One-API,,1,directory,,0,,0,,200,584,2026-12-12,,API中转站；官网、/docs、/about、/v1/models（401）与公开 /api/status（server_address=https://maodouapi.cc）确认主域与调用主机均为 maodouapi.cc，提供 OpenAI/Anthropic 兼容多厂商接口，按面额 ¥1=$1 结算；公开 /api/pricing 含 70 模型（56 项为 tiered_expr 表达式且 28 项 model_ratio 为占位值 37.5），本次未采集报价,0,Y
 maolaoapi.com,cnapi.maolaoapi.com,MaoLaoAPI,New-API,v1.0.0-rc.10.1.10.370-localefix.1,1.03,veridrop,,38,openai/claude/gemini/grok/deepseek/glm/kimi/other,2,,200,1324,2026-11-19,,,,
 mario.sandbox.dogrouter.ai,,Dog Router,New-API,635d8d0bb,7.3,scan,,10,openai/qwen/media/other,0,,200,7853,2026-11-19,,,,
 martllm.com,api.martllm.com,MartLLM,,,,directory,,0,,0,,200,831,2026-12-06,,1sh1ro 名单；官网、/llm-api-pricing（276 模型）及 /docs 说明提供 OpenAI/Anthropic 兼容多模态 API 市场（api.martllm.com/v1），另公开 /api/v1/public/prices 只读报价 JSON；未接入标准中转接口，本次未采集报价,0,Y
@@ -4645,6 +4647,7 @@ www.codexhot.com,,热核算力,,,,directory,,0,,0,,200,,2026-11-23,,API中转站
 www.codextopapi.com,codextopapi.com,CodeX Top API 充值联系Q4108824,New-API,v1.0.0-rc.49,7.3,veridrop,,68,openai/claude/gemini/grok/other,1,,200,1325,2026-11-19,,,,
 www.coletoken.de,,Cole Token,Sub2API,0.2.23,,veridrop,,0,,1,,200,5482,2026-11-19,,,,
 www.computinger.com,computinger.com,Computinger,New-API,v1.0.0-rc.24-computinger-smart-router-ph,7.3,veridrop,,28,openai/claude/other,1,,200,7075,2026-11-19,,,,
+www.cscxigua.com,api.cscxigua.com,水果 AI 中转站,Sub2API,0.2.23,6.8,directory,,0,,0,,200,681,2026-12-12,,Issue #16 站方提交；官网（cscxigua.com 301 重定向至 www.cscxigua.com）、/guides/claude-code.html、/terms.html 与公开只读 /hub-api/catalog（4 协议分组 9 模型，billing_rule.cny_per_usd=6.8）及 api.cscxigua.com（/api/v1/settings/public Sub2API 0.2.23、/v1/models 401）确认主域为 www.cscxigua.com、接口主机为 api.cscxigua.com；非标准报价接口且 model-plaza 未启用，本次未采集报价,0,Y
 www.csfusions.com,,CS Fusion,Sub2API,0.1.133,,veridrop,,0,,1,,200,2084,2026-11-19,,,,
 www.cybersol.net,,Cybersol,New-API,v1.0.0-rc.51,2,veridrop,,311,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/other,0,,200,5325,2026-11-19,,,,
 www.daleai.shop,daleai.shop,Dale AI大模型,New-API,,1,veridrop,,110,openai/claude/gemini/kimi/other,1,,200,1382,2026-11-19,,,,

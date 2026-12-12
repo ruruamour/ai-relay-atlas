@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-12 每日候选（PR #15）与社区 Issue #16 核验](2026-12-12/README.md) — 核验 PR #15 新增的 `byterill.com`、`maodouapi.cc` 与社区 Issue #16（`www.cscxigua.com`）：新增 3 站（均因 `tiered_expr` / 占位 `model_ratio=37.5` 或自定义目录接口暂记 `n_models=0`）；主表 +3，报价 +0 条。
 - [2026-12-11 每日候选（PR #13）与社区 Issue #12/#14 核验](2026-12-11/README.md) — 核验 PR #13 新增的 `ainb.plus` 与社区 Issue #12（`api.cingsi.xyz`）、Issue #14（`www.litehub.cc`）：新增 3 站（`api.cingsi.xyz` 合入 25 条公开报价，`ainb.plus` 与 `www.litehub.cc` 因 `tiered_expr` 暂记 `n_models=0`）；主表 +3，报价 +25 条。
 - [2026-12-10 每日候选（PR #11）逐站核验](2026-12-10/README.md) — 核验 PR #11 新增的 2 域：新增 `yanzhouapi.com`（含 12 条公开报价）与 `laomiaoai.com`（`tiered_expr` 暂不采集报价、`n_models=0`）；主表 +2，报价 +12 条。
 - [2026-12-09 每日候选（PR #10）逐站核验](2026-12-09/README.md) — 核验 PR #10 新增的 3 域：新增 `yzapi.dev`（含 106 条公开报价）与 `hajimi.men`（`tiered_expr` 暂不采集报价、`n_models=0`），并将 `555aiapi.com` 归入既有主站 `555codex.xyz` 别名；主表 +2，别名 +1，报价 +106 条。
