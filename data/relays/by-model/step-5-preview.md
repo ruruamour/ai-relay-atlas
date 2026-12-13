@@ -26,8 +26,8 @@
 | 14 | `easyrouter.io` | ¥1 | $1 / $2.7 | 1 | default | step-5-preview |
 | 15 | `newapi.prorisehub.com` | ¥1 | $1 / $2.7 | 1 | default | step-5-preview |
 | 16 | `xiaoqie.xyz` | ¥1 | $1 / $2.7 | 1 | OpenRouter官方线路 (官转) | stepfun/step-5-preview |
-| 17 | `coneverse.com` | ¥1.042 | $1.04175 / $2.97642 | 1 | supply-4af4bd86d09e8addc6d075ae | step-5-preview |
-| 18 | `infistar.ai` | ¥1.042 | $1.04175 / $2.97642 | 1 | supply-4af4bd86d09e8addc6d075ae | step-5-preview |
+| 17 | `infistar.ai` | ¥1.042 | $1.04175 / $2.97642 | 1 | supply-4af4bd86d09e8addc6d075ae | step-5-preview |
+| 18 | `venustoria.com` | ¥1.05 | $1.05 / $3 | 1 | cn-self | step-5-preview |
 | 19 | `ai.hebox.net` | ¥1.33 | $0.182192 / $0.520548 | 7.3 | 订阅_专属 | step-5-preview |
 | 20 | `api9.bjhuiqu.net` | ¥1.4 | $1.4 / $4 | 1 | 国模特供 | step-5-preview |
 | 21 | `new2.ailjf.cc` | ¥1.4 | $1.4 / $4 | 1 | Step | step-5-preview |

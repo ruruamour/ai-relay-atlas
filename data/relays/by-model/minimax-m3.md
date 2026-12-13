@@ -47,19 +47,19 @@
 | 35 | `ai.goodfly.space` | ¥0.2591 | $0.0355 / $0.1775 | 7.3 | 国产模型-稳定 | minimax-m3 |
 | 36 | `api.liangrekui.com` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国模合集-自部署 | MiniMax-M3 |
 | 37 | `api.aoenan.com` | ¥0.273 | $0.273 / $1.092 | 1 | 国模合集分组 | minimax-m3 |
-| 38 | `coneverse.com` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
-| 39 | `infistar.ai` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
-| 40 | `api-cn.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | 通用 · CCS线路 | MiniMax-M3 |
-| 41 | `api.tokenreply.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 42 | `apijing.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax/minimax-m3 |
-| 43 | `crowllm.com` | ¥0.3 | $0.3 / $1.25 | 1 | pro | minimax-m3 |
-| 44 | `dev.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | MiniMax · 线路01 | MiniMax-M3 |
-| 45 | `easyrouter.io` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
-| 46 | `kapibala.asia` | ¥0.3 | $1 / $3 | 0.3 | default | MiniMax-M3 |
-| 47 | `otoken.pro` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
-| 48 | `tok.sonetto.top` | ¥0.3 | $0.3 / $1.26 | 1 | 国模按量计费分组 | MiniMax-M3 |
-| 49 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
-| 50 | `tokensupply.ai` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 38 | `infistar.ai` | ¥0.2877 | $0.287671 / $1.15068 | 1 | supply-54965ee88890f69cc2dacf89 | MiniMax-M3 |
+| 39 | `api-cn.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | 通用 · CCS线路 | MiniMax-M3 |
+| 40 | `api.tokenreply.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 41 | `apijing.com` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax/minimax-m3 |
+| 42 | `crowllm.com` | ¥0.3 | $0.3 / $1.25 | 1 | pro | minimax-m3 |
+| 43 | `dev.tmlab.store` | ¥0.3 | $0.3 / $1.2 | 1 | MiniMax · 线路01 | MiniMax-M3 |
+| 44 | `easyrouter.io` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
+| 45 | `kapibala.asia` | ¥0.3 | $1 / $3 | 0.3 | default | MiniMax-M3 |
+| 46 | `otoken.pro` | ¥0.3 | $0.3 / $1.2 | 1 | default | MiniMax-M3 |
+| 47 | `tok.sonetto.top` | ¥0.3 | $0.3 / $1.26 | 1 | 国模按量计费分组 | MiniMax-M3 |
+| 48 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 49 | `tokensupply.ai` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3 |
+| 50 | `xiaoqie.xyz` | ¥0.3 | $0.3 / $1.2 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3 |
 
 > 另有 299 站未列出。
 

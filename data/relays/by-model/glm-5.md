@@ -1,6 +1,6 @@
 # glm-5
 
-> 416 站提供 · 正常价 320 站 · 名义中位价 **$1.5875**/1M 输入 · 实付中位价 **¥4**/1M 输入（249 站公开充值价） · 推算，未对账
+> 415 站提供 · 正常价 319 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4**/1M 输入（248 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -21,47 +21,47 @@
 | 9 | `www.kamiapi.top` | ¥0.4 | $0.4 / $1.8 | 1 | 国模分组 | glm-5 |
 | 10 | `zfj.ai` | ¥0.4375 | $0.4375 / $1.4 | 1 | 国模E-官key限量 | glm-5 |
 | 11 | `otoken.pro` | ¥0.48 | $0.48 / $1.9 | 1 | default | glm-5 |
-| 12 | `coneverse.com` | ¥0.5479 | $0.547945 / $2.46575 | 1 | supply-c8b615a9916b720126c045d3 | glm-5 |
-| 13 | `infistar.ai` | ¥0.5479 | $0.547945 / $2.46575 | 1 | supply-c8b615a9916b720126c045d3 | glm-5 |
-| 14 | `api.muzeai.top` | ¥0.6 | $0.6 / $1.92 | 1 | glm-official (官转) | glm-5 |
-| 15 | `apijing.com` | ¥0.6 | $0.6 / $1.92 | 1 | default | z-ai/glm-5 |
-| 16 | `agentapi.xyz` | ¥0.6278 | $0.086 / $0.315 | 7.3 | default | glm-5 |
-| 17 | `cn.jbbt.cc` | ¥0.7 | $0.7 / $2.2 | 1 | 国产模型 | glm-5 |
-| 18 | `jbbtoken.cn` | ¥0.7 | $0.7 / $2.2 | 1 | 国产模型 | glm-5 |
-| 19 | `www.dayueai.fun` | ¥0.7 | $0.7 / $1 | 1 | vip | glm-5 |
-| 20 | `ioll.pp.ua` | ¥0.72 | $0.24 / $0.95 | 3 | 聊天专属喵 | glm-5 |
-| 21 | `e-flowcode.cc` | ¥0.8 | $0.8 / $3.6 | 1 | 1_vip_china | glm-5 |
-| 22 | `e.fishxcode.com` | ¥0.8571 | $0.857143 / $3.14286 | 1 | default | ZHIPU/GLM-5 |
-| 23 | `www.mrouter.com` | ¥0.858 | $0.858 / $3.143 | 1 | cn | glm-5 |
-| 24 | `tokenworldapi.com` | ¥0.8595 | $0.8595 / $3.87 | 1 | default | ZHIPU/GLM-5 |
-| 25 | `aiapi.cc` | ¥0.86 | $0.86 / $3.15 | 1 | kiro (逆向) | glm-5 |
-| 26 | `tokensupply.ai` | ¥0.86 | $0.86 / $3.15 | 1 | default | glm-5 |
-| 27 | `novaapi.ai` | ¥0.89 | $0.89 / $3.26 | 1 | default | glm-5 |
-| 28 | `ai.38yun.cn` | ¥0.9975 | $0.9975 / $3.3075 | 1 | 官方全系稳定渠道 (官转) | z-ai/glm-5 |
-| 29 | `api.tokenreply.com` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
-| 30 | `easyrouter.io` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
-| 31 | `gptapi.app` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
-| 32 | `xiaoqie.xyz` | ¥1 | $1 / $3.2 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5 |
-| 33 | `feiniu-ai.xyz` | ¥1.08 | $1.08 / $3.44 | 1 | default | glm-5 |
-| 34 | `jiugx.com` | ¥1.1 | $1.1 / $3.52 | 1 | vip | z-ai/glm-5 |
-| 35 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.783 | 6.8 | relay | glm-5 |
-| 36 | `api.aliyunfuwu.top` | ¥1.26 | $1.26 / $3.96 | 1 | Mistral | zai-glm-5 |
-| 37 | `cheapapi.site` | ¥1.296 | $4.32 / $19.44 | 0.3 | lit_open | glm-5 |
-| 38 | `qxy.jbbt.cc` | ¥1.4 | $1.4 / $4.4 | 1 | 国产模型 | glm-5 |
-| 39 | `gpt-api.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip | glm-5 |
-| 40 | `new.tianluo.ccwu.cc` | ¥1.6 | $1.6 / $7.2 | 1 | 国产-官KEY | glm-5 |
-| 41 | `newapi.zone` | ¥1.6 | $1.6 / $1.6 | 1 | glm | GLM-5 |
-| 42 | `tokenflowsolution.com` | ¥1.8 | $1.8 / $7.2 | 1 | 国模通用 | glm-5 |
-| 43 | `api-x.top` | ¥2 | $0.285714 / $1.28571 | 7 | default | glm-5 |
-| 44 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-5 |
-| 45 | `api.chatfire.cn` | ¥2 | $2 / $9 | 1 | cn | glm-5 |
-| 46 | `api.qiqiai.top` | ¥2 | $1 / $4.5 | 2 | 国产模型系列 | glm-5 |
-| 47 | `slb-v1.api.fan` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
-| 48 | `www.packyapi.com` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
-| 49 | `api.zcloudapi.com` | ¥2 | $0.273973 / $1.23288 | 7.3 | 国产模型 | glm-5 |
-| 50 | `airouter.dev` | ¥2.004 | $0.3 / $0.96 | 6.68 | default | z-ai/glm-5 |
+| 12 | `infistar.ai` | ¥0.5479 | $0.547945 / $2.46575 | 1 | supply-c8b615a9916b720126c045d3 | glm-5 |
+| 13 | `api.muzeai.top` | ¥0.6 | $0.6 / $1.92 | 1 | glm-official (官转) | glm-5 |
+| 14 | `apijing.com` | ¥0.6 | $0.6 / $1.92 | 1 | default | z-ai/glm-5 |
+| 15 | `agentapi.xyz` | ¥0.6278 | $0.086 / $0.315 | 7.3 | default | glm-5 |
+| 16 | `cn.jbbt.cc` | ¥0.7 | $0.7 / $2.2 | 1 | 国产模型 | glm-5 |
+| 17 | `jbbtoken.cn` | ¥0.7 | $0.7 / $2.2 | 1 | 国产模型 | glm-5 |
+| 18 | `www.dayueai.fun` | ¥0.7 | $0.7 / $1 | 1 | vip | glm-5 |
+| 19 | `ioll.pp.ua` | ¥0.72 | $0.24 / $0.95 | 3 | 聊天专属喵 | glm-5 |
+| 20 | `e-flowcode.cc` | ¥0.8 | $0.8 / $3.6 | 1 | 1_vip_china | glm-5 |
+| 21 | `e.fishxcode.com` | ¥0.8571 | $0.857143 / $3.14286 | 1 | default | ZHIPU/GLM-5 |
+| 22 | `www.mrouter.com` | ¥0.858 | $0.858 / $3.143 | 1 | cn | glm-5 |
+| 23 | `tokenworldapi.com` | ¥0.8595 | $0.8595 / $3.87 | 1 | default | ZHIPU/GLM-5 |
+| 24 | `aiapi.cc` | ¥0.86 | $0.86 / $3.15 | 1 | kiro (逆向) | glm-5 |
+| 25 | `tokensupply.ai` | ¥0.86 | $0.86 / $3.15 | 1 | default | glm-5 |
+| 26 | `novaapi.ai` | ¥0.89 | $0.89 / $3.26 | 1 | default | glm-5 |
+| 27 | `ai.38yun.cn` | ¥0.9975 | $0.9975 / $3.3075 | 1 | 官方全系稳定渠道 (官转) | z-ai/glm-5 |
+| 28 | `api.tokenreply.com` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
+| 29 | `easyrouter.io` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
+| 30 | `gptapi.app` | ¥1 | $1 / $3.2 | 1 | default | glm-5 |
+| 31 | `xiaoqie.xyz` | ¥1 | $1 / $3.2 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5 |
+| 32 | `feiniu-ai.xyz` | ¥1.08 | $1.08 / $3.44 | 1 | default | glm-5 |
+| 33 | `jiugx.com` | ¥1.1 | $1.1 / $3.52 | 1 | vip | z-ai/glm-5 |
+| 34 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.783 | 6.8 | relay | glm-5 |
+| 35 | `api.aliyunfuwu.top` | ¥1.26 | $1.26 / $3.96 | 1 | Mistral | zai-glm-5 |
+| 36 | `cheapapi.site` | ¥1.296 | $4.32 / $19.44 | 0.3 | lit_open | glm-5 |
+| 37 | `qxy.jbbt.cc` | ¥1.4 | $1.4 / $4.4 | 1 | 国产模型 | glm-5 |
+| 38 | `gpt-api.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip | glm-5 |
+| 39 | `new.tianluo.ccwu.cc` | ¥1.6 | $1.6 / $7.2 | 1 | 国产-官KEY | glm-5 |
+| 40 | `newapi.zone` | ¥1.6 | $1.6 / $1.6 | 1 | glm | GLM-5 |
+| 41 | `tokenflowsolution.com` | ¥1.8 | $1.8 / $7.2 | 1 | 国模通用 | glm-5 |
+| 42 | `api-x.top` | ¥2 | $0.285714 / $1.28571 | 7 | default | glm-5 |
+| 43 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-5 |
+| 44 | `api.chatfire.cn` | ¥2 | $2 / $9 | 1 | cn | glm-5 |
+| 45 | `api.qiqiai.top` | ¥2 | $1 / $4.5 | 2 | 国产模型系列 | glm-5 |
+| 46 | `slb-v1.api.fan` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
+| 47 | `www.packyapi.com` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
+| 48 | `api.zcloudapi.com` | ¥2 | $0.273973 / $1.23288 | 7.3 | 国产模型 | glm-5 |
+| 49 | `airouter.dev` | ¥2.004 | $0.3 / $0.96 | 6.68 | default | z-ai/glm-5 |
+| 50 | `api.nbility.ai` | ¥2.1 | $2.1 / $7.7 | 1 | china-官方key (官转) | glm-5 |
 
-> 另有 199 站未列出。
+> 另有 198 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

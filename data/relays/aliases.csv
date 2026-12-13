@@ -1966,7 +1966,6 @@ status.coloful-rose.com,coloful-rose.com,mirror,scan
 www.coloful-rose.com,coloful-rose.com,same-host,scan
 admin.comeu.ai,comeu.ai,mirror,scan
 www.comeu.ai,comeu.ai,same-host,scan
-h5.coneverse.com,coneverse.com,mirror,scan
 api.buycodekey.com,console.buycodekey.com,mirror,scan
 cdn-api.buycodekey.com,console.buycodekey.com,mirror,scan
 cdn.cloudrouter.online,console.cloudrouter.online,mirror,scan
@@ -2445,6 +2444,8 @@ image.inferhub.net,inferhub.net,mirror,scan
 www.inferhub.net,inferhub.net,same-host,scan
 api.infinitex.pro,infinitex.pro,same-host,scan
 www.infinitex.pro,infinitex.pro,same-host,scan
+coneverse.com,infistar.ai,merged,veridrop
+h5.coneverse.com,infistar.ai,merged,scan
 infistar.cc,infistar.ai,mirror,veridrop
 www.infistar.cc,infistar.ai,mirror,scan
 www.inroi.shop,inroi.shop,same-host,veridrop

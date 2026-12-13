@@ -1,6 +1,6 @@
 # gpt-audio
 
-> 180 站提供 · 正常价 86 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥6.25**/1M 输入（68 站公开充值价） · 推算，未对账
+> 179 站提供 · 正常价 85 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥7.5**/1M 输入（67 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,43 +25,43 @@
 | 13 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-audio |
 | 14 | `apijing.com` | ¥2.5 | $2.5 / $10 | 1 | default | openai/gpt-audio |
 | 15 | `apilio.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
-| 16 | `coneverse.com` | ¥2.5 | $2.5 / $10 | 1 | supply-317595f7a35b74ade9fd8f13 | gpt-audio |
-| 17 | `dev.novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
-| 18 | `dn.v1api.cc` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
-| 19 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-audio |
-| 20 | `infistar.ai` | ¥2.5 | $2.5 / $10 | 1 | supply-317595f7a35b74ade9fd8f13 | gpt-audio |
-| 21 | `keypool.space` | ¥2.5 | $2.5 / $5 | 1 | vip | gpt-audio-2025-08-28 |
-| 22 | `novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
-| 23 | `proaiapi.tech` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
-| 24 | `test-ssl.bltcy.ai` | ¥2.5 | $2.5 / $10 | 1 | svip | gpt-audio |
-| 25 | `xiaoqie.xyz` | ¥2.5 | $2.5 / $10 | 1 | OpenRouter官方线路 (官转) | openai/gpt-audio |
-| 26 | `xinsuanai.com` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
-| 27 | `zen-ai.top` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio |
-| 28 | `ai.comfly.org` | ¥3 | $2.5 / $10 | 1.2 | default | gpt-audio |
-| 29 | `api.34ku.com` | ¥3.25 | $3.25 / $13 | 1 | default | gpt-audio |
-| 30 | `ai.t8star.org` | ¥3.375 | $2.5 / $10 | 1.35 | default | gpt-audio |
-| 31 | `ai.astrumflow.com` | ¥3.75 | $3.75 / $15 | 1 | 官转OpenAI | gpt-audio-2025-08-28 |
-| 32 | `api.xhuoai.com` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
-| 33 | `yun.v1api.cc` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
-| 34 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure (AZ) | gpt-audio |
-| 35 | `api.xi-ai.cn` | ¥7.5 | $7.5 / $30 | 1 | default | gpt-audio-2025-08-28 |
-| 36 | `comput.chat` | ¥7.5 | $7.5 / $15 | 1 | default | gpt-audio |
-| 37 | `plusx.nyxos.shop` | ¥8.03 | $1.1 / $2.2 | 7.3 | Azure-GPT-1 (AZ) | gpt-audio-2025-08-28 |
-| 38 | `api.ifopen.ai` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
-| 39 | `api2.aigcbest.top` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
-| 40 | `www.cybersol.net` | ¥9 | $4.5 / $18 | 2 | GPT Advance | gpt-audio |
-| 41 | `llm.kagu.one` | ¥9.125 | $1.25 / $5 | 7.3 | 大杂烩 | gpt-audio |
-| 42 | `api.aiskt.com` | ¥10 | $10 / $40 | 1 | openai | gpt-audio |
-| 43 | `i-sh.v1api.cc` | ¥10 | $10 / $20 | 1 | gpt官 | gpt-audio-2025-08-28 |
-| 44 | `i.v1api.cc` | ¥10 | $10 / $20 | 1 | gpt官 | gpt-audio-2025-08-28 |
-| 45 | `test-api.apiqik.online` | ¥10.5 | $1.5 / $3 | 7 | openai | gpt-audio |
-| 46 | `poloai.top` | ¥11.25 | $11.25 / $45 | 1 | Openrouter | gpt-audio |
-| 47 | `poloapi.top` | ¥11.25 | $11.25 / $45 | 1 | Openrouter | gpt-audio |
-| 48 | `api1.147ai.com` | ¥12.5 | $12.5 / $50 | 1 | openai | gpt-audio |
-| 49 | `getgoapi.com` | ¥14.4 | $2 / $8 | 7.2 | default | gpt-audio |
-| 50 | `ai.mowen.vip` | ¥16.71 | $2.5 / $10 | 6.68494 | default | gpt-audio |
+| 16 | `dev.novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
+| 17 | `dn.v1api.cc` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
+| 18 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-audio |
+| 19 | `infistar.ai` | ¥2.5 | $2.5 / $10 | 1 | supply-317595f7a35b74ade9fd8f13 | gpt-audio |
+| 20 | `keypool.space` | ¥2.5 | $2.5 / $5 | 1 | vip | gpt-audio-2025-08-28 |
+| 21 | `novaapi.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-audio |
+| 22 | `proaiapi.tech` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
+| 23 | `test-ssl.bltcy.ai` | ¥2.5 | $2.5 / $10 | 1 | svip | gpt-audio |
+| 24 | `xiaoqie.xyz` | ¥2.5 | $2.5 / $10 | 1 | OpenRouter官方线路 (官转) | openai/gpt-audio |
+| 25 | `xinsuanai.com` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio-2025-08-28 |
+| 26 | `zen-ai.top` | ¥2.5 | $2.5 / $5 | 1 | default | gpt-audio |
+| 27 | `ai.comfly.org` | ¥3 | $2.5 / $10 | 1.2 | default | gpt-audio |
+| 28 | `api.34ku.com` | ¥3.25 | $3.25 / $13 | 1 | default | gpt-audio |
+| 29 | `ai.t8star.org` | ¥3.375 | $2.5 / $10 | 1.35 | default | gpt-audio |
+| 30 | `ai.astrumflow.com` | ¥3.75 | $3.75 / $15 | 1 | 官转OpenAI | gpt-audio-2025-08-28 |
+| 31 | `api.xhuoai.com` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
+| 32 | `yun.v1api.cc` | ¥3.75 | $2.5 / $5 | 1.5 | default | gpt-audio-2025-08-28 |
+| 33 | `gpt777.top` | ¥5 | $5 / $20 | 1 | Azure (AZ) | gpt-audio |
+| 34 | `api.xi-ai.cn` | ¥7.5 | $7.5 / $30 | 1 | default | gpt-audio-2025-08-28 |
+| 35 | `comput.chat` | ¥7.5 | $7.5 / $15 | 1 | default | gpt-audio |
+| 36 | `plusx.nyxos.shop` | ¥8.03 | $1.1 / $2.2 | 7.3 | Azure-GPT-1 (AZ) | gpt-audio-2025-08-28 |
+| 37 | `api.ifopen.ai` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
+| 38 | `api2.aigcbest.top` | ¥8.75 | $2.5 / $10 | 3.5 | default | gpt-audio |
+| 39 | `www.cybersol.net` | ¥9 | $4.5 / $18 | 2 | GPT Advance | gpt-audio |
+| 40 | `llm.kagu.one` | ¥9.125 | $1.25 / $5 | 7.3 | 大杂烩 | gpt-audio |
+| 41 | `api.aiskt.com` | ¥10 | $10 / $40 | 1 | openai | gpt-audio |
+| 42 | `i-sh.v1api.cc` | ¥10 | $10 / $20 | 1 | gpt官 | gpt-audio-2025-08-28 |
+| 43 | `i.v1api.cc` | ¥10 | $10 / $20 | 1 | gpt官 | gpt-audio-2025-08-28 |
+| 44 | `test-api.apiqik.online` | ¥10.5 | $1.5 / $3 | 7 | openai | gpt-audio |
+| 45 | `poloai.top` | ¥11.25 | $11.25 / $45 | 1 | Openrouter | gpt-audio |
+| 46 | `poloapi.top` | ¥11.25 | $11.25 / $45 | 1 | Openrouter | gpt-audio |
+| 47 | `api1.147ai.com` | ¥12.5 | $12.5 / $50 | 1 | openai | gpt-audio |
+| 48 | `getgoapi.com` | ¥14.4 | $2 / $8 | 7.2 | default | gpt-audio |
+| 49 | `ai.mowen.vip` | ¥16.71 | $2.5 / $10 | 6.68494 | default | gpt-audio |
+| 50 | `hk.moleapi.com` | ¥17 | $2.5 / $10 | 6.8 | default | gpt-audio |
 
-> 另有 18 站未列出。
+> 另有 17 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

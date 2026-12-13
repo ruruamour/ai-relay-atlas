@@ -1,6 +1,6 @@
 # glm-4.5-airx
 
-> 42 站提供 · 正常价 35 站 · 名义中位价 **$3.2**/1M 输入 · 实付中位价 **¥4**/1M 输入（26 站公开充值价） · 推算，未对账
+> 41 站提供 · 正常价 34 站 · 名义中位价 **$2.9**/1M 输入 · 实付中位价 **¥4**/1M 输入（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,9 +33,8 @@
 | 21 | `api.ifopen.ai` | ¥7.28 | $2.08 / $8.32 | 3.5 | 通用大模型 | glm-4.5-airx |
 | 22 | `api2.aigcbest.top` | ¥7.28 | $2.08 / $8.32 | 3.5 | 通用大模型 | glm-4.5-airx |
 | 23 | `www.hohoapi.com` | ¥7.8 | $2.6 / $7.8 | 3 | default | glm-4.5-airx |
-| 24 | `coneverse.com` | ¥8.03 | $8.03 / $32.85 | 1 | zhipu-official (官转) | glm-4.5-airx |
-| 25 | `infistar.ai` | ¥8.03 | $8.03 / $32.85 | 1 | zhipu-official (官转) | glm-4.5-airx |
-| 26 | `api.pezayo.com` | ¥8.343 | $1.14286 / $4.57142 | 7.3 | default | glm-4.5-airx |
+| 24 | `infistar.ai` | ¥8.03 | $8.03 / $32.85 | 1 | zhipu-official (官转) | glm-4.5-airx |
+| 25 | `api.pezayo.com` | ¥8.343 | $1.14286 / $4.57142 | 7.3 | default | glm-4.5-airx |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

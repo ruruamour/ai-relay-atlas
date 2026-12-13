@@ -1,6 +1,6 @@
 # glm-4.5-air
 
-> 213 站提供 · 正常价 124 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（120 站公开充值价） · 推算，未对账
+> 212 站提供 · 正常价 123 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（119 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `api.antmoo.cc` | ¥0.4614 | $0.069 / $0.3795 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
 | 36 | `v2.cloudmist.cloud` | ¥0.4614 | $0.069 / $0.3795 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
 | 37 | `kfcv50.link` | ¥0.48 | $0.48 / $3.2016 | 1 | Domestic_act_08 | glm-4.5-air |
-| 38 | `coneverse.com` | ¥0.4818 | $0.4818 / $1.20888 | 1 | zhipu-zhipu-plan | glm-4.5-air |
-| 39 | `infistar.ai` | ¥0.4818 | $0.4818 / $1.20888 | 1 | zhipu-zhipu-plan | glm-4.5-air |
-| 40 | `apiclaw.cn` | ¥0.4855 | $0.0726 / $0.3993 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 41 | `newapi.xueai.me` | ¥0.4855 | $0.0726 / $0.3993 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 42 | `ciyuan.today` | ¥0.5016 | $0.075 / $0.4125 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 43 | `makerend.com` | ¥0.5016 | $0.075 / $0.4125 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 44 | `gptapi.top` | ¥0.5017 | $0.075 / $0.4125 | 6.68934 | Self-Deployed-1 | glm-4.5-air |
-| 45 | `moliapi.com` | ¥0.5056 | $0.0756 / $0.4158 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 46 | `api.34ku.com` | ¥0.52 | $0.52 / $1.56 | 1 | default | glm-4.5-air |
-| 47 | `ai-api.cc` | ¥0.5216 | $0.078 / $0.429 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 48 | `sucloud.vip` | ¥0.5216 | $0.078 / $0.429 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
-| 49 | `nodapi.com` | ¥0.5298 | $0.0792 / $0.4356 | 6.68934 | Self-Deployed-1 | glm-4.5-air |
-| 50 | `anyaigc.ai` | ¥0.5377 | $0.0804 / $0.4422 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 38 | `infistar.ai` | ¥0.4818 | $0.4818 / $1.20888 | 1 | zhipu-zhipu-plan | glm-4.5-air |
+| 39 | `apiclaw.cn` | ¥0.4855 | $0.0726 / $0.3993 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 40 | `newapi.xueai.me` | ¥0.4855 | $0.0726 / $0.3993 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 41 | `ciyuan.today` | ¥0.5016 | $0.075 / $0.4125 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 42 | `makerend.com` | ¥0.5016 | $0.075 / $0.4125 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 43 | `gptapi.top` | ¥0.5017 | $0.075 / $0.4125 | 6.68934 | Self-Deployed-1 | glm-4.5-air |
+| 44 | `moliapi.com` | ¥0.5056 | $0.0756 / $0.4158 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 45 | `api.34ku.com` | ¥0.52 | $0.52 / $1.56 | 1 | default | glm-4.5-air |
+| 46 | `ai-api.cc` | ¥0.5216 | $0.078 / $0.429 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 47 | `sucloud.vip` | ¥0.5216 | $0.078 / $0.429 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 48 | `nodapi.com` | ¥0.5298 | $0.0792 / $0.4356 | 6.68934 | Self-Deployed-1 | glm-4.5-air |
+| 49 | `anyaigc.ai` | ¥0.5377 | $0.0804 / $0.4422 | 6.68752 | Self-Deployed-1 | glm-4.5-air |
+| 50 | `api.aliyunfuwu.top` | ¥0.54 | $0.54 / $1.9818 | 1 | SiliconFlow | zai-org/GLM-4.5-Air |
 
-> 另有 70 站未列出。
+> 另有 69 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

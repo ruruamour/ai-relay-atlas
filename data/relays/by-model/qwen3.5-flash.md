@@ -1,6 +1,6 @@
 # qwen3.5-flash
 
-> 187 站提供 · 正常价 139 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.612**/1M 输入（86 站公开充值价） · 推算，未对账
+> 186 站提供 · 正常价 138 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.64**/1M 输入（85 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,36 +32,36 @@
 | 20 | `tokensmind.ai` | ¥0.1971 | $0.027 / $0.27 | 7.3 | default | qwen3.5-flash |
 | 21 | `api.solov.cc` | ¥0.2 | $0.2 / $2 | 1 | Qwen-通义千问 | qwen3.5-flash |
 | 22 | `azapi.com.cn` | ¥0.2 | $0.2 / $2 | 1 | default | qwen3.5-flash |
-| 23 | `coneverse.com` | ¥0.2 | $0.2 / $2 | 1 | qwen-official (官转) | qwen3.5-flash |
-| 24 | `infistar.ai` | ¥0.2 | $0.2 / $2 | 1 | qwen-official (官转) | qwen3.5-flash |
-| 25 | `new.foxi-api.cn` | ¥0.2 | $0.2 / $2 | 1 | default | qwen3.5-flash |
-| 26 | `onetoken.one` | ¥0.2 | $0.2 / $2 | 1 | 官方原生通道 (官转) | qwen3.5-flash |
-| 27 | `crazyrouter.com` | ¥0.203 | $0.029 / $0.287 | 7 | default | qwen3.5-flash |
-| 28 | `hk.moleapi.com` | ¥0.204 | $0.03 / $0.29 | 6.8 | default | qwen3.5-flash |
-| 29 | `api.apiyi.com` | ¥0.21 | $0.03 / $0.3 | 7 | default | qwen3.5-flash |
-| 30 | `api.laozhang.ai` | ¥0.21 | $0.03 / $0.3 | 7 | default | qwen3.5-flash |
-| 31 | `www.tokenage.ai` | ¥0.211 | $0.028909 / $0.289085 | 7.3 | vip | qwen3.5-flash |
-| 32 | `yibuapi.com` | ¥0.24 | $0.16 / $1.6 | 1.5 | default | qwen3.5-flash |
-| 33 | `www.yibuapi.cn` | ¥0.3 | $0.2 / $2 | 1.5 | claude-code | qwen3.5-flash |
-| 34 | `yibuapi.cn` | ¥0.3 | $0.2 / $2 | 1.5 | claude-code | qwen3.5-flash |
-| 35 | `www.hohoapi.com` | ¥0.312 | $0.104 / $1.04 | 3 | qwen | qwen3.5-flash |
-| 36 | `llm.kagu.one` | ¥0.3285 | $0.045 / $0.184 | 7.3 | 大杂烩 | qwen/qwen3.5-flash |
-| 37 | `pay.magic666.top` | ¥0.4 | $0.4 / $4 | 1 | 国产 | qwen3.5-flash |
-| 38 | `or.mux.la` | ¥0.4745 | $0.065 / $0.26 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
-| 39 | `580.4sapi.com` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型-自部署 | qwen3.5-flash |
-| 40 | `cn.580ai.net` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型-自部署 | qwen3.5-flash |
-| 41 | `magic666.top` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型 | qwen3.5-flash |
-| 42 | `ccoo.ai` | ¥0.578 | $0.085 / $0.34 | 6.8 | Alibaba cloud 官方 (官转) | qwen3.5-flash |
-| 43 | `maisi-ai.com` | ¥0.584 | $0.08 / $0.4 | 7.3 | 国模分组 | qwen3.5-flash |
-| 44 | `poloai.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
-| 45 | `poloapi.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
-| 46 | `xinglianapi.com` | ¥0.7 | $0.7 / $2.8 | 1 | qwen | qwen3.5-flash |
-| 47 | `ai.tiantoken.com` | ¥0.73 | $0.1 / $1 | 7.3 | 鹏宇默认 | qwen3.5-flash |
-| 48 | `api.ai-gaochao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
-| 49 | `api.orcarouter.ai` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash |
-| 50 | `api.tacklekey.com` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
+| 23 | `infistar.ai` | ¥0.2 | $0.2 / $2 | 1 | qwen-official (官转) | qwen3.5-flash |
+| 24 | `new.foxi-api.cn` | ¥0.2 | $0.2 / $2 | 1 | default | qwen3.5-flash |
+| 25 | `onetoken.one` | ¥0.2 | $0.2 / $2 | 1 | 官方原生通道 (官转) | qwen3.5-flash |
+| 26 | `crazyrouter.com` | ¥0.203 | $0.029 / $0.287 | 7 | default | qwen3.5-flash |
+| 27 | `hk.moleapi.com` | ¥0.204 | $0.03 / $0.29 | 6.8 | default | qwen3.5-flash |
+| 28 | `api.apiyi.com` | ¥0.21 | $0.03 / $0.3 | 7 | default | qwen3.5-flash |
+| 29 | `api.laozhang.ai` | ¥0.21 | $0.03 / $0.3 | 7 | default | qwen3.5-flash |
+| 30 | `www.tokenage.ai` | ¥0.211 | $0.028909 / $0.289085 | 7.3 | vip | qwen3.5-flash |
+| 31 | `yibuapi.com` | ¥0.24 | $0.16 / $1.6 | 1.5 | default | qwen3.5-flash |
+| 32 | `www.yibuapi.cn` | ¥0.3 | $0.2 / $2 | 1.5 | claude-code | qwen3.5-flash |
+| 33 | `yibuapi.cn` | ¥0.3 | $0.2 / $2 | 1.5 | claude-code | qwen3.5-flash |
+| 34 | `www.hohoapi.com` | ¥0.312 | $0.104 / $1.04 | 3 | qwen | qwen3.5-flash |
+| 35 | `llm.kagu.one` | ¥0.3285 | $0.045 / $0.184 | 7.3 | 大杂烩 | qwen/qwen3.5-flash |
+| 36 | `pay.magic666.top` | ¥0.4 | $0.4 / $4 | 1 | 国产 | qwen3.5-flash |
+| 37 | `or.mux.la` | ¥0.4745 | $0.065 / $0.26 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
+| 38 | `580.4sapi.com` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型-自部署 | qwen3.5-flash |
+| 39 | `cn.580ai.net` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型-自部署 | qwen3.5-flash |
+| 40 | `magic666.top` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型 | qwen3.5-flash |
+| 41 | `ccoo.ai` | ¥0.578 | $0.085 / $0.34 | 6.8 | Alibaba cloud 官方 (官转) | qwen3.5-flash |
+| 42 | `maisi-ai.com` | ¥0.584 | $0.08 / $0.4 | 7.3 | 国模分组 | qwen3.5-flash |
+| 43 | `poloai.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
+| 44 | `poloapi.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
+| 45 | `xinglianapi.com` | ¥0.7 | $0.7 / $2.8 | 1 | qwen | qwen3.5-flash |
+| 46 | `ai.tiantoken.com` | ¥0.73 | $0.1 / $1 | 7.3 | 鹏宇默认 | qwen3.5-flash |
+| 47 | `api.ai-gaochao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
+| 48 | `api.orcarouter.ai` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash |
+| 49 | `api.tacklekey.com` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
+| 50 | `apius.shubiaobiao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
 
-> 另有 36 站未列出。
+> 另有 35 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

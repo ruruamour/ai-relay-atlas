@@ -28,10 +28,10 @@
 | 16 | `yutoapi.com` | ¥0.12 | $0.12 / $0.48 | 1 | default | minimax-m3.1-flash |
 | 17 | `www.kamiapi.top` | ¥0.134 | $0.134 / $0.536 | 1 | 国模分组 | minimax-m3.1-flash |
 | 18 | `ai.yanproxy.link` | ¥0.146 | $0.02 / $0.08 | 7.3 | official (官转) | minimax-m3.1-flash |
-| 19 | `coneverse.com` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
-| 20 | `infistar.ai` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
-| 21 | `dragon3api.com` | ¥0.15 | $0.15 / $0.6 | 1 | 国模 | minimax-m3.1-flash |
-| 22 | `newapi.ailyyzdk.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | 国模0.15 | minimax-m3.1-flash |
+| 19 | `infistar.ai` | ¥0.1494 | $0.149395 / $0.59758 | 1 | supply-938eaece173408f4d89f6df2 | MiniMax-M3.1-Flash |
+| 20 | `dragon3api.com` | ¥0.15 | $0.15 / $0.6 | 1 | 国模 | minimax-m3.1-flash |
+| 21 | `newapi.ailyyzdk.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | 国模0.15 | minimax-m3.1-flash |
+| 22 | `venustoria.com` | ¥0.15 | $0.15 / $0.6 | 1 | cn-self | minimax-m3.1-flash |
 | 23 | `www.xpivot.top` | ¥0.15 | $0.15 / $0.6 | 1 | 国模二梯队 | minimax-m3.1-flash |
 | 24 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | minimax/minimax-m3.1-flash |
 | 25 | `jiugx.com` | ¥0.165 | $0.165 / $0.66 | 1 | Minimax M3 | MiniMax-M3.1-Flash |

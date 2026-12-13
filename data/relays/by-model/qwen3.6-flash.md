@@ -1,6 +1,6 @@
 # qwen3.6-flash
 
-> 148 站提供 · 正常价 81 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（72 站公开充值价） · 推算，未对账
+> 147 站提供 · 正常价 80 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（71 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `aigateway.geekhoner.com` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
 | 31 | `ainb.space` | ¥1.2 | $1.2 / $7.2 | 1 | China | qwen3.6-flash |
 | 32 | `api.solov.cc` | ¥1.2 | $1.2 / $7.2 | 1 | Qwen-通义千问 | qwen3.6-flash |
-| 33 | `coneverse.com` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.6-flash |
-| 34 | `happyouai.com` | ¥1.2 | $1.2 / $7.2 | 1 | vip | qwen3.6-flash |
-| 35 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.6-flash |
-| 36 | `tokenworldai.com` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
-| 37 | `api.laozhang.ai` | ¥1.2 | $0.171429 / $1.02857 | 7 | default | qwen3.6-flash |
-| 38 | `api.mountainsea.ai` | ¥1.206 | $0.18 / $1.06 | 6.7 | default | qwen3.6-flash |
-| 39 | `ai.mowen.vip` | ¥1.253 | $0.1875 / $1.125 | 6.68494 | default | Qwen3.6-Flash |
-| 40 | `api.nuwarouter.com` | ¥1.256 | $0.1875 / $1.125 | 6.7 | Qwen | qwen3.6-flash |
-| 41 | `www.tokenage.ai` | ¥1.262 | $0.172942 / $1.03765 | 7.3 | vip | qwen3.6-flash |
-| 42 | `zgc.apihy.com` | ¥1.312 | $0.1797 / $1.0588 | 7.3 | default | qwen3.6-flash |
-| 43 | `or.mux.la` | ¥1.369 | $0.1875 / $1.125 | 7.3 | default | qwen/qwen3.6-flash |
-| 44 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
-| 45 | `yutoapi.com` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
-| 46 | `linksapi.cn` | ¥1.44 | $1.79996 / $10.7998 | 0.8 | 阿里云国产大模型（Qwen） | qwen3.6-flash |
-| 47 | `yibuapi.com` | ¥1.44 | $0.96 / $5.76 | 1.5 | claude-code | qwen3.6-flash |
-| 48 | `hk.moleapi.com` | ¥1.7 | $0.25 / $1.5 | 6.8 | default | qwen3.6-flash |
-| 49 | `myapi.creitingameplays.com` | ¥1.779 | $0.24375 / $1.4625 | 7.3 | alibaba | qwen3.6-flash |
-| 50 | `www.yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
+| 33 | `happyouai.com` | ¥1.2 | $1.2 / $7.2 | 1 | vip | qwen3.6-flash |
+| 34 | `infistar.ai` | ¥1.2 | $1.2 / $7.2 | 1 | qwen-official (官转) | qwen3.6-flash |
+| 35 | `tokenworldai.com` | ¥1.2 | $1.2 / $7.2 | 1 | default | qwen3.6-flash |
+| 36 | `api.laozhang.ai` | ¥1.2 | $0.171429 / $1.02857 | 7 | default | qwen3.6-flash |
+| 37 | `api.mountainsea.ai` | ¥1.206 | $0.18 / $1.06 | 6.7 | default | qwen3.6-flash |
+| 38 | `ai.mowen.vip` | ¥1.253 | $0.1875 / $1.125 | 6.68494 | default | Qwen3.6-Flash |
+| 39 | `api.nuwarouter.com` | ¥1.256 | $0.1875 / $1.125 | 6.7 | Qwen | qwen3.6-flash |
+| 40 | `www.tokenage.ai` | ¥1.262 | $0.172942 / $1.03765 | 7.3 | vip | qwen3.6-flash |
+| 41 | `zgc.apihy.com` | ¥1.312 | $0.1797 / $1.0588 | 7.3 | default | qwen3.6-flash |
+| 42 | `or.mux.la` | ¥1.369 | $0.1875 / $1.125 | 7.3 | default | qwen/qwen3.6-flash |
+| 43 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
+| 44 | `yutoapi.com` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
+| 45 | `linksapi.cn` | ¥1.44 | $1.79996 / $10.7998 | 0.8 | 阿里云国产大模型（Qwen） | qwen3.6-flash |
+| 46 | `yibuapi.com` | ¥1.44 | $0.96 / $5.76 | 1.5 | claude-code | qwen3.6-flash |
+| 47 | `hk.moleapi.com` | ¥1.7 | $0.25 / $1.5 | 6.8 | default | qwen3.6-flash |
+| 48 | `myapi.creitingameplays.com` | ¥1.779 | $0.24375 / $1.4625 | 7.3 | alibaba | qwen3.6-flash |
+| 49 | `www.yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
+| 50 | `yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
 
-> 另有 22 站未列出。
+> 另有 21 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -29,15 +29,15 @@
 | 17 | `zl.yyapi.cloud` | ¥0.348 | $0.348 / $0.696 | 1 | 国模分组 | mimo-v2.6-pro |
 | 18 | `crowllm.com` | ¥0.35 | $0.35 / $0.79 | 1 | pro | mimo-v2.6-pro |
 | 19 | `code4ai.top` | ¥0.3811 | $0.0522 / $0.1044 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | mimo-v2.6-pro |
-| 20 | `coneverse.com` | ¥0.411 | $0.410959 / $0.821918 | 1 | supply-c8b615a9916b720126c045d3 | mimo-v2.6-pro |
-| 21 | `infistar.ai` | ¥0.411 | $0.410959 / $0.821918 | 1 | supply-c8b615a9916b720126c045d3 | mimo-v2.6-pro |
-| 22 | `api.tokenreply.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
-| 23 | `easyrouter.io` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
-| 24 | `relay.fast` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
-| 25 | `router.cheap` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
-| 26 | `tokens1688.cn` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
-| 27 | `xiaoqie.xyz` | ¥0.435 | $0.435 / $0.87 | 1 | OpenRouter官方线路 (官转) | xiaomi/mimo-v2.6-pro |
-| 28 | `mzhcloud.com` | ¥0.45 | $0.45 / $0.9 | 1 | 国产模型 | mimo-v2.6-pro |
+| 20 | `infistar.ai` | ¥0.411 | $0.410959 / $0.821918 | 1 | supply-c8b615a9916b720126c045d3 | mimo-v2.6-pro |
+| 21 | `api.tokenreply.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
+| 22 | `easyrouter.io` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
+| 23 | `relay.fast` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
+| 24 | `router.cheap` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
+| 25 | `tokens1688.cn` | ¥0.435 | $0.435 / $0.87 | 1 | default | mimo-v2.6-pro |
+| 26 | `xiaoqie.xyz` | ¥0.435 | $0.435 / $0.87 | 1 | OpenRouter官方线路 (官转) | xiaomi/mimo-v2.6-pro |
+| 27 | `mzhcloud.com` | ¥0.45 | $0.45 / $0.9 | 1 | 国产模型 | mimo-v2.6-pro |
+| 28 | `venustoria.com` | ¥0.45 | $0.45 / $0.9 | 1 | cn-self | mimo-v2.6-pro |
 | 29 | `www.yysc.top` | ¥0.45 | $0.45 / $0.9 | 1 | 国产模型 | mimo-v2.6-pro |
 | 30 | `fishxcode.com` | ¥0.465 | $0.465 / $0.915 | 1 | tencent-china | mimo-v2.6-pro |
 | 31 | `api.everygpt.site` | ¥0.522 | $0.522 / $1.044 | 1 | 低价国模分组 | mimo-v2.6-pro |

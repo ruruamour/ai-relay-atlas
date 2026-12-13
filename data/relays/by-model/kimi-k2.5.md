@@ -1,6 +1,6 @@
 # kimi-k2.5
 
-> 441 站提供 · 正常价 366 站 · 名义中位价 **$1.975**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（271 站公开充值价） · 推算，未对账
+> 440 站提供 · 正常价 365 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（270 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -31,37 +31,37 @@
 | 19 | `e.fishxcode.com` | ¥0.5714 | $0.571429 / $3 | 1 | default | kimi-k2.5 |
 | 20 | `www.mrouter.com` | ¥0.572 | $0.572 / $3 | 1 | cn | kimi-k2.5 |
 | 21 | `aipipe.link` | ¥0.6 | $0.6 / $3 | 1 | Kimi | kimi-k2.5 |
-| 22 | `coneverse.com` | ¥0.6 | $0.6 / $3 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.5 |
-| 23 | `gptapi.app` | ¥0.6 | $0.6 / $3 | 1 | default | kimi-k2.5 |
-| 24 | `infistar.ai` | ¥0.6 | $0.6 / $3 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.5 |
-| 25 | `otoken.pro` | ¥0.6 | $0.6 / $3 | 1 | default | kimi-k2.5 |
-| 26 | `api.yuaiapi.com` | ¥0.8 | $0.8 / $4.2 | 1 | 国模按量 | kimi-k2.5 |
-| 27 | `tokenworldapi.com` | ¥0.861 | $0.861 / $4.5165 | 1 | default | kimi/kimi-k2.5 |
-| 28 | `api.unorouter.com` | ¥1.12 | $1.12002 / $5.6001 | 1 | kimi-pol-kimi-k2.5 | kimi-k2.5 |
-| 29 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.9135 | 6.8 | relay | kimi-k2.5 |
-| 30 | `2api.cloud` | ¥1.2 | $1.2 / $6.3 | 1 | kimi | kimi-k2.5 |
-| 31 | `new.yunai.link` | ¥1.2 | $1.2 / $6.3 | 1 | Model-vip | kimi-k2.5 |
-| 32 | `www.nexotoken.net` | ¥1.2 | $1.2 / $6.3 | 1 | 国产优选 | kimi-k2.5 |
-| 33 | `cdn.yorhamc.com` | ¥1.4 | $1.4 / $7.35 | 1 | default | kimi-k2.5 |
-| 34 | `api.pezayo.com` | ¥1.46 | $0.2 / $1.00364 | 7.3 | coding anthropic | kimi-k2.5 |
-| 35 | `proaiapi.tech` | ¥1.56 | $1.56 / $7.8 | 1 | default | kimi-k2.5 |
-| 36 | `api.chatfire.cn` | ¥1.6 | $1.6 / $8.4 | 1 | lite | kimi-k2.5 |
-| 37 | `api.dli.li` | ¥1.6 | $1.6 / $8.4 | 1 | kimi | kimi-k2.5 |
-| 38 | `zen-ai.top` | ¥1.6 | $1.6 / $8.4 | 1 | 开源 | kimi-k2.5 |
-| 39 | `api.zhengmi.org` | ¥1.643 | $0.225 / $1.125 | 7.3 | 国模分组 | kimi-k2.5 |
-| 40 | `hopeai.vip` | ¥1.752 | $0.24 / $1.2 | 7.3 | 国产模型 | kimi-k2.5 |
-| 41 | `api.xkj666.top` | ¥1.8 | $1.8 / $9.45 | 1 | 国模分组 | kimi-k2.5 |
-| 42 | `layso.ai` | ¥1.95 | $1.95 / $10.2375 | 1 | kimi-1 | kimi-k2.5 |
-| 43 | `8stoken.com` | ¥2 | $2 / $10.5 | 1 | 国产模型聚合专区 | kimi-k2.5 |
-| 44 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | kimi-k2.5 |
-| 45 | `api.qiqiai.top` | ¥2 | $1 / $5.25 | 2 | 国产模型系列 | kimi-k2.5 |
-| 46 | `kfcv50.link` | ¥2 | $2 / $10.5 | 1 | az_act05 | kimi-k2.5 |
-| 47 | `n.lconai.com` | ¥2 | $2 / $10.5 | 1 | A1 | kimi-k2.5 |
-| 48 | `slb-v1.api.fan` | ¥2 | $2 / $10.5 | 1 | bailian | kimi-k2.5 |
-| 49 | `www.ggwk1.online` | ¥2 | $2 / $10.5 | 1 | 国产模型组 | kimi-k2.5 |
-| 50 | `www.mttie.com` | ¥2 | $2 / $10.5 | 1 | 国模 | kimi-k2.5 |
+| 22 | `gptapi.app` | ¥0.6 | $0.6 / $3 | 1 | default | kimi-k2.5 |
+| 23 | `infistar.ai` | ¥0.6 | $0.6 / $3 | 1 | supply-c8b615a9916b720126c045d3 | kimi-k2.5 |
+| 24 | `otoken.pro` | ¥0.6 | $0.6 / $3 | 1 | default | kimi-k2.5 |
+| 25 | `api.yuaiapi.com` | ¥0.8 | $0.8 / $4.2 | 1 | 国模按量 | kimi-k2.5 |
+| 26 | `tokenworldapi.com` | ¥0.861 | $0.861 / $4.5165 | 1 | default | kimi/kimi-k2.5 |
+| 27 | `api.unorouter.com` | ¥1.12 | $1.12002 / $5.6001 | 1 | kimi-pol-kimi-k2.5 | kimi-k2.5 |
+| 28 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.9135 | 6.8 | relay | kimi-k2.5 |
+| 29 | `2api.cloud` | ¥1.2 | $1.2 / $6.3 | 1 | kimi | kimi-k2.5 |
+| 30 | `new.yunai.link` | ¥1.2 | $1.2 / $6.3 | 1 | Model-vip | kimi-k2.5 |
+| 31 | `www.nexotoken.net` | ¥1.2 | $1.2 / $6.3 | 1 | 国产优选 | kimi-k2.5 |
+| 32 | `cdn.yorhamc.com` | ¥1.4 | $1.4 / $7.35 | 1 | default | kimi-k2.5 |
+| 33 | `api.pezayo.com` | ¥1.46 | $0.2 / $1.00364 | 7.3 | coding anthropic | kimi-k2.5 |
+| 34 | `proaiapi.tech` | ¥1.56 | $1.56 / $7.8 | 1 | default | kimi-k2.5 |
+| 35 | `api.chatfire.cn` | ¥1.6 | $1.6 / $8.4 | 1 | lite | kimi-k2.5 |
+| 36 | `api.dli.li` | ¥1.6 | $1.6 / $8.4 | 1 | kimi | kimi-k2.5 |
+| 37 | `zen-ai.top` | ¥1.6 | $1.6 / $8.4 | 1 | 开源 | kimi-k2.5 |
+| 38 | `api.zhengmi.org` | ¥1.643 | $0.225 / $1.125 | 7.3 | 国模分组 | kimi-k2.5 |
+| 39 | `hopeai.vip` | ¥1.752 | $0.24 / $1.2 | 7.3 | 国产模型 | kimi-k2.5 |
+| 40 | `api.xkj666.top` | ¥1.8 | $1.8 / $9.45 | 1 | 国模分组 | kimi-k2.5 |
+| 41 | `layso.ai` | ¥1.95 | $1.95 / $10.2375 | 1 | kimi-1 | kimi-k2.5 |
+| 42 | `8stoken.com` | ¥2 | $2 / $10.5 | 1 | 国产模型聚合专区 | kimi-k2.5 |
+| 43 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | kimi-k2.5 |
+| 44 | `api.qiqiai.top` | ¥2 | $1 / $5.25 | 2 | 国产模型系列 | kimi-k2.5 |
+| 45 | `kfcv50.link` | ¥2 | $2 / $10.5 | 1 | az_act05 | kimi-k2.5 |
+| 46 | `n.lconai.com` | ¥2 | $2 / $10.5 | 1 | A1 | kimi-k2.5 |
+| 47 | `slb-v1.api.fan` | ¥2 | $2 / $10.5 | 1 | bailian | kimi-k2.5 |
+| 48 | `www.ggwk1.online` | ¥2 | $2 / $10.5 | 1 | 国产模型组 | kimi-k2.5 |
+| 49 | `www.mttie.com` | ¥2 | $2 / $10.5 | 1 | 国模 | kimi-k2.5 |
+| 50 | `www.packyapi.com` | ¥2 | $2 / $10.5 | 1 | bailian | kimi-k2.5 |
 
-> 另有 221 站未列出。
+> 另有 220 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

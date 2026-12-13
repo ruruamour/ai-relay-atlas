@@ -1,6 +1,6 @@
 # qwen3.7-text-embedding
 
-> 27 站提供 · 正常价 18 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（14 站公开充值价） · 推算，未对账
+> 26 站提供 · 正常价 17 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（13 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,15 +15,14 @@
 | 3 | `e.fishxcode.com` | ¥0.07143 | $0.0714286 / $0.0714286 | 1 | default | qwen3.7-text-embedding |
 | 4 | `e-flowcode.cc` | ¥0.25 | $0.25 / $0 | 1 | 0_Tools_Knowledge_Base | qwen3.7-text-embedding |
 | 5 | `ai.mowen.vip` | ¥0.2622 | $0.039222 / $0.039222 | 6.68494 | default | qwen3.7-text-embedding |
-| 6 | `coneverse.com` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3.7-text-embedding |
-| 7 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3.7-text-embedding |
-| 8 | `onetoken.one` | ¥0.5 | $0.5 / $0.5 | 1 | 官方原生通道 (官转) | qwen3.7-text-embedding |
-| 9 | `aizzz.vip` | ¥0.504 | $1.26 / $1.26 | 0.4 | China | qwen3.7-text-embedding |
-| 10 | `kuaipao.ai` | ¥0.504 | $1.26 / $1.26 | 0.4 | China | qwen3.7-text-embedding |
-| 11 | `maas.afirstsoft.com` | ¥0.511 | $0.07 / $0.07 | 7.3 | default | qwen3.7-text-embedding |
-| 12 | `ssvip.dmxapi.com` | ¥0.511 | $0.07 / $0 | 7.3 | default | qwen3.7-text-embedding |
-| 13 | `ai-one.vip` | ¥0.63 | $1.26 / $1.26 | 0.5 | China | qwen3.7-text-embedding |
-| 14 | `starapi.fun` | ¥0.7 | $0.7 / $0 | 1 | default | qwen3.7-text-embedding |
+| 6 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3.7-text-embedding |
+| 7 | `onetoken.one` | ¥0.5 | $0.5 / $0.5 | 1 | 官方原生通道 (官转) | qwen3.7-text-embedding |
+| 8 | `aizzz.vip` | ¥0.504 | $1.26 / $1.26 | 0.4 | China | qwen3.7-text-embedding |
+| 9 | `kuaipao.ai` | ¥0.504 | $1.26 / $1.26 | 0.4 | China | qwen3.7-text-embedding |
+| 10 | `maas.afirstsoft.com` | ¥0.511 | $0.07 / $0.07 | 7.3 | default | qwen3.7-text-embedding |
+| 11 | `ssvip.dmxapi.com` | ¥0.511 | $0.07 / $0 | 7.3 | default | qwen3.7-text-embedding |
+| 12 | `ai-one.vip` | ¥0.63 | $1.26 / $1.26 | 0.5 | China | qwen3.7-text-embedding |
+| 13 | `starapi.fun` | ¥0.7 | $0.7 / $0 | 1 | default | qwen3.7-text-embedding |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

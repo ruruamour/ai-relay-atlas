@@ -1,6 +1,6 @@
 # gemini-nano-banana-2.1
 
-> 545 站提供 · 正常价 281 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.12**/次（234 站公开充值价） · 推算，未对账
+> 545 站提供 · 正常价 282 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.12**/次（235 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `cdn.12ai.org` | ¥0.078 | $0.078 | 1 | Mini | gemini-nano-banana-2.1 |
 | 50 | `ciyuan.today` | ¥0.07943 | $0.0118779 | 6.68752 | Discounted-Banana-1 | gemini-nano-banana-2.1 |
 
-> 另有 184 站未列出。
+> 另有 185 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -115,4 +115,4 @@
 | 46 | `www.juapi.net` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
 | 47 | `www.tokenrouter.tech` | $7.5 | nano-banana-2 | 10 | gemini-nano-banana-2.1 |
 
-> 264 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 263 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

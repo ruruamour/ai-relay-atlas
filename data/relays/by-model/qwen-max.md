@@ -1,6 +1,6 @@
 # qwen-max
 
-> 221 站提供 · 正常价 189 站 · 名义中位价 **$1.68**/1M 输入 · 实付中位价 **¥5.885**/1M 输入（136 站公开充值价） · 推算，未对账
+> 220 站提供 · 正常价 188 站 · 名义中位价 **$1.68**/1M 输入 · 实付中位价 **¥5.885**/1M 输入（135 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,28 @@
 | 28 | `api.aiskt.com` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max-0403 |
 | 29 | `api.eido.top` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max-2025-01-25 |
 | 30 | `azapi.com.cn` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
-| 31 | `coneverse.com` | ¥2.4 | $2.4 / $9.6 | 1 | qwen-official (官转) | qwen-max |
-| 32 | `infistar.ai` | ¥2.4 | $2.4 / $9.6 | 1 | qwen-official (官转) | qwen-max |
-| 33 | `keypool.space` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
-| 34 | `kfcv50.link` | ¥2.4 | $2.4 / $9.6 | 1 | Domestic | qwen-max |
-| 35 | `new.foxi-api.cn` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
-| 36 | `onetoken.one` | ¥2.4 | $2.4 / $9.6 | 1 | 官方原生通道 (官转) | qwen-max |
-| 37 | `proaiapi.tech` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
-| 38 | `xinsuanai.com` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
-| 39 | `api.pezayo.com` | ¥2.502 | $0.3428 / $1.36822 | 7.3 | default | qwen-max |
-| 40 | `www.tokenage.ai` | ¥2.515 | $0.344479 / $1.37792 | 7.3 | vip | qwen-max |
-| 41 | `zgc.apihy.com` | ¥2.576 | $0.3529 / $1.4118 | 7.3 | default | qwen-max |
-| 42 | `api.bianxie.ai` | ¥2.584 | $0.354 / $1.416 | 7.3 | default | qwen-max |
-| 43 | `api.bianxieai.com` | ¥2.584 | $0.354 / $1.416 | 7.3 | default | qwen-max |
-| 44 | `ssvip.dmxapi.com` | ¥2.628 | $0.36 / $1.44 | 7.3 | default | qwen-max-2025-01-25 |
-| 45 | `api.xi-ai.cn` | ¥2.857 | $2.8572 / $11.4288 | 1 | 国产模型 | qwen-max-latest |
-| 46 | `apiai.shop` | ¥2.88 | $2.4 / $9.6 | 1.2 | default | qwen-max-latest |
-| 47 | `yibuapi.com` | ¥2.88 | $1.92 / $7.68 | 1.5 | claude-code | qwen-max |
-| 48 | `api.34ku.com` | ¥3.12 | $3.12 / $12.48 | 1 | default | qwen-max |
-| 49 | `mb.dmxapi.cn` | ¥3.5 | $0.7 / $2.8 | 5 | default | qwen-max |
-| 50 | `www.yibuapi.cn` | ¥3.6 | $2.4 / $9.6 | 1.5 | claude-code | qwen-max |
+| 31 | `infistar.ai` | ¥2.4 | $2.4 / $9.6 | 1 | qwen-official (官转) | qwen-max |
+| 32 | `keypool.space` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
+| 33 | `kfcv50.link` | ¥2.4 | $2.4 / $9.6 | 1 | Domestic | qwen-max |
+| 34 | `new.foxi-api.cn` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
+| 35 | `onetoken.one` | ¥2.4 | $2.4 / $9.6 | 1 | 官方原生通道 (官转) | qwen-max |
+| 36 | `proaiapi.tech` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
+| 37 | `xinsuanai.com` | ¥2.4 | $2.4 / $9.6 | 1 | default | qwen-max |
+| 38 | `api.pezayo.com` | ¥2.502 | $0.3428 / $1.36822 | 7.3 | default | qwen-max |
+| 39 | `www.tokenage.ai` | ¥2.515 | $0.344479 / $1.37792 | 7.3 | vip | qwen-max |
+| 40 | `zgc.apihy.com` | ¥2.576 | $0.3529 / $1.4118 | 7.3 | default | qwen-max |
+| 41 | `api.bianxie.ai` | ¥2.584 | $0.354 / $1.416 | 7.3 | default | qwen-max |
+| 42 | `api.bianxieai.com` | ¥2.584 | $0.354 / $1.416 | 7.3 | default | qwen-max |
+| 43 | `ssvip.dmxapi.com` | ¥2.628 | $0.36 / $1.44 | 7.3 | default | qwen-max-2025-01-25 |
+| 44 | `api.xi-ai.cn` | ¥2.857 | $2.8572 / $11.4288 | 1 | 国产模型 | qwen-max-latest |
+| 45 | `apiai.shop` | ¥2.88 | $2.4 / $9.6 | 1.2 | default | qwen-max-latest |
+| 46 | `yibuapi.com` | ¥2.88 | $1.92 / $7.68 | 1.5 | claude-code | qwen-max |
+| 47 | `api.34ku.com` | ¥3.12 | $3.12 / $12.48 | 1 | default | qwen-max |
+| 48 | `mb.dmxapi.cn` | ¥3.5 | $0.7 / $2.8 | 5 | default | qwen-max |
+| 49 | `www.yibuapi.cn` | ¥3.6 | $2.4 / $9.6 | 1.5 | claude-code | qwen-max |
+| 50 | `yibuapi.cn` | ¥3.6 | $2.4 / $9.6 | 1.5 | claude-code | qwen-max |
 
-> 另有 86 站未列出。
+> 另有 85 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

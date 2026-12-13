@@ -46,20 +46,20 @@
 | 34 | `synapse-ai.uk` | ¥0.8 | $0.8 / $2.8 | 1 | 国产模型企业分组 (官转) | glm-5.1 |
 | 35 | `us-api.x5m5x.com` | ¥0.8 | $0.8 / $2.8 | 1 | 国模自营（2号主力池） | glm-5.1 |
 | 36 | `apiflux.ai` | ¥0.8211 | $0.8211 / $2.5806 | 1 | default | glm-5.1 |
-| 37 | `coneverse.com` | ¥0.8219 | $0.821918 / $3.28767 | 1 | supply-22d65dfd33626abb42988b77 | glm-5.1 |
-| 38 | `infistar.ai` | ¥0.8219 | $0.821918 / $3.28767 | 1 | supply-22d65dfd33626abb42988b77 | glm-5.1 |
-| 39 | `api.muzeai.top` | ¥0.84 | $0.84 / $2.64 | 1 | glm-official (官转) | glm-5.1 |
-| 40 | `routerra.ai` | ¥0.8694 | $0.8694 / $2.73239 | 1 | default | glm-5.1 |
-| 41 | `tokensupply.ai` | ¥0.87 | $0.87 / $3.48 | 1 | vip | glm-5.1 |
-| 42 | `direct.mianyouyou.xyz` | ¥0.9 | $0.9 / $3.6 | 1 | 国产模型补贴分组 | glm-5.1 |
-| 43 | `api.2slk.com` | ¥0.95 | $0.95 / $3.15 | 1 | 官转 | glm-5.1 |
-| 44 | `dreamworld-ai.live` | ¥0.96 | $0.96 / $3.36 | 1 | default | glm-5.1 |
-| 45 | `hk.chenmoai.cn` | ¥0.96 | $0.96 / $3.36 | 1 | default | [按量5]glm-5.1 |
-| 46 | `pro.auroai.icu` | ¥0.96 | $0.96 / $3.36 | 1 | 012 | glm-5.1 |
-| 47 | `apijing.com` | ¥0.966 | $0.966 / $3.036 | 1 | default | z-ai/glm-5.1 |
-| 48 | `tokenus.net` | ¥1.018 | $0.15 / $0.524984 | 6.79 | default | glm-5.1 |
-| 49 | `api.aoenan.com` | ¥1.04 | $1.04 / $3.64 | 1 | 国模合集分组 | glm-5.1 |
-| 50 | `newapi.zone` | ¥1.04 | $1.04 / $19.2 | 1 | glm | GLM-5.1 |
+| 37 | `infistar.ai` | ¥0.8219 | $0.821918 / $3.28767 | 1 | supply-22d65dfd33626abb42988b77 | glm-5.1 |
+| 38 | `api.muzeai.top` | ¥0.84 | $0.84 / $2.64 | 1 | glm-official (官转) | glm-5.1 |
+| 39 | `routerra.ai` | ¥0.8694 | $0.8694 / $2.73239 | 1 | default | glm-5.1 |
+| 40 | `tokensupply.ai` | ¥0.87 | $0.87 / $3.48 | 1 | vip | glm-5.1 |
+| 41 | `direct.mianyouyou.xyz` | ¥0.9 | $0.9 / $3.6 | 1 | 国产模型补贴分组 | glm-5.1 |
+| 42 | `api.2slk.com` | ¥0.95 | $0.95 / $3.15 | 1 | 官转 | glm-5.1 |
+| 43 | `dreamworld-ai.live` | ¥0.96 | $0.96 / $3.36 | 1 | default | glm-5.1 |
+| 44 | `hk.chenmoai.cn` | ¥0.96 | $0.96 / $3.36 | 1 | default | [按量5]glm-5.1 |
+| 45 | `pro.auroai.icu` | ¥0.96 | $0.96 / $3.36 | 1 | 012 | glm-5.1 |
+| 46 | `apijing.com` | ¥0.966 | $0.966 / $3.036 | 1 | default | z-ai/glm-5.1 |
+| 47 | `tokenus.net` | ¥1.018 | $0.15 / $0.524984 | 6.79 | default | glm-5.1 |
+| 48 | `api.aoenan.com` | ¥1.04 | $1.04 / $3.64 | 1 | 国模合集分组 | glm-5.1 |
+| 49 | `newapi.zone` | ¥1.04 | $1.04 / $19.2 | 1 | glm | GLM-5.1 |
+| 50 | `api.1024token.xyz` | ¥1.12 | $1.12 / $3.52 | 1 | glm | glm-5.1 |
 
 > 另有 325 站未列出。
 

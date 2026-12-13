@@ -1,6 +1,6 @@
 # qwen3.7-plus
 
-> 476 站提供 · 正常价 329 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.207**/1M 输入（242 站公开充值价） · 推算，未对账
+> 476 站提供 · 正常价 329 站 · 名义中位价 **$0.81**/1M 输入 · 实付中位价 **¥2.207**/1M 输入（242 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,40 +19,40 @@
 | 7 | `router.hctopup.com` | ¥0.22 | $0.22 / $0.9 | 1 | Default | qwen3.7-plus |
 | 8 | `api.chatfire.cn` | ¥0.24 | $0.24 / $0.96 | 1 | alibailian | qwen3.7-plus |
 | 9 | `routerra.ai` | ¥0.256 | $0.256 / $1.024 | 1 | default | qwen3.7-plus |
-| 10 | `coneverse.com` | ¥0.297 | $0.296982 / $1.18793 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.7-plus |
-| 11 | `infistar.ai` | ¥0.297 | $0.296982 / $1.18793 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.7-plus |
-| 12 | `api.dogrouter.ai` | ¥0.32 | $0.32 / $1.28 | 1 | default | qwen3.7-plus |
-| 13 | `apijing.com` | ¥0.32 | $0.32 / $1.28 | 1 | default | qwen/qwen3.7-plus |
-| 14 | `status.xcode.best` | ¥0.32 | $0.32 / $1.28 | 1 | qwen | qwen3.7-plus |
-| 15 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $1.28 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-plus |
-| 16 | `ai.38yun.cn` | ¥0.336 | $0.336 / $1.344 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.7-plus |
-| 17 | `rockapi.ai` | ¥0.35 | $0.35 / $2.1 | 1 | 0.7x | qwen3.7-plus |
-| 18 | `agentapi.xyz` | ¥0.365 | $0.05 / $0.3 | 7.3 | default | qwen3.7-plus |
-| 19 | `easyrouter.io` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
-| 20 | `otoken.pro` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
-| 21 | `tokenflux.cloud` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
-| 22 | `api.dawclaudecode.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
-| 23 | `dawcode.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
-| 24 | `dawvip.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
-| 25 | `code0.ai` | ¥0.5 | $0.5 / $2 | 1 | Qwen | qwen3.7-plus |
-| 26 | `last-api.ai` | ¥0.5 | $0.5 / $3 | 1 | ALIYUN | qwen3.7-plus |
-| 27 | `wzw.pp.ua` | ¥0.5 | $0.5 / $3 | 1 | default | qwen3.7-plus |
-| 28 | `beefapi.com` | ¥0.6 | $0.6 / $2.4 | 1 | 国产模型 | qwen3.7-plus |
-| 29 | `www.nexotoken.net` | ¥0.6 | $0.6 / $2.4 | 1 | 国产优选 | qwen3.7-plus |
-| 30 | `x-llm.net` | ¥0.6 | $0.6 / $2.4 | 1 | 国产模型 | qwen3.7-plus |
-| 31 | `66ai.ai` | ¥0.72 | $0.72 / $2.7 | 1 | qwen3.7-plus | qwen3.7-plus |
-| 32 | `api.xkj666.top` | ¥0.72 | $0.72 / $2.88 | 1 | 国模分组 | qwen3.7-plus |
-| 33 | `api.kkdmx.com` | ¥0.77 | $0.77 / $3 | 1 | default | qwen3.7-plus |
-| 34 | `api.68886868.xyz` | ¥0.8 | $0.8 / $3.2 | 1 | 国模3 | qwen3.7-plus |
-| 35 | `api.nbility.ai` | ¥0.8 | $0.8 / $3.2 | 1 | china | qwen3.7-plus |
-| 36 | `ckff.dev` | ¥0.8 | $0.8 / $3.2 | 1 | 国模3 | qwen3.7-plus |
-| 37 | `new.tianluo.ccwu.cc` | ¥0.8 | $0.8 / $3.2 | 1 | 国产-官KEY | qwen3.7-plus |
-| 38 | `wetoken.ai` | ¥0.8 | $0.8 / $3.2 | 1 | default | qwen3.7-plus |
-| 39 | `xh.v1api.cc` | ¥0.8 | $1 / $4 | 0.8 | code | qwen3.7-plus |
-| 40 | `zl.wonderful.edu.kg` | ¥0.8 | $0.8 / $3.2 | 1 | 【高倍率】国模集合分组 | qwen3.7-plus |
-| 41 | `airouter.dev` | ¥0.8016 | $0.12 / $0.48 | 6.68 | default | alibaba/qwen3.7-plus |
-| 42 | `ai.kdysite.cloud` | ¥0.81 | $0.81 / $3.3 | 1 | 国产经济区 | qwen3.7-plus |
-| 43 | `www.mrouter.com` | ¥0.8572 | $0.8572 / $3.4288 | 1 | cn | qwen3.7-plus |
+| 10 | `infistar.ai` | ¥0.297 | $0.296982 / $1.18793 | 1 | supply-c8b615a9916b720126c045d3 | qwen3.7-plus |
+| 11 | `api.dogrouter.ai` | ¥0.32 | $0.32 / $1.28 | 1 | default | qwen3.7-plus |
+| 12 | `apijing.com` | ¥0.32 | $0.32 / $1.28 | 1 | default | qwen/qwen3.7-plus |
+| 13 | `status.xcode.best` | ¥0.32 | $0.32 / $1.28 | 1 | qwen | qwen3.7-plus |
+| 14 | `xiaoqie.xyz` | ¥0.32 | $0.32 / $1.28 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-plus |
+| 15 | `ai.38yun.cn` | ¥0.336 | $0.336 / $1.344 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.7-plus |
+| 16 | `rockapi.ai` | ¥0.35 | $0.35 / $2.1 | 1 | 0.7x | qwen3.7-plus |
+| 17 | `agentapi.xyz` | ¥0.365 | $0.05 / $0.3 | 7.3 | default | qwen3.7-plus |
+| 18 | `easyrouter.io` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
+| 19 | `otoken.pro` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
+| 20 | `tokenflux.cloud` | ¥0.4 | $0.4 / $1.6 | 1 | default | qwen3.7-plus |
+| 21 | `api.dawclaudecode.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
+| 22 | `dawcode.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
+| 23 | `dawvip.com` | ¥0.45 | $0.45 / $1.8 | 1 | 国模-千问 | qwen3.7-plus |
+| 24 | `code0.ai` | ¥0.5 | $0.5 / $2 | 1 | Qwen | qwen3.7-plus |
+| 25 | `last-api.ai` | ¥0.5 | $0.5 / $3 | 1 | ALIYUN | qwen3.7-plus |
+| 26 | `wzw.pp.ua` | ¥0.5 | $0.5 / $3 | 1 | default | qwen3.7-plus |
+| 27 | `beefapi.com` | ¥0.6 | $0.6 / $2.4 | 1 | 国产模型 | qwen3.7-plus |
+| 28 | `www.nexotoken.net` | ¥0.6 | $0.6 / $2.4 | 1 | 国产优选 | qwen3.7-plus |
+| 29 | `x-llm.net` | ¥0.6 | $0.6 / $2.4 | 1 | 国产模型 | qwen3.7-plus |
+| 30 | `66ai.ai` | ¥0.72 | $0.72 / $2.7 | 1 | qwen3.7-plus | qwen3.7-plus |
+| 31 | `api.xkj666.top` | ¥0.72 | $0.72 / $2.88 | 1 | 国模分组 | qwen3.7-plus |
+| 32 | `api.kkdmx.com` | ¥0.77 | $0.77 / $3 | 1 | default | qwen3.7-plus |
+| 33 | `api.68886868.xyz` | ¥0.8 | $0.8 / $3.2 | 1 | 国模3 | qwen3.7-plus |
+| 34 | `api.nbility.ai` | ¥0.8 | $0.8 / $3.2 | 1 | china | qwen3.7-plus |
+| 35 | `ckff.dev` | ¥0.8 | $0.8 / $3.2 | 1 | 国模3 | qwen3.7-plus |
+| 36 | `new.tianluo.ccwu.cc` | ¥0.8 | $0.8 / $3.2 | 1 | 国产-官KEY | qwen3.7-plus |
+| 37 | `wetoken.ai` | ¥0.8 | $0.8 / $3.2 | 1 | default | qwen3.7-plus |
+| 38 | `xh.v1api.cc` | ¥0.8 | $1 / $4 | 0.8 | code | qwen3.7-plus |
+| 39 | `zl.wonderful.edu.kg` | ¥0.8 | $0.8 / $3.2 | 1 | 【高倍率】国模集合分组 | qwen3.7-plus |
+| 40 | `airouter.dev` | ¥0.8016 | $0.12 / $0.48 | 6.68 | default | alibaba/qwen3.7-plus |
+| 41 | `ai.kdysite.cloud` | ¥0.81 | $0.81 / $3.3 | 1 | 国产经济区 | qwen3.7-plus |
+| 42 | `www.mrouter.com` | ¥0.8572 | $0.8572 / $3.4288 | 1 | cn | qwen3.7-plus |
+| 43 | `venustoria.com` | ¥0.9 | $0.9 / $3.6 | 1 | cn-cloud | qwen3.7-plus |
 | 44 | `supertoken.pro` | ¥0.9965 | $0.1365 / $0.263855 | 7.3 | 千问 | qwen3.7-plus-2026-05-26 |
 | 45 | `api.zcloudapi.com` | ¥1 | $0.136986 / $0.547945 | 7.3 | 国产模型 | qwen3.7-plus |
 | 46 | `cn.jbbt.cc` | ¥1 | $1 / $3 | 1 | 国产模型 | qwen3.7-plus |

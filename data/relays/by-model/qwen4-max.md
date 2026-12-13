@@ -17,11 +17,11 @@
 | 5 | `ai.kdysite.cloud` | ¥1 | $1 / $3 | 1 | 国产经济区 | qwen4-max |
 | 6 | `laysoai.com` | ¥1.05 | $1.05 / $3.15 | 1 | Alibaba-1 | qwen4-max |
 | 7 | `bettertoken.ai` | ¥1.08 | $1.08 / $3.24 | 1 | Qwen | qwen4-max |
-| 8 | `coneverse.com` | ¥1.497 | $1.49736 / $4.49209 | 1 | supply-f261dde23193b530a853e9ab | qwen4-max |
-| 9 | `infistar.ai` | ¥1.497 | $1.49736 / $4.49209 | 1 | supply-f261dde23193b530a853e9ab | qwen4-max |
-| 10 | `api.67.si` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
-| 11 | `relay.fast` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
-| 12 | `router.cheap` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
+| 8 | `infistar.ai` | ¥1.497 | $1.49736 / $4.49209 | 1 | supply-f261dde23193b530a853e9ab | qwen4-max |
+| 9 | `api.67.si` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
+| 10 | `relay.fast` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
+| 11 | `router.cheap` | ¥1.5 | $1.5 / $4.5 | 1 | default | qwen4-max |
+| 12 | `venustoria.com` | ¥1.5 | $1.5 / $4.5 | 1 | cn-self | qwen4-max |
 | 13 | `api.yuaiapi.com` | ¥2 | $2 / $6 | 1 | 国模按量 | qwen4-max |
 | 14 | `tbtk.asia` | ¥2 | $2 / $6 | 1 | 千问 | qwen4-max |
 | 15 | `wetoken.ai` | ¥3 | $3 / $9 | 1 | default | qwen4-max |

@@ -2338,7 +2338,6 @@ coldcoffeeai.com,,Cool Coffee,Sub2API,0.2.15-coldcoffee-selective-20261022,,urls
 coloful-rose.com,www.coloful-rose.com,Rose API,New-API,v1.0.0-rc.72-monitor-error-rates,,veridrop,,56,openai/claude/gemini/grok/deepseek/qwen/glm/kimi,2,,200,4615,2026-11-19,,,,
 comeu.ai,admin.comeu.ai,客优,New-API,v1.0.0-rc.11-comeu-rc23.1,1,veridrop,,41,openai/claude/deepseek/qwen/glm/kimi/other,2,,200,2186,2026-11-19,,,,
 comput.chat,,ComputChat,New-API,v1.0.0-rc.45,1,directory,,208,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,,,,2026-11-19,,,,
-coneverse.com,www.coneverse.com,无限星河,New-API,,1,veridrop,,215,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,1,,,,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 console.apito.ai,,Claude Api,New-API,v1.0.0-rc.22,7,github-list,,41,openai/claude/gemini,0,B077,200,1968,2026-11-19,,,,
 console.buycodekey.com,cdn-api.buycodekey.com,BuyCodeKeyAPI,New-API,v1.0.0-rc.42,1,veridrop,,47,openai/claude/gemini/grok/deepseek/glm,2,,200,2188,2026-11-19,,,,
 console.cloudrouter.online,,CloudRouter,Sub2API,2.7.5,,veridrop,,0,,1,,200,10219,2026-11-19,,,,
@@ -2462,7 +2461,7 @@ dsgtoken.com,,大帅哥Token,Sub2API,0.2.21,,veridrop,,0,,2,,200,2477,2026-11-19
 dtok.ai,,DTok,New-API,v1.0.0-rc.48,7.3,scan,,63,openai/claude/gemini/grok,0,,200,2952,2026-11-19,,,,
 du.4sapi.com,,du API,New-API,v261024.1,7.3,scan,,102,openai/claude/gemini/deepseek/qwen/glm/kimi/minimax,0,,200,3234,2026-11-19,,,,
 dualseason.com,,大王云计算,New-API/One-API,v0.0.0-custom.channel-editor-r9.20261113,1,scan,,0,,0,,200,722,2026-11-19,,,,
-dunduntoken.com,,DunDun · 吨吨,New-API,,,directory,,0,,0,,200,1272,2026-12-08,,API中转站；官网、/zh-cn/docs/endpoints 与 /api/status 确认主域为 dunduntoken.com，提供 OpenAI/Anthropic/Gemini 兼容接口；公开 /api/pricing 含 112 模型（94 项为 tiered_expr 表达式且 model_ratio 统一占位 37.5，/api/status 为 CUSTOM 单位），本次未采集报价,0,Y
+dunduntoken.com,,DunDun · 吨吨,New-API,,,directory,,0,,0,,200,2098,2026-12-13,,API中转站；官网、/zh-cn/docs/endpoints 与 /api/status 确认主域为 dunduntoken.com，提供 OpenAI/Anthropic/Gemini 兼容接口；2026-12-13 复核 Issue #17：公开 /api/pricing 含 141 模型（111 项 tiered_expr、140 项 model_ratio 占位 37.5，/api/status 为 CUSTOM 单位），本次未采集报价,0,Y
 duoyuanx.com,,多元探索,New-API,v0.12.6,1,veridrop,,103,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/media/other,0,,200,4119,2026-11-19,,,,
 dxm.favorais.com,,,New-API,v1.0.0-rc.47,7.3,scan,,49,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax,0,,200,1276,2026-11-19,,,,
 e-flowcode.cc,www.e-flowcode.cc,e-flowcode,New-API,release-app-7cf6a2be2692eaff9a2d8549,1,veridrop,,99,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,2,,200,1417,2026-11-19,,,,
@@ -2866,7 +2865,7 @@ inferaichat.com,,infer ai,Sub2API,0.2.23,,veridrop,,70,openai/claude/gemini/grok
 inferhub.net,image.inferhub.net,InferHub,New-API,v1.0.0-rc.41,7,veridrop,,52,openai/claude/gemini/grok/deepseek/glm/kimi/other,3,,200,4351,2026-11-19,,,,
 infinitex.pro,,InfiniteX,New-API/One-API,claude-web-search-results-b2ecbcd8c-2026,1,veridrop,,0,,2,,200,2338,2026-11-19,,,,
 infinityrouter.dev,,InfinityRouter,New-API,,1,veridrop,,20,openai/claude/gemini/deepseek/qwen/glm/kimi/minimax,0,,200,2210,2026-11-19,,,,
-infistar.ai,www.infistar.ai,无限星河,New-API,,1,veridrop,78,216,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,,200,2268,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
+infistar.ai,www.infistar.ai,无限星河,New-API,,1,veridrop,78,216,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,4,,200,601,2026-12-13,,泛解析，已去掉 1 个扫描生成的子域,0,Y
 inroi.shop,www.inroi.shop,小蓝AI旗舰服务站,Sub2API,0.2.13,,veridrop,,24,openai/claude/gemini/grok,1,,200,5435,2026-11-19,,,,
 int-tok.ananops.com,,AI Lab,New-API,v1.0.0-rc.48,7,veridrop,,64,openai/claude/gemini/deepseek/qwen/glm/kimi/doubao,0,,200,193,2026-11-19,,,,
 intellitoken.xyz,,,New-API/One-API,v1.0.0-rc.50,7.3,veridrop,,0,,0,,502,5765,2026-11-19,,,,
@@ -3116,6 +3115,7 @@ lmxu.cc,,Scope API,Sub2API,0.2.16-lo.1,,veridrop,,0,,1,,200,4822,2026-11-19,,,,
 lmyanyu.com,,LuMingAPI,Sub2API,11.11/v0.2.21,,veridrop,0,0,,1,,200,1474,2026-11-19,,,,
 lobe.zen-ai.top,,LobeChat: Your personal AI productivity tool for a smarter brain.,New-API,v0.8.7.4.61,,scan,,176,openai/gemini/grok/deepseek/kimi,0,,200,1794,2026-11-19,,,,
 log.openkey.cloud,,日志快照,New-API/One-API,v0.0.0,,scan,,0,,0,,200,11223,2026-11-19,,,,
+logicbitapi.top,,Logic Bit Api,New-API,v1.0.0-rc.51-logicbit26,1,directory,,0,,0,,200,301,2026-12-13,,API中转站；官网（www/api 重定向主域）、/docs、/about、/v1/models（401）与公开 /api/status（v1.0.0-rc.51-logicbit26，server_address=https://logicbitapi.top）确认主域为 logicbitapi.top（api.logicbitapi.top 为直连 /v1 线路），提供 OpenAI/Anthropic 兼容接口并按人民币 1:1 结算；公开 /api/pricing 含 33 模型（28 项 tiered_expr、6 项 model_ratio 为占位 37.5），本次未采集报价,0,Y
 loloapi.com,,LOLO API,New-API,v1.0.0-rc.22,1,urlscan,,29,openai/claude/grok/kimi,0,,200,2274,2026-11-19,,,,
 longent.tech,us.longent.tech,Longent,New-API,v1.0.0-rc.25,,veridrop,,58,openai/claude/grok/deepseek/qwen/glm/kimi,0,,200,1890,2026-11-19,,泛解析，已去掉 2 个扫描生成的子域,,
 longjinapi.com,,火山API,New-API,beta-a10636,1,veridrop,,59,openai/claude/grok,0,,200,4819,2026-11-19,,,,
@@ -4382,6 +4382,7 @@ uuapi.io,uuapi.shop,UU API,Sub2API,0.2.21,,veridrop,79,82,openai/claude/gemini/g
 uuuai.cfd,,uuuAi,Sub2API,uuuai-custom-e372b5f,,veridrop,,0,,1,,200,2618,2026-11-19,,,,
 v-api.de5.net,,V - API,New-API/One-API,,1,veridrop,,0,,0,,200,681,2026-11-19,,,,
 v.key4your.com,,片立方,New-API/One-API,dc2567e,7.3,scan,,0,,0,,200,2385,2026-11-19,,,,
+v1.apitokens.market,,APITokens Market,New-API,v1.0.0-rc.51,,directory,,0,,0,,200,1926,2026-12-13,,Issue #19/#20 提交；官网、GitHub 文档、/v1/models（401）与公开 /api/status（v1.0.0-rc.51，server_address=https://v1.apitokens.market）确认主域为 v1.apitokens.market（apitokens.market 无解析），提供 OpenAI 兼容多厂商接口（美元/USDT 计价，未附人民币充值汇率）；公开 /api/pricing 含 79 模型（公开 group_ratio 仅含 default=0.35；23 项 tiered_expr 与 model_ratio 口径不一致且 1 项占位 37.5），本次未采集报价,0,Y
 v1.openkey.cloud,,v1,New-API/One-API,v0.0.0,,scan,,0,,0,,200,2543,2026-11-19,,,,
 v1.xclawxx.top,,极速AI,Sub2API,0.2.15,,veridrop,,0,,1,,200,2684,2026-11-19,,,,
 v2.aicodee.com,,极速AI,New-API,v0.0.0,7.3,scan,,5,minimax,1,,200,161,2026-11-19,,,,
@@ -4402,6 +4403,7 @@ vcodex.xyz,,Codex API,New-API,v1.0.0-rc.47,1,scan,,10,openai,0,,200,2913,2026-11
 vctapi.com,,vctApi,Sub2API,0.1.172,,veridrop,,0,,1,,200,2906,2026-11-19,,,,
 vect.sh,,Vect Gateway,New-API/One-API,v1.0.0-rc.44,7.3,veridrop,,0,,0,,404,620,2026-11-19,,,,
 velora-api.com,,velora,Sub2API,0.2.24,,veridrop,,0,,1,,200,1954,2026-11-19,,,,
+venustoria.com,api.venustoria.com,Rui-AI,New-API,v1.0.0-rc.51,1,directory,,107,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/other,0,,200,571,2026-12-13,,API中转站；官网、/docs/、/v1/models（401）与公开 /api/status（v1.0.0-rc.51，server_address=https://venustoria.com）确认主域为 venustoria.com、直连推荐主机为 api.venustoria.com，提供 OpenAI/Anthropic/Gemini 兼容接口并按 ¥1=$1 结算；公开 /api/pricing 含 107 模型（其中 41 项 tiered_expr 首档与 model_ratio/completion_ratio 一致、无 37.5 占位，含 25 项按次计费），已采集报价,0,Y
 versemonsterapi.shockbyte.app,,VerseMonster,New-API,,7.3,veridrop,,8,claude/other,0,,,,2026-11-19,,,,
 vexoapi.com,,VEXO API,New-API,,1,veridrop,,28,openai/claude/other,0,,200,2998,2026-11-19,,,,
 vfzhi.cn,,,New-API,v1.0.0-rc.25,7.3,scan,,48,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,0,,200,561,2026-11-19,,,,

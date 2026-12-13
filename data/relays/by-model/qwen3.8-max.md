@@ -1,6 +1,6 @@
 # qwen3.8-max
 
-> 827 站提供 · 正常价 633 站 · 名义中位价 **$3.51**/1M 输入 · 实付中位价 **¥7.008**/1M 输入（473 站公开充值价） · 推算，未对账
+> 827 站提供 · 正常价 633 站 · 名义中位价 **$3.52**/1M 输入 · 实付中位价 **¥7.008**/1M 输入（473 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,10 +56,10 @@
 | 44 | `api.dogrouter.ai` | ¥1.6 | $1.6 / $4.8 | 1 | default | qwen3.8-max |
 | 45 | `api.tokenfreeperday.com` | ¥1.6 | $1.6 / $4.8 | 1 | ALL | qwen3.8-max |
 | 46 | `fishxcode.cyou` | ¥1.6 | $1.6 / $4.8 | 1 | china | qwen3.8-max |
-| 47 | `coneverse.com` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-max |
-| 48 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-max |
-| 49 | `routerra.ai` | ¥1.677 | $1.6765 / $5.0295 | 1 | default | qwen3.8-max |
-| 50 | `apiflux.ai` | ¥1.7 | $1.7 / $5.1 | 1 | default | qwen3.8-max |
+| 47 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-max |
+| 48 | `routerra.ai` | ¥1.677 | $1.6765 / $5.0295 | 1 | default | qwen3.8-max |
+| 49 | `apiflux.ai` | ¥1.7 | $1.7 / $5.1 | 1 | default | qwen3.8-max |
+| 50 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.8-max |
 
 > 另有 423 站未列出。
 

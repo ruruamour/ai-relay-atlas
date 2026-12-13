@@ -1,6 +1,6 @@
 # grok-imagine-image-2.0
 
-> 407 站提供 · 正常价 296 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（241 站公开充值价） · 推算，未对账
+> 408 站提供 · 正常价 297 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.08**/次（242 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `ai.furry.vg` | ¥0.012 | $0.012 | 1 | Grok | grok-imagine-image-2.0 |
 | 8 | `newapi.ailyyzdk.xyz` | ¥0.012 | $0.012 | 1 | grok | grok-imagine-image-2.0 |
 | 9 | `fast.unmcode.cc` | ¥0.0126 | $0.0126 | 1 | GLM-满血 | grok-imagine-image-2.0 |
-| 10 | `api.astroflowing.com` | ¥0.016 | $0.016 | 1 | Grok | grok-imagine-image-2.0 |
-| 11 | `windapi.cc` | ¥0.016 | $0.016 | 1 | grok | grok-imagine-image-2.0 |
-| 12 | `api.yanai.it.com` | ¥0.018 | $0.018 | 1 | grok | grok-imagine-image-2.0 |
-| 13 | `www.onetopai.com` | ¥0.018 | $0.018 | 1 | Grok-Heavy | grok-imagine-image-2.0 |
-| 14 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | grok-imagine-image-2.0 |
-| 15 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | grok生图 | grok-imagine-image-2.0 |
-| 16 | `api.openlux.ai` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 17 | `api.relayrouter.ai` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 18 | `openlux.zhongzhuan.chat` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 19 | `api.qfgapi.com` | ¥0.024 | $0.024 | 1 | Grok-Heavy | grok-imagine-image-2.0 |
-| 20 | `chuangyuan.org` | ¥0.024 | $0.024 | 1 | grok-image2 | grok-imagine-image-2.0 |
-| 21 | `4zapi.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 22 | `aiopus.top` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 23 | `aipipe.site` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 24 | `api.anthropicricardo.club` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 25 | `api.modelyard.cc` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 26 | `api.tidewhisper-ai.xyz` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 27 | `apistudio.vip` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 28 | `dawnnode.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 29 | `tiantoken.cn` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 30 | `token.kkdmx.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 31 | `www.vectronode.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 32 | `www.xiaoruiera.top` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 33 | `ai.kalehui.cn` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 34 | `gzxbykj.com` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 35 | `vortexapi.cn` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 36 | `yunwu.org` | ¥0.02478 | $0.00370591 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 37 | `chy.hyper99.top` | ¥0.0248 | $0.0248 | 1 | grok 分组 | grok-imagine-image-2.0 |
-| 38 | `api.aieyra.cn` | ¥0.025 | $0.025 | 1 | Grok | grok-imagine-image-2.0 |
-| 39 | `import.deepwl.net` | ¥0.025 | $0.025 | 1 | default | grok-imagine-image-2.0 |
-| 40 | `yetoken.vip` | ¥0.025 | $0.025 | 1 | G-Grok 1K/2K生图 | grok-imagine-image-2.0 |
-| 41 | `api.antmoo.cc` | ¥0.02545 | $0.00380518 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 42 | `v2.cloudmist.cloud` | ¥0.02545 | $0.00380518 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 43 | `open.clai.click` | ¥0.02655 | $0.00397062 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 44 | `apiclaw.cn` | ¥0.02677 | $0.00400371 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 45 | `newapi.xueai.me` | ¥0.02677 | $0.00400371 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 46 | `ciyuan.today` | ¥0.02766 | $0.00413606 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 47 | `makerend.com` | ¥0.02766 | $0.00413606 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 48 | `gptapi.top` | ¥0.02767 | $0.00413606 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 49 | `moliapi.com` | ¥0.02788 | $0.00416915 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
-| 50 | `ai-api.cc` | ¥0.02877 | $0.0043015 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 10 | `venustoria.com` | ¥0.015 | $0.015 | 1 | grok-heavy | grok-imagine-image-2.0 |
+| 11 | `api.astroflowing.com` | ¥0.016 | $0.016 | 1 | Grok | grok-imagine-image-2.0 |
+| 12 | `windapi.cc` | ¥0.016 | $0.016 | 1 | grok | grok-imagine-image-2.0 |
+| 13 | `api.yanai.it.com` | ¥0.018 | $0.018 | 1 | grok | grok-imagine-image-2.0 |
+| 14 | `www.onetopai.com` | ¥0.018 | $0.018 | 1 | Grok-Heavy | grok-imagine-image-2.0 |
+| 15 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | grok-imagine-image-2.0 |
+| 16 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | grok生图 | grok-imagine-image-2.0 |
+| 17 | `api.openlux.ai` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 18 | `api.relayrouter.ai` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 19 | `openlux.zhongzhuan.chat` | ¥0.02213 | $0.00330885 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 20 | `api.qfgapi.com` | ¥0.024 | $0.024 | 1 | Grok-Heavy | grok-imagine-image-2.0 |
+| 21 | `chuangyuan.org` | ¥0.024 | $0.024 | 1 | grok-image2 | grok-imagine-image-2.0 |
+| 22 | `4zapi.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 23 | `aiopus.top` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 24 | `aipipe.site` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 25 | `api.anthropicricardo.club` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 26 | `api.modelyard.cc` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 27 | `api.tidewhisper-ai.xyz` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 28 | `apistudio.vip` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 29 | `dawnnode.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 30 | `tiantoken.cn` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 31 | `token.kkdmx.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 32 | `www.vectronode.com` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 33 | `www.xiaoruiera.top` | ¥0.02434 | $0.00363974 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 34 | `ai.kalehui.cn` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 35 | `gzxbykj.com` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 36 | `vortexapi.cn` | ¥0.02435 | $0.00363974 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 37 | `yunwu.org` | ¥0.02478 | $0.00370591 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 38 | `chy.hyper99.top` | ¥0.0248 | $0.0248 | 1 | grok 分组 | grok-imagine-image-2.0 |
+| 39 | `api.aieyra.cn` | ¥0.025 | $0.025 | 1 | Grok | grok-imagine-image-2.0 |
+| 40 | `import.deepwl.net` | ¥0.025 | $0.025 | 1 | default | grok-imagine-image-2.0 |
+| 41 | `yetoken.vip` | ¥0.025 | $0.025 | 1 | G-Grok 1K/2K生图 | grok-imagine-image-2.0 |
+| 42 | `api.antmoo.cc` | ¥0.02545 | $0.00380518 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 43 | `v2.cloudmist.cloud` | ¥0.02545 | $0.00380518 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 44 | `open.clai.click` | ¥0.02655 | $0.00397062 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 45 | `apiclaw.cn` | ¥0.02677 | $0.00400371 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 46 | `newapi.xueai.me` | ¥0.02677 | $0.00400371 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 47 | `ciyuan.today` | ¥0.02766 | $0.00413606 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 48 | `makerend.com` | ¥0.02766 | $0.00413606 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 49 | `gptapi.top` | ¥0.02767 | $0.00413606 | 6.68934 | Xai-Grok-1 | grok-imagine-image-2.0 |
+| 50 | `moliapi.com` | ¥0.02788 | $0.00416915 | 6.68752 | Xai-Grok-1 | grok-imagine-image-2.0 |
 
-> 另有 191 站未列出。
+> 另有 192 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

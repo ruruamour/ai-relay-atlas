@@ -40,26 +40,26 @@
 | 28 | `ai.kdysite.cloud` | ¥0.27 | $0.27 / $0.81 | 1 | 数据处理 | deepseek-v4-pro |
 | 29 | `api.886365.xyz` | ¥0.27 | $0.27 / $0.81 | 1 | 国模C7 | deepseek-v4-pro |
 | 30 | `api.ccode.vip` | ¥0.3 | $0.3 / $0.6 | 1 | 国模平价 | deepseek-v4-pro |
-| 31 | `coneverse.com` | ¥0.3262 | $0.32625 / $0.6525 | 1 | supply-938eaece173408f4d89f6df2 | deepseek-v4-pro |
-| 32 | `infistar.ai` | ¥0.3262 | $0.32625 / $0.6525 | 1 | supply-938eaece173408f4d89f6df2 | deepseek-v4-pro |
-| 33 | `sailapi.com` | ¥0.3262 | $0.32625 / $0.6525 | 1 | default | deepseek-v4-pro |
-| 34 | `layso.ai` | ¥0.33 | $0.33 / $0.99 | 1 | DeepSeek-1 | deepseek-v4-pro |
-| 35 | `oai2api.com` | ¥0.33 | $0.33 / $0.99 | 1 | china_modal | deepseek-v4-pro |
-| 36 | `api.banyane.top` | ¥0.35 | $0.35 / $0.8 | 1 | default | deepseek-v4-pro-0813 |
-| 37 | `feiniu-ai.cn` | ¥0.35 | $0.35 / $0.8 | 1 | default | deepseek-v4-pro |
-| 38 | `nexa.buycodekey.com` | ¥0.35 | $0.35 / $0.8 | 1 | deepseek | deepseek-v4-pro-0813 |
-| 39 | `api.mcapple.top` | ¥0.36 | $0.36 / $1.08 | 1 | workbuddy | deepseek-v4-pro-0813 |
-| 40 | `apiqd.com` | ¥0.36 | $0.36 / $1.08 | 1 | deepseek | deepseek-v4-pro |
-| 41 | `newapi.ailyyzdk.xyz` | ¥0.36 | $0.36 / $1.08 | 1 | 国模0.08 | deepseek-v4-pro-0813 |
-| 42 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.375 | 1 | room-1483 | deepseek-v4-pro |
-| 43 | `code.oai1.online` | ¥0.375 | $0.375 / $3.375 | 1 | 国产模型 | deepseek-v4-pro-0813 |
-| 44 | `synai996.space` | ¥0.396 | $0.396 / $1.188 | 1 | default | deepseek-v4-pro |
-| 45 | `www.token.me.uk` | ¥0.396 | $0.396 / $1.188 | 1 | DeepSeek 稳定-海外版 | deepseek-v4-pro |
-| 46 | `ai.furry.vg` | ¥0.405 | $0.405 / $0.405 | 1 | default | deepseek-v4-pro-0813 |
-| 47 | `ai.ppaet.top` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek-v4-pro |
-| 48 | `apijing.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek/deepseek-v4-pro |
-| 49 | `e.fishxcode.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek-v4-pro |
-| 50 | `www.tokenbuy.shop` | ¥0.435 | $0.435 / $0.87 | 1 | 国产模型大全 | deepseek-v4-pro |
+| 31 | `infistar.ai` | ¥0.3262 | $0.32625 / $0.6525 | 1 | supply-938eaece173408f4d89f6df2 | deepseek-v4-pro |
+| 32 | `sailapi.com` | ¥0.3262 | $0.32625 / $0.6525 | 1 | default | deepseek-v4-pro |
+| 33 | `layso.ai` | ¥0.33 | $0.33 / $0.99 | 1 | DeepSeek-1 | deepseek-v4-pro |
+| 34 | `oai2api.com` | ¥0.33 | $0.33 / $0.99 | 1 | china_modal | deepseek-v4-pro |
+| 35 | `api.banyane.top` | ¥0.35 | $0.35 / $0.8 | 1 | default | deepseek-v4-pro-0813 |
+| 36 | `feiniu-ai.cn` | ¥0.35 | $0.35 / $0.8 | 1 | default | deepseek-v4-pro |
+| 37 | `nexa.buycodekey.com` | ¥0.35 | $0.35 / $0.8 | 1 | deepseek | deepseek-v4-pro-0813 |
+| 38 | `api.mcapple.top` | ¥0.36 | $0.36 / $1.08 | 1 | workbuddy | deepseek-v4-pro-0813 |
+| 39 | `apiqd.com` | ¥0.36 | $0.36 / $1.08 | 1 | deepseek | deepseek-v4-pro |
+| 40 | `newapi.ailyyzdk.xyz` | ¥0.36 | $0.36 / $1.08 | 1 | 国模0.08 | deepseek-v4-pro-0813 |
+| 41 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.375 | 1 | room-1483 | deepseek-v4-pro |
+| 42 | `code.oai1.online` | ¥0.375 | $0.375 / $3.375 | 1 | 国产模型 | deepseek-v4-pro-0813 |
+| 43 | `synai996.space` | ¥0.396 | $0.396 / $1.188 | 1 | default | deepseek-v4-pro |
+| 44 | `www.token.me.uk` | ¥0.396 | $0.396 / $1.188 | 1 | DeepSeek 稳定-海外版 | deepseek-v4-pro |
+| 45 | `ai.furry.vg` | ¥0.405 | $0.405 / $0.405 | 1 | default | deepseek-v4-pro-0813 |
+| 46 | `ai.ppaet.top` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek-v4-pro |
+| 47 | `apijing.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek/deepseek-v4-pro |
+| 48 | `e.fishxcode.com` | ¥0.435 | $0.435 / $0.87 | 1 | default | deepseek-v4-pro |
+| 49 | `www.tokenbuy.shop` | ¥0.435 | $0.435 / $0.87 | 1 | 国产模型大全 | deepseek-v4-pro |
+| 50 | `aipipe.link` | ¥0.448 | $0.448 / $0.8955 | 1 | DeepSeek | deepseek-v4-pro |
 
 > 另有 768 站未列出。
 

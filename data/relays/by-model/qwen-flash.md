@@ -1,6 +1,6 @@
 # qwen-flash
 
-> 183 站提供 · 正常价 156 站 · 名义中位价 **$0.13425**/1M 输入 · 实付中位价 **¥0.2341**/1M 输入（104 站公开充值价） · 推算，未对账
+> 182 站提供 · 正常价 155 站 · 名义中位价 **$0.1185**/1M 输入 · 实付中位价 **¥0.2341**/1M 输入（103 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -21,47 +21,47 @@
 | 9 | `tokensmind.ai` | ¥0.146 | $0.02 / $0.2 | 7.3 | default | qwen-flash |
 | 10 | `api.solov.cc` | ¥0.15 | $0.15 / $1.5 | 1 | Qwen-通义千问 | qwen-flash |
 | 11 | `azapi.com.cn` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 12 | `coneverse.com` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official (官转) | qwen-flash |
-| 13 | `infistar.ai` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official (官转) | qwen-flash |
-| 14 | `keypool.space` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 15 | `mb.dmxapi.cn` | ¥0.15 | $0.03 / $0.3 | 5 | vip | qwen-flash |
-| 16 | `new.foxi-api.cn` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 17 | `onetoken.one` | ¥0.15 | $0.15 / $1.5 | 1 | 官方原生通道 (官转) | qwen-flash |
-| 18 | `xinsuanai.com` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
-| 19 | `www.tokenage.ai` | ¥0.1572 | $0.0215296 / $0.215299 | 7.3 | vip | qwen-flash |
-| 20 | `api.openlux.ai` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
-| 21 | `api.relayrouter.ai` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
-| 22 | `openlux.zhongzhuan.chat` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
-| 23 | `4zapi.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 24 | `aiopus.top` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 25 | `aipipe.site` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 26 | `api.anthropicricardo.club` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 27 | `api.modelyard.cc` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 28 | `api.tidewhisper-ai.xyz` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 29 | `apistudio.vip` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 30 | `dawnnode.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 31 | `tiantoken.cn` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 32 | `token.kkdmx.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 33 | `www.vectronode.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 34 | `www.xiaoruiera.top` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
-| 35 | `ai.kalehui.cn` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
-| 36 | `gzxbykj.com` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
-| 37 | `vortexapi.cn` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
-| 38 | `yunwu.org` | ¥0.1873 | $0.028 / $0.224 | 6.68752 | Alibaba-1 | qwen-flash |
-| 39 | `api.antmoo.cc` | ¥0.1923 | $0.02875 / $0.23 | 6.68752 | Alibaba-1 | qwen-flash |
-| 40 | `v2.cloudmist.cloud` | ¥0.1923 | $0.02875 / $0.23 | 6.68752 | Alibaba-1 | qwen-flash |
-| 41 | `apiclaw.cn` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
-| 42 | `newapi.xueai.me` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
-| 43 | `ciyuan.today` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
-| 44 | `makerend.com` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
-| 45 | `gptapi.top` | ¥0.209 | $0.03125 / $0.25 | 6.68934 | Alibaba-1 | qwen-flash |
-| 46 | `moliapi.com` | ¥0.2107 | $0.0315 / $0.252 | 6.68752 | Alibaba-1 | qwen-flash |
-| 47 | `www.plusapi.cn` | ¥0.2172 | $0.0325 / $0.26 | 6.68274 | Alibaba-1 | qwen-flash |
-| 48 | `ai-api.cc` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
-| 49 | `sucloud.vip` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
-| 50 | `nodapi.com` | ¥0.2207 | $0.033 / $0.264 | 6.68934 | Alibaba-1 | qwen-flash |
+| 12 | `infistar.ai` | ¥0.15 | $0.15 / $1.5 | 1 | qwen-official (官转) | qwen-flash |
+| 13 | `keypool.space` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
+| 14 | `mb.dmxapi.cn` | ¥0.15 | $0.03 / $0.3 | 5 | vip | qwen-flash |
+| 15 | `new.foxi-api.cn` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
+| 16 | `onetoken.one` | ¥0.15 | $0.15 / $1.5 | 1 | 官方原生通道 (官转) | qwen-flash |
+| 17 | `xinsuanai.com` | ¥0.15 | $0.15 / $1.5 | 1 | default | qwen-flash |
+| 18 | `www.tokenage.ai` | ¥0.1572 | $0.0215296 / $0.215299 | 7.3 | vip | qwen-flash |
+| 19 | `api.openlux.ai` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
+| 20 | `api.relayrouter.ai` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
+| 21 | `openlux.zhongzhuan.chat` | ¥0.1672 | $0.025 / $0.2 | 6.68752 | Alibaba-1 | qwen-flash |
+| 22 | `4zapi.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 23 | `aiopus.top` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 24 | `aipipe.site` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 25 | `api.anthropicricardo.club` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 26 | `api.modelyard.cc` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 27 | `api.tidewhisper-ai.xyz` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 28 | `apistudio.vip` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 29 | `dawnnode.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 30 | `tiantoken.cn` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 31 | `token.kkdmx.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 32 | `www.vectronode.com` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 33 | `www.xiaoruiera.top` | ¥0.1839 | $0.0275 / $0.22 | 6.68752 | Alibaba-1 | qwen-flash |
+| 34 | `ai.kalehui.cn` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
+| 35 | `gzxbykj.com` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
+| 36 | `vortexapi.cn` | ¥0.184 | $0.0275 / $0.22 | 6.68934 | Alibaba-1 | qwen-flash |
+| 37 | `yunwu.org` | ¥0.1873 | $0.028 / $0.224 | 6.68752 | Alibaba-1 | qwen-flash |
+| 38 | `api.antmoo.cc` | ¥0.1923 | $0.02875 / $0.23 | 6.68752 | Alibaba-1 | qwen-flash |
+| 39 | `v2.cloudmist.cloud` | ¥0.1923 | $0.02875 / $0.23 | 6.68752 | Alibaba-1 | qwen-flash |
+| 40 | `apiclaw.cn` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
+| 41 | `newapi.xueai.me` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
+| 42 | `ciyuan.today` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
+| 43 | `makerend.com` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
+| 44 | `gptapi.top` | ¥0.209 | $0.03125 / $0.25 | 6.68934 | Alibaba-1 | qwen-flash |
+| 45 | `moliapi.com` | ¥0.2107 | $0.0315 / $0.252 | 6.68752 | Alibaba-1 | qwen-flash |
+| 46 | `www.plusapi.cn` | ¥0.2172 | $0.0325 / $0.26 | 6.68274 | Alibaba-1 | qwen-flash |
+| 47 | `ai-api.cc` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
+| 48 | `sucloud.vip` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
+| 49 | `nodapi.com` | ¥0.2207 | $0.033 / $0.264 | 6.68934 | Alibaba-1 | qwen-flash |
+| 50 | `anyaigc.ai` | ¥0.2257 | $0.03375 / $0.27 | 6.68752 | Alibaba-1 | qwen-flash |
 
-> 另有 54 站未列出。
+> 另有 53 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-13 每日候选（PR #21）与社区 Issue #17–#20 核验](2026-12-13/README.md) — 核验 PR #21 新增的 `logicbitapi.top`、`venustoria.com` 与社区 Issue #17（`dunduntoken.com` 复核）、Issue #18（`coneverse.com → infistar.ai` 归并）、Issue #19/#20（`v1.apitokens.market`）：新增 3 站（`venustoria.com` 合入 107 条公开报价，其余 2 站 `n_models=0`）、归并既有重复站 1 家（清理重复 215 条报价）；主表净增 +2，别名 +1，报价净变化 -108 条。
 - [2026-12-12 每日候选（PR #15）与社区 Issue #16 核验](2026-12-12/README.md) — 核验 PR #15 新增的 `byterill.com`、`maodouapi.cc` 与社区 Issue #16（`www.cscxigua.com`）：新增 3 站（均因 `tiered_expr` / 占位 `model_ratio=37.5` 或自定义目录接口暂记 `n_models=0`）；主表 +3，报价 +0 条。
 - [2026-12-11 每日候选（PR #13）与社区 Issue #12/#14 核验](2026-12-11/README.md) — 核验 PR #13 新增的 `ainb.plus` 与社区 Issue #12（`api.cingsi.xyz`）、Issue #14（`www.litehub.cc`）：新增 3 站（`api.cingsi.xyz` 合入 25 条公开报价，`ainb.plus` 与 `www.litehub.cc` 因 `tiered_expr` 暂记 `n_models=0`）；主表 +3，报价 +25 条。
 - [2026-12-10 每日候选（PR #11）逐站核验](2026-12-10/README.md) — 核验 PR #11 新增的 2 域：新增 `yanzhouapi.com`（含 12 条公开报价）与 `laomiaoai.com`（`tiered_expr` 暂不采集报价、`n_models=0`）；主表 +2，报价 +12 条。

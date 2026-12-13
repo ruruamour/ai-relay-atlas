@@ -1,6 +1,6 @@
 # glm-4.7
 
-> 223 站提供 · 正常价 153 站 · 名义中位价 **$2.4**/1M 输入 · 实付中位价 **¥2.19**/1M 输入（95 站公开充值价） · 推算，未对账
+> 222 站提供 · 正常价 152 站 · 名义中位价 **$2.4**/1M 输入 · 实付中位价 **¥2.19**/1M 输入（94 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -36,32 +36,32 @@
 | 24 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | glm-4.7 |
 | 25 | `api.kr777.top` | ¥1.2 | $1.5 / $6 | 0.8 | default | glm-4.7 |
 | 26 | `airouter.dev` | ¥1.202 | $0.18 / $0.66 | 6.68 | default | z-ai/glm-4.7 |
-| 27 | `coneverse.com` | ¥1.209 | $1.20888 / $4.83114 | 1 | zhipu-zhipu-plan | glm-4.7 |
-| 28 | `infistar.ai` | ¥1.209 | $1.20888 / $4.83114 | 1 | zhipu-zhipu-plan | glm-4.7 |
-| 29 | `api.xkj666.top` | ¥1.225 | $1.225 / $4.9 | 1 | 智谱模型 | glm-4.7 |
-| 30 | `mgrouter.com` | ¥1.322 | $0.19448 / $0.77656 | 6.8 | Zhipu-GLM-4.7-原厂稳定版-6.8折 | glm-4.7 |
-| 31 | `tokenflowsolution.com` | ¥1.35 | $1.35 / $5.4 | 1 | 国模通用 | glm-4.7 |
-| 32 | `opus.v1api.cc` | ¥1.6 | $2 / $8 | 0.8 | default | glm-4.7 |
-| 33 | `xh.v1api.cc` | ¥1.6 | $2 / $8 | 0.8 | default | glm-4.7 |
-| 34 | `api.xhuoai.com` | ¥1.8 | $1.2 / $4.8 | 1.5 | deepseek | glm-4.7 |
-| 35 | `www.ggwk1.online` | ¥1.8 | $1.8 / $7.2 | 1 | 国产模型组 | glm-4.7 |
-| 36 | `ai.mowen.vip` | ¥1.99 | $0.297616 / $1.19046 | 6.68494 | default | GLM-4.7 |
-| 37 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
-| 38 | `api.openai-hub.net` | ¥2 | $2 / $8 | 1 | cheap | glm-4.7 |
-| 39 | `api.xi-ai.cn` | ¥2 | $2 / $8 | 1 | 国产模型 | glm-4.7 |
-| 40 | `keypool.space` | ¥2 | $2 / $8 | 1 | vip | glm-4.7 |
-| 41 | `paw.v1chat.cc` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
-| 42 | `pay.magic666.top` | ¥2 | $2 / $8 | 1 | 国产 | glm-4.7 |
-| 43 | `vg.v1api.cc` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
-| 44 | `xinsuanai.com` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
-| 45 | `apicdn.xyc.ai` | ¥2.018 | $0.292398 / $1.16959 | 6.9 | glm-flow | glm-4.7 |
-| 46 | `apicdn.xycai.us` | ¥2.018 | $0.292398 / $1.16959 | 6.9 | glm-flow | glm-4.7 |
-| 47 | `hk.moleapi.com` | ¥2.04 | $0.3 / $1.2 | 6.8 | default | glm-4-7-251222 |
-| 48 | `api.zhengmi.org` | ¥2.19 | $0.3 / $1.1 | 7.3 | 国模分组 | glm-4.7 |
-| 49 | `llm.kagu.one` | ¥2.19 | $0.3 / $1.1 | 7.3 | 大杂烩 | glm-4.7 |
-| 50 | `api.zyai.online` | ¥2.4 | $2.4 / $9.6 | 1 | AaLI | glm-4.7 |
+| 27 | `infistar.ai` | ¥1.209 | $1.20888 / $4.83114 | 1 | zhipu-zhipu-plan | glm-4.7 |
+| 28 | `api.xkj666.top` | ¥1.225 | $1.225 / $4.9 | 1 | 智谱模型 | glm-4.7 |
+| 29 | `mgrouter.com` | ¥1.322 | $0.19448 / $0.77656 | 6.8 | Zhipu-GLM-4.7-原厂稳定版-6.8折 | glm-4.7 |
+| 30 | `tokenflowsolution.com` | ¥1.35 | $1.35 / $5.4 | 1 | 国模通用 | glm-4.7 |
+| 31 | `opus.v1api.cc` | ¥1.6 | $2 / $8 | 0.8 | default | glm-4.7 |
+| 32 | `xh.v1api.cc` | ¥1.6 | $2 / $8 | 0.8 | default | glm-4.7 |
+| 33 | `api.xhuoai.com` | ¥1.8 | $1.2 / $4.8 | 1.5 | deepseek | glm-4.7 |
+| 34 | `www.ggwk1.online` | ¥1.8 | $1.8 / $7.2 | 1 | 国产模型组 | glm-4.7 |
+| 35 | `ai.mowen.vip` | ¥1.99 | $0.297616 / $1.19046 | 6.68494 | default | GLM-4.7 |
+| 36 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
+| 37 | `api.openai-hub.net` | ¥2 | $2 / $8 | 1 | cheap | glm-4.7 |
+| 38 | `api.xi-ai.cn` | ¥2 | $2 / $8 | 1 | 国产模型 | glm-4.7 |
+| 39 | `keypool.space` | ¥2 | $2 / $8 | 1 | vip | glm-4.7 |
+| 40 | `paw.v1chat.cc` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
+| 41 | `pay.magic666.top` | ¥2 | $2 / $8 | 1 | 国产 | glm-4.7 |
+| 42 | `vg.v1api.cc` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
+| 43 | `xinsuanai.com` | ¥2 | $2 / $8 | 1 | default | glm-4.7 |
+| 44 | `apicdn.xyc.ai` | ¥2.018 | $0.292398 / $1.16959 | 6.9 | glm-flow | glm-4.7 |
+| 45 | `apicdn.xycai.us` | ¥2.018 | $0.292398 / $1.16959 | 6.9 | glm-flow | glm-4.7 |
+| 46 | `hk.moleapi.com` | ¥2.04 | $0.3 / $1.2 | 6.8 | default | glm-4-7-251222 |
+| 47 | `api.zhengmi.org` | ¥2.19 | $0.3 / $1.1 | 7.3 | 国模分组 | glm-4.7 |
+| 48 | `llm.kagu.one` | ¥2.19 | $0.3 / $1.1 | 7.3 | 大杂烩 | glm-4.7 |
+| 49 | `api.zyai.online` | ¥2.4 | $2.4 / $9.6 | 1 | AaLI | glm-4.7 |
+| 50 | `yibuapi.com` | ¥2.4 | $1.6 / $6.4 | 1.5 | claude-code | glm-4.7-thinking |
 
-> 另有 45 站未列出。
+> 另有 44 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

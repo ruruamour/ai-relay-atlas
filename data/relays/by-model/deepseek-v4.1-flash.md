@@ -53,13 +53,13 @@
 | 41 | `nezhai.vip` | ¥0.104 | $0.104 / $1.04 | 1 | 【Deespeek】 | deepseek-v4.1-flash |
 | 42 | `api.token-hacker.com` | ¥0.105 | $0.105 / $0.35 | 1 | 国产热门模型 | deepseek-v4.1-flash |
 | 43 | `api.yunnet.top` | ¥0.105 | $0.105 / $0.42 | 1 | DeepSeek | deepseek-v4.1-flash |
-| 44 | `coneverse.com` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
-| 45 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
-| 46 | `tokeasy.ai` | ¥0.105 | $0.10503 / $0.42012 | 1 | Claude Code | deepseek-v4.1-flash |
-| 47 | `openrouter.cloud` | ¥0.1095 | $0.015 / $0.06 | 7.3 | default | deepseek-v4.1-flash |
-| 48 | `ai.ikvv.cn` | ¥0.12 | $0.12 / $0.48 | 1 | ds1017 | deepseek-v4.1-flash |
-| 49 | `allrouter.cc` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek | deepseek-v4.1-flash |
-| 50 | `api.ethancode.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | 各种国模 | deepseek-v4.1-flash |
+| 44 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-164e9b6647c040ab55025f74 | deepseek-v4.1-flash |
+| 45 | `tokeasy.ai` | ¥0.105 | $0.10503 / $0.42012 | 1 | Claude Code | deepseek-v4.1-flash |
+| 46 | `openrouter.cloud` | ¥0.1095 | $0.015 / $0.06 | 7.3 | default | deepseek-v4.1-flash |
+| 47 | `ai.ikvv.cn` | ¥0.12 | $0.12 / $0.48 | 1 | ds1017 | deepseek-v4.1-flash |
+| 48 | `allrouter.cc` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek | deepseek-v4.1-flash |
+| 49 | `api.ethancode.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | 各种国模 | deepseek-v4.1-flash |
+| 50 | `api.hlool.top` | ¥0.12 | $0.04 / $0.08 | 3 | default | deepseek-v4.1-flash |
 
 > 另有 625 站未列出。
 

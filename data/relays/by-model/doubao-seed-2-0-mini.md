@@ -1,6 +1,6 @@
 # doubao-seed-2-0-mini
 
-> 211 站提供 · 正常价 157 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（103 站公开充值价） · 推算，未对账
+> 210 站提供 · 正常价 156 站 · 名义中位价 **$0.185**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（102 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -58,10 +58,10 @@
 | 46 | `clawrouter.com` | ¥0.1971 | $0.027 / $0.27 | 7.3 | multipurpose | doubao-seed-2.0-mini |
 | 47 | `nodapi.com` | ¥0.1987 | $0.0297 / $0.297 | 6.68934 | Doubao-2 | doubao-seed-2-0-mini-260215 |
 | 48 | `cn.gptapi.asia` | ¥0.2 | $0.2 / $2 | 1 | enterprise (官转) | doubao-seed-2-0-mini-260428 |
-| 49 | `coneverse.com` | ¥0.2 | $0.2 / $1.9998 | 1 | doubao-official (官转) | doubao-seed-2-0-mini-260428 |
-| 50 | `infistar.ai` | ¥0.2 | $0.2 / $1.9998 | 1 | doubao-official (官转) | doubao-seed-2-0-mini-260428 |
+| 49 | `infistar.ai` | ¥0.2 | $0.2 / $1.9998 | 1 | doubao-official (官转) | doubao-seed-2-0-mini-260428 |
+| 50 | `kfcv50.link` | ¥0.2 | $0.2 / $2 | 1 | Domestic | doubao-seed-2-0-mini-260215 |
 
-> 另有 53 站未列出。
+> 另有 52 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

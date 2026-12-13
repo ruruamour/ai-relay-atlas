@@ -1,6 +1,6 @@
 # gpt-6.2-astra
 
-> 1110 站提供 · 正常价 491 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.302**/1M 输入（345 站公开充值价） · 推算，未对账
+> 1110 站提供 · 正常价 491 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.246**/1M 输入（345 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,10 +56,10 @@
 | 44 | `new-cdn.dg8.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
 | 45 | `token101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
 | 46 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
-| 47 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
-| 48 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
-| 49 | `api.yisama.asia` | ¥0.96 | $0.96 / $4.8 | 1 | 稳定gpt_plus | gpt-6.2-astra |
-| 50 | `tbtk.asia` | ¥0.96 | $0.96 / $4.8 | 1 | GPT-plus | gpt-6.2-astra |
+| 47 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.2-astra |
+| 48 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
+| 49 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
+| 50 | `api.yisama.asia` | ¥0.96 | $0.96 / $4.8 | 1 | 稳定gpt_plus | gpt-6.2-astra |
 
 > 另有 295 站未列出。
 

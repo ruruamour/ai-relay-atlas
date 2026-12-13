@@ -1,6 +1,6 @@
 # gemini-flash-lite
 
-> 181 站提供 · 正常价 135 站 · 名义中位价 **$0.36**/1M 输入 · 实付中位价 **¥0.522**/1M 输入（66 站公开充值价） · 推算，未对账
+> 180 站提供 · 正常价 134 站 · 名义中位价 **$0.36**/1M 输入 · 实付中位价 **¥0.544**/1M 输入（65 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `mgrouter.com` | ¥0.272 | $0.04 / $0.16 | 6.8 | Gemini-原厂标准版-4折 | gemini-flash-lite-latest |
 | 23 | `layso.ai` | ¥0.273 | $0.273 / $1.092 | 1 | Aistudio-Gemini-2 | gemini-flash-lite-latest |
 | 24 | `api.xpluse.plus` | ¥0.29 | $0.29 / $1.16 | 1 | gemini-T3 | gemini-flash-lite-latest |
-| 25 | `coneverse.com` | ¥0.3 | $0.3 / $2.5 | 1 | supply-d9e5fbce75b4354ee18e9535 | gemini-flash-lite-latest |
-| 26 | `infistar.ai` | ¥0.3 | $0.3 / $2.5 | 1 | supply-d9e5fbce75b4354ee18e9535 | gemini-flash-lite-latest |
-| 27 | `modelsell.com` | ¥0.34 | $0.05 / $0.2 | 6.8 | Google AI Studio | gemini-flash-lite-latest |
-| 28 | `new.foxi-api.cn` | ¥0.36 | $0.36 / $1.44 | 1 | 官转gemini | gemini-flash-lite-latest |
-| 29 | `www.hohoapi.com` | ¥0.39 | $0.13 / $0.52 | 3 | default | gemini-flash-lite-latest |
-| 30 | `beehears.com` | ¥0.4 | $0.4 / $2.4 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-lite-latest |
-| 31 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-flash-lite |
-| 32 | `ucenter.beehears.com` | ¥0.4 | $0.4 / $2.4 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-lite-latest |
-| 33 | `api.qiqiai.top` | ¥0.5 | $0.25 / $1.5 | 2 | default | gemini-flash-lite-latest |
-| 34 | `hk.moleapi.com` | ¥0.544 | $0.08 / $0.32 | 6.8 | discount | gemini-flash-lite-latest |
-| 35 | `ai2.qiqiai.top` | ¥0.5475 | $0.075 / $0.3 | 7.3 | gemini画图 | gemini-flash-lite-latest |
-| 36 | `botcf.com` | ¥0.55 | $0.55 / $3.3 | 1 | 💎gemini-official (官转) | gemini-flash-lite-latest |
-| 37 | `xn--15q04w3tg4kio0a.com` | ¥0.55 | $0.55 / $3.3 | 1 | 💎gemini-official (官转) | gemini-flash-lite-latest |
-| 38 | `nexaxis.ai` | ¥0.6 | $0.6 / $5 | 1 | Gemini | gemini-flash-lite-latest |
-| 39 | `nxaiapp.com` | ¥0.6132 | $0.084 / $0.336 | 7.3 | gemini_02 | gemini-flash-lite-latest-thinking |
-| 40 | `api.novaris.com.cn` | ¥0.625 | $0.625 / $3.75 | 1 | Gemini 官转 | gemini-flash-lite-latest |
-| 41 | `claude360.xyz` | ¥0.625 | $0.625 / $3.75 | 1 | Gemini-Vertex (GCP) | gemini-flash-lite-latest |
-| 42 | `pianyitoken.com` | ¥0.6424 | $0.088 / $0.352 | 7.3 | deep官key | gemini-flash-lite-latest |
-| 43 | `tiantianai.pro` | ¥0.7 | $0.7 / $2.1 | 1 | default | gemini-flash-lite-latest |
-| 44 | `api.apib.ai` | ¥0.7 | $0.1 / $0.4 | 7 | - | gemini-flash-lite-latest |
-| 45 | `api.ysaikeji.cn` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | gemini-flash-lite-latest |
-| 46 | `gemini.ysaikeji.cn` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | gemini-flash-lite-latest |
-| 47 | `api.34ku.com` | ¥0.78 | $0.78 / $3.12 | 1 | default | gemini-flash-lite-latest |
-| 48 | `abc.cykjzz.cn` | ¥1.095 | $0.15 / $0.6 | 7.3 | gemini官转 | gemini-flash-lite-latest |
-| 49 | `hub.yzcld.com` | ¥1.095 | $0.15 / $0.6 | 7.3 | Gemini-GCP | gemini-flash-lite-latest |
-| 50 | `api.4xapi.com` | ¥1.277 | $0.175 / $1.05 | 7.3 | gemini-官转 | gemini-flash-lite-latest |
+| 25 | `infistar.ai` | ¥0.3 | $0.3 / $2.5 | 1 | supply-d9e5fbce75b4354ee18e9535 | gemini-flash-lite-latest |
+| 26 | `modelsell.com` | ¥0.34 | $0.05 / $0.2 | 6.8 | Google AI Studio | gemini-flash-lite-latest |
+| 27 | `new.foxi-api.cn` | ¥0.36 | $0.36 / $1.44 | 1 | 官转gemini | gemini-flash-lite-latest |
+| 28 | `www.hohoapi.com` | ¥0.39 | $0.13 / $0.52 | 3 | default | gemini-flash-lite-latest |
+| 29 | `beehears.com` | ¥0.4 | $0.4 / $2.4 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-lite-latest |
+| 30 | `new.xinjianya.top` | ¥0.4 | $0.4 / $1.6 | 1 | default | gemini-flash-lite |
+| 31 | `ucenter.beehears.com` | ¥0.4 | $0.4 / $2.4 | 1 | 🐱 Gemini AiStudio/Vertex Mix (GCP) | gemini-flash-lite-latest |
+| 32 | `api.qiqiai.top` | ¥0.5 | $0.25 / $1.5 | 2 | default | gemini-flash-lite-latest |
+| 33 | `hk.moleapi.com` | ¥0.544 | $0.08 / $0.32 | 6.8 | discount | gemini-flash-lite-latest |
+| 34 | `ai2.qiqiai.top` | ¥0.5475 | $0.075 / $0.3 | 7.3 | gemini画图 | gemini-flash-lite-latest |
+| 35 | `botcf.com` | ¥0.55 | $0.55 / $3.3 | 1 | 💎gemini-official (官转) | gemini-flash-lite-latest |
+| 36 | `xn--15q04w3tg4kio0a.com` | ¥0.55 | $0.55 / $3.3 | 1 | 💎gemini-official (官转) | gemini-flash-lite-latest |
+| 37 | `nexaxis.ai` | ¥0.6 | $0.6 / $5 | 1 | Gemini | gemini-flash-lite-latest |
+| 38 | `nxaiapp.com` | ¥0.6132 | $0.084 / $0.336 | 7.3 | gemini_02 | gemini-flash-lite-latest-thinking |
+| 39 | `api.novaris.com.cn` | ¥0.625 | $0.625 / $3.75 | 1 | Gemini 官转 | gemini-flash-lite-latest |
+| 40 | `claude360.xyz` | ¥0.625 | $0.625 / $3.75 | 1 | Gemini-Vertex (GCP) | gemini-flash-lite-latest |
+| 41 | `pianyitoken.com` | ¥0.6424 | $0.088 / $0.352 | 7.3 | deep官key | gemini-flash-lite-latest |
+| 42 | `tiantianai.pro` | ¥0.7 | $0.7 / $2.1 | 1 | default | gemini-flash-lite-latest |
+| 43 | `api.apib.ai` | ¥0.7 | $0.1 / $0.4 | 7 | - | gemini-flash-lite-latest |
+| 44 | `api.ysaikeji.cn` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | gemini-flash-lite-latest |
+| 45 | `gemini.ysaikeji.cn` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | gemini-flash-lite-latest |
+| 46 | `api.34ku.com` | ¥0.78 | $0.78 / $3.12 | 1 | default | gemini-flash-lite-latest |
+| 47 | `abc.cykjzz.cn` | ¥1.095 | $0.15 / $0.6 | 7.3 | gemini官转 | gemini-flash-lite-latest |
+| 48 | `hub.yzcld.com` | ¥1.095 | $0.15 / $0.6 | 7.3 | Gemini-GCP | gemini-flash-lite-latest |
+| 49 | `api.4xapi.com` | ¥1.277 | $0.175 / $1.05 | 7.3 | gemini-官转 | gemini-flash-lite-latest |
+| 50 | `getgoapi.com` | ¥1.44 | $0.2 / $1.2 | 7.2 | default | gemini-flash-lite-latest |
 
-> 另有 16 站未列出。
+> 另有 15 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # deepseek-v3.2
 
-> 328 站提供 · 正常价 240 站 · 名义中位价 **$1.286**/1M 输入 · 实付中位价 **¥1.607**/1M 输入（165 站公开充值价） · 推算，未对账
+> 329 站提供 · 正常价 241 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥1.607**/1M 输入（166 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `laysoai.com` | ¥0.7537 | $0.75374 / $1.13061 | 1 | DeepSeek-2 | deepseek-v3.2 |
 | 42 | `kelaiapi.cc` | ¥0.8 | $0.8 / $1.2 | 1 | vip_ch | deepseek-v3.2 |
 | 43 | `zen-ai.top` | ¥0.8 | $0.8 / $1.2 | 1 | 开源 | deepseek-v3.2 |
-| 44 | `mgrouter.com` | ¥0.9044 | $0.133 / $0.222 | 6.8 | DeepSeek-v3.2-原厂稳定版-5折 | deepseek-v3.2 |
-| 45 | `deeptranx.apiqik.com` | ¥0.923 | $0.923 / $1.385 | 1 | default | deepseek-v3.2-251201 |
-| 46 | `api.zhengmi.org` | ¥0.9454 | $0.1295 / $0.21 | 7.3 | 国模分组 | deepseek-v3.2 |
-| 47 | `api.qiqiai.top` | ¥1 | $0.5 / $0.75 | 2 | 国产模型系列 | deepseek-v3-2-251201 |
-| 48 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.2 |
-| 49 | `api.zyai.online` | ¥1 | $1 / $1.5 | 1 | mini | deepseek-v3.2 |
-| 50 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | vip | deepseek-v3.2-think |
+| 44 | `venustoria.com` | ¥0.9 | $0.9 / $1.35 | 1 | cn-cloud | deepseek-v3.2 |
+| 45 | `mgrouter.com` | ¥0.9044 | $0.133 / $0.222 | 6.8 | DeepSeek-v3.2-原厂稳定版-5折 | deepseek-v3.2 |
+| 46 | `deeptranx.apiqik.com` | ¥0.923 | $0.923 / $1.385 | 1 | default | deepseek-v3.2-251201 |
+| 47 | `api.zhengmi.org` | ¥0.9454 | $0.1295 / $0.21 | 7.3 | 国模分组 | deepseek-v3.2 |
+| 48 | `api.qiqiai.top` | ¥1 | $0.5 / $0.75 | 2 | 国产模型系列 | deepseek-v3-2-251201 |
+| 49 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.2 |
+| 50 | `api.zyai.online` | ¥1 | $1 / $1.5 | 1 | mini | deepseek-v3.2 |
 
-> 另有 115 站未列出。
+> 另有 116 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

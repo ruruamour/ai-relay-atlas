@@ -1,6 +1,6 @@
 # gpt-6.1-terra
 
-> 1308 站提供 · 正常价 537 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.4918**/1M 输入（367 站公开充值价） · 推算，未对账
+> 1308 站提供 · 正常价 537 站 · 名义中位价 **$0.22**/1M 输入 · 实付中位价 **¥0.4914**/1M 输入（367 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,10 +56,10 @@
 | 44 | `new2.ailjf.cc` | ¥0.1 | $0.1 / $0.5 | 1 | Codex-Cheap | gpt-6.1-terra |
 | 45 | `pdhlzy.com` | ¥0.1 | $0.1 / $0.5 | 1 | GPT-plus | gpt-6.1-terra |
 | 46 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.5 | 1 | 🆙 GPT - Codex | gpt-6.1-terra |
-| 47 | `api.yisama.asia` | ¥0.12 | $0.12 / $0.6 | 1 | 稳定gpt_plus | gpt-6.1-terra |
-| 48 | `console.lqapi.xyz` | ¥0.12 | $0.12 / $0.6 | 1 | ChatGPT | gpt-6.1-terra |
-| 49 | `liliapi.siphot.com` | ¥0.12 | $0.12 / $0.6 | 1 | gpt pro企业 (官转) | gpt-6.1-terra |
-| 50 | `ent.yzcld.com` | ¥0.1263 | $0.125 / $0.625 | 1.01 | ChatGPT-Plus | gpt-6.1-terra |
+| 47 | `venustoria.com` | ¥0.1 | $0.1 / $0.5 | 1 | gpt-team-pro | gpt-6.1-terra |
+| 48 | `api.yisama.asia` | ¥0.12 | $0.12 / $0.6 | 1 | 稳定gpt_plus | gpt-6.1-terra |
+| 49 | `console.lqapi.xyz` | ¥0.12 | $0.12 / $0.6 | 1 | ChatGPT | gpt-6.1-terra |
+| 50 | `liliapi.siphot.com` | ¥0.12 | $0.12 / $0.6 | 1 | gpt pro企业 (官转) | gpt-6.1-terra |
 
 > 另有 317 站未列出。
 

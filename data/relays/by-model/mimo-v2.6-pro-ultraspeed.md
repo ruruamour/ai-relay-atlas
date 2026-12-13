@@ -1,6 +1,6 @@
 # mimo-v2.6-pro-ultraspeed
 
-> 42 站提供 · 正常价 23 站 · 名义中位价 **$24**/1M 输入 · 实付中位价 **¥30**/1M 输入（19 站公开充值价） · 推算，未对账
+> 41 站提供 · 正常价 22 站 · 名义中位价 **$18**/1M 输入 · 实付中位价 **¥30**/1M 输入（18 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,16 +19,15 @@
 | 7 | `ai.mowen.vip` | ¥29.08 | $4.35 / $8.7 | 6.68494 | default | mimo-v2.6-pro-ultraspeed |
 | 8 | `ai.amaxsmp.com` | ¥30 | $30 / $60 | 1 | 原厂直供 | mimo-v2.6-pro-ultraspeed |
 | 9 | `cn.gptapi.asia` | ¥30 | $30 / $60 | 1 | enterprise (官转) | mimo-v2.6-pro-ultraspeed |
-| 10 | `coneverse.com` | ¥30 | $30 / $60 | 1 | mimo-official (官转) | mimo-v2.6-pro-ultraspeed |
-| 11 | `infistar.ai` | ¥30 | $30 / $60 | 1 | mimo-official (官转) | mimo-v2.6-pro-ultraspeed |
-| 12 | `yutoapi.com` | ¥30 | $30 / $60 | 1 | enterprise (官转) | mimo-v2.6-pro-ultraspeed |
-| 13 | `api.tokenrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
-| 14 | `crazyrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | mimo-v2.6-pro-ultraspeed |
-| 15 | `emoxia.meta-api.vip` | ¥45 | $150 / $300 | 0.3 | vip | mimo-v2.6-pro-ultraspeed |
-| 16 | `www.yibuapi.cn` | ¥45 | $30 / $60 | 1.5 | default | mimo-v2.6-pro-ultraspeed |
-| 17 | `yibuapi.cn` | ¥45 | $30 / $60 | 1.5 | default | mimo-v2.6-pro-ultraspeed |
-| 18 | `api.tacklekey.com` | ¥48.85 | $6.69231 / $13.3846 | 7.3 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
-| 19 | `hopeai.vip` | ¥219 | $30 / $30 | 7.3 | 国产模型 | mimo-v2.6-pro-ultraspeed |
+| 10 | `infistar.ai` | ¥30 | $30 / $60 | 1 | mimo-official (官转) | mimo-v2.6-pro-ultraspeed |
+| 11 | `yutoapi.com` | ¥30 | $30 / $60 | 1 | enterprise (官转) | mimo-v2.6-pro-ultraspeed |
+| 12 | `api.tokenrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
+| 13 | `crazyrouter.com` | ¥30.45 | $4.35 / $8.7 | 7 | default | mimo-v2.6-pro-ultraspeed |
+| 14 | `emoxia.meta-api.vip` | ¥45 | $150 / $300 | 0.3 | vip | mimo-v2.6-pro-ultraspeed |
+| 15 | `www.yibuapi.cn` | ¥45 | $30 / $60 | 1.5 | default | mimo-v2.6-pro-ultraspeed |
+| 16 | `yibuapi.cn` | ¥45 | $30 / $60 | 1.5 | default | mimo-v2.6-pro-ultraspeed |
+| 17 | `api.tacklekey.com` | ¥48.85 | $6.69231 / $13.3846 | 7.3 | default | xiaomi/mimo-v2.6-pro-ultraspeed |
+| 18 | `hopeai.vip` | ¥219 | $30 / $30 | 7.3 | 国产模型 | mimo-v2.6-pro-ultraspeed |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

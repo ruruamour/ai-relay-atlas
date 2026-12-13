@@ -1,6 +1,6 @@
 # qwen3.6-27b
 
-> 192 站提供 · 正常价 166 站 · 名义中位价 **$0.9675**/1M 输入 · 实付中位价 **¥3.626**/1M 输入（112 站公开充值价） · 推算，未对账
+> 191 站提供 · 正常价 165 站 · 名义中位价 **$0.945**/1M 输入 · 实付中位价 **¥3.641**/1M 输入（111 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -35,33 +35,33 @@
 | 23 | `api.apiyi.com` | ¥2.94 | $0.42 / $2.52 | 7 | default | qwen3.6-27b |
 | 24 | `api.laozhang.ai` | ¥3 | $0.428571 / $2.57143 | 7 | default | qwen3.6-27b |
 | 25 | `api.yuboar.com` | ¥3 | $3 / $18 | 1 | domestic | qwen3.6-27b |
-| 26 | `coneverse.com` | ¥3 | $3 / $18 | 1 | qwen-official (官转) | qwen3.6-27b |
-| 27 | `infistar.ai` | ¥3 | $3 / $18 | 1 | qwen-official (官转) | qwen3.6-27b |
-| 28 | `new.foxi-api.cn` | ¥3 | $3 / $18 | 1 | default | qwen3.6-27b |
-| 29 | `api.openlux.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 30 | `api.relayrouter.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 31 | `openlux.zhongzhuan.chat` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 32 | `zgc.apihy.com` | ¥3.139 | $0.43 / $2.61 | 7.3 | default | qwen3.6-27b |
-| 33 | `4zapi.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 34 | `aiopus.top` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 35 | `aipipe.site` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 36 | `api.anthropicricardo.club` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 37 | `api.modelyard.cc` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 38 | `api.tidewhisper-ai.xyz` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 39 | `apistudio.vip` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 40 | `dawnnode.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 41 | `tiantoken.cn` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 42 | `token.kkdmx.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 43 | `www.vectronode.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 44 | `www.xiaoruiera.top` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 45 | `ai.kalehui.cn` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
-| 46 | `gzxbykj.com` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
-| 47 | `vortexapi.cn` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
-| 48 | `aiapi.world` | ¥3.341 | $0.4913 / $3.19345 | 6.8 | cmodels | qwen3.6-27b |
-| 49 | `yunwu.org` | ¥3.371 | $0.504 / $3.024 | 6.68752 | Alibaba-2 | qwen3.6-27b |
-| 50 | `api.antmoo.cc` | ¥3.461 | $0.5175 / $3.105 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 26 | `infistar.ai` | ¥3 | $3 / $18 | 1 | qwen-official (官转) | qwen3.6-27b |
+| 27 | `new.foxi-api.cn` | ¥3 | $3 / $18 | 1 | default | qwen3.6-27b |
+| 28 | `api.openlux.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 29 | `api.relayrouter.ai` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 30 | `openlux.zhongzhuan.chat` | ¥3.009 | $0.45 / $2.7 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 31 | `zgc.apihy.com` | ¥3.139 | $0.43 / $2.61 | 7.3 | default | qwen3.6-27b |
+| 32 | `4zapi.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 33 | `aiopus.top` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 34 | `aipipe.site` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 35 | `api.anthropicricardo.club` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 36 | `api.modelyard.cc` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 37 | `api.tidewhisper-ai.xyz` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 38 | `apistudio.vip` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 39 | `dawnnode.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 40 | `tiantoken.cn` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 41 | `token.kkdmx.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 42 | `www.vectronode.com` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 43 | `www.xiaoruiera.top` | ¥3.31 | $0.495 / $2.97 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 44 | `ai.kalehui.cn` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
+| 45 | `gzxbykj.com` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
+| 46 | `vortexapi.cn` | ¥3.311 | $0.495 / $2.97 | 6.68934 | Alibaba-2 | qwen3.6-27b |
+| 47 | `aiapi.world` | ¥3.341 | $0.4913 / $3.19345 | 6.8 | cmodels | qwen3.6-27b |
+| 48 | `yunwu.org` | ¥3.371 | $0.504 / $3.024 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 49 | `api.antmoo.cc` | ¥3.461 | $0.5175 / $3.105 | 6.68752 | Alibaba-2 | qwen3.6-27b |
+| 50 | `v2.cloudmist.cloud` | ¥3.461 | $0.5175 / $3.105 | 6.68752 | Alibaba-2 | qwen3.6-27b |
 
-> 另有 62 站未列出。
+> 另有 61 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

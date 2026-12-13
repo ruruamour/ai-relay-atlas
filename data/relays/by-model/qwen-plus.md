@@ -1,6 +1,6 @@
 # qwen-plus
 
-> 234 站提供 · 正常价 210 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥1.685**/1M 输入（157 站公开充值价） · 推算，未对账
+> 233 站提供 · 正常价 209 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥1.688**/1M 输入（156 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -41,27 +41,27 @@
 | 29 | `api.solov.cc` | ¥0.8 | $0.8 / $8 | 1 | Qwen-通义千问 | qwen-plus |
 | 30 | `api.xgapi.top` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
 | 31 | `azapi.com.cn` | ¥0.8 | $0.8 / $8 | 1 | default | qwen-plus |
-| 32 | `coneverse.com` | ¥0.8 | $0.8 / $2 | 1 | qwen-official (官转) | qwen-plus |
-| 33 | `infistar.ai` | ¥0.8 | $0.8 / $2 | 1 | qwen-official (官转) | qwen-plus |
-| 34 | `keypool.space` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
-| 35 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | qwen-plus |
-| 36 | `new.foxi-api.cn` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus-2025-12-01 |
-| 37 | `onetoken.one` | ¥0.8 | $0.8 / $2 | 1 | 官方原生通道 (官转) | qwen-plus |
-| 38 | `xiaoma.best` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
-| 39 | `xinsuanai.com` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
-| 40 | `api.laozhang.ai` | ¥0.8 | $0.114286 / $0.285715 | 7 | default | qwen-plus |
-| 41 | `tokensmind.ai` | ¥0.803 | $0.11 / $0.27 | 7.3 | default | qwen-plus |
-| 42 | `api.pezayo.com` | ¥0.8342 | $0.11428 / $0.285203 | 7.3 | default | qwen-plus |
-| 43 | `www.tokenage.ai` | ¥0.8382 | $0.114827 / $0.287066 | 7.3 | vip | qwen-plus |
-| 44 | `mb.dmxapi.cn` | ¥0.85 | $0.17 / $0.425 | 5 | default | qwen-plus |
-| 45 | `ssvip.dmxapi.com` | ¥0.876 | $0.12 / $0.3 | 7.3 | vip | qwen-plus-2025-01-25 |
-| 46 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | default | qwen-plus |
-| 47 | `api.34ku.com` | ¥1.04 | $1.04 / $2.6 | 1 | default | qwen-plus |
-| 48 | `runapi.co` | ¥1.08 | $0.16 / $0.4 | 6.75 | default | qwen-plus |
-| 49 | `www.hohoapi.com` | ¥1.248 | $0.416 / $1.04 | 3 | qwen | qwen-plus |
-| 50 | `linksapi.cn` | ¥1.308 | $1.63455 / $12 | 0.8 | 阿里云国产大模型（Qwen） | qwen-plus |
+| 32 | `infistar.ai` | ¥0.8 | $0.8 / $2 | 1 | qwen-official (官转) | qwen-plus |
+| 33 | `keypool.space` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
+| 34 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | qwen-plus |
+| 35 | `new.foxi-api.cn` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus-2025-12-01 |
+| 36 | `onetoken.one` | ¥0.8 | $0.8 / $2 | 1 | 官方原生通道 (官转) | qwen-plus |
+| 37 | `xiaoma.best` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
+| 38 | `xinsuanai.com` | ¥0.8 | $0.8 / $2 | 1 | default | qwen-plus |
+| 39 | `api.laozhang.ai` | ¥0.8 | $0.114286 / $0.285715 | 7 | default | qwen-plus |
+| 40 | `tokensmind.ai` | ¥0.803 | $0.11 / $0.27 | 7.3 | default | qwen-plus |
+| 41 | `api.pezayo.com` | ¥0.8342 | $0.11428 / $0.285203 | 7.3 | default | qwen-plus |
+| 42 | `www.tokenage.ai` | ¥0.8382 | $0.114827 / $0.287066 | 7.3 | vip | qwen-plus |
+| 43 | `mb.dmxapi.cn` | ¥0.85 | $0.17 / $0.425 | 5 | default | qwen-plus |
+| 44 | `ssvip.dmxapi.com` | ¥0.876 | $0.12 / $0.3 | 7.3 | vip | qwen-plus-2025-01-25 |
+| 45 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | default | qwen-plus |
+| 46 | `api.34ku.com` | ¥1.04 | $1.04 / $2.6 | 1 | default | qwen-plus |
+| 47 | `runapi.co` | ¥1.08 | $0.16 / $0.4 | 6.75 | default | qwen-plus |
+| 48 | `www.hohoapi.com` | ¥1.248 | $0.416 / $1.04 | 3 | qwen | qwen-plus |
+| 49 | `linksapi.cn` | ¥1.308 | $1.63455 / $12 | 0.8 | 阿里云国产大模型（Qwen） | qwen-plus |
+| 50 | `api.openlux.ai` | ¥1.338 | $0.2 / $0.6 | 6.68752 | Alibaba-1 | qwen-plus |
 
-> 另有 107 站未列出。
+> 另有 106 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

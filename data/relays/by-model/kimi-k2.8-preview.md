@@ -1,6 +1,6 @@
 # kimi-k2.8-preview
 
-> 109 站提供 · 正常价 52 站 · 名义中位价 **$0.8925**/1M 输入 · 实付中位价 **¥1.105**/1M 输入（28 站公开充值价） · 推算，未对账
+> 110 站提供 · 正常价 53 站 · 名义中位价 **$0.91**/1M 输入 · 实付中位价 **¥1.04**/1M 输入（29 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,21 +23,22 @@
 | 11 | `cc.yzzt.top` | ¥0.7 | $0.7 / $2.7 | 1 | 国产模型 | kimi-k2.8-preview |
 | 12 | `tokens1688.cn` | ¥0.95 | $0.95 / $4 | 1 | default | kimi-k2.8-preview |
 | 13 | `fishxcode.com` | ¥0.975 | $0.975 / $4.05 | 1 | tencent-china | kimi-k2.8-preview |
-| 14 | `ai.hebox.net` | ¥1.04 | $0.1425 / $0.1425 | 7.3 | 订阅_专属 | kimi-k2.8-preview |
-| 15 | `api.tokenbits.net` | ¥1.17 | $1.17 / $4.86 | 1 | kimi | kimi-k2.8-preview |
-| 16 | `token123.cfd` | ¥1.825 | $0.25 / $1 | 7.3 | 国模分组 | kimi-k2.8-preview |
-| 17 | `newapi.prorisehub.com` | ¥1.95 | $1.95 / $8.1 | 1 | kimi-claw-中转 | kimi-k2.8-preview |
-| 18 | `api9.bjhuiqu.net` | ¥2 | $2 / $2 | 1 | 国模特供 | kimi-k2.8-preview |
-| 19 | `www.nexotoken.net` | ¥2.6 | $2.6 / $10.8 | 1 | 综合破甲分组 | kimi-k2.8-preview |
-| 20 | `api.bjhuiqu.net` | ¥3 | $3 / $15 | 1 | 6.2-国产模型 | kimi-k2.8-preview |
-| 21 | `ai.dorimi.cn` | ¥6.388 | $0.875 / $1.75 | 7.3 | default | Dorimi:kimi-k2.8-preview |
-| 22 | `crazyrouter.com` | ¥6.594 | $0.942029 / $3.91304 | 7 | default | kimi-k2.8-preview |
-| 23 | `apimaster.ai` | ¥7.35 | $1.05 / $4.2 | 7 | default | kimi-k2.8-preview |
-| 24 | `jiujiuapi.com` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
-| 25 | `moeapi.cloud` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
-| 26 | `wrduai.com` | ¥47.45 | $6.5 / $27 | 7.3 | 官转正价 | kimi-k2.8-preview |
-| 27 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 (官转) | kimi-k2.8-preview |
-| 28 | `callxyq.xyz` | ¥220.1 | $30.15 / $121.5 | 7.3 | tokenroter | kimi-k2.8-preview |
+| 14 | `venustoria.com` | ¥0.975 | $0.975 / $4.05 | 1 | cn-self | kimi-k2.8-preview |
+| 15 | `ai.hebox.net` | ¥1.04 | $0.1425 / $0.1425 | 7.3 | 订阅_专属 | kimi-k2.8-preview |
+| 16 | `api.tokenbits.net` | ¥1.17 | $1.17 / $4.86 | 1 | kimi | kimi-k2.8-preview |
+| 17 | `token123.cfd` | ¥1.825 | $0.25 / $1 | 7.3 | 国模分组 | kimi-k2.8-preview |
+| 18 | `newapi.prorisehub.com` | ¥1.95 | $1.95 / $8.1 | 1 | kimi-claw-中转 | kimi-k2.8-preview |
+| 19 | `api9.bjhuiqu.net` | ¥2 | $2 / $2 | 1 | 国模特供 | kimi-k2.8-preview |
+| 20 | `www.nexotoken.net` | ¥2.6 | $2.6 / $10.8 | 1 | 综合破甲分组 | kimi-k2.8-preview |
+| 21 | `api.bjhuiqu.net` | ¥3 | $3 / $15 | 1 | 6.2-国产模型 | kimi-k2.8-preview |
+| 22 | `ai.dorimi.cn` | ¥6.388 | $0.875 / $1.75 | 7.3 | default | Dorimi:kimi-k2.8-preview |
+| 23 | `crazyrouter.com` | ¥6.594 | $0.942029 / $3.91304 | 7 | default | kimi-k2.8-preview |
+| 24 | `apimaster.ai` | ¥7.35 | $1.05 / $4.2 | 7 | default | kimi-k2.8-preview |
+| 25 | `jiujiuapi.com` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
+| 26 | `moeapi.cloud` | ¥7.8 | $7.8 / $32.4 | 1 | Kimi | kimi-k2.8-preview |
+| 27 | `wrduai.com` | ¥47.45 | $6.5 / $27 | 7.3 | 官转正价 | kimi-k2.8-preview |
+| 28 | `api.zhengmi.org` | ¥52.56 | $7.2 / $28.8 | 7.3 | 国模官渠 (官转) | kimi-k2.8-preview |
+| 29 | `callxyq.xyz` | ¥220.1 | $30.15 / $121.5 | 7.3 | tokenroter | kimi-k2.8-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

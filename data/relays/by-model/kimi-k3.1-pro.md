@@ -53,13 +53,13 @@
 | 41 | `api.strong-api.top` | ¥1.69 | $1.69 / $8.84 | 1 | 国产模型【GLM、MiniMax、Kimi】 | kimi-k3.1-pro |
 | 42 | `laysoai.com` | ¥1.7 | $1.7 / $8.5 | 1 | kimi-1 | kimi-k3.1-pro |
 | 43 | `tokenwenwen.com` | ¥1.8 | $1.8 / $9 | 1 | Kimi | kimi-k3.1-pro |
-| 44 | `coneverse.com` | ¥1.945 | $1.94469 / $10.1722 | 1 | supply-1b019e47bfc4fd58367db24b | kimi-k3.1-pro |
-| 45 | `infistar.ai` | ¥1.945 | $1.94469 / $10.1722 | 1 | supply-1b019e47bfc4fd58367db24b | kimi-k3.1-pro |
-| 46 | `1.cnmz.de` | ¥1.95 | $1.95 / $10.2 | 1 | 国模精品极致速度分组 | kimi-k3.1-pro |
-| 47 | `api.886365.xyz` | ¥1.95 | $1.95 / $10.2 | 1 | 国模C6 | kimi-k3.1-pro |
-| 48 | `cgapi.top` | ¥1.95 | $1.95 / $10.2 | 1 | 国产模型 | kimi-k3.1-pro |
-| 49 | `dragon3api.com` | ¥1.95 | $1.95 / $10.2 | 1 | 国模 | kimi-k3.1-pro |
-| 50 | `fluxapi.vip` | ¥1.95 | $1.95 / $10.2 | 1 | Kimi-k3 0.15x | kimi-k3.1-pro |
+| 44 | `infistar.ai` | ¥1.945 | $1.94469 / $10.1722 | 1 | supply-1b019e47bfc4fd58367db24b | kimi-k3.1-pro |
+| 45 | `1.cnmz.de` | ¥1.95 | $1.95 / $10.2 | 1 | 国模精品极致速度分组 | kimi-k3.1-pro |
+| 46 | `api.886365.xyz` | ¥1.95 | $1.95 / $10.2 | 1 | 国模C6 | kimi-k3.1-pro |
+| 47 | `cgapi.top` | ¥1.95 | $1.95 / $10.2 | 1 | 国产模型 | kimi-k3.1-pro |
+| 48 | `dragon3api.com` | ¥1.95 | $1.95 / $10.2 | 1 | 国模 | kimi-k3.1-pro |
+| 49 | `fluxapi.vip` | ¥1.95 | $1.95 / $10.2 | 1 | Kimi-k3 0.15x | kimi-k3.1-pro |
+| 50 | `getezo.com` | ¥1.95 | $1.95 / $10.2 | 1 | 国模精品极致速度分组 | kimi-k3.1-pro |
 
 > 另有 297 站未列出。
 
