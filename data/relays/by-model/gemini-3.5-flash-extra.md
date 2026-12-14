@@ -1,6 +1,6 @@
 # gemini-3.5-flash-extra
 
-> 64 站提供 · 正常价 31 站 · 名义中位价 **$0.5775**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（19 站公开充值价） · 推算，未对账
+> 65 站提供 · 正常价 32 站 · 名义中位价 **$0.55125**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,24 +11,25 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `catapi.catcard.uk` | ¥0.1125 | $0.1125 / $0.5625 | 1 | 【自营按量】Gemini | gemini-3.5-flash-extra-low |
-| 2 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-extra-low |
-| 3 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-extra-low |
-| 4 | `fluxa.camila.qzz.io` | ¥0.4635 | $0.45 / $2.7 | 1.03 | 【按量】gemini ultra | gemini-3.5-flash-extra-low |
-| 5 | `aiapi.cc` | ¥0.525 | $0.525 / $3.15 | 1 | 反重力 | gemini-3.5-flash-extra-low |
-| 6 | `www.tokenbuy.shop` | ¥0.5775 | $0.5775 / $3.465 | 1 | Gemini哈基米 | gemini-3.5-flash-extra-low |
-| 7 | `deepkey.top` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-ultra | gemini-3.5-flash-extra-low |
-| 8 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.9375 | 7.3 | gemini（反重力逆向 ） | gemini-3.5-flash-extra-low |
-| 9 | `lbwcxknb.ccwu.cc` | ¥1.5 | $1.5 / $9 | 1 | default | gemini-3.5-flash-extra-low |
-| 10 | `lbwcxknb.vip` | ¥1.5 | $1.5 / $9 | 1 | default | gemini-3.5-flash-extra-low |
-| 11 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.5-flash-extra-low |
-| 12 | `apipaths.com` | ¥2.3 | $2.3 / $11.5 | 1 | gemini-官转 | gemini-3.5-flash-extra-low |
-| 13 | `otoken.pro` | ¥3 | $3 / $12 | 1 | default | gemini-3.5-flash-extra-low |
-| 14 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3.5-flash-extra-low |
-| 15 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3.5-flash-extra-low |
-| 16 | `api.zhengmi.org` | ¥10.95 | $1.5 / $9 | 7.3 | Gemini-逆-openai | gemini-3.5-flash-extra-low |
-| 17 | `zz.xcwang.cn` | ¥10.95 | $1.5 / $0.5 | 7.3 | Antigravity (逆向) | gemini-3.5-flash-extra-low |
-| 18 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.5-flash-extra-low |
-| 19 | `aizhongzhuan.com` | ¥21.9 | $3 / $27 | 7.3 | 反重力Gemini | gemini-3.5-flash-extra-low |
+| 2 | `menghuan.si` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini 混1 | gemini-3.5-flash-extra-low |
+| 3 | `api.yuaiapi.com` | ¥0.375 | $0.375 / $2.25 | 1 | Gemini | gemini-3.5-flash-extra-low |
+| 4 | `ai.bytonsec.com` | ¥0.45 | $0.45 / $2.7 | 1 | gemini | gemini-3.5-flash-extra-low |
+| 5 | `fluxa.camila.qzz.io` | ¥0.4635 | $0.45 / $2.7 | 1.03 | 【按量】gemini ultra | gemini-3.5-flash-extra-low |
+| 6 | `aiapi.cc` | ¥0.525 | $0.525 / $3.15 | 1 | 反重力 | gemini-3.5-flash-extra-low |
+| 7 | `www.tokenbuy.shop` | ¥0.5775 | $0.5775 / $3.465 | 1 | Gemini哈基米 | gemini-3.5-flash-extra-low |
+| 8 | `deepkey.top` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-ultra | gemini-3.5-flash-extra-low |
+| 9 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.9375 | 7.3 | gemini（反重力逆向 ） | gemini-3.5-flash-extra-low |
+| 10 | `lbwcxknb.ccwu.cc` | ¥1.5 | $1.5 / $9 | 1 | default | gemini-3.5-flash-extra-low |
+| 11 | `lbwcxknb.vip` | ¥1.5 | $1.5 / $9 | 1 | default | gemini-3.5-flash-extra-low |
+| 12 | `ai.mowen.vip` | ¥1.905 | $0.285 / $1.71 | 6.68494 | default | gemini-3.5-flash-extra-low |
+| 13 | `apipaths.com` | ¥2.3 | $2.3 / $11.5 | 1 | gemini-官转 | gemini-3.5-flash-extra-low |
+| 14 | `otoken.pro` | ¥3 | $3 / $12 | 1 | default | gemini-3.5-flash-extra-low |
+| 15 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3.5-flash-extra-low |
+| 16 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3.5-flash-extra-low |
+| 17 | `api.zhengmi.org` | ¥10.95 | $1.5 / $9 | 7.3 | Gemini-逆-openai | gemini-3.5-flash-extra-low |
+| 18 | `zz.xcwang.cn` | ¥10.95 | $1.5 / $0.5 | 7.3 | Antigravity (逆向) | gemini-3.5-flash-extra-low |
+| 19 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.5-flash-extra-low |
+| 20 | `aizhongzhuan.com` | ¥21.9 | $3 / $27 | 7.3 | 反重力Gemini | gemini-3.5-flash-extra-low |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # qwen3.8-max
 
-> 827 站提供 · 正常价 633 站 · 名义中位价 **$3.52**/1M 输入 · 实付中位价 **¥7.008**/1M 输入（473 站公开充值价） · 推算，未对账
+> 828 站提供 · 正常价 634 站 · 名义中位价 **$3.515**/1M 输入 · 实付中位价 **¥7.008**/1M 输入（474 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -38,30 +38,30 @@
 | 26 | `ai.furry.vg` | ¥1.08 | $1.08 / $3.24 | 1 | default | qwen3.8-max |
 | 27 | `api.qfgapi.com` | ¥1.2 | $1.2 / $3.6 | 1 | China | qwen3.8-max |
 | 28 | `cpa057.meta-api.vip` | ¥1.2 | $1.2 / $3.6 | 1 | 5.1-国模跑量 | qwen3.8-max |
-| 29 | `tokeasy.ai` | ¥1.2 | $1.2 / $3.6 | 1 | default | qwen3.8-max |
-| 30 | `xixi.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | site_34~506a15bbe535926d | qwen3.8-max |
-| 31 | `cn.gptapi.asia` | ¥1.344 | $1.344 / $4.032 | 1 | default | qwen3.8-max |
-| 32 | `yutoapi.com` | ¥1.344 | $1.344 / $4.032 | 1 | default | qwen3.8-max |
-| 33 | `gpt777.top` | ¥1.363 | $1.3632 / $4.0896 | 1 | opensource | qwen3.8-max-0902 |
-| 34 | `laysoai.com` | ¥1.4 | $1.4 / $4.2 | 1 | Alibaba-1 | qwen3.8-max-0902 |
-| 35 | `rockapi.ai` | ¥1.4 | $1.4 / $4.2 | 1 | 0.7x | qwen3.8-max |
-| 36 | `bettertoken.ai` | ¥1.44 | $1.44 / $4.32 | 1 | Qwen | qwen3.8-max |
-| 37 | `cf.modelflare.dev` | ¥1.446 | $1.44578 / $4.33735 | 1 | qwen-stable | qwen3.8-max |
-| 38 | `crowllm.com` | ¥1.49 | $1.49 / $3.39 | 1 | pro | qwen3.8-max |
-| 39 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | qwen-3-8-max |
-| 40 | `api.lyjxka.top` | ¥1.5 | $1.5 / $4.5 | 1 | vip | qwen3.8-max |
-| 41 | `ocean-way.top` | ¥1.54 | $1.54 / $4.631 | 1 | 国模全家桶 | qwen3.8-max |
-| 42 | `555codex.xyz` | ¥1.56 | $1.56 / $4.68 | 1 | 国产模型 | qwen3.8-max |
-| 43 | `api.aoenan.com` | ¥1.56 | $1.56 / $4.68 | 1 | 国模合集分组 | qwen3.8-max |
-| 44 | `api.dogrouter.ai` | ¥1.6 | $1.6 / $4.8 | 1 | default | qwen3.8-max |
-| 45 | `api.tokenfreeperday.com` | ¥1.6 | $1.6 / $4.8 | 1 | ALL | qwen3.8-max |
-| 46 | `fishxcode.cyou` | ¥1.6 | $1.6 / $4.8 | 1 | china | qwen3.8-max |
-| 47 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-max |
-| 48 | `routerra.ai` | ¥1.677 | $1.6765 / $5.0295 | 1 | default | qwen3.8-max |
-| 49 | `apiflux.ai` | ¥1.7 | $1.7 / $5.1 | 1 | default | qwen3.8-max |
-| 50 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.8-max |
+| 29 | `menghuan.si` | ¥1.2 | $1.2 / $3.6 | 1 | 国模大杂烩 | Qwen3.8-Max |
+| 30 | `tokeasy.ai` | ¥1.2 | $1.2 / $3.6 | 1 | default | qwen3.8-max |
+| 31 | `xixi.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | site_34~506a15bbe535926d | qwen3.8-max |
+| 32 | `cn.gptapi.asia` | ¥1.344 | $1.344 / $4.032 | 1 | default | qwen3.8-max |
+| 33 | `yutoapi.com` | ¥1.344 | $1.344 / $4.032 | 1 | default | qwen3.8-max |
+| 34 | `gpt777.top` | ¥1.363 | $1.3632 / $4.0896 | 1 | opensource | qwen3.8-max-0902 |
+| 35 | `laysoai.com` | ¥1.4 | $1.4 / $4.2 | 1 | Alibaba-1 | qwen3.8-max-0902 |
+| 36 | `rockapi.ai` | ¥1.4 | $1.4 / $4.2 | 1 | 0.7x | qwen3.8-max |
+| 37 | `bettertoken.ai` | ¥1.44 | $1.44 / $4.32 | 1 | Qwen | qwen3.8-max |
+| 38 | `cf.modelflare.dev` | ¥1.446 | $1.44578 / $4.33735 | 1 | qwen-stable | qwen3.8-max |
+| 39 | `crowllm.com` | ¥1.49 | $1.49 / $3.39 | 1 | pro | qwen3.8-max |
+| 40 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | qwen-3-8-max |
+| 41 | `api.lyjxka.top` | ¥1.5 | $1.5 / $4.5 | 1 | vip | qwen3.8-max |
+| 42 | `ocean-way.top` | ¥1.54 | $1.54 / $4.631 | 1 | 国模全家桶 | qwen3.8-max |
+| 43 | `555codex.xyz` | ¥1.56 | $1.56 / $4.68 | 1 | 国产模型 | qwen3.8-max |
+| 44 | `api.aoenan.com` | ¥1.56 | $1.56 / $4.68 | 1 | 国模合集分组 | qwen3.8-max |
+| 45 | `api.dogrouter.ai` | ¥1.6 | $1.6 / $4.8 | 1 | default | qwen3.8-max |
+| 46 | `api.tokenfreeperday.com` | ¥1.6 | $1.6 / $4.8 | 1 | ALL | qwen3.8-max |
+| 47 | `fishxcode.cyou` | ¥1.6 | $1.6 / $4.8 | 1 | china | qwen3.8-max |
+| 48 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-max |
+| 49 | `routerra.ai` | ¥1.677 | $1.6765 / $5.0295 | 1 | default | qwen3.8-max |
+| 50 | `apiflux.ai` | ¥1.7 | $1.7 / $5.1 | 1 | default | qwen3.8-max |
 
-> 另有 423 站未列出。
+> 另有 424 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # deepseek-flash
 
-> 416 站提供 · 正常价 226 站 · 名义中位价 **$0.43**/1M 输入 · 实付中位价 **¥1**/1M 输入（128 站公开充值价） · 推算，未对账
+> 417 站提供 · 正常价 227 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（129 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `guaihub.com` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek-officially (官转) | deepseek-flash |
 | 45 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $3.2 | 1 | 🐳 Deepseek | deepseek-flash |
 | 46 | `vsoui.com` | ¥0.8 | $0.8 / $1.8 | 1 | default | deepseek-flash |
-| 47 | `ent.yzcld.com` | ¥0.808 | $0.8 / $3.2 | 1.01 | DeepSeek | deepseek-flash |
-| 48 | `open.xiaojingai.com` | ¥0.8712 | $0.8712 / $3.4848 | 1 | DeepSeek_Balance | deepseek-flash |
-| 49 | `dragon3api.com` | ¥0.9 | $0.9 / $3.6 | 1 | 国模-原厂 | deepseek-flash |
-| 50 | `ai-api.loft.games` | ¥0.9027 | $0.133333 / $0.533333 | 6.77 | default | deepseek-flash |
+| 47 | `www.gptapis.xyz` | ¥0.8 | $0.8 / $3.2 | 1 | deepseek官key | deepseek-flash |
+| 48 | `ent.yzcld.com` | ¥0.808 | $0.8 / $3.2 | 1.01 | DeepSeek | deepseek-flash |
+| 49 | `open.xiaojingai.com` | ¥0.8712 | $0.8712 / $3.4848 | 1 | DeepSeek_Balance | deepseek-flash |
+| 50 | `dragon3api.com` | ¥0.9 | $0.9 / $3.6 | 1 | 国模-原厂 | deepseek-flash |
 
-> 另有 78 站未列出。
+> 另有 79 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # gemini-3.1-pro-preview
 
-> 1072 站提供 · 正常价 762 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（594 站公开充值价） · 推算，未对账
+> 1073 站提供 · 正常价 763 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（595 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,54 +14,54 @@
 | 2 | `cf-api.o1key.com` | ¥0.3 | $0.3 / - | 1 | - | gemini-3.1-pro-preview |
 | 3 | `cf.modelflare.dev` | ¥0.3 | $0.3 / $1.8 | 1 | gemini-stable | gemini-3.1-pro-preview |
 | 4 | `www.storeapi.one` | ¥0.3 | $0.3 / $1.8 | 1 | AI Studio渠道 | gemini-3.1-pro-preview |
-| 5 | `fluxapi.vip` | ¥0.38 | $0.38 / $2.28 | 1 | Gemini满血反重力 0.19x | gemini-3.1-pro-preview |
-| 6 | `byteclaude.io` | ¥0.4 | $0.4 / $2.4 | 1 | gemeni | gemini-3.1-pro-preview |
-| 7 | `claude.bestswifter.com` | ¥0.4 | $0.4 / $2.4 | 1 | gemini-native | gemini-3.1-pro-preview |
-| 8 | `itkk.cc` | ¥0.4 | $0.4 / $2.4 | 1 | gemini_反重力 | gemini-3.1-pro-preview |
-| 9 | `status.xcode.best` | ¥0.4 | $0.4 / $2.4 | 1 | gemini | gemini-3.1-pro-preview |
-| 10 | `www.aqzzz.com` | ¥0.4 | $0.4 / $2.4 | 1 | Gemini | gemini-3.1-pro-preview |
-| 11 | `www.xpivot.top` | ¥0.4 | $0.4 / $2.4 | 1 | Gemini 反重力 | gemini-3.1-pro-preview |
-| 12 | `yinziapi.top` | ¥0.475 | $0.475 / $2.85 | 1 | 上游3-gemini-反重力 | gemini-3.1-pro-preview |
-| 13 | `api.feng.cx` | ¥0.5 | $0.5 / $3 | 1 | Gemini | gemini-3.1-pro-preview |
-| 14 | `api.guaiyun.cc` | ¥0.5 | $0.5 / $3 | 1 | gemini | gemini-3.1-pro-preview |
-| 15 | `api.liangrekui.com` | ¥0.5 | $0.5 / $3 | 1 | C gemeni-antigravity（反重力） (逆向) | gemini-3.1-pro-preview |
-| 16 | `dragtokens.com` | ¥0.5 | $0.5 / $3 | 1 | Gemini | gemini-3.1-pro-preview |
-| 17 | `mzlone.top` | ¥0.5 | $0.5 / $3 | 1 | claude 混合渠道（1） | gemini-3.1-pro-preview |
-| 18 | `xiaok.lol` | ¥0.5 | $0.5 / $3 | 1 | gemini | gemini-3.1-pro-preview |
-| 19 | `zero.cat` | ¥0.5 | $0.5 / $3 | 1 | 【Gemini】反重力分组 | gemini-3.1-pro-preview |
-| 20 | `ahhilai.top` | ¥0.54 | $0.54 / $3.24 | 1 | Gemini | gemini-3.1-pro-preview |
-| 21 | `cpa057.meta-api.vip` | ¥0.56 | $0.56 / $5.04 | 1 | 4.3-gemini | gemini-3.1-pro-preview |
-| 22 | `www.mttie.com` | ¥0.56 | $0.56 / $3.36 | 1 | 官逆gemini | gemini-3.1-pro-preview |
-| 23 | `xixi.bjhuiqu.net` | ¥0.56 | $0.56 / $5.04 | 1 | site_34~873d0e389a604e7c | gemini-3.1-pro-preview |
-| 24 | `api.celestiai.dev` | ¥0.5724 | $0.54 / $3.24 | 1.06 | gemini | gemini-3.1-pro-preview |
-| 25 | `api.muxllm.com` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini对话模型 | gemini-3.1-pro-preview |
-| 26 | `api.rua.chat` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini-按量 | gemini-3.1-pro-preview |
-| 27 | `api.xiaoyaoxx.cn` | ¥0.6 | $0.6 / $3.6 | 1 | JC geminni | gemini-3.1-pro-preview |
-| 28 | `b.kr777.top` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
-| 29 | `bboluo.com` | ¥0.6 | $0.6 / $3.6 | 1 | default | (反重力量)gemini-3.1-pro-preview |
-| 30 | `botcf.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-pro-preview |
-| 31 | `chrisapivip.com` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-nx | gemini-3.1-pro-preview |
-| 32 | `codexcn.ccwu.cc` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
-| 33 | `console.buycodekey.com` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
-| 34 | `deepkey.top` | ¥0.6 | $0.6 / $3.6 | 1 | gemini | gemini-3.1-pro-preview |
-| 35 | `fast.aifast.top` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
-| 36 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.6 | $0.6 / $3.6 | 1 | 反重力 | gemini-3.1-pro-preview |
-| 37 | `www.shenlanqaq.com` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-aistudio | gemini-3.1-pro-preview |
-| 38 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-pro-preview |
-| 39 | `beiluoxi.top` | ¥0.64 | $0.64 / $3.84 | 1 | Gemini-【反重力】 | gemini-3.1-pro-preview |
-| 40 | `api.ethancode.xyz` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
-| 41 | `api.wynb.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
-| 42 | `fast.unmcode.cc` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini满血不降智 | gemini-3.1-pro-preview |
-| 43 | `hk.apixhm.com` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini | gemini-3.1-pro-preview |
-| 44 | `momoapi.xin` | ¥0.7 | $0.7 / $4.2 | 1 | gemini反重力 | gemini-3.1-pro-preview-low |
-| 45 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $4.2 | 1 | Ant-Gemini | gemini-3.1-pro-preview |
-| 46 | `pay.magic666.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini-nx | gemini-3.1-pro-preview |
-| 47 | `api.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview |
-| 48 | `kitty.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview-low |
-| 49 | `nexa.buycodekey.com` | ¥0.72 | $0.72 / $4.32 | 1 | gemini | gemini-3.1-pro-preview |
-| 50 | `buliangrenai.com` | ¥0.75 | $0.75 / $3 | 1 | gemini-0.60 | gemini-3.1-pro-preview |
+| 5 | `menghuan.si` | ¥0.375 | $0.375 / $1.875 | 1 | Gemini 混2 | gemini-3.1-pro-preview |
+| 6 | `fluxapi.vip` | ¥0.38 | $0.38 / $2.28 | 1 | Gemini满血反重力 0.19x | gemini-3.1-pro-preview |
+| 7 | `byteclaude.io` | ¥0.4 | $0.4 / $2.4 | 1 | gemeni | gemini-3.1-pro-preview |
+| 8 | `claude.bestswifter.com` | ¥0.4 | $0.4 / $2.4 | 1 | gemini-native | gemini-3.1-pro-preview |
+| 9 | `itkk.cc` | ¥0.4 | $0.4 / $2.4 | 1 | gemini_反重力 | gemini-3.1-pro-preview |
+| 10 | `status.xcode.best` | ¥0.4 | $0.4 / $2.4 | 1 | gemini | gemini-3.1-pro-preview |
+| 11 | `www.aqzzz.com` | ¥0.4 | $0.4 / $2.4 | 1 | Gemini | gemini-3.1-pro-preview |
+| 12 | `www.xpivot.top` | ¥0.4 | $0.4 / $2.4 | 1 | Gemini 反重力 | gemini-3.1-pro-preview |
+| 13 | `yinziapi.top` | ¥0.475 | $0.475 / $2.85 | 1 | 上游3-gemini-反重力 | gemini-3.1-pro-preview |
+| 14 | `api.feng.cx` | ¥0.5 | $0.5 / $3 | 1 | Gemini | gemini-3.1-pro-preview |
+| 15 | `api.guaiyun.cc` | ¥0.5 | $0.5 / $3 | 1 | gemini | gemini-3.1-pro-preview |
+| 16 | `api.liangrekui.com` | ¥0.5 | $0.5 / $3 | 1 | C gemeni-antigravity（反重力） (逆向) | gemini-3.1-pro-preview |
+| 17 | `dragtokens.com` | ¥0.5 | $0.5 / $3 | 1 | Gemini | gemini-3.1-pro-preview |
+| 18 | `mzlone.top` | ¥0.5 | $0.5 / $3 | 1 | claude 混合渠道（1） | gemini-3.1-pro-preview |
+| 19 | `xiaok.lol` | ¥0.5 | $0.5 / $3 | 1 | gemini | gemini-3.1-pro-preview |
+| 20 | `zero.cat` | ¥0.5 | $0.5 / $3 | 1 | 【Gemini】反重力分组 | gemini-3.1-pro-preview |
+| 21 | `ahhilai.top` | ¥0.54 | $0.54 / $3.24 | 1 | Gemini | gemini-3.1-pro-preview |
+| 22 | `cpa057.meta-api.vip` | ¥0.56 | $0.56 / $5.04 | 1 | 4.3-gemini | gemini-3.1-pro-preview |
+| 23 | `www.mttie.com` | ¥0.56 | $0.56 / $3.36 | 1 | 官逆gemini | gemini-3.1-pro-preview |
+| 24 | `xixi.bjhuiqu.net` | ¥0.56 | $0.56 / $5.04 | 1 | site_34~873d0e389a604e7c | gemini-3.1-pro-preview |
+| 25 | `api.celestiai.dev` | ¥0.5724 | $0.54 / $3.24 | 1.06 | gemini | gemini-3.1-pro-preview |
+| 26 | `api.muxllm.com` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini对话模型 | gemini-3.1-pro-preview |
+| 27 | `api.rua.chat` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini-按量 | gemini-3.1-pro-preview |
+| 28 | `api.xiaoyaoxx.cn` | ¥0.6 | $0.6 / $3.6 | 1 | JC geminni | gemini-3.1-pro-preview |
+| 29 | `b.kr777.top` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
+| 30 | `bboluo.com` | ¥0.6 | $0.6 / $3.6 | 1 | default | (反重力量)gemini-3.1-pro-preview |
+| 31 | `botcf.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-pro-preview |
+| 32 | `chrisapivip.com` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-nx | gemini-3.1-pro-preview |
+| 33 | `codexcn.ccwu.cc` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
+| 34 | `console.buycodekey.com` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
+| 35 | `deepkey.top` | ¥0.6 | $0.6 / $3.6 | 1 | gemini | gemini-3.1-pro-preview |
+| 36 | `fast.aifast.top` | ¥0.6 | $0.6 / $3.6 | 1 | Gemini | gemini-3.1-pro-preview |
+| 37 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.6 | $0.6 / $3.6 | 1 | 反重力 | gemini-3.1-pro-preview |
+| 38 | `www.shenlanqaq.com` | ¥0.6 | $0.6 / $3.6 | 1 | gemini-aistudio | gemini-3.1-pro-preview |
+| 39 | `xn--15q04w3tg4kio0a.com` | ¥0.6 | $0.6 / $3.6 | 1 | 🪐gemini-antigravity (逆向) | gemini-3.1-pro-preview |
+| 40 | `beiluoxi.top` | ¥0.64 | $0.64 / $3.84 | 1 | Gemini-【反重力】 | gemini-3.1-pro-preview |
+| 41 | `api.ethancode.xyz` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
+| 42 | `api.wynb.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini | gemini-3.1-pro-preview |
+| 43 | `fast.unmcode.cc` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini满血不降智 | gemini-3.1-pro-preview |
+| 44 | `hk.apixhm.com` | ¥0.7 | $0.7 / $4.2 | 1 | Gemini | gemini-3.1-pro-preview |
+| 45 | `momoapi.xin` | ¥0.7 | $0.7 / $4.2 | 1 | gemini反重力 | gemini-3.1-pro-preview-low |
+| 46 | `newapi.prorisehub.com` | ¥0.7 | $0.7 / $4.2 | 1 | Ant-Gemini | gemini-3.1-pro-preview |
+| 47 | `pay.magic666.top` | ¥0.7 | $0.7 / $4.2 | 1 | gemini-nx | gemini-3.1-pro-preview |
+| 48 | `api.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview |
+| 49 | `kitty.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview-low |
+| 50 | `nexa.buycodekey.com` | ¥0.72 | $0.72 / $4.32 | 1 | gemini | gemini-3.1-pro-preview |
 
-> 另有 544 站未列出。
+> 另有 545 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

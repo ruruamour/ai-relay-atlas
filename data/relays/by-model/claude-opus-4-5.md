@@ -1,6 +1,6 @@
 # claude-opus-4-5
 
-> 1308 站提供 · 正常价 1087 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥5.901**/1M 输入（793 站公开充值价） · 推算，未对账
+> 1310 站提供 · 正常价 1089 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥5.901**/1M 输入（795 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,53 +15,53 @@
 | 3 | `llmhub.ltd` | ¥0.2 | $0.2 / $1 | 1 | Claude-Kiro-Pro (逆向) | claude-opus-4-5 |
 | 4 | `api.beibeiai.top` | ¥0.25 | $0.25 / $1.25 | 1 | kiro90缓存 (逆向) | claude-opus-4-5 |
 | 5 | `apijing.com` | ¥0.25 | $0.25 / $1.25 | 1 | claudecode带缓存 | claude-opus-4-5 |
-| 6 | `api.llmgw.xyz` | ¥0.3 | $0.3 / $1.5 | 1 | kiro15 (逆向) | claude-opus-4-5 |
-| 7 | `api.suanniao.shop` | ¥0.3 | $0.3 / $1.5 | 1 | Kiro Claude 超高缓存 (逆向) | claude-opus-4-5-20251101 |
-| 8 | `azemm.cc` | ¥0.3 | $0.3 / $1.5 | 1 | Claude kiro (逆向) | claude-opus-4-5 |
-| 9 | `wyh.apijing.com` | ¥0.3 | $0.3 / $1.5 | 1 | claude带缓存专属 | claude-opus-4-5-20251101 |
-| 10 | `itkk.cc` | ¥0.3195 | $0.3195 / $1.5975 | 1 | kiro-顶配 (逆向) | claude-opus-4-5-20251101 |
-| 11 | `yinziapi.top` | ¥0.325 | $0.325 / $1.625 | 1 | 上游3-claude-kiro-99缓存高智商 (逆向) | claude-opus-4-5 |
-| 12 | `api.mcapple.top` | ¥0.35 | $0.35 / $1.75 | 1 | kiro高缓 (逆向) | claude-opus-4-5-20251101 |
-| 13 | `ai2api.cn` | ¥0.355 | $0.355 / $1.775 | 1 | Claude-aws (AWS) | claude-opus-4-5-20251101 |
-| 14 | `b.kr777.top` | ¥0.375 | $0.375 / $1.875 | 1 | kiro低缓 (逆向) | claude-opus-4-5-20251101 |
-| 15 | `ai.easysu.cn` | ¥0.4 | $0.4 / $2 | 1 | Claude Max | claude-opus-4-5 |
-| 16 | `api.ciyuanshen.top` | ¥0.4 | $0.4 / $2 | 1 | Claude Kiro 90缓 (逆向) | claude-opus-4-5-20251101 |
-| 17 | `api.routeeasy.ai` | ¥0.4 | $0.4 / $2 | 1 | kiro-0.08-1011 (逆向) | claude-opus-4-5-20251101 |
-| 18 | `api9.bjhuiqu.net` | ¥0.4 | $0.4 / $2 | 1 | Claude-促销 | claude-opus-4-5-20251101 |
-| 19 | `moyuu.cc` | ¥0.4 | $0.4 / $2 | 1 | claude_kiro (逆向) | claude-opus-4-5-20251101 |
-| 20 | `www.kamiapi.top` | ¥0.4 | $0.4 / $2 | 1 | Claude Kiro 标准版 (逆向) | claude-opus-4-5-20251101 |
-| 21 | `airouter.mxyhi.com` | ¥0.405 | $0.405 / $2.025 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
-| 22 | `beiluoxi.top` | ¥0.425 | $0.425 / $2.125 | 1 | 【claude-kiro】 (逆向) | claude-opus-4-5 |
-| 23 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-4-5-20251101 |
-| 24 | `api.manbeihu.top` | ¥0.45 | $0.45 / $2.25 | 1 | claude | claude-opus-4-5-20251101 |
-| 25 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-4-5-20251101 |
-| 26 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
-| 27 | `api.tokenfty.net` | ¥0.497 | $0.497 / $2.485 | 1 | 满血CC | claude-opus-4-5-20251101 |
-| 28 | `autorouter.net` | ¥0.497 | $0.497 / $2.485 | 1 | 满血CC | claude-opus-4-5-20251101 |
-| 29 | `ai-key.cc` | ¥0.5 | $0.5 / $2.5 | 1 | KIRO (逆向) | claude-opus-4-5-20251101 |
-| 30 | `aircola.top` | ¥0.5 | $0.5 / $2.5 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
-| 31 | `api.guaiyun.cc` | ¥0.5 | $0.5 / $2.5 | 1 | ClaudeCode-廉价渠道 | claude-opus-4-5 |
-| 32 | `api.hopeplay.online` | ¥0.5 | $0.5 / $2.5 | 1 | Kiro低缓 (逆向) | claude-opus-4-5 |
-| 33 | `api.lukyface.com` | ¥0.5 | $0.5 / $2.5 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
-| 34 | `api.sqface.sbs` | ¥0.5 | $0.5 / $2.5 | 1 | 新增cc | claude-opus-4-5-20251101 |
-| 35 | `api.squarefaceicon.org` | ¥0.5 | $0.5 / $2.5 | 1 | 新增cc | claude-opus-4-5-20251101 |
-| 36 | `api.yanai.it.com` | ¥0.5 | $0.5 / $2.5 | 1 | cc-kiro-90缓 (逆向) | claude-opus-4-5-20251101 |
-| 37 | `api.yuaiapi.com` | ¥0.5 | $0.5 / $2.5 | 1 | Claude-kiro正价 (逆向) | claude-opus-4-5-20251101 |
-| 38 | `dragon3api.com` | ¥0.5 | $0.5 / $2.5 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
-| 39 | `llm.qngtv.top` | ¥0.5 | $0.5 / $2.5 | 1 | Claude (Kiro) (逆向) | claude-opus-4-5-20251101 |
-| 40 | `shendun.vip` | ¥0.5 | $0.5 / $2.5 | 1 | Kiro-Claude-分组 (逆向) | claude-opus-4-5 |
-| 41 | `vaelo.8t.chat` | ¥0.54 | $0.54 / $2.7 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
-| 42 | `xl.8t.chat` | ¥0.54 | $0.54 / $2.7 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
-| 43 | `codechn.com` | ¥0.568 | $0.568 / $2.84 | 1 | cursor逆向 | claude-opus-4-5-20251101 |
-| 44 | `1.cnmz.de` | ¥0.6 | $0.6 / $3 | 1 | 企业级kiro高缓 (逆向) | claude-opus-4-5-20251101 |
-| 45 | `ai.38yun.cn` | ¥0.6 | $0.6 / $3 | 1 | 低价 GPT PLUS 账号 | claude-opus-4-5-20251101 |
-| 46 | `api.1024token.xyz` | ¥0.6 | $0.6 / $3 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
-| 47 | `api.mxwell.ai` | ¥0.6 | $0.6 / $3 | 1 | Claude-kiro (逆向) | claude-opus-4-5 |
-| 48 | `botcf.com` | ¥0.6 | $0.6 / $3 | 1 | 🧪claude-kiro (逆向) | claude-opus-4-5-20251101 |
-| 49 | `business.newcli.com` | ¥0.6 | $0.6 / $3 | 1 | svip | claude-opus-4-5-20251101 |
-| 50 | `code.tachira.cn` | ¥0.6 | $0.6 / $3 | 1 | ClaudeCode-Kiro (逆向) | claude-opus-4-5-20251101 |
+| 6 | `menghuan.si` | ¥0.25 | $0.25 / $1.25 | 1 | Claude Kiro 有缓90 (逆向) | claude-opus-4-5 |
+| 7 | `api.llmgw.xyz` | ¥0.3 | $0.3 / $1.5 | 1 | kiro15 (逆向) | claude-opus-4-5 |
+| 8 | `api.suanniao.shop` | ¥0.3 | $0.3 / $1.5 | 1 | Kiro Claude 超高缓存 (逆向) | claude-opus-4-5-20251101 |
+| 9 | `azemm.cc` | ¥0.3 | $0.3 / $1.5 | 1 | Claude kiro (逆向) | claude-opus-4-5 |
+| 10 | `wyh.apijing.com` | ¥0.3 | $0.3 / $1.5 | 1 | claude带缓存专属 | claude-opus-4-5-20251101 |
+| 11 | `itkk.cc` | ¥0.3195 | $0.3195 / $1.5975 | 1 | kiro-顶配 (逆向) | claude-opus-4-5-20251101 |
+| 12 | `yinziapi.top` | ¥0.325 | $0.325 / $1.625 | 1 | 上游3-claude-kiro-99缓存高智商 (逆向) | claude-opus-4-5 |
+| 13 | `api.mcapple.top` | ¥0.35 | $0.35 / $1.75 | 1 | kiro高缓 (逆向) | claude-opus-4-5-20251101 |
+| 14 | `ai2api.cn` | ¥0.355 | $0.355 / $1.775 | 1 | Claude-aws (AWS) | claude-opus-4-5-20251101 |
+| 15 | `b.kr777.top` | ¥0.375 | $0.375 / $1.875 | 1 | kiro低缓 (逆向) | claude-opus-4-5-20251101 |
+| 16 | `ai.easysu.cn` | ¥0.4 | $0.4 / $2 | 1 | Claude Max | claude-opus-4-5 |
+| 17 | `api.ciyuanshen.top` | ¥0.4 | $0.4 / $2 | 1 | Claude Kiro 90缓 (逆向) | claude-opus-4-5-20251101 |
+| 18 | `api.routeeasy.ai` | ¥0.4 | $0.4 / $2 | 1 | kiro-0.08-1011 (逆向) | claude-opus-4-5-20251101 |
+| 19 | `api9.bjhuiqu.net` | ¥0.4 | $0.4 / $2 | 1 | Claude-促销 | claude-opus-4-5-20251101 |
+| 20 | `moyuu.cc` | ¥0.4 | $0.4 / $2 | 1 | claude_kiro (逆向) | claude-opus-4-5-20251101 |
+| 21 | `www.kamiapi.top` | ¥0.4 | $0.4 / $2 | 1 | Claude Kiro 标准版 (逆向) | claude-opus-4-5-20251101 |
+| 22 | `airouter.mxyhi.com` | ¥0.405 | $0.405 / $2.025 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
+| 23 | `beiluoxi.top` | ¥0.425 | $0.425 / $2.125 | 1 | 【claude-kiro】 (逆向) | claude-opus-4-5 |
+| 24 | `api.aihub8.top` | ¥0.45 | $0.45 / $2.25 | 1 | 【Claude】低价组 | claude-opus-4-5-20251101 |
+| 25 | `api.manbeihu.top` | ¥0.45 | $0.45 / $2.25 | 1 | claude | claude-opus-4-5-20251101 |
+| 26 | `api.xiaoyaoxx.cn` | ¥0.45 | $0.45 / $2.25 | 1 | EA kiro claude (逆向) | claude-opus-4-5-20251101 |
+| 27 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
+| 28 | `api.tokenfty.net` | ¥0.497 | $0.497 / $2.485 | 1 | 满血CC | claude-opus-4-5-20251101 |
+| 29 | `autorouter.net` | ¥0.497 | $0.497 / $2.485 | 1 | 满血CC | claude-opus-4-5-20251101 |
+| 30 | `ai-key.cc` | ¥0.5 | $0.5 / $2.5 | 1 | KIRO (逆向) | claude-opus-4-5-20251101 |
+| 31 | `aircola.top` | ¥0.5 | $0.5 / $2.5 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
+| 32 | `api.guaiyun.cc` | ¥0.5 | $0.5 / $2.5 | 1 | ClaudeCode-廉价渠道 | claude-opus-4-5 |
+| 33 | `api.hopeplay.online` | ¥0.5 | $0.5 / $2.5 | 1 | Kiro低缓 (逆向) | claude-opus-4-5 |
+| 34 | `api.lukyface.com` | ¥0.5 | $0.5 / $2.5 | 1 | kiro (逆向) | claude-opus-4-5-20251101 |
+| 35 | `api.sqface.sbs` | ¥0.5 | $0.5 / $2.5 | 1 | 新增cc | claude-opus-4-5-20251101 |
+| 36 | `api.squarefaceicon.org` | ¥0.5 | $0.5 / $2.5 | 1 | 新增cc | claude-opus-4-5-20251101 |
+| 37 | `api.yanai.it.com` | ¥0.5 | $0.5 / $2.5 | 1 | cc-kiro-90缓 (逆向) | claude-opus-4-5-20251101 |
+| 38 | `api.yuaiapi.com` | ¥0.5 | $0.5 / $2.5 | 1 | Claude-kiro正价 (逆向) | claude-opus-4-5-20251101 |
+| 39 | `dragon3api.com` | ¥0.5 | $0.5 / $2.5 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
+| 40 | `llm.qngtv.top` | ¥0.5 | $0.5 / $2.5 | 1 | Claude (Kiro) (逆向) | claude-opus-4-5-20251101 |
+| 41 | `shendun.vip` | ¥0.5 | $0.5 / $2.5 | 1 | Kiro-Claude-分组 (逆向) | claude-opus-4-5 |
+| 42 | `vaelo.8t.chat` | ¥0.54 | $0.54 / $2.7 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
+| 43 | `xl.8t.chat` | ¥0.54 | $0.54 / $2.7 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
+| 44 | `codechn.com` | ¥0.568 | $0.568 / $2.84 | 1 | cursor逆向 | claude-opus-4-5-20251101 |
+| 45 | `1.cnmz.de` | ¥0.6 | $0.6 / $3 | 1 | 企业级kiro高缓 (逆向) | claude-opus-4-5-20251101 |
+| 46 | `ai.38yun.cn` | ¥0.6 | $0.6 / $3 | 1 | 低价 GPT PLUS 账号 | claude-opus-4-5-20251101 |
+| 47 | `api.1024token.xyz` | ¥0.6 | $0.6 / $3 | 1 | claude-kiro (逆向) | claude-opus-4-5 |
+| 48 | `api.mxwell.ai` | ¥0.6 | $0.6 / $3 | 1 | Claude-kiro (逆向) | claude-opus-4-5 |
+| 49 | `botcf.com` | ¥0.6 | $0.6 / $3 | 1 | 🧪claude-kiro (逆向) | claude-opus-4-5-20251101 |
+| 50 | `business.newcli.com` | ¥0.6 | $0.6 / $3 | 1 | svip | claude-opus-4-5-20251101 |
 
-> 另有 743 站未列出。
+> 另有 745 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

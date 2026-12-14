@@ -2010,6 +2010,7 @@ bot.ccnccn.cn,,Bot 搬砖工地,New-API/One-API,custom-20261113-0346-be5e3153d,1
 botcf.com,clear.botcf.com,Bot Compute Fabric,New-API,,1,veridrop,95,619,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,2,B069,200,1041,2026-11-19,,,,
 bqbq.xyz,,白巧API,Sub2API,0.2.23,,veridrop,,0,,0,,200,1884,2026-11-19,,,,
 bridge.pulseneko.com,,PulseNeko Bridge,New-API,v1.0.0-rc.45,1,veridrop,,38,openai/claude/gemini/kimi,0,,200,2750,2026-11-19,,,,
+brocod.ing,,Brocoding,New-API,1.0.0-rc.11+3bbd3ca298dc,7.3,directory,,26,openai/claude/gemini/grok/mimo/deepseek/glm/kimi/minimax,0,,200,954,2026-12-14,,API中转站；官网（canonical=https://brocod.ing/，www.brocod.ing 亦可访问）、/docs、/models、/v1/models（401）与公开 /api/status（1.0.0-rc.11+3bbd3ca298dc，server_address=https://brocod.ing，usd_exchange_rate=7.3）确认规范主域为 brocod.ing，提供 OpenAI 兼容多厂商接口；公开 /api/pricing（26 模型，无 tiered_expr 与 37.5 占位）与 /api/provider/pricing（25 模型 CNY 报价按 7.3 换算一致），已采集报价,0,Y
 bry.yingapi.xyz,,蓝天,Sub2API,0.2.23,,veridrop,,0,,0,,200,1607,2026-11-19,,,,
 buliangrenai.com,,不良人AI,New-API,,1,veridrop,,66,openai/claude/gemini/grok/doubao/minimax/other,0,,200,6565,2026-11-19,,,,
 business.autocode.space,,OneDayAI企业站,New-API,main-fd0fdc4,1,scan,,4,openai,0,,502,3184,2026-11-19,,,,
@@ -2859,6 +2860,7 @@ image.zishucode.com,,zishu studio,New-API,v1.0.0-rc.40-zishu-admin.20261018.3,1,
 img.codexapis.com,,,New-API,v1.0.0-rc.49-alpenglow,7.3,scan,,1,openai,0,,200,6114,2026-11-19,,,,
 img.relaypool.cam,,星桥链 · StarBridge,Sub2API,0.2.21.2-imgstudio,,scan,,0,,0,,200,6939,2026-11-19,,,,
 img.yunfei.best,,不吃坤肉,New-API,v1.0.0-rc.46,1,scan,,71,openai/claude/gemini/grok/deepseek/media/other,0,,200,964,2026-11-19,,,,
+impact-relay.com,api.impact-relay.com,Impact Relay,New-API,impact-relay,6.6997,directory,,49,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/hunyuan/other,0,,200,2258,2026-12-14,,API中转站；官网、/docs（声明 OpenAI/Anthropic/Gemini/xAI 接口主机为 https://api.impact-relay.com）、api.impact-relay.com（首页跳转主域，/v1/models 返回 200）与公开 /api/status（server_address=https://api.impact-relay.com，usd_exchange_rate=6.6997）确认主域为 impact-relay.com、调用主机为 api.impact-relay.com；公开 /api/pricing（49 模型，无 tiered_expr 与 37.5 占位），已采集报价,0,Y
 import.deepwl.net,kk2.deepwl.net,多元探索,New-API,v0.12.6,1,veridrop,,105,openai/claude/gemini/grok/doubao/media/other,2,,200,2328,2026-11-19,,,,
 infai.cc,api.infai.cc,无限API,New-API,20261119-152033,6.68752,github-list,,323,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,1,,200,5738,2026-11-19,,,,
 inferaichat.com,,infer ai,Sub2API,0.2.23,,veridrop,,70,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,0,,200,760,2026-11-19,,,,
@@ -2869,6 +2871,7 @@ infistar.ai,www.infistar.ai,无限星河,New-API,,1,veridrop,78,216,openai/claud
 inroi.shop,www.inroi.shop,小蓝AI旗舰服务站,Sub2API,0.2.13,,veridrop,,24,openai/claude/gemini/grok,1,,200,5435,2026-11-19,,,,
 int-tok.ananops.com,,AI Lab,New-API,v1.0.0-rc.48,7,veridrop,,64,openai/claude/gemini/deepseek/qwen/glm/kimi/doubao,0,,200,193,2026-11-19,,,,
 intellitoken.xyz,,,New-API/One-API,v1.0.0-rc.50,7.3,veridrop,,0,,0,,502,5765,2026-11-19,,,,
+interflow.lumemodo.com,interflowapi.lumemodo.com,Interflow API,,,,directory,,0,,0,,200,1275,2026-12-14,,API中转站；官网、/guide（公开配置指定 ANTHROPIC_BASE_URL=https://interflowapi.lumemodo.com/api）与 interflowapi.lumemodo.com（Claude Relay Service 控制台、/api/v1/models 401 鉴权、/v1/models 200 返回 9 个 Claude 模型）确认主域为 interflow.lumemodo.com、调用主机为 interflowapi.lumemodo.com；公开首页未披露标准报价接口，本次未采集报价,0,Y
 internal.router.nerver.cc,,内部站点,New-API/One-API,main-7bb0804ad,1,scan,,0,,0,,200,6312,2026-11-19,,,,
 intl.dualseason.com,,Xcompute 国际站,New-API/One-API,v1.0.0-rc.10,6.9,veridrop,,0,,0,,502,3222,2026-11-19,,,,
 ioll.pp.ua,,Ciallo～(∠・ω< )⌒☆,New-API,v1.0.0-rc.46-15-g33c61a242,3,veridrop,,50,openai/gemini/grok/mimo/deepseek/glm/kimi/minimax/other,0,,200,969,2026-11-19,,,,
@@ -3193,6 +3196,7 @@ meilinn.xyz,sub.meilinn.xyz,牛牛的小站,Sub2API,0.2.23,,veridrop,,70,openai/
 meinianda.top,,Meinianda AI,New-API,v1.0.0-rc.37-custom.20261104.wheel-r2-st,1,veridrop,88,111,openai/claude/gemini/grok/mimo/deepseek/glm/kimi/doubao/minimax/hunyuan/llama/other,1,,200,1580,2026-11-19,,,,
 meisgold.top,,gods,Sub2API,0.2.20,,veridrop,,0,,1,,200,3313,2026-11-19,,,,
 meloapi.com,,Meloapi,Sub2API,0.2.15,,veridrop,,2,claude,1,,502,451,2026-11-19,,,,
+menghuan.si,,梦幻AI,Sub2API,2.4.55,1,directory,,197,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/other,0,,200,343,2026-12-14,,API中转站；官网、/docs、/v1/models（401）与公开 Sub2API /api/v1/settings/public（2.4.55，api_base_url=https://menghuan.si）及 /api/v1/model-plaza（197 模型，标注充值 1:1）确认主域为 menghuan.si；与库内 mhapi.net（梦幻API，0.2.23，62 模型，模型重合度 Jaccard 0.311）及 new.mhapi.net 品牌与部署均独立，已采集报价,0,Y
 meowntor.xyz.hr,,Max Creative Studio · 软件展示与分享平台,,,,veridrop,100,0,,0,,200,3319,2026-11-19,,,,
 meta-aihub.com,,Meta AI Hub,Sub2API,0.2.23-custom.3,,scan,,16,openai,0,,200,6201,2026-11-19,,,,
 meta-api.vip,cn.meta-api.vip,元衡 API,New-API,main-6a453ad,,veridrop,,213,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/llama/other,3,,403,3144,2026-11-19,,,,
@@ -4128,6 +4132,7 @@ synthapi.asia,api.synthapi.asia,SynthAPI,New-API,v0.0.0,7.3,veridrop,,174,openai
 synthapi.cloud,,万相云 · 国产大模型服务平台,New-API,v0.0.0,7.3,scan,,33,mimo/deepseek/qwen/glm/kimi/doubao/minimax/other,0,,200,171,2026-11-19,,,,
 szmapi.online,,强盛AGI算力,Sub2API,0.2.22,,veridrop,,0,,0,,200,2172,2026-11-19,,,,
 t.pixflow.im,,,New-API/One-API,t-platform-64e03a1de-20261119T064755Z,7.3,veridrop,,0,,0,,200,2395,2026-11-19,,,,
+t7api.com,api.t7api.com,T7 API,New-API,v1.0.0-rc.51,1,directory,,12,claude,0,,200,1369,2026-12-14,,API中转站；官网（www.t7api.com 跳转主域）、/guide/、/pricing、/v1/models（401）与公开 /api/status（v1.0.0-rc.51，server_address=https://t7api.com，api_info 推荐 https://api.t7api.com 与 https://api.t7api.com/v1，api.t7api.com/v1/models 401）确认主域为 t7api.com、调用主机为 api.t7api.com，按 ¥1=$1 结算；公开 /api/pricing 含 12 模型（4 项 tiered_expr 首档与 model_ratio/completion_ratio 及官网人民币价格页一致，无 37.5 占位），已采集报价,0,Y
 tabcode.online,,Ai 聚合,New-API/One-API,v1.0.0-rc.21-hide-group-ratio,7.3,scan,,0,,0,,200,2708,2026-11-19,,,,
 taffy.work,,塔菲API,Sub2API,0.2.23,,veridrop,,0,,4,,200,805,2026-11-19,,,,
 taiba.cyou,,,Sub2API,0.2.23,,veridrop,,0,,0,,200,1597,2026-11-19,,,,
@@ -4203,6 +4208,7 @@ tokeasy.ai,,TokEasy,New-API,{'log': '1.【新增】创建订阅套餐时，支�
 token-go.click,,TokenGo充值看🔔,New-API/One-API,v1.0.0-rc.49-tokengo.36,7.3,veridrop,,0,,3,,200,1236,2026-11-19,,,,
 token-x.com,,Token-X,New-API,v1.0.0-rc.51-xz.1,1,directory,,14,openai,0,,200,196,2026-12-01,,,,
 token.34ku.com,,速通Ai,New-API,v2.2.0.0_02_20261119,7.3,scan,,123,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/media/other,0,B006,200,2022,2026-11-19,,,,
+token.3dpclub.com,cn.token.3dpclub.com,3DP TokenHub,,,,directory,,0,,0,,200,3524,2026-12-14,,API中转站；官网、/docs（前端公开指明主调用线路为 https://cn.token.3dpclub.com/v1 与备用线路 https://ovh.token.3dpclub.com/v1，均在 /v1/models 返回 200）、/pricing、/v1/models（200，53 模型）与公开自定义 /api/pricing（53 模型，美元余额结算）确认主域为 token.3dpclub.com、主调用主机为 cn.token.3dpclub.com；非标准 New-API/Sub2API 报价接口，本次未采集报价,0,Y
 token.54421666.xyz,,421,Sub2API,0.2.14,,veridrop,,48,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/other,1,,200,911,2026-11-19,,,,
 token.9203344.xyz,,TokenFlow,Sub2API,0.2.17,,veridrop,,0,,0,,502,330,2026-11-19,,,,
 token.easyai.page,,阿里巴AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,934,2026-11-19,,,,
@@ -4315,6 +4321,7 @@ top.taluna.ai,,Taluna B2B,New-API,main-channel-cost-20261105084933,1,veridrop,10
 topapi.io,www.topapi.io,Top API,New-API,v0.0.0-topapi.20261028-subscription-prio,7,veridrop,100,47,openai/claude/gemini/grok/deepseek/kimi,0,B033,200,5599,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 topapi.link,,Top API,New-API,v2.6.0-rc36,1,scan,,86,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,,200,581,2026-11-19,,,,
 torchai.ai,,Torch AI,New-API,v1.0.0-rc.40,1,veridrop,,34,openai/claude/gemini/grok/deepseek/glm/kimi,0,,200,748,2026-11-19,,,,
+totoapi.cc,,ToToAPI,Sub2API,0.2.29,,directory,,13,openai,0,,200,616,2026-12-14,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.29，api_base_url=https://totoapi.cc）及 /api/v1/model-plaza（13 模型）确认主域为 totoapi.cc；与库内 totokens.cc（To-Tokens，模型广场未开放）品牌及部署独立，已采集报价,0,Y
 totokens.cc,,To-Tokens,Sub2API,0.2.21-custom-scheduled-guard,,veridrop,,0,,1,,200,858,2026-11-19,,,,
 tree.lamclod.cn,,Parsetree,New-API,dev-4c057f1,1,scan,,14,mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,B060,200,952,2026-11-19,,,,
 treerouter.com,www.treerouter.ai,TreeRouter,New-API,v261024.1,7,github-list,,130,openai/claude/gemini/grok/deepseek/kimi,3,,200,6028,2026-11-19,,,,
@@ -4692,6 +4699,7 @@ www.ggapi.cc,fast.ggapi.cc,GGAPI,New-API,v1.0.0-rc.45.1,1,veridrop,,23,openai/cl
 www.ggboom.cc,,GGboom,Sub2API,1.0.68,,veridrop,,0,,1,,200,1323,2026-11-19,,,,
 www.ggwk1.online,,ggwk1 API,New-API,v1.0.0-rc.51,1,veridrop,,332,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,1,,200,4978,2026-11-19,,,,
 www.gpt20260701.top,,,Sub2API,0.2.23,,veridrop,,0,,1,,200,6979,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
+www.gptapis.xyz,,天才程序员,Sub2API,2.28.5,1,directory,,69,openai/claude/gemini/grok/deepseek/glm,0,,200,584,2026-12-14,,API中转站；官网（gptapis.xyz 跳转至 https://www.gptapis.xyz/）、/docs、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（2.28.5，api_base_url=https://www.gptapis.xyz）及 /api/v1/model-plaza（69 模型，usd_to_cny_rate=1）确认规范主域为 www.gptapis.xyz（api.gptapis.xyz 亦同站部署）；与库内 codexcli.club、www.aiapipay.com 独立，已采集报价,0,Y
 www.gptcodeplan.com,,GPTCodePlan,Sub2API,0.2.17,,veridrop,,0,,3,,200,4779,2026-11-19,,,,
 www.guangone.top,api.guangone.top,CloudVisit,Sub2API,1.1.11,,veridrop,,5,deepseek,1,,200,1239,2026-11-19,,,,
 www.haerapi.com,,哈尔API,Sub2API,0.2.20,,veridrop,,0,,3,,200,7322,2026-11-19,,,,

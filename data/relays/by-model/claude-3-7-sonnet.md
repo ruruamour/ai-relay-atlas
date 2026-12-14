@@ -1,6 +1,6 @@
 # claude-3-7-sonnet
 
-> 230 站提供 · 正常价 198 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（135 站公开充值价） · 推算，未对账
+> 232 站提供 · 正常价 199 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（136 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `test-ssl.bltcy.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
 | 45 | `tokengo.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
 | 46 | `www.ggwk1.online` | ¥3 | $3 / $15 | 1 | a全模型综合组-1倍率 | claude-3-7-sonnet-20250219 |
-| 47 | `xiaoma.best` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
-| 48 | `newapi.xingqiaoapi.cn` | ¥3.036 | $3.036 / $15.18 | 1 | CC MAX | claude-3-7-sonnet-20250219 |
-| 49 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
-| 50 | `xh.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
+| 47 | `www.gptapis.xyz` | ¥3 | $3 / $15 | 1 | ccmax | claude-3-7-sonnet-20250219 |
+| 48 | `xiaoma.best` | ¥3 | $3 / $15 | 1 | default | claude-3-7-sonnet-20250219 |
+| 49 | `newapi.xingqiaoapi.cn` | ¥3.036 | $3.036 / $15.18 | 1 | CC MAX | claude-3-7-sonnet-20250219 |
+| 50 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | claude-3-7-sonnet-20250219-thinking |
 
-> 另有 85 站未列出。
+> 另有 86 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 13 站未列出。
 
-> 32 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 33 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

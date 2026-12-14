@@ -1,6 +1,6 @@
 # grok
 
-> 87 站提供 · 正常价 56 站 · 名义中位价 **$0.55**/1M 输入 · 实付中位价 **¥1.1**/1M 输入（31 站公开充值价） · 推算，未对账
+> 88 站提供 · 正常价 57 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（32 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,36 +11,37 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok |
-| 2 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $0.9 | 1 | Grok | grok-search |
-| 3 | `yinziapi.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok稳定备用分组4 | grok |
-| 4 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-latest |
-| 5 | `ai.hebox.net` | ¥0.438 | $0.06 / $0.18 | 7.3 | grok（推荐） | grok-latest |
-| 6 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok |
-| 7 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-latest |
-| 8 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-latest |
-| 9 | `codeworksta.com` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
-| 10 | `codex101.cf-cdn.site` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
-| 11 | `new-cdn.dg8.site` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
-| 12 | `fishxcode.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-search |
-| 13 | `fishxcode.cyou` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-search |
-| 14 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | grok |
-| 15 | `suanlitaikong.com` | ¥1 | $1 / $3 | 1 | grok-额度计费 | grok-latest |
-| 16 | `grok101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 17 | `llm-all.pro` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 18 | `model101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 19 | `o-ai.me` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 20 | `token101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 21 | `u-ai.me` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
-| 22 | `abcrelay.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-latest |
-| 23 | `apijing.com` | ¥2 | $2 / $6 | 1 | default | ~x-ai/grok-latest |
-| 24 | `xiaoqie.xyz` | ¥2 | $2 / $6 | 1 | OpenRouter官方线路 (官转) | ~x-ai/grok-latest |
-| 25 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-latest |
-| 26 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | x-ai/grok-latest |
-| 27 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-latest |
-| 28 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli (逆向) | grok-latest |
-| 29 | `or.mux.la` | ¥14.6 | $2 / $6 | 7.3 | default | ~x-ai/grok-latest |
-| 30 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok |
-| 31 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-latest |
+| 2 | `menghuan.si` | ¥0.3 | $0.3 / $0.9 | 1 | Grok Heavy | grok-latest |
+| 3 | `newapi.prorisehub.com` | ¥0.3 | $0.3 / $0.9 | 1 | Grok | grok-search |
+| 4 | `yinziapi.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok稳定备用分组4 | grok |
+| 5 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-latest |
+| 6 | `ai.hebox.net` | ¥0.438 | $0.06 / $0.18 | 7.3 | grok（推荐） | grok-latest |
+| 7 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok |
+| 8 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-latest |
+| 9 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-latest |
+| 10 | `codeworksta.com` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
+| 11 | `codex101.cf-cdn.site` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
+| 12 | `new-cdn.dg8.site` | ¥0.6 | $0.6 / $1.8 | 1 | grok-官转 | grok |
+| 13 | `fishxcode.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-search |
+| 14 | `fishxcode.cyou` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-search |
+| 15 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | grok |
+| 16 | `suanlitaikong.com` | ¥1 | $1 / $3 | 1 | grok-额度计费 | grok-latest |
+| 17 | `grok101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 18 | `llm-all.pro` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 19 | `model101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 20 | `o-ai.me` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 21 | `token101.site` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 22 | `u-ai.me` | ¥1.1 | $1.1 / $3.3 | 1 | grok-官转 | grok |
+| 23 | `abcrelay.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-latest |
+| 24 | `apijing.com` | ¥2 | $2 / $6 | 1 | default | ~x-ai/grok-latest |
+| 25 | `xiaoqie.xyz` | ¥2 | $2 / $6 | 1 | OpenRouter官方线路 (官转) | ~x-ai/grok-latest |
+| 26 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-latest |
+| 27 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | x-ai/grok-latest |
+| 28 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-latest |
+| 29 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli (逆向) | grok-latest |
+| 30 | `or.mux.la` | ¥14.6 | $2 / $6 | 7.3 | default | ~x-ai/grok-latest |
+| 31 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok |
+| 32 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-latest |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

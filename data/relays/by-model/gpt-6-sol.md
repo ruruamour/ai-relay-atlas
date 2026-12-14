@@ -1,6 +1,6 @@
 # gpt-6-sol
 
-> 1992 站提供 · 正常价 918 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（652 站公开充值价） · 推算，未对账
+> 1996 站提供 · 正常价 920 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（654 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `555codex.xyz` | ¥0.12 | $0.12 / $0.6 | 1 | default | gpt-6-sol |
 | 23 | `api.tccxy.top` | ¥0.12 | $0.12 / $0.6 | 1 | Plus | gpt-6-sol |
 | 24 | `coderelay.cn` | ¥0.12 | $0.12 / $0.6 | 1 | Codex \| Sale号池 | gpt-6-sol |
-| 25 | `tuokeapi.com` | ¥0.12 | $0.12 / $0.6 | 1 | gpt稳定不降智90%缓存 | gpt-6-sol |
-| 26 | `vaelo.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6-sol |
-| 27 | `xl.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6-sol |
-| 28 | `huablog.org` | ¥0.13 | $0.13 / $0.65 | 1 | 超绝拼好池 | gpt-6-sol |
-| 29 | `moyuu.cc` | ¥0.13 | $0.13 / $0.65 | 1 | codex_1111 | gpt-6-sol |
-| 30 | `new.tianluo.ccwu.cc` | ¥0.14 | $0.14 / $0.7 | 1 | GPT-Plus小队 | gpt-6-sol |
-| 31 | `via.8t.chat` | ¥0.144 | $0.144 / $0.72 | 1 | openai-plus | gpt-6-sol |
-| 32 | `apibasis.com` | ¥0.15 | $0.15 / $0.75 | 1 | GPT 优惠 | gpt-6-sol |
-| 33 | `itoken.cc` | ¥0.15 | $0.15 / $0.75 | 1 | gpt-plus | gpt-6-sol |
-| 34 | `kapibala.asia` | ¥0.15 | $0.5 / $2.5 | 0.3 | GPT-混池 | gpt-6-sol |
-| 35 | `8stoken.com` | ¥0.16 | $0.16 / $0.96 | 1 | Codex-Team | gpt-6-sol |
-| 36 | `ai.sofurry.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | GPT 独立池+混合池 | gpt-6-sol |
-| 37 | `api-models.com` | ¥0.16 | $0.16 / $0.8 | 1 | Promo | gpt-6-sol |
-| 38 | `api.linktoagi.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex \| Sale号池 | gpt-6-sol |
-| 39 | `api.lukyface.com` | ¥0.16 | $0.16 / $0.8 | 1 | plus-team混池 | gpt-6-sol |
-| 40 | `api.mcdesign.cn` | ¥0.16 | $0.16 / $0.8 | 1 | gpt-低价 | gpt-6-sol |
-| 41 | `api.rinko.ai` | ¥0.16 | $0.16 / $0.8 | 1 | P01_CodeX_混池低稳 | gpt-6-sol |
-| 42 | `api.sqface.sbs` | ¥0.16 | $0.16 / $0.8 | 1 | 混池优惠 | gpt-6-sol |
-| 43 | `api.squarefaceicon.org` | ¥0.16 | $0.16 / $0.8 | 1 | 混池优惠 | gpt-6-sol |
-| 44 | `api.tokenbits.net` | ¥0.16 | $0.16 / $0.8 | 1 | gpt-image-2 | gpt-6-sol |
-| 45 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6-sol |
-| 46 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6-sol |
-| 47 | `direct-api.cangyuansuanli.cn` | ¥0.16 | $0.16 / $0.8 | 1 | LLM-GPT-plus | gpt-6-sol |
-| 48 | `llm-api.aigw2.cn` | ¥0.16 | $0.16 / $0.8 | 1 | GPT Plus | gpt-6-sol |
-| 49 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6-sol |
-| 50 | `oai.sb` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6-sol |
+| 25 | `menghuan.si` | ¥0.12 | $0.12 / $0.6 | 1 | Codex 不降智 1 | gpt-6-sol |
+| 26 | `tuokeapi.com` | ¥0.12 | $0.12 / $0.6 | 1 | gpt稳定不降智90%缓存 | gpt-6-sol |
+| 27 | `vaelo.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6-sol |
+| 28 | `xl.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6-sol |
+| 29 | `huablog.org` | ¥0.13 | $0.13 / $0.65 | 1 | 超绝拼好池 | gpt-6-sol |
+| 30 | `moyuu.cc` | ¥0.13 | $0.13 / $0.65 | 1 | codex_1111 | gpt-6-sol |
+| 31 | `new.tianluo.ccwu.cc` | ¥0.14 | $0.14 / $0.7 | 1 | GPT-Plus小队 | gpt-6-sol |
+| 32 | `via.8t.chat` | ¥0.144 | $0.144 / $0.72 | 1 | openai-plus | gpt-6-sol |
+| 33 | `apibasis.com` | ¥0.15 | $0.15 / $0.75 | 1 | GPT 优惠 | gpt-6-sol |
+| 34 | `itoken.cc` | ¥0.15 | $0.15 / $0.75 | 1 | gpt-plus | gpt-6-sol |
+| 35 | `kapibala.asia` | ¥0.15 | $0.5 / $2.5 | 0.3 | GPT-混池 | gpt-6-sol |
+| 36 | `8stoken.com` | ¥0.16 | $0.16 / $0.96 | 1 | Codex-Team | gpt-6-sol |
+| 37 | `ai.sofurry.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | GPT 独立池+混合池 | gpt-6-sol |
+| 38 | `api-models.com` | ¥0.16 | $0.16 / $0.8 | 1 | Promo | gpt-6-sol |
+| 39 | `api.linktoagi.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex \| Sale号池 | gpt-6-sol |
+| 40 | `api.lukyface.com` | ¥0.16 | $0.16 / $0.8 | 1 | plus-team混池 | gpt-6-sol |
+| 41 | `api.mcdesign.cn` | ¥0.16 | $0.16 / $0.8 | 1 | gpt-低价 | gpt-6-sol |
+| 42 | `api.rinko.ai` | ¥0.16 | $0.16 / $0.8 | 1 | P01_CodeX_混池低稳 | gpt-6-sol |
+| 43 | `api.sqface.sbs` | ¥0.16 | $0.16 / $0.8 | 1 | 混池优惠 | gpt-6-sol |
+| 44 | `api.squarefaceicon.org` | ¥0.16 | $0.16 / $0.8 | 1 | 混池优惠 | gpt-6-sol |
+| 45 | `api.tokenbits.net` | ¥0.16 | $0.16 / $0.8 | 1 | gpt-image-2 | gpt-6-sol |
+| 46 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6-sol |
+| 47 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6-sol |
+| 48 | `direct-api.cangyuansuanli.cn` | ¥0.16 | $0.16 / $0.8 | 1 | LLM-GPT-plus | gpt-6-sol |
+| 49 | `llm-api.aigw2.cn` | ¥0.16 | $0.16 / $0.8 | 1 | GPT Plus | gpt-6-sol |
+| 50 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6-sol |
 
-> 另有 602 站未列出。
+> 另有 604 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 216 站未列出。
 
-> 1074 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 1076 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-6.2-sol
 
-> 1116 站提供 · 正常价 458 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（312 站公开充值价） · 推算，未对账
+> 1121 站提供 · 正常价 461 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（315 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `555codex.xyz` | ¥0.12 | $0.12 / $0.6 | 1 | default | gpt-6.2-sol |
 | 11 | `ai.m-hao.com` | ¥0.12 | $0.12 / $0.6 | 1 | Codex Plus | gpt-6.2-sol |
 | 12 | `api.tccxy.top` | ¥0.12 | $0.12 / $0.6 | 1 | Plus | gpt-6.2-sol |
-| 13 | `vaelo.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6.2-sol |
-| 14 | `xl.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6.2-sol |
-| 15 | `new.tianluo.ccwu.cc` | ¥0.14 | $0.14 / $0.7 | 1 | GPT-Plus小队 | gpt-6.2-sol |
-| 16 | `via.8t.chat` | ¥0.144 | $0.144 / $0.72 | 1 | openai-plus | gpt-6.2-sol |
-| 17 | `8stoken.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Team | gpt-6.2-sol |
-| 18 | `api-models.com` | ¥0.16 | $0.16 / $0.8 | 1 | Promo | gpt-6.2-sol |
-| 19 | `api.shuaiapi.com` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.2-sol |
-| 20 | `cdn.hlool.top` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.2-sol |
-| 21 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.2-sol |
-| 22 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6.2-sol |
-| 23 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6.2-sol |
-| 24 | `ooioo.work` | ¥0.16 | $0.16 / $0.8 | 1 | codex-plus | gpt-6.2-sol |
-| 25 | `www.youzi11.com` | ¥0.16 | $0.16 / $0.8 | 1 | ChatGPT-plus组 | gpt-6.2-sol |
-| 26 | `1yapi.com` | ¥0.18 | $0.18 / $0.9 | 1 | gpt-plus | gpt-6.2-sol |
-| 27 | `aierxin.cc` | ¥0.18 | $0.18 / $0.9 | 1 | codex-pro | gpt-6.2-sol |
-| 28 | `www.aicentos.com` | ¥0.182 | $0.182 / $0.91 | 1 | codex-lite | gpt-6.2-sol |
-| 29 | `ai.lgdfort.com` | ¥0.2 | $0.2 / $0.4 | 1 | ChatGPT-Lite | gpt-6.2-sol |
-| 30 | `api.zhehentiaohe.cn` | ¥0.2 | $0.2 / $1 | 1 | advanced-0.1 | gpt-6.2-sol |
-| 31 | `aruhub.com` | ¥0.2 | $0.2 / $1 | 1 | GPT-Plus | gpt-6.2-sol |
-| 32 | `beehears.com` | ¥0.2 | $0.2 / $1 | 1 | 🆙 GPT - Codex | gpt-6.2-sol |
-| 33 | `codeworksta.com` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
-| 34 | `codex101.cf-cdn.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
-| 35 | `jiujiuapi.com` | ¥0.2 | $0.2 / $1 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-sol |
-| 36 | `model101.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
-| 37 | `moeapi.cloud` | ¥0.2 | $0.2 / $1 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-sol |
-| 38 | `new-cdn.dg8.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
-| 39 | `openkun.xyz` | ¥0.2 | $0.2 / $1 | 1 | Codex 官key | gpt-6.2-sol |
-| 40 | `token101.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
-| 41 | `ucenter.beehears.com` | ¥0.2 | $0.2 / $1 | 1 | 🆙 GPT - Codex | gpt-6.2-sol |
-| 42 | `venustoria.com` | ¥0.2 | $0.2 / $1 | 1 | gpt-team-pro | gpt-6.2-sol |
-| 43 | `api.zcloudapi.com` | ¥0.2 | $0.0273973 / $0.136986 | 7.3 | rg_f6a8d1047e754b449b0aaaae349cd0a6 | gpt-6.2-sol |
-| 44 | `7k7kapi.xyz` | ¥0.24 | $0.24 / $1.2 | 1 | gpt-sale | gpt-6.2-sol |
-| 45 | `api.yisama.asia` | ¥0.24 | $0.24 / $1.2 | 1 | 稳定gpt_plus | gpt-6.2-sol |
-| 46 | `tbtk.asia` | ¥0.24 | $0.24 / $1.2 | 1 | GPT-plus | gpt-6.2-sol |
-| 47 | `www.onetopai.com` | ¥0.24 | $0.24 / $1.2 | 1 | default | gpt-6.2-sol |
-| 48 | `ai.qunq.de` | ¥0.26 | $0.26 / $1.3 | 1 | GPT-Plus | gpt-6.2-sol |
-| 49 | `xckjj.com` | ¥0.26 | $0.26 / $1.3 | 1 | GPTPRO混池 | gpt-6.2-sol |
-| 50 | `us.neuracraft.org` | ¥0.28 | $0.8 / $4 | 0.35 | codex | gpt-6.2-sol |
+| 13 | `menghuan.si` | ¥0.12 | $0.12 / $0.6 | 1 | Codex 不降智 1 | gpt-6.2-sol |
+| 14 | `vaelo.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6.2-sol |
+| 15 | `xl.8t.chat` | ¥0.12 | $0.12 / $0.6 | 1 | openai-plus | gpt-6.2-sol |
+| 16 | `new.tianluo.ccwu.cc` | ¥0.14 | $0.14 / $0.7 | 1 | GPT-Plus小队 | gpt-6.2-sol |
+| 17 | `via.8t.chat` | ¥0.144 | $0.144 / $0.72 | 1 | openai-plus | gpt-6.2-sol |
+| 18 | `8stoken.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Team | gpt-6.2-sol |
+| 19 | `api-models.com` | ¥0.16 | $0.16 / $0.8 | 1 | Promo | gpt-6.2-sol |
+| 20 | `api.shuaiapi.com` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.2-sol |
+| 21 | `cdn.hlool.top` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.2-sol |
+| 22 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.2-sol |
+| 23 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6.2-sol |
+| 24 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6.2-sol |
+| 25 | `ooioo.work` | ¥0.16 | $0.16 / $0.8 | 1 | codex-plus | gpt-6.2-sol |
+| 26 | `www.youzi11.com` | ¥0.16 | $0.16 / $0.8 | 1 | ChatGPT-plus组 | gpt-6.2-sol |
+| 27 | `1yapi.com` | ¥0.18 | $0.18 / $0.9 | 1 | gpt-plus | gpt-6.2-sol |
+| 28 | `aierxin.cc` | ¥0.18 | $0.18 / $0.9 | 1 | codex-pro | gpt-6.2-sol |
+| 29 | `www.aicentos.com` | ¥0.182 | $0.182 / $0.91 | 1 | codex-lite | gpt-6.2-sol |
+| 30 | `ai.lgdfort.com` | ¥0.2 | $0.2 / $0.4 | 1 | ChatGPT-Lite | gpt-6.2-sol |
+| 31 | `api.zhehentiaohe.cn` | ¥0.2 | $0.2 / $1 | 1 | advanced-0.1 | gpt-6.2-sol |
+| 32 | `aruhub.com` | ¥0.2 | $0.2 / $1 | 1 | GPT-Plus | gpt-6.2-sol |
+| 33 | `beehears.com` | ¥0.2 | $0.2 / $1 | 1 | 🆙 GPT - Codex | gpt-6.2-sol |
+| 34 | `codeworksta.com` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
+| 35 | `codex101.cf-cdn.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
+| 36 | `jiujiuapi.com` | ¥0.2 | $0.2 / $1 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-sol |
+| 37 | `model101.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
+| 38 | `moeapi.cloud` | ¥0.2 | $0.2 / $1 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-sol |
+| 39 | `new-cdn.dg8.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
+| 40 | `openkun.xyz` | ¥0.2 | $0.2 / $1 | 1 | Codex 官key | gpt-6.2-sol |
+| 41 | `token101.site` | ¥0.2 | $0.2 / $2 | 1 | gpt-低价分组 | gpt-6.2-sol |
+| 42 | `ucenter.beehears.com` | ¥0.2 | $0.2 / $1 | 1 | 🆙 GPT - Codex | gpt-6.2-sol |
+| 43 | `venustoria.com` | ¥0.2 | $0.2 / $1 | 1 | gpt-team-pro | gpt-6.2-sol |
+| 44 | `api.zcloudapi.com` | ¥0.2 | $0.0273973 / $0.136986 | 7.3 | rg_f6a8d1047e754b449b0aaaae349cd0a6 | gpt-6.2-sol |
+| 45 | `7k7kapi.xyz` | ¥0.24 | $0.24 / $1.2 | 1 | gpt-sale | gpt-6.2-sol |
+| 46 | `api.yisama.asia` | ¥0.24 | $0.24 / $1.2 | 1 | 稳定gpt_plus | gpt-6.2-sol |
+| 47 | `tbtk.asia` | ¥0.24 | $0.24 / $1.2 | 1 | GPT-plus | gpt-6.2-sol |
+| 48 | `www.onetopai.com` | ¥0.24 | $0.24 / $1.2 | 1 | default | gpt-6.2-sol |
+| 49 | `ai.qunq.de` | ¥0.26 | $0.26 / $1.3 | 1 | GPT-Plus | gpt-6.2-sol |
+| 50 | `xckjj.com` | ¥0.26 | $0.26 / $1.3 | 1 | GPTPRO混池 | gpt-6.2-sol |
 
-> 另有 262 站未列出。
+> 另有 265 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 96 站未列出。
 
-> 658 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 660 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

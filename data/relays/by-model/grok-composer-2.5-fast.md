@@ -1,6 +1,6 @@
 # grok-composer-2.5-fast
 
-> 158 站提供 · 正常价 97 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（53 站公开充值价） · 推算，未对账
+> 159 站提供 · 正常价 98 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（54 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `api.vllmproxy.com` | ¥0.1 | $0.1 / $0.1 | 1 | grok | grok-composer-2.5-fast |
 | 8 | `daoxe.com` | ¥0.103 | $0.1 / $0.3 | 1.03 | Grok | grok-composer-2.5-fast |
 | 9 | `apibasis.com` | ¥0.12 | $0.12 / $0.12 | 1 | Grok Heavy | grok-composer-2.5-fast |
-| 10 | `yinziapi.top` | ¥0.15 | $0.15 / $0.75 | 1 | grok稳定备用分组4 | grok-composer-2.5-fast |
-| 11 | `liliapi.siphot.com` | ¥0.18 | $0.18 / $0.36 | 1 | grok ultra | grok-composer-2.5-fast |
-| 12 | `api.rua.chat` | ¥0.2 | $0.2 / $0.4 | 1 | Grok-按量 | grok-composer-2.5-fast |
-| 13 | `model-probe.jbbtoken.cn` | ¥0.3 | $0.3 / $1.5 | 1 | 专用grok | grok-composer-2.5-fast |
-| 14 | `airouter.mxyhi.com` | ¥0.327 | $0.327 / $1.635 | 1 | grok | grok-composer-2.5-fast |
-| 15 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | grok-composer-2.5-fast |
-| 16 | `image.cjyyswq.com` | ¥0.438 | $0.06 / $0.12 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-composer-2.5-fast |
-| 17 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-composer-2.5-fast |
-| 18 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer-2.5-fast |
-| 19 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer-2.5-fast |
-| 20 | `api.ethancode.xyz` | ¥0.6 | $0.6 / $3 | 1 | grok | grok-composer-2.5-fast |
-| 21 | `mv88.cn` | ¥0.6 | $0.6 / $3 | 1 | Grok | grok-composer-2.5-fast |
-| 22 | `yilian.space` | ¥0.75 | $0.75 / $3.75 | 1 | grok | grok-composer-2.5-fast |
-| 23 | `zl.wonderful.edu.kg` | ¥0.75 | $0.75 / $3.75 | 1 | Grok | grok-composer-2.5-fast |
-| 24 | `api.996444.cn` | ¥0.9 | $0.9 / $4.5 | 1 | Grok-Heavy | grok-composer-2.5-fast |
-| 25 | `codeworksta.com` | ¥0.9 | $0.9 / $4.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
-| 26 | `codex101.cf-cdn.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
-| 27 | `new-cdn.dg8.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-001 | grok-composer-2.5-fast |
-| 28 | `freeapi.dgbmc.top` | ¥1.168 | $0.16 / $0.24 | 7.3 | grok | grok-composer-2.5-fast |
-| 29 | `suanlitaikong.com` | ¥1.5 | $1.5 / $7.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
-| 30 | `wzw.pp.ua` | ¥2 | $2 / $6 | 1 | default | grok-composer-2.5-fast |
-| 31 | `api.aialma.club` | ¥2.01 | $0.3 / $0.3 | 6.7 | default | grok-composer-2.5-fast |
-| 32 | `easymax.ai` | ¥3 | $3 / $15 | 1 | grok | grok-composer-2.5-fast |
-| 33 | `hk-api.shqbb.com` | ¥3 | $3 / $15 | 1 | grok | grok-composer-2.5-fast |
-| 34 | `ioll.pp.ua` | ¥3 | $1 / $3 | 3 | grok专属喵 | grok-composer-2.5-fast |
-| 35 | `api.wapq.cn` | ¥3.65 | $0.5 / $1 | 7.3 | grok | grok-composer-2.5-fast |
-| 36 | `dawnstudioai.com` | ¥3.65 | $0.5 / $2.5 | 7.3 | grok | grok-composer-2.5-fast |
-| 37 | `godoftoken.eu.cc` | ¥3.65 | $0.5 / $1.5 | 7.3 | gpt | grok-composer-2.5-fast |
-| 38 | `api.codeui.cn` | ¥5.256 | $0.72 / $3.6 | 7.3 | grok | grok-composer-2.5-fast |
-| 39 | `clawrouter.com` | ¥6.57 | $0.9 / $1.8 | 7.3 | multipurpose | grok-composer-2.5-fast |
-| 40 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-composer-2.5-fast |
-| 41 | `ai.vale.xin` | ¥7.117 | $0.975 / $4.875 | 7.3 | vale-text | grok-composer-2.5-fast |
-| 42 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-composer-2.5-fast |
-| 43 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-composer-2.5-fast |
-| 44 | `api.ifopen.ai` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
-| 45 | `api2.aigcbest.top` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
-| 46 | `2coding.com` | ¥21.9 | $3 / $15 | 7.3 | grok | grok-composer-2.5-fast |
-| 47 | `ai.emoe.top` | ¥21.9 | $3 / $15 | 7.3 | default | grok-composer-2.5-fast |
-| 48 | `api.lyapunov-vector.com` | ¥21.9 | $3 / $15 | 7.3 | grok | grok-composer-2.5-fast |
-| 49 | `api.voltai.one` | ¥21.9 | $3 / $15 | 7.3 | grp-data | grok-composer-2.5-fast |
-| 50 | `gptapi.org` | ¥21.9 | $3 / $3 | 7.3 | default | grok-composer-2.5-fast |
+| 10 | `menghuan.si` | ¥0.15 | $0.15 / $0.3 | 1 | Grok Heavy | grok-composer-2.5-fast |
+| 11 | `yinziapi.top` | ¥0.15 | $0.15 / $0.75 | 1 | grok稳定备用分组4 | grok-composer-2.5-fast |
+| 12 | `liliapi.siphot.com` | ¥0.18 | $0.18 / $0.36 | 1 | grok ultra | grok-composer-2.5-fast |
+| 13 | `api.rua.chat` | ¥0.2 | $0.2 / $0.4 | 1 | Grok-按量 | grok-composer-2.5-fast |
+| 14 | `model-probe.jbbtoken.cn` | ¥0.3 | $0.3 / $1.5 | 1 | 专用grok | grok-composer-2.5-fast |
+| 15 | `airouter.mxyhi.com` | ¥0.327 | $0.327 / $1.635 | 1 | grok | grok-composer-2.5-fast |
+| 16 | `new.xinjianya.top` | ¥0.4 | $0.4 / $0.4 | 1 | default | grok-composer-2.5-fast |
+| 17 | `image.cjyyswq.com` | ¥0.438 | $0.06 / $0.12 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-composer-2.5-fast |
+| 18 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-composer-2.5-fast |
+| 19 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer-2.5-fast |
+| 20 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer-2.5-fast |
+| 21 | `api.ethancode.xyz` | ¥0.6 | $0.6 / $3 | 1 | grok | grok-composer-2.5-fast |
+| 22 | `mv88.cn` | ¥0.6 | $0.6 / $3 | 1 | Grok | grok-composer-2.5-fast |
+| 23 | `yilian.space` | ¥0.75 | $0.75 / $3.75 | 1 | grok | grok-composer-2.5-fast |
+| 24 | `zl.wonderful.edu.kg` | ¥0.75 | $0.75 / $3.75 | 1 | Grok | grok-composer-2.5-fast |
+| 25 | `api.996444.cn` | ¥0.9 | $0.9 / $4.5 | 1 | Grok-Heavy | grok-composer-2.5-fast |
+| 26 | `codeworksta.com` | ¥0.9 | $0.9 / $4.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
+| 27 | `codex101.cf-cdn.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
+| 28 | `new-cdn.dg8.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-001 | grok-composer-2.5-fast |
+| 29 | `freeapi.dgbmc.top` | ¥1.168 | $0.16 / $0.24 | 7.3 | grok | grok-composer-2.5-fast |
+| 30 | `suanlitaikong.com` | ¥1.5 | $1.5 / $7.5 | 1 | grok-额度计费 | grok-composer-2.5-fast |
+| 31 | `wzw.pp.ua` | ¥2 | $2 / $6 | 1 | default | grok-composer-2.5-fast |
+| 32 | `api.aialma.club` | ¥2.01 | $0.3 / $0.3 | 6.7 | default | grok-composer-2.5-fast |
+| 33 | `easymax.ai` | ¥3 | $3 / $15 | 1 | grok | grok-composer-2.5-fast |
+| 34 | `hk-api.shqbb.com` | ¥3 | $3 / $15 | 1 | grok | grok-composer-2.5-fast |
+| 35 | `ioll.pp.ua` | ¥3 | $1 / $3 | 3 | grok专属喵 | grok-composer-2.5-fast |
+| 36 | `api.wapq.cn` | ¥3.65 | $0.5 / $1 | 7.3 | grok | grok-composer-2.5-fast |
+| 37 | `dawnstudioai.com` | ¥3.65 | $0.5 / $2.5 | 7.3 | grok | grok-composer-2.5-fast |
+| 38 | `godoftoken.eu.cc` | ¥3.65 | $0.5 / $1.5 | 7.3 | gpt | grok-composer-2.5-fast |
+| 39 | `api.codeui.cn` | ¥5.256 | $0.72 / $3.6 | 7.3 | grok | grok-composer-2.5-fast |
+| 40 | `clawrouter.com` | ¥6.57 | $0.9 / $1.8 | 7.3 | multipurpose | grok-composer-2.5-fast |
+| 41 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-composer-2.5-fast |
+| 42 | `ai.vale.xin` | ¥7.117 | $0.975 / $4.875 | 7.3 | vale-text | grok-composer-2.5-fast |
+| 43 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-composer-2.5-fast |
+| 44 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-composer-2.5-fast |
+| 45 | `api.ifopen.ai` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
+| 46 | `api2.aigcbest.top` | ¥10.5 | $3 / $15 | 3.5 | default | grok-composer-2.5-fast |
+| 47 | `2coding.com` | ¥21.9 | $3 / $15 | 7.3 | grok | grok-composer-2.5-fast |
+| 48 | `ai.emoe.top` | ¥21.9 | $3 / $15 | 7.3 | default | grok-composer-2.5-fast |
+| 49 | `api.lyapunov-vector.com` | ¥21.9 | $3 / $15 | 7.3 | grok | grok-composer-2.5-fast |
+| 50 | `api.voltai.one` | ¥21.9 | $3 / $15 | 7.3 | grp-data | grok-composer-2.5-fast |
 
-> 另有 3 站未列出。
+> 另有 4 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

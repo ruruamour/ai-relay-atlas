@@ -1,6 +1,6 @@
 # gpt-image-2.6-flare
 
-> 893 站提供 · 正常价 239 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（189 站公开充值价） · 推算，未对账
+> 896 站提供 · 正常价 241 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（191 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `uo.mentoe.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-flare |
 | 8 | `us.uocode.com` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-flare |
 | 9 | `www.aitoke.top` | ¥0.75 | $0.75 / $1.5 | 1 | IG | gpt-image-2.6-flare |
-| 10 | `api.relyx.cc` | ¥1 | $1 / $6 | 1 | Codex 混池 | gpt-image-2.6-flare |
-| 11 | `api.xiaoyaoxx.cn` | ¥1.125 | $1.125 / $2.25 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.6-flare |
-| 12 | `autorouter.top` | ¥1.25 | $1.25 / $0 | 1 | gpt-pro | gpt-image-2.6-flare |
-| 13 | `api.relaycat.top` | ¥1.5 | $1.5 / $3 | 1 | image2/2.5 web逆向 | gpt-image-2.6-flare |
-| 14 | `zen-ai.top` | ¥1.5 | $1.5 / $9 | 1 | codex | gpt-image-2.6-flare |
-| 15 | `xingjiabiapi.org` | ¥1.75 | $1.75 / $10.5 | 1 | codex | gpt-image-2.6-flare |
-| 16 | `api.tccxy.top` | ¥2.25 | $2.25 / $4.5 | 1 | GPT画图2K | gpt-image-2.6-flare |
-| 17 | `apibasis.com` | ¥2.25 | $2.25 / $4.5 | 1 | GPT image 全系 超分 | gpt-image-2.6-flare |
-| 18 | `api.supertoken.cc` | ¥2.5 | $5 / $30 | 0.5 | image-generation | gpt-image-2.6-flare |
-| 19 | `leetai.store` | ¥2.5 | $2.5 / $15 | 1 | Openai | gpt-image-2.6-flare |
-| 20 | `www.plusapi.cn` | ¥2.555 | $0.382395 / $2.29437 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
-| 21 | `cdn.12ai.org` | ¥3 | $3 / $18 | 1 | Mini | gpt-image-2.6-flare |
-| 22 | `zhangyuapi.com` | ¥3 | $3 / $6 | 1 | default | gpt-image-2.6-flare |
-| 23 | `ai.zhongygod.com` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-flare |
-| 24 | `ai.zyyun.xyz` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-flare |
-| 25 | `api.levogat.com` | ¥3.931 | $0.5883 / $3.5298 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
-| 26 | `apiniuma.com` | ¥3.931 | $0.5883 / $3.5298 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
-| 27 | `allrouter.cc` | ¥3.975 | $3.975 / $7.95 | 1 | gpt | gpt-image-2.6-flare |
-| 28 | `api.nioflow.com` | ¥4.5 | $4.5 / $9 | 1 | 【⭐⭐】GPT Image2 原生！ 2K4K | gpt-image-2.6-flare |
-| 29 | `api.2slk.com` | ¥5 | $5 / $30 | 1 | codex | gpt-image-2.6-flare |
-| 30 | `api.cauai.fun` | ¥5 | $5 / $5 | 1 | vip | gpt-image-2.6-flare |
-| 31 | `api.openai-hub.net` | ¥5 | $5 / $30 | 1 | cheap | gpt-image-2.6-flare |
-| 32 | `apilio.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare-4k |
-| 33 | `test-ssl.bltcy.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare |
-| 34 | `vip.brioi.com` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare |
-| 35 | `ent.yzcld.com` | ¥5.05 | $5 / $10 | 1.01 | ChatGPT-image-2（生图） | gpt-image-2.6-flare |
-| 36 | `codexplus.shop` | ¥5.475 | $0.75 / $1.5 | 7.3 | image 0.005 | gpt-image-2.6-flare |
-| 37 | `ergouzi.life` | ¥5.475 | $0.75 / $1.5 | 7.3 | 生图专用 | gpt-image-2.6-flare |
-| 38 | `api.yuaiapi.com` | ¥5.625 | $5.625 / $11.25 | 1 | 下游新渠道gptpro | gpt-image-2.6-flare |
-| 39 | `ai.comfly.org` | ¥6 | $5 / $30 | 1.2 | default | gpt-image-2.6-flare-2k |
-| 40 | `api.aoenan.com` | ¥6 | $6 / $12 | 1 | gpt-image-2生图专区 | gpt-image-2.6-flare |
-| 41 | `api.mcdesign.cn` | ¥6 | $6 / $12 | 1 | 生图专用(非高质量) | gpt-image-2.6-flare |
-| 42 | `ai.t8star.org` | ¥6.75 | $5 / $30 | 1.35 | default | gpt-image-2.6-flare-2k |
-| 43 | `ai.apizn.com` | ¥7.5 | $7.5 / $15 | 1 | 【生图】GPT生图专用 | gpt-image-2.6-flare |
-| 44 | `aiapi.mjiutang.top` | ¥7.5 | $7.5 / $15 | 1 | 生图 | gpt-image-2.6-flare |
-| 45 | `api.0elog.com` | ¥7.5 | $7.5 / $15 | 1 | GPT生图 | gpt-image-2.6-flare |
-| 46 | `coderelay.cn` | ¥7.5 | $7.5 / $15 | 1 | Codex-image | gpt-image-2.6-flare |
-| 47 | `hiapi.top` | ¥7.5 | $7.5 / $15 | 1 | 生图专用 | gpt-image-2.6-flare |
-| 48 | `nikoapi.xyz` | ¥7.5 | $7.5 / $7.5 | 1 | 生图专用 | Adobe-gpt-image-2.6-flare |
-| 49 | `weason.cn` | ¥7.5 | $7.5 / $15 | 1 | image生图（2K/4K）- Adobe | gpt-image-2.6-flare |
-| 50 | `xingwan.store` | ¥7.5 | $7.5 / $15 | 1 | gpt生图专用-绘画 | gpt-image-2.6-flare |
+| 10 | `www.gptapis.xyz` | ¥0.75 | $0.75 / - | 1 | 生图分组1k2K4K | gpt-image-2.6-flare |
+| 11 | `api.relyx.cc` | ¥1 | $1 / $6 | 1 | Codex 混池 | gpt-image-2.6-flare |
+| 12 | `api.xiaoyaoxx.cn` | ¥1.125 | $1.125 / $2.25 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.6-flare |
+| 13 | `autorouter.top` | ¥1.25 | $1.25 / $0 | 1 | gpt-pro | gpt-image-2.6-flare |
+| 14 | `api.relaycat.top` | ¥1.5 | $1.5 / $3 | 1 | image2/2.5 web逆向 | gpt-image-2.6-flare |
+| 15 | `zen-ai.top` | ¥1.5 | $1.5 / $9 | 1 | codex | gpt-image-2.6-flare |
+| 16 | `xingjiabiapi.org` | ¥1.75 | $1.75 / $10.5 | 1 | codex | gpt-image-2.6-flare |
+| 17 | `api.tccxy.top` | ¥2.25 | $2.25 / $4.5 | 1 | GPT画图2K | gpt-image-2.6-flare |
+| 18 | `apibasis.com` | ¥2.25 | $2.25 / $4.5 | 1 | GPT image 全系 超分 | gpt-image-2.6-flare |
+| 19 | `api.supertoken.cc` | ¥2.5 | $5 / $30 | 0.5 | image-generation | gpt-image-2.6-flare |
+| 20 | `leetai.store` | ¥2.5 | $2.5 / $15 | 1 | Openai | gpt-image-2.6-flare |
+| 21 | `www.plusapi.cn` | ¥2.555 | $0.382395 / $2.29437 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
+| 22 | `cdn.12ai.org` | ¥3 | $3 / $18 | 1 | Mini | gpt-image-2.6-flare |
+| 23 | `zhangyuapi.com` | ¥3 | $3 / $6 | 1 | default | gpt-image-2.6-flare |
+| 24 | `ai.zhongygod.com` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-flare |
+| 25 | `ai.zyyun.xyz` | ¥3.75 | $3.75 / $7.5 | 1 | GPT-Image-超分 | gpt-image-2.6-flare |
+| 26 | `api.levogat.com` | ¥3.931 | $0.5883 / $3.5298 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
+| 27 | `apiniuma.com` | ¥3.931 | $0.5883 / $3.5298 | 6.68274 | Codex-Gpt-2 | gpt-image-2.6-flare |
+| 28 | `allrouter.cc` | ¥3.975 | $3.975 / $7.95 | 1 | gpt | gpt-image-2.6-flare |
+| 29 | `api.nioflow.com` | ¥4.5 | $4.5 / $9 | 1 | 【⭐⭐】GPT Image2 原生！ 2K4K | gpt-image-2.6-flare |
+| 30 | `api.2slk.com` | ¥5 | $5 / $30 | 1 | codex | gpt-image-2.6-flare |
+| 31 | `api.cauai.fun` | ¥5 | $5 / $5 | 1 | vip | gpt-image-2.6-flare |
+| 32 | `api.openai-hub.net` | ¥5 | $5 / $30 | 1 | cheap | gpt-image-2.6-flare |
+| 33 | `apilio.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare-4k |
+| 34 | `menghuan.si` | ¥5 | $5 / - | 1 | 生图高质量分组 | gpt-image-2.6-flare |
+| 35 | `test-ssl.bltcy.ai` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare |
+| 36 | `vip.brioi.com` | ¥5 | $5 / $30 | 1 | default | gpt-image-2.6-flare |
+| 37 | `ent.yzcld.com` | ¥5.05 | $5 / $10 | 1.01 | ChatGPT-image-2（生图） | gpt-image-2.6-flare |
+| 38 | `codexplus.shop` | ¥5.475 | $0.75 / $1.5 | 7.3 | image 0.005 | gpt-image-2.6-flare |
+| 39 | `ergouzi.life` | ¥5.475 | $0.75 / $1.5 | 7.3 | 生图专用 | gpt-image-2.6-flare |
+| 40 | `api.yuaiapi.com` | ¥5.625 | $5.625 / $11.25 | 1 | 下游新渠道gptpro | gpt-image-2.6-flare |
+| 41 | `ai.comfly.org` | ¥6 | $5 / $30 | 1.2 | default | gpt-image-2.6-flare-2k |
+| 42 | `api.aoenan.com` | ¥6 | $6 / $12 | 1 | gpt-image-2生图专区 | gpt-image-2.6-flare |
+| 43 | `api.mcdesign.cn` | ¥6 | $6 / $12 | 1 | 生图专用(非高质量) | gpt-image-2.6-flare |
+| 44 | `ai.t8star.org` | ¥6.75 | $5 / $30 | 1.35 | default | gpt-image-2.6-flare-2k |
+| 45 | `ai.apizn.com` | ¥7.5 | $7.5 / $15 | 1 | 【生图】GPT生图专用 | gpt-image-2.6-flare |
+| 46 | `aiapi.mjiutang.top` | ¥7.5 | $7.5 / $15 | 1 | 生图 | gpt-image-2.6-flare |
+| 47 | `api.0elog.com` | ¥7.5 | $7.5 / $15 | 1 | GPT生图 | gpt-image-2.6-flare |
+| 48 | `coderelay.cn` | ¥7.5 | $7.5 / $15 | 1 | Codex-image | gpt-image-2.6-flare |
+| 49 | `hiapi.top` | ¥7.5 | $7.5 / $15 | 1 | 生图专用 | gpt-image-2.6-flare |
+| 50 | `nikoapi.xyz` | ¥7.5 | $7.5 / $7.5 | 1 | 生图专用 | Adobe-gpt-image-2.6-flare |
 
-> 另有 139 站未列出。
+> 另有 141 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,4 +118,4 @@
 | 49 | `wish.sillydream.top` | $1000 / $6000 | default (官转) | 1 | 「YS」gpt-image-2.6-flare-official |
 | 50 | `windhub.online` | $4000 / $24000 | Fenghe 桌面统一路由 (官转) | 1 | gpt-image-2.6-flare-official |
 
-> 654 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 655 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

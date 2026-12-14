@@ -1,6 +1,6 @@
 # gemini-3-flash-agent
 
-> 52 站提供 · 正常价 26 站 · 名义中位价 **$0.35**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（19 站公开充值价） · 推算，未对账
+> 53 站提供 · 正常价 27 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,20 +15,21 @@
 | 3 | `fluxa.camila.qzz.io` | ¥0.1545 | $0.15 / $0.024 | 1.03 | 【按量】gemini ultra | gemini-3-flash-agent |
 | 4 | `www.kamiapi.top` | ¥0.175 | $0.175 / $1.05 | 1 | Gemini Ultra 渠道 | gemini-3-flash-agent |
 | 5 | `www.tokenbuy.shop` | ¥0.175 | $0.175 / $1.05 | 1 | Gemini哈基米 | gemini-3-flash-agent |
-| 6 | `apipaths.com` | ¥0.3 | $0.3 / $1.8 | 1 | gemini听话 | gemini-3-flash-agent |
-| 7 | `llmhub.ltd` | ¥0.3 | $0.3 / $1.2 | 1 | Gemini-Pro-按次 | gemini-3-flash-agent |
-| 8 | `aiapi.cc` | ¥0.5 | $0.5 / $3 | 1 | 酒馆反重力 | gemini-3-flash-agent |
-| 9 | `crowllm.com` | ¥0.5 | $0.5 / $2.99 | 1 | pro | gemini-3-flash-agent |
-| 10 | `lbwcxknb.ccwu.cc` | ¥0.5 | $0.5 / $3 | 1 | default | gemini-3-flash-agent |
-| 11 | `lbwcxknb.vip` | ¥0.5 | $0.5 / $3 | 1 | default | gemini-3-flash-agent |
-| 12 | `jizheyun.llmhub.ltd` | ¥0.9855 | $0.135 / $0.54 | 7.3 | default | gemini-3-flash-agent |
-| 13 | `otoken.pro` | ¥1 | $1 / $3 | 1 | default | gemini-3-flash-agent |
-| 14 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3-flash-agent |
-| 15 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3-flash-agent |
-| 16 | `aizhongzhuan.com` | ¥10.95 | $1.5 / $9 | 7.3 | 反重力Gemini | gemini-3-flash-agent |
-| 17 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3-flash-agent |
-| 18 | `supertoken.pro` | ¥14.6 | $2 / $8 | 7.3 | Gemini | gemini-3-flash-agent |
-| 19 | `vip.aipro.love` | ¥43.8 | $6 / $36 | 7.3 | default | gemini-3-flash-agent |
+| 6 | `menghuan.si` | ¥0.2625 | $0.2625 / $1.3125 | 1 | Gemini 混1 | gemini-3-flash-agent |
+| 7 | `apipaths.com` | ¥0.3 | $0.3 / $1.8 | 1 | gemini听话 | gemini-3-flash-agent |
+| 8 | `llmhub.ltd` | ¥0.3 | $0.3 / $1.2 | 1 | Gemini-Pro-按次 | gemini-3-flash-agent |
+| 9 | `aiapi.cc` | ¥0.5 | $0.5 / $3 | 1 | 酒馆反重力 | gemini-3-flash-agent |
+| 10 | `crowllm.com` | ¥0.5 | $0.5 / $2.99 | 1 | pro | gemini-3-flash-agent |
+| 11 | `lbwcxknb.ccwu.cc` | ¥0.5 | $0.5 / $3 | 1 | default | gemini-3-flash-agent |
+| 12 | `lbwcxknb.vip` | ¥0.5 | $0.5 / $3 | 1 | default | gemini-3-flash-agent |
+| 13 | `jizheyun.llmhub.ltd` | ¥0.9855 | $0.135 / $0.54 | 7.3 | default | gemini-3-flash-agent |
+| 14 | `otoken.pro` | ¥1 | $1 / $3 | 1 | default | gemini-3-flash-agent |
+| 15 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3-flash-agent |
+| 16 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3-flash-agent |
+| 17 | `aizhongzhuan.com` | ¥10.95 | $1.5 / $9 | 7.3 | 反重力Gemini | gemini-3-flash-agent |
+| 18 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3-flash-agent |
+| 19 | `supertoken.pro` | ¥14.6 | $2 / $8 | 7.3 | Gemini | gemini-3-flash-agent |
+| 20 | `vip.aipro.love` | ¥43.8 | $6 / $36 | 7.3 | default | gemini-3-flash-agent |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

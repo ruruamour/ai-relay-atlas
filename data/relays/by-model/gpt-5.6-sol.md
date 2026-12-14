@@ -1,6 +1,6 @@
 # gpt-5.6-sol
 
-> 2337 站提供 · 正常价 1487 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.459**/1M 输入（1096 站公开充值价） · 推算，未对账
+> 2340 站提供 · 正常价 1489 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.459**/1M 输入（1098 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `api.linktoagi.com` | ¥0.3 | $0.3 / $2.4 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
 | 43 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
 | 44 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
-| 45 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
-| 46 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
-| 47 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
-| 48 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
-| 49 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
-| 50 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
+| 45 | `menghuan.si` | ¥0.3 | $0.3 / $1.8 | 1 | Codex 不降智 1 | gpt-5.6-sol |
+| 46 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
+| 47 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
+| 48 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
+| 49 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
+| 50 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
 
-> 另有 1046 站未列出。
+> 另有 1048 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 341 站未列出。
 
-> 850 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 851 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

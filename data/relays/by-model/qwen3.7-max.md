@@ -1,6 +1,6 @@
 # qwen3.7-max
 
-> 637 站提供 · 正常价 458 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.48**/1M 输入（380 站公开充值价） · 推算，未对账
+> 638 站提供 · 正常价 459 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥9.48**/1M 输入（381 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -28,40 +28,40 @@
 | 16 | `ai.furry.vg` | ¥1.08 | $1.08 / $3.24 | 1 | default | qwen3.7-max |
 | 17 | `api.unorouter.com` | ¥1.17 | $1.17 / $3.51 | 1 | Qwen-cent-qwen3.7-max | qwen3.7-max |
 | 18 | `cpa057.meta-api.vip` | ¥1.2 | $1.2 / $3.6 | 1 | 5.1-国模跑量 | qwen3.7-max |
-| 19 | `xixi.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | site_34~506a15bbe535926d | qwen3.7-max |
-| 20 | `routerra.ai` | ¥1.235 | $1.2353 / $3.7059 | 1 | default | qwen3.7-max |
-| 21 | `api.996444.cn` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen3.7-max |
-| 22 | `apijing.com` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen/qwen3.7-max |
-| 23 | `ai.38yun.cn` | ¥1.312 | $1.3125 / $3.9375 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.7-max |
-| 24 | `status.xcode.best` | ¥1.475 | $1.475 / $4.425 | 1 | qwen | qwen3.7-max |
-| 25 | `xiaoqie.xyz` | ¥1.475 | $1.475 / $4.425 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-max |
-| 26 | `api.qfgapi.com` | ¥1.5 | $1.5 / $4.5 | 1 | China | qwen3.7-max |
-| 27 | `api.aoenan.com` | ¥1.56 | $1.56 / $4.68 | 1 | 国模合集分组 | qwen3.7-max |
-| 28 | `api1.link-ai.cc` | ¥1.6 | $1.6 / $2.4 | 1 | 国产2折 | qwen3.7-max |
-| 29 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-6f9bb603825f94f202124ea1 | qwen3.7-max |
-| 30 | `www.mrouter.com` | ¥1.714 | $1.7142 / $5.1426 | 1 | cn | qwen3.7-max |
-| 31 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.7-max |
-| 32 | `dev.api.dimleap.cn` | ¥1.714 | $1.7143 / $5.143 | 1 | default | qwen3.7-max |
-| 33 | `rockapi.ai` | ¥1.75 | $1.75 / $5.25 | 1 | 0.7x | qwen3.7-max |
-| 34 | `1.cnmz.de` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
-| 35 | `api.yisama.asia` | ¥1.8 | $1.8 / $5.4 | 1 | 各种国模 | qwen3.7-max |
-| 36 | `deepkey.top` | ¥1.8 | $1.8 / $10.8 | 1 | opencode | qwen3.7-max |
-| 37 | `dragon3api.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模 | qwen3.7-max |
-| 38 | `getezo.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
-| 39 | `mzhcloud.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
-| 40 | `www.yysc.top` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
-| 41 | `agentapi.xyz` | ¥1.825 | $0.25 / $0.75 | 7.3 | default | qwen3.7-max |
-| 42 | `crowllm.com` | ¥1.99 | $1.99 / $5.00515 | 1 | pro | qwen3.7-max |
-| 43 | `api.67.si` | ¥2 | $2 / $2 | 1 | default | qwen3.7-max |
-| 44 | `qxy.jbbt.cc` | ¥2 | $2 / $6 | 1 | 国产模型 | qwen3.7-max |
-| 45 | `tokenspace.cloud` | ¥2 | $2 / $6 | 1 | default_special_2 | qwen3.7-max |
-| 46 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | qwen3.7-max |
-| 47 | `moligate.com` | ¥2.1 | $2.1 / $6.3 | 1 | 国产模型 | qwen3.7-max |
-| 48 | `api.dogrouter.ai` | ¥2.375 | $2.375 / $7.125 | 1 | default | qwen3.7-max |
-| 49 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
-| 50 | `api.nbility.ai` | ¥2.4 | $2.4 / $7.2 | 1 | china | qwen3.7-max |
+| 19 | `menghuan.si` | ¥1.2 | $1.2 / $3.6 | 1 | 国模大杂烩 | qwen3.7-max |
+| 20 | `xixi.bjhuiqu.net` | ¥1.2 | $1.2 / $3.6 | 1 | site_34~506a15bbe535926d | qwen3.7-max |
+| 21 | `routerra.ai` | ¥1.235 | $1.2353 / $3.7059 | 1 | default | qwen3.7-max |
+| 22 | `api.996444.cn` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen3.7-max |
+| 23 | `apijing.com` | ¥1.25 | $1.25 / $3.75 | 1 | default | qwen/qwen3.7-max |
+| 24 | `ai.38yun.cn` | ¥1.312 | $1.3125 / $3.9375 | 1 | 官方全系稳定渠道 (官转) | qwen/qwen3.7-max |
+| 25 | `status.xcode.best` | ¥1.475 | $1.475 / $4.425 | 1 | qwen | qwen3.7-max |
+| 26 | `xiaoqie.xyz` | ¥1.475 | $1.475 / $4.425 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.7-max |
+| 27 | `api.qfgapi.com` | ¥1.5 | $1.5 / $4.5 | 1 | China | qwen3.7-max |
+| 28 | `api.aoenan.com` | ¥1.56 | $1.56 / $4.68 | 1 | 国模合集分组 | qwen3.7-max |
+| 29 | `api1.link-ai.cc` | ¥1.6 | $1.6 / $2.4 | 1 | 国产2折 | qwen3.7-max |
+| 30 | `infistar.ai` | ¥1.644 | $1.64384 / $4.93151 | 1 | supply-6f9bb603825f94f202124ea1 | qwen3.7-max |
+| 31 | `www.mrouter.com` | ¥1.714 | $1.7142 / $5.1426 | 1 | cn | qwen3.7-max |
+| 32 | `e.fishxcode.com` | ¥1.714 | $1.71429 / $5.14286 | 1 | default | qwen3.7-max |
+| 33 | `dev.api.dimleap.cn` | ¥1.714 | $1.7143 / $5.143 | 1 | default | qwen3.7-max |
+| 34 | `rockapi.ai` | ¥1.75 | $1.75 / $5.25 | 1 | 0.7x | qwen3.7-max |
+| 35 | `1.cnmz.de` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
+| 36 | `api.yisama.asia` | ¥1.8 | $1.8 / $5.4 | 1 | 各种国模 | qwen3.7-max |
+| 37 | `deepkey.top` | ¥1.8 | $1.8 / $10.8 | 1 | opencode | qwen3.7-max |
+| 38 | `dragon3api.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模 | qwen3.7-max |
+| 39 | `getezo.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国模精品极致速度分组 | qwen3.7-max |
+| 40 | `mzhcloud.com` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
+| 41 | `www.yysc.top` | ¥1.8 | $1.8 / $5.4 | 1 | 国产模型 | qwen3.7-max |
+| 42 | `agentapi.xyz` | ¥1.825 | $0.25 / $0.75 | 7.3 | default | qwen3.7-max |
+| 43 | `crowllm.com` | ¥1.99 | $1.99 / $5.00515 | 1 | pro | qwen3.7-max |
+| 44 | `api.67.si` | ¥2 | $2 / $2 | 1 | default | qwen3.7-max |
+| 45 | `qxy.jbbt.cc` | ¥2 | $2 / $6 | 1 | 国产模型 | qwen3.7-max |
+| 46 | `tokenspace.cloud` | ¥2 | $2 / $6 | 1 | default_special_2 | qwen3.7-max |
+| 47 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $6.3 | 1 | default | qwen3.7-max |
+| 48 | `moligate.com` | ¥2.1 | $2.1 / $6.3 | 1 | 国产模型 | qwen3.7-max |
+| 49 | `api.dogrouter.ai` | ¥2.375 | $2.375 / $7.125 | 1 | default | qwen3.7-max |
+| 50 | `ahei.asia` | ¥2.4 | $2.4 / $7.2 | 1 | 国产之光 | qwen3.7-max |
 
-> 另有 330 站未列出。
+> 另有 331 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

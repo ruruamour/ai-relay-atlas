@@ -1,6 +1,6 @@
 # kimi-k2.7-code
 
-> 756 站提供 · 正常价 604 站 · 名义中位价 **$1.75267**/1M 输入 · 实付中位价 **¥3.467**/1M 输入（433 站公开充值价） · 推算，未对账
+> 757 站提供 · 正常价 605 站 · 名义中位价 **$1.71785**/1M 输入 · 实付中位价 **¥3.467**/1M 输入（434 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `routerra.ai` | ¥0.5906 | $0.59058 / $2.77635 | 1 | default | kimi-k2.7-code |
 | 38 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.5 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.7-code |
 | 39 | `cpa057.meta-api.vip` | ¥0.65 | $0.65 / $2.7 | 1 | 5.1-国模跑量 | kimi-k2.7-code |
-| 40 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
-| 41 | `us-api.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（2号主力池） | kimi-k2.7-code |
-| 42 | `xixi.bjhuiqu.net` | ¥0.65 | $0.65 / $2.7 | 1 | site_34~506a15bbe535926d | kimi-k2.7-code |
-| 43 | `rockapi.ai` | ¥0.665 | $0.665 / $2.8 | 1 | 0.7x | kimi-k2.7-code |
-| 44 | `agentapi.xyz` | ¥0.6935 | $0.095 / $0.4 | 7.3 | default | kimi-k2.7-code |
-| 45 | `api.zeekai-cn.cc` | ¥0.6935 | $0.095 / $0.4 | 7.3 | cn_models 国模聚合按量 | kimi-k2.7-code |
-| 46 | `apijing.com` | ¥0.72 | $0.72 / $3.49 | 1 | default | moonshotai/kimi-k2.7-code |
-| 47 | `api.2slk.com` | ¥0.74 | $0.74 / $3.5 | 1 | 官转 | kimi-k2.7-code |
-| 48 | `moliapi.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | 国产model-kimi-k3 | kimi-k2.7-code |
-| 49 | `cn.gptapi.asia` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
-| 50 | `yutoapi.com` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
+| 40 | `menghuan.si` | ¥0.65 | $0.65 / $2.7 | 1 | 国模大杂烩 | kimi-k2.7-code |
+| 41 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
+| 42 | `us-api.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（2号主力池） | kimi-k2.7-code |
+| 43 | `xixi.bjhuiqu.net` | ¥0.65 | $0.65 / $2.7 | 1 | site_34~506a15bbe535926d | kimi-k2.7-code |
+| 44 | `rockapi.ai` | ¥0.665 | $0.665 / $2.8 | 1 | 0.7x | kimi-k2.7-code |
+| 45 | `agentapi.xyz` | ¥0.6935 | $0.095 / $0.4 | 7.3 | default | kimi-k2.7-code |
+| 46 | `api.zeekai-cn.cc` | ¥0.6935 | $0.095 / $0.4 | 7.3 | cn_models 国模聚合按量 | kimi-k2.7-code |
+| 47 | `apijing.com` | ¥0.72 | $0.72 / $3.49 | 1 | default | moonshotai/kimi-k2.7-code |
+| 48 | `api.2slk.com` | ¥0.74 | $0.74 / $3.5 | 1 | 官转 | kimi-k2.7-code |
+| 49 | `moliapi.cloud` | ¥0.76 | $0.76 / $3.2 | 1 | 国产model-kimi-k3 | kimi-k2.7-code |
+| 50 | `cn.gptapi.asia` | ¥0.768 | $0.768 / $3.23328 | 1 | default | kimi-k2.7-code |
 
-> 另有 383 站未列出。
+> 另有 384 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

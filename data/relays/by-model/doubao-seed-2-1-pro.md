@@ -1,6 +1,6 @@
 # doubao-seed-2-1-pro
 
-> 241 站提供 · 正常价 192 站 · 名义中位价 **$2.1611**/1M 输入 · 实付中位价 **¥6**/1M 输入（130 站公开充值价） · 推算，未对账
+> 242 站提供 · 正常价 193 站 · 名义中位价 **$2.1**/1M 输入 · 实付中位价 **¥6**/1M 输入（131 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,57 +11,57 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.252 | $0.252 / $1.008 | 1 | 火山 | doubao-seed-2-1-pro-260628 |
-| 2 | `fishxcode.com` | ¥0.656 | $0.656 / $3.28 | 1 | china | doubao-seed-2-1-pro-260628 |
-| 3 | `dev.api.dimleap.cn` | ¥0.8571 | $0.8571 / $4.2857 | 1 | default | doubao-seed-2-1-pro-260628 |
-| 4 | `ainb.space` | ¥0.8906 | $0.8906 / $4.45301 | 1 | China | doubao-seed-2-1-pro-260628 |
-| 5 | `happyouai.com` | ¥0.9 | $0.9 / $4.5 | 1 | vip | doubao-seed-2-1-pro-260628 |
-| 6 | `mzhcloud.com` | ¥0.9 | $0.9 / $4.5 | 1 | 国产模型 | doubao-seed-2.1-pro |
-| 7 | `www.yysc.top` | ¥0.9 | $0.9 / $4.5 | 1 | 国产模型 | doubao-seed-2.1-pro |
-| 8 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $10.5 | 1 | default | doubao-seed-2-1-pro |
-| 9 | `hk.chenmoai.cn` | ¥2.25 | $2.25 / $11.25 | 1 | default | [正向量2]doubao-seed-2.1-pro |
-| 10 | `api.xkj666.top` | ¥2.7 | $2.7 / $13.5 | 1 | 国模分组 | doubao-seed-2-1-pro |
-| 11 | `venustoria.com` | ¥2.7 | $2.7 / $13.5 | 1 | cn-cloud | doubao-seed-2.1-pro |
-| 12 | `ai.mowen.vip` | ¥2.977 | $0.4453 / $2.2265 | 6.68494 | default | doubao-seed-2-1-pro-260628 |
-| 13 | `api.chatfire.cn` | ¥3 | $3 / $15 | 1 | cn | doubao-seed-2-1-pro-260628 |
-| 14 | `api.kbq.de5.net` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
-| 15 | `api.qiqiai.top` | ¥3 | $1.5 / $7.5 | 2 | 国产模型系列 | doubao-seed-2-1-pro-260628 |
-| 16 | `cdn.sta1n.cn` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2.1-pro |
-| 17 | `hk.xn--0xv303ar5c.com` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
-| 18 | `xn--vduyey89e.com` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
-| 19 | `i-sh.v1api.cc` | ¥3.6 | $3.6 / $18 | 1 | china | doubao-seed-2-1-pro |
-| 20 | `i.v1api.cc` | ¥3.6 | $3.6 / $18 | 1 | china | doubao-seed-2-1-pro |
-| 21 | `new2.ailjf.cc` | ¥3.6 | $3.6 / $18 | 1 | Doubao | doubao-seed-2-1-pro |
-| 22 | `kfcv50.link` | ¥4 | $4 / $20 | 1 | Domestic | doubao-seed-2-1-pro-260628 |
-| 23 | `api.openlux.ai` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 24 | `api.relayrouter.ai` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 25 | `openlux.zhongzhuan.chat` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 26 | `hboom.ai` | ¥4.8 | $0.705882 / $3.52941 | 6.8 | Doubao-Top | doubao-seed-2-1-pro-260628 |
-| 27 | `hk.hbapis.com` | ¥4.8 | $0.705882 / $3.52941 | 6.8 | Doubao-Top | doubao-seed-2-1-pro-260628 |
-| 28 | `ai-model.chinaz.net` | ¥4.8 | $0.657534 / $3.28767 | 7.3 | default | doubao-seed-2-1-pro-260628 |
-| 29 | `4zapi.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 30 | `aiopus.top` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 31 | `aipipe.site` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 32 | `api.anthropicricardo.club` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 33 | `api.modelyard.cc` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 34 | `api.tidewhisper-ai.xyz` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 35 | `apistudio.vip` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 36 | `dawnnode.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 37 | `tiantoken.cn` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 38 | `token.kkdmx.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 39 | `www.vectronode.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 40 | `www.xiaoruiera.top` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 41 | `ai.kalehui.cn` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 42 | `gzxbykj.com` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 43 | `vortexapi.cn` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 44 | `sub.666api.ai` | ¥5.005 | $0.68568 / $3.42856 | 7.3 | doubao-seed-分组 | Doubao-Seed-2.1-pro |
-| 45 | `modelport.shop` | ¥5.006 | $0.685712 / $3.4286 | 7.3 | default | doubao-seed-2-1-pro-260628 |
-| 46 | `yunwu.org` | ¥5.056 | $0.756 / $3.78 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 47 | `mytok.vip` | ¥5.169 | $0.70805 / $3.54195 | 7.3 | Models-CN | doubao-seed-2.1-pro |
-| 48 | `api.antmoo.cc` | ¥5.191 | $0.77625 / $3.88125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 49 | `v2.cloudmist.cloud` | ¥5.191 | $0.77625 / $3.88125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
-| 50 | `code4ai.top` | ¥5.256 | $0.72 / $3.6 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | doubao-seed-2.1-pro |
+| 2 | `menghuan.si` | ¥0.6 | $0.6 / $3 | 1 | 国模大杂烩 | Doubao-Seed-2.1-Pro |
+| 3 | `fishxcode.com` | ¥0.656 | $0.656 / $3.28 | 1 | china | doubao-seed-2-1-pro-260628 |
+| 4 | `dev.api.dimleap.cn` | ¥0.8571 | $0.8571 / $4.2857 | 1 | default | doubao-seed-2-1-pro-260628 |
+| 5 | `ainb.space` | ¥0.8906 | $0.8906 / $4.45301 | 1 | China | doubao-seed-2-1-pro-260628 |
+| 6 | `happyouai.com` | ¥0.9 | $0.9 / $4.5 | 1 | vip | doubao-seed-2-1-pro-260628 |
+| 7 | `mzhcloud.com` | ¥0.9 | $0.9 / $4.5 | 1 | 国产模型 | doubao-seed-2.1-pro |
+| 8 | `www.yysc.top` | ¥0.9 | $0.9 / $4.5 | 1 | 国产模型 | doubao-seed-2.1-pro |
+| 9 | `cdn.yorhamc.com` | ¥2.1 | $2.1 / $10.5 | 1 | default | doubao-seed-2-1-pro |
+| 10 | `hk.chenmoai.cn` | ¥2.25 | $2.25 / $11.25 | 1 | default | [正向量2]doubao-seed-2.1-pro |
+| 11 | `api.xkj666.top` | ¥2.7 | $2.7 / $13.5 | 1 | 国模分组 | doubao-seed-2-1-pro |
+| 12 | `venustoria.com` | ¥2.7 | $2.7 / $13.5 | 1 | cn-cloud | doubao-seed-2.1-pro |
+| 13 | `ai.mowen.vip` | ¥2.977 | $0.4453 / $2.2265 | 6.68494 | default | doubao-seed-2-1-pro-260628 |
+| 14 | `api.chatfire.cn` | ¥3 | $3 / $15 | 1 | cn | doubao-seed-2-1-pro-260628 |
+| 15 | `api.kbq.de5.net` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
+| 16 | `api.qiqiai.top` | ¥3 | $1.5 / $7.5 | 2 | 国产模型系列 | doubao-seed-2-1-pro-260628 |
+| 17 | `cdn.sta1n.cn` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2.1-pro |
+| 18 | `hk.xn--0xv303ar5c.com` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
+| 19 | `xn--vduyey89e.com` | ¥3 | $3 / $15 | 1 | default | doubao-seed-2-1-pro-260628 |
+| 20 | `i-sh.v1api.cc` | ¥3.6 | $3.6 / $18 | 1 | china | doubao-seed-2-1-pro |
+| 21 | `i.v1api.cc` | ¥3.6 | $3.6 / $18 | 1 | china | doubao-seed-2-1-pro |
+| 22 | `new2.ailjf.cc` | ¥3.6 | $3.6 / $18 | 1 | Doubao | doubao-seed-2-1-pro |
+| 23 | `kfcv50.link` | ¥4 | $4 / $20 | 1 | Domestic | doubao-seed-2-1-pro-260628 |
+| 24 | `api.openlux.ai` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 25 | `api.relayrouter.ai` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 26 | `openlux.zhongzhuan.chat` | ¥4.514 | $0.675 / $3.375 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 27 | `hboom.ai` | ¥4.8 | $0.705882 / $3.52941 | 6.8 | Doubao-Top | doubao-seed-2-1-pro-260628 |
+| 28 | `hk.hbapis.com` | ¥4.8 | $0.705882 / $3.52941 | 6.8 | Doubao-Top | doubao-seed-2-1-pro-260628 |
+| 29 | `ai-model.chinaz.net` | ¥4.8 | $0.657534 / $3.28767 | 7.3 | default | doubao-seed-2-1-pro-260628 |
+| 30 | `4zapi.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 31 | `aiopus.top` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 32 | `aipipe.site` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 33 | `api.anthropicricardo.club` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 34 | `api.modelyard.cc` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 35 | `api.tidewhisper-ai.xyz` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 36 | `apistudio.vip` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 37 | `dawnnode.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 38 | `tiantoken.cn` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 39 | `token.kkdmx.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 40 | `www.vectronode.com` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 41 | `www.xiaoruiera.top` | ¥4.965 | $0.7425 / $3.7125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 42 | `ai.kalehui.cn` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 43 | `gzxbykj.com` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 44 | `vortexapi.cn` | ¥4.967 | $0.7425 / $3.7125 | 6.68934 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 45 | `sub.666api.ai` | ¥5.005 | $0.68568 / $3.42856 | 7.3 | doubao-seed-分组 | Doubao-Seed-2.1-pro |
+| 46 | `modelport.shop` | ¥5.006 | $0.685712 / $3.4286 | 7.3 | default | doubao-seed-2-1-pro-260628 |
+| 47 | `yunwu.org` | ¥5.056 | $0.756 / $3.78 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 48 | `mytok.vip` | ¥5.169 | $0.70805 / $3.54195 | 7.3 | Models-CN | doubao-seed-2.1-pro |
+| 49 | `api.antmoo.cc` | ¥5.191 | $0.77625 / $3.88125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
+| 50 | `v2.cloudmist.cloud` | ¥5.191 | $0.77625 / $3.88125 | 6.68752 | Doubao-2 | doubao-seed-2-1-pro-260628 |
 
-> 另有 80 站未列出。
+> 另有 81 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

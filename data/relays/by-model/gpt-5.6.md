@@ -1,6 +1,6 @@
 # gpt-5.6
 
-> 526 站提供 · 正常价 257 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（145 站公开充值价） · 推算，未对账
+> 527 站提供 · 正常价 258 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.25**/1M 输入（146 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,20 +48,20 @@
 | 36 | `moliapi.cloud` | ¥0.7 | $0.7 / $4.2 | 1 | gpt plus 0.14 | gpt-5.6 |
 | 37 | `8stoken.com` | ¥0.75 | $0.75 / $4.5 | 1 | Codex-Plus | gpt-5.6 |
 | 38 | `api.yuaiapi.com` | ¥0.75 | $0.75 / $6 | 1 | GPT-PRO正价 (官转) | gpt-5.6 |
-| 39 | `www.onetopai.com` | ¥0.8 | $0.8 / $4.8 | 1 | GPT-不降智分组 | gpt-5.6 |
-| 40 | `aws.baby` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
-| 41 | `biezou.com` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
-| 42 | `lingtianai.com` | ¥0.84 | $0.84 / $4.2 | 1 | Codex-Gpt Plus | gpt-5.6 |
-| 43 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-5.6 |
-| 44 | `api.tokenbits.net` | ¥0.9 | $0.9 / $5.4 | 1 | codex-高智商 | gpt-5.6 |
-| 45 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-5.6 |
-| 46 | `modelgate.app` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
-| 47 | `www.llmhub.me` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
-| 48 | `yunbay.xyz` | ¥0.9855 | $0.135 / $0.81 | 7.3 | GPT鸡蛋分组【plus】 | gpt-5.6 |
-| 49 | `api.xi-ai.cn` | ¥1 | $1 / $6 | 1 | gpt_codex_0 | gpt-5.6 |
-| 50 | `api1.link-ai.cc` | ¥1 | $1 / $5 | 1 | GPT优惠 | gpt-5.6 |
+| 39 | `www.gptapis.xyz` | ¥0.75 | $0.75 / $4.5 | 1 | 生图分组1k2K4K | gpt-5.6 |
+| 40 | `www.onetopai.com` | ¥0.8 | $0.8 / $4.8 | 1 | GPT-不降智分组 | gpt-5.6 |
+| 41 | `aws.baby` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
+| 42 | `biezou.com` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
+| 43 | `lingtianai.com` | ¥0.84 | $0.84 / $4.2 | 1 | Codex-Gpt Plus | gpt-5.6 |
+| 44 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-5.6 |
+| 45 | `api.tokenbits.net` | ¥0.9 | $0.9 / $5.4 | 1 | codex-高智商 | gpt-5.6 |
+| 46 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-5.6 |
+| 47 | `modelgate.app` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
+| 48 | `www.llmhub.me` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
+| 49 | `yunbay.xyz` | ¥0.9855 | $0.135 / $0.81 | 7.3 | GPT鸡蛋分组【plus】 | gpt-5.6 |
+| 50 | `api.xi-ai.cn` | ¥1 | $1 / $6 | 1 | gpt_codex_0 | gpt-5.6 |
 
-> 另有 95 站未列出。
+> 另有 96 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

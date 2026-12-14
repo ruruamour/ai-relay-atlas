@@ -1,6 +1,6 @@
 # grok-4.3
 
-> 539 站提供 · 正常价 401 站 · 名义中位价 **$0.6875**/1M 输入 · 实付中位价 **¥1.24**/1M 输入（254 站公开充值价） · 推算，未对账
+> 540 站提供 · 正常价 402 站 · 名义中位价 **$0.6875**/1M 输入 · 实付中位价 **¥1.23**/1M 输入（255 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -26,42 +26,42 @@
 | 14 | `vip.manai8.xyz` | ¥0.15 | $0.15 / $0.3 | 1 | Grok号池 | grok-4.3 |
 | 15 | `ai.kdysite.cloud` | ¥0.1875 | $0.1875 / $0.375 | 1 | grok-heavy | grok-4.3 |
 | 16 | `api.hopeplay.online` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok分组 | grok-4.3 |
-| 17 | `newapi.hancat.xyz` | ¥0.2 | $0.2 / $0.003 | 1 | grok | grok-4.3-high |
-| 18 | `api.aitokensflux.com` | ¥0.25 | $0.25 / $0.5 | 1 | grok | grok-4.3 |
-| 19 | `api.llmgw.xyz` | ¥0.25 | $0.25 / $0.5 | 1 | xai | grok-4.3 |
-| 20 | `mv88.cn` | ¥0.25 | $0.25 / $0.5 | 1 | Grok | grok-4.3 |
-| 21 | `nowcoding.ai` | ¥0.25 | $0.25 / $0.5 | 1 | Grok | grok-4.3 |
-| 22 | `rivoapi.com` | ¥0.25 | $0.25 / $0.5 | 1 | Grok Heavy | grok-4.3 |
-| 23 | `topapi.link` | ¥0.25 | $0.25 / $0.5 | 1 | grok | grok-4.3 |
-| 24 | `linksapi.cn` | ¥0.287 | $0.3588 / $0.71875 | 0.8 | Grok | grok-4.3 |
-| 25 | `yinziapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 稳定grok备用分组2 | grok-4.3-high |
-| 26 | `qiuqiutoken.com` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok专用-SuperGrok | grok-4.3 |
-| 27 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.3 |
-| 28 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.3 |
-| 29 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.3 |
-| 30 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.375 | 1 | room-115 | grok-4.3 |
-| 31 | `codeworksta.com` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
-| 32 | `codex101.cf-cdn.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
-| 33 | `e-flowcode.cc` | ¥0.375 | $0.375 / $0.75 | 1 | 1_vip_grok | grok-4.3 |
-| 34 | `new-cdn.dg8.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
-| 35 | `new.yihubang.top` | ¥0.375 | $0.375 / $0.75 | 1 | gork 4.5 | grok-4.3 |
-| 36 | `www.apilink.cc` | ¥0.375 | $0.375 / $0.75 | 1 | GrokSuper | grok-4.3 |
-| 37 | `www.aqzzz.com` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-heavy | grok-4.3 |
-| 38 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.3 |
-| 39 | `huablog.org` | ¥0.4125 | $0.4125 / $0.825 | 1 | grok | grok-4.3 |
-| 40 | `mail.codexplus.shop` | ¥0.4562 | $0.0625 / $0.125 | 7.3 | Grok | grok-4.3-high |
-| 41 | `api.openai-labs.com` | ¥0.495 | $0.495 / $0.99 | 1 | geminicli | grok-4.3 |
-| 42 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.3 |
-| 43 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.3 |
-| 44 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.3 |
-| 45 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.3 |
-| 46 | `runapi.co` | ¥0.5906 | $0.0874999 / $0.175 | 6.75 | grok | grok-4.3 |
-| 47 | `api.openlux.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
-| 48 | `api.relayrouter.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
-| 49 | `openlux.zhongzhuan.chat` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
-| 50 | `api.yhlxj.ai` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.3 |
+| 17 | `menghuan.si` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok Heavy | grok-4.3 |
+| 18 | `newapi.hancat.xyz` | ¥0.2 | $0.2 / $0.003 | 1 | grok | grok-4.3-high |
+| 19 | `api.aitokensflux.com` | ¥0.25 | $0.25 / $0.5 | 1 | grok | grok-4.3 |
+| 20 | `api.llmgw.xyz` | ¥0.25 | $0.25 / $0.5 | 1 | xai | grok-4.3 |
+| 21 | `mv88.cn` | ¥0.25 | $0.25 / $0.5 | 1 | Grok | grok-4.3 |
+| 22 | `nowcoding.ai` | ¥0.25 | $0.25 / $0.5 | 1 | Grok | grok-4.3 |
+| 23 | `rivoapi.com` | ¥0.25 | $0.25 / $0.5 | 1 | Grok Heavy | grok-4.3 |
+| 24 | `topapi.link` | ¥0.25 | $0.25 / $0.5 | 1 | grok | grok-4.3 |
+| 25 | `linksapi.cn` | ¥0.287 | $0.3588 / $0.71875 | 0.8 | Grok | grok-4.3 |
+| 26 | `yinziapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 稳定grok备用分组2 | grok-4.3-high |
+| 27 | `qiuqiutoken.com` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok专用-SuperGrok | grok-4.3 |
+| 28 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.3 |
+| 29 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.3 |
+| 30 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.3 |
+| 31 | `ai-pixel.online` | ¥0.375 | $0.375 / $0.375 | 1 | room-115 | grok-4.3 |
+| 32 | `codeworksta.com` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
+| 33 | `codex101.cf-cdn.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
+| 34 | `e-flowcode.cc` | ¥0.375 | $0.375 / $0.75 | 1 | 1_vip_grok | grok-4.3 |
+| 35 | `new-cdn.dg8.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.3 |
+| 36 | `new.yihubang.top` | ¥0.375 | $0.375 / $0.75 | 1 | gork 4.5 | grok-4.3 |
+| 37 | `www.apilink.cc` | ¥0.375 | $0.375 / $0.75 | 1 | GrokSuper | grok-4.3 |
+| 38 | `www.aqzzz.com` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-heavy | grok-4.3 |
+| 39 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.3 |
+| 40 | `huablog.org` | ¥0.4125 | $0.4125 / $0.825 | 1 | grok | grok-4.3 |
+| 41 | `mail.codexplus.shop` | ¥0.4562 | $0.0625 / $0.125 | 7.3 | Grok | grok-4.3-high |
+| 42 | `api.openai-labs.com` | ¥0.495 | $0.495 / $0.99 | 1 | geminicli | grok-4.3 |
+| 43 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.3 |
+| 44 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.3 |
+| 45 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.3 |
+| 46 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.3 |
+| 47 | `runapi.co` | ¥0.5906 | $0.0874999 / $0.175 | 6.75 | grok | grok-4.3 |
+| 48 | `api.openlux.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
+| 49 | `api.relayrouter.ai` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
+| 50 | `openlux.zhongzhuan.chat` | ¥0.6147 | $0.0919125 / $0.183825 | 6.68752 | Azure-Grok-1 (AZ) | grok-4.3 |
 
-> 另有 204 站未列出。
+> 另有 205 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

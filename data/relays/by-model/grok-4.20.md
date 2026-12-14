@@ -1,6 +1,6 @@
 # grok-4.20
 
-> 277 站提供 · 正常价 198 站 · 名义中位价 **$1.13125**/1M 输入 · 实付中位价 **¥2.966**/1M 输入（133 站公开充值价） · 推算，未对账
+> 278 站提供 · 正常价 200 站 · 名义中位价 **$1.03125**/1M 输入 · 实付中位价 **¥2.75**/1M 输入（135 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,58 +10,58 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `api9.bjhuiqu.net` | ¥0.0625 | $0.0625 / $0.125 | 1 | grok4.5 | grok-4.20-0309-reasoning |
-| 2 | `daoxe.com` | ¥0.06438 | $0.0625 / $0.125 | 1.03 | Grok | grok-4.20-0309-reasoning |
-| 3 | `api.bjhuiqu.net` | ¥0.075 | $0.075 / $0.15 | 1 | 4.1-grok-Super | grok-4.20-0309-reasoning |
-| 4 | `cpa057.meta-api.vip` | ¥0.075 | $0.075 / $0.15 | 1 | 4.1-grok-Super | grok-4.20-0309-reasoning |
-| 5 | `api.vllmproxy.com` | ¥0.1 | $0.1 / $0.1 | 1 | grok | grok-4.20-0309-reasoning |
-| 6 | `api.lyjxka.top` | ¥0.125 | $0.125 / $0.25 | 1 | default | grok-4.20-0309-reasoning |
-| 7 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 / $0.25 | 1 | 专用grok | grok-4.20-reasoning |
-| 8 | `ce.aibridgea.com` | ¥0.1288 | $0.125 / $0.5 | 1.03 | grok | grok-4.20-0309-reasoning |
-| 9 | `airouter.mxyhi.com` | ¥0.1363 | $0.13625 / $0.2725 | 1 | grok | grok-4.20-0309-reasoning |
-| 10 | `b.kr777.top` | ¥0.1375 | $0.1375 / $0.275 | 1 | grok | grok-4.20-0309-reasoning |
-| 11 | `api.zhehentiaohe.cn` | ¥0.15 | $0.15 / $0.3 | 1 | grok | grok-4.20-0309-reasoning |
-| 12 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok-4.20-reasoning |
-| 13 | `api.hopeplay.online` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok分组 | grok-4.20-0309-reasoning |
-| 14 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-0309-reasoning |
-| 15 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.20-0309-reasoning |
-| 16 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-0309-reasoning |
-| 17 | `api.996444.cn` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-Heavy | grok-4.20-0309-reasoning |
-| 18 | `codeworksta.com` | ¥0.375 | $0.375 / $0.75 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
-| 19 | `codex101.cf-cdn.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
-| 20 | `new-cdn.dg8.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 21 | `yunwu.live` | ¥0.375 | $0.375 / $0.75 | 1 | gemini-only-schema | grok-4.20-0309-reasoning |
-| 22 | `api-x.vip` | ¥0.4 | $0.4 / $2 | 1 | openai-low | grok-4.20 |
-| 23 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-0309-reasoning |
-| 24 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-0309-reasoning |
-| 25 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-reasoning |
-| 26 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-reasoning |
-| 27 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.20-0309 |
-| 28 | `new.yihubang.top` | ¥0.6 | $0.6 / $1.8 | 1 | gork 4.5 | grok-4.20-0309-reasoning |
-| 29 | `clauddy.com` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.20-0309-reasoning |
-| 30 | `tokenflux.cloud` | ¥0.625 | $0.625 / $1.25 | 1 | Gork | grok-4.20-0309-reasoning |
-| 31 | `grok101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 32 | `llm-all.pro` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
-| 33 | `model101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 34 | `o-ai.me` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 35 | `token101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 36 | `u-ai.me` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
-| 37 | `api.mkapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok分组 | grok-4.20-0309-reasoning |
-| 38 | `lanxiu.cc` | ¥0.9125 | $0.125 / $0.25 | 7.3 | default | grok-4.20-0309-reasoning |
-| 39 | `sub2api.closeapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok | grok-4.20-0309-reasoning |
-| 40 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4.20-0309-reasoning |
-| 41 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | grok-4.20-0309 |
-| 42 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official (官转) | grok-4.20-0309-reasoning |
-| 43 | `api.xkj666.top` | ¥1.25 | $1.25 / $2.5 | 1 | GorkHeavy | grok-4.20-0309-reasoning |
-| 44 | `apijing.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | x-ai/grok-4.20 |
-| 45 | `easymax.ai` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-0309-reasoning |
-| 46 | `hk-api.shqbb.com` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-0309-reasoning |
-| 47 | `otoken.pro` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-0309-reasoning |
-| 48 | `wzw.pp.ua` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-0309-reasoning |
-| 49 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $2.5 | 1 | OpenRouter官方线路 (官转) | x-ai/grok-4.20 |
-| 50 | `jiugx.com` | ¥1.375 | $1.375 / $2.75 | 1 | vip | x-ai/grok-4.20 |
+| 1 | `www.apiqd.com` | ¥0.05 | $0.05 / $0.1 | 1 | grok | grok-4.20-0309-reasoning |
+| 2 | `api9.bjhuiqu.net` | ¥0.0625 | $0.0625 / $0.125 | 1 | grok4.5 | grok-4.20-0309-reasoning |
+| 3 | `daoxe.com` | ¥0.06438 | $0.0625 / $0.125 | 1.03 | Grok | grok-4.20-0309-reasoning |
+| 4 | `api.bjhuiqu.net` | ¥0.075 | $0.075 / $0.15 | 1 | 4.1-grok-Super | grok-4.20-0309-reasoning |
+| 5 | `cpa057.meta-api.vip` | ¥0.075 | $0.075 / $0.15 | 1 | 4.1-grok-Super | grok-4.20-0309-reasoning |
+| 6 | `api.vllmproxy.com` | ¥0.1 | $0.1 / $0.1 | 1 | grok | grok-4.20-0309-reasoning |
+| 7 | `api.lyjxka.top` | ¥0.125 | $0.125 / $0.25 | 1 | default | grok-4.20-0309-reasoning |
+| 8 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 / $0.25 | 1 | 专用grok | grok-4.20-reasoning |
+| 9 | `ce.aibridgea.com` | ¥0.1288 | $0.125 / $0.5 | 1.03 | grok | grok-4.20-0309-reasoning |
+| 10 | `airouter.mxyhi.com` | ¥0.1363 | $0.13625 / $0.2725 | 1 | grok | grok-4.20-0309-reasoning |
+| 11 | `b.kr777.top` | ¥0.1375 | $0.1375 / $0.275 | 1 | grok | grok-4.20-0309-reasoning |
+| 12 | `api.zhehentiaohe.cn` | ¥0.15 | $0.15 / $0.3 | 1 | grok | grok-4.20-0309-reasoning |
+| 13 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok-4.20-reasoning |
+| 14 | `api.hopeplay.online` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok分组 | grok-4.20-0309-reasoning |
+| 15 | `menghuan.si` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok Heavy | grok-4.20-0309-reasoning |
+| 16 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-0309-reasoning |
+| 17 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.20-0309-reasoning |
+| 18 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-0309-reasoning |
+| 19 | `api.996444.cn` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-Heavy | grok-4.20-0309-reasoning |
+| 20 | `codeworksta.com` | ¥0.375 | $0.375 / $0.75 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
+| 21 | `codex101.cf-cdn.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
+| 22 | `new-cdn.dg8.site` | ¥0.375 | $0.375 / $0.75 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 23 | `yunwu.live` | ¥0.375 | $0.375 / $0.75 | 1 | gemini-only-schema | grok-4.20-0309-reasoning |
+| 24 | `api-x.vip` | ¥0.4 | $0.4 / $2 | 1 | openai-low | grok-4.20 |
+| 25 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-0309-reasoning |
+| 26 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-0309-reasoning |
+| 27 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-reasoning |
+| 28 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-reasoning |
+| 29 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.20-0309 |
+| 30 | `new.yihubang.top` | ¥0.6 | $0.6 / $1.8 | 1 | gork 4.5 | grok-4.20-0309-reasoning |
+| 31 | `clauddy.com` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.20-0309-reasoning |
+| 32 | `tokenflux.cloud` | ¥0.625 | $0.625 / $1.25 | 1 | Gork | grok-4.20-0309-reasoning |
+| 33 | `grok101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 34 | `llm-all.pro` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-额度计费 | grok-4.20-0309-reasoning |
+| 35 | `model101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 36 | `o-ai.me` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 37 | `token101.site` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 38 | `u-ai.me` | ¥0.6875 | $0.6875 / $1.375 | 1 | grok-官转 | grok-4.20-0309-reasoning |
+| 39 | `api.mkapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok分组 | grok-4.20-0309-reasoning |
+| 40 | `lanxiu.cc` | ¥0.9125 | $0.125 / $0.25 | 7.3 | default | grok-4.20-0309-reasoning |
+| 41 | `sub2api.closeapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok | grok-4.20-0309-reasoning |
+| 42 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4.20-0309-reasoning |
+| 43 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $2 | 0.5 | default | grok-4.20-0309 |
+| 44 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official (官转) | grok-4.20-0309-reasoning |
+| 45 | `api.xkj666.top` | ¥1.25 | $1.25 / $2.5 | 1 | GorkHeavy | grok-4.20-0309-reasoning |
+| 46 | `apijing.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | x-ai/grok-4.20 |
+| 47 | `easymax.ai` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-0309-reasoning |
+| 48 | `hk-api.shqbb.com` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-0309-reasoning |
+| 49 | `otoken.pro` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-0309-reasoning |
+| 50 | `wzw.pp.ua` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-0309-reasoning |
 
-> 另有 83 站未列出。
+> 另有 85 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 15 站未列出。
 
-> 79 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 78 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

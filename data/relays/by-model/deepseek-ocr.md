@@ -1,6 +1,6 @@
 # deepseek-ocr
 
-> 64 站提供 · 正常价 30 站 · 名义中位价 **$0.228**/1M 输入 · 实付中位价 **¥0.2604**/1M 输入（20 站公开充值价） · 推算，未对账
+> 65 站提供 · 正常价 31 站 · 名义中位价 **$0.216**/1M 输入 · 实付中位价 **¥0.24**/1M 输入（21 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -12,24 +12,25 @@
 |---|---|---|---|---|---|---|
 | 1 | `e.fishxcode.com` | ¥0.03086 | $0.0308571 / $0.0308571 | 1 | default | vanchin/deepseek-ocr |
 | 2 | `ai.mowen.vip` | ¥0.1003 | $0.015 / $0.015 | 6.68494 | default | DeepSeek-OCR |
-| 3 | `zen-ai.top` | ¥0.16 | $0.16 / $0.72 | 1 | 开源 | deepseek-ocr |
-| 4 | `pro.gemai.cc` | ¥0.2 | $0.2 / $0.9 | 1 | Chinese Model | deepseek-ocr |
-| 5 | `ai.hwdrama.com` | ¥0.216 | $0.216 / $0.216 | 1 | default | vanchin/deepseek-ocr |
-| 6 | `goapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
-| 7 | `gpt777.top` | ¥0.24 | $0.24 / $0.8016 | 1 | opensource | deepseek-ai/DeepSeek-OCR |
-| 8 | `gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
-| 9 | `oneapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | CN_discount | deepseek-ocr |
-| 10 | `open.xiaojingai.com` | ¥0.24 | $0.24 / $1.08 | 1 | default | deepseek-ocr |
-| 11 | `api.34ku.com` | ¥0.2808 | $0.2808 / $0.2808 | 1 | default | deepseek-ocr |
-| 12 | `aiapi.world` | ¥0.3341 | $0.04913 / $0.24565 | 6.8 | cmodels | deepseek-ocr |
-| 13 | `cnapi.kksj.org` | ¥0.36 | $0.36 / $1.62 | 1 | default | deepseek-ocr |
-| 14 | `open-test.xiaojingai.com` | ¥0.438 | $0.06 / $0.27 | 7.3 | codex2 | deepseek-ocr |
-| 15 | `api.ifopen.ai` | ¥1.05 | $0.3 / $1.002 | 3.5 | default | deepseek-ai/DeepSeek-OCR |
-| 16 | `api2.aigcbest.top` | ¥1.05 | $0.3 / $1.002 | 3.5 | default | deepseek-ai/DeepSeek-OCR |
-| 17 | `codeyy.top` | ¥1.577 | $0.216 / $0.216 | 7.3 | default | vanchin/deepseek-ocr |
-| 18 | `api.zyai.online` | ¥2.4 | $2.4 / $7.2 | 1 | Guochan6 | deepseek-ocr |
-| 19 | `aiberm.com` | ¥2.749 | $0.3956 / $1.88701 | 6.95 | default | deepseek-ocr |
-| 20 | `api.mountainsea.ai` | ¥3.752 | $0.56 / $1.68 | 6.7 | default | deepseek-ocr |
+| 3 | `www.gptapis.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek官key | deepseek-ocr |
+| 4 | `zen-ai.top` | ¥0.16 | $0.16 / $0.72 | 1 | 开源 | deepseek-ocr |
+| 5 | `pro.gemai.cc` | ¥0.2 | $0.2 / $0.9 | 1 | Chinese Model | deepseek-ocr |
+| 6 | `ai.hwdrama.com` | ¥0.216 | $0.216 / $0.216 | 1 | default | vanchin/deepseek-ocr |
+| 7 | `goapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
+| 8 | `gpt777.top` | ¥0.24 | $0.24 / $0.8016 | 1 | opensource | deepseek-ai/DeepSeek-OCR |
+| 9 | `gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | cn_official (官转) | deepseek-ocr |
+| 10 | `oneapi.gptnb.ai` | ¥0.24 | $0.24 / $1.08 | 1 | CN_discount | deepseek-ocr |
+| 11 | `open.xiaojingai.com` | ¥0.24 | $0.24 / $1.08 | 1 | default | deepseek-ocr |
+| 12 | `api.34ku.com` | ¥0.2808 | $0.2808 / $0.2808 | 1 | default | deepseek-ocr |
+| 13 | `aiapi.world` | ¥0.3341 | $0.04913 / $0.24565 | 6.8 | cmodels | deepseek-ocr |
+| 14 | `cnapi.kksj.org` | ¥0.36 | $0.36 / $1.62 | 1 | default | deepseek-ocr |
+| 15 | `open-test.xiaojingai.com` | ¥0.438 | $0.06 / $0.27 | 7.3 | codex2 | deepseek-ocr |
+| 16 | `api.ifopen.ai` | ¥1.05 | $0.3 / $1.002 | 3.5 | default | deepseek-ai/DeepSeek-OCR |
+| 17 | `api2.aigcbest.top` | ¥1.05 | $0.3 / $1.002 | 3.5 | default | deepseek-ai/DeepSeek-OCR |
+| 18 | `codeyy.top` | ¥1.577 | $0.216 / $0.216 | 7.3 | default | vanchin/deepseek-ocr |
+| 19 | `api.zyai.online` | ¥2.4 | $2.4 / $7.2 | 1 | Guochan6 | deepseek-ocr |
+| 20 | `aiberm.com` | ¥2.749 | $0.3956 / $1.88701 | 6.95 | default | deepseek-ocr |
+| 21 | `api.mountainsea.ai` | ¥3.752 | $0.56 / $1.68 | 6.7 | default | deepseek-ocr |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

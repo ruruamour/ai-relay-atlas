@@ -1,6 +1,6 @@
 # claude-3-5-sonnet
 
-> 212 站提供 · 正常价 177 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（137 站公开充值价） · 推算，未对账
+> 214 站提供 · 正常价 179 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（139 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,58 +10,58 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `api.ciyuanshen.top` | ¥0.24 | $0.24 / $1.2 | 1 | Claude Kiro 90缓 (逆向) | claude-3-5-sonnet-20240620 |
-| 2 | `airouter.mxyhi.com` | ¥0.243 | $0.243 / $1.215 | 1 | kiro (逆向) | claude-3-5-sonnet-20240620 |
-| 3 | `api.guaiyun.cc` | ¥0.3 | $0.3 / $1.5 | 1 | ClaudeCode-廉价渠道 | claude-3-5-sonnet-20240620 |
-| 4 | `ce.aibridgea.com` | ¥0.3708 | $0.36 / $1.8 | 1.03 | Claude-Kiro[高并发-纯Kiro反代] (逆向) | claude-3-5-sonnet-20240620 |
-| 5 | `api.hopeplay.online` | ¥0.42 | $0.42 / $2.1 | 1 | Kiro高缓 (逆向) | claude-3-5-sonnet-20240620 |
-| 6 | `ai.gpt666claude.top` | ¥0.45 | $0.45 / $2.25 | 1 | kiro claude (逆向) | claude-3-5-sonnet-20240620 |
-| 7 | `api.arithcore.com` | ¥0.48 | $0.48 / $2.4 | 1 | claude-kiro超缓95 (逆向) | claude-3-5-sonnet-20240620 |
-| 8 | `webmart.tech` | ¥0.6 | $0.6 / $3 | 1 | CLAUDE | claude-3-5-sonnet-20241022 |
-| 9 | `kfcv50.link` | ¥0.75 | $0.75 / $3.75 | 1 | claude_kiro_025 (逆向) | claude-3-5-sonnet-20240620 |
-| 10 | `new.gateway.icu` | ¥0.9 | $0.9 / $4.5 | 1 | windsurf (逆向) | claude-3-5-sonnet-20241022 |
-| 11 | `zl.wonderful.edu.kg` | ¥0.96 | $0.96 / $4.8 | 1 | Claude-Kiro满血版 (逆向) | claude-3-5-sonnet-20240620 |
-| 12 | `cf.rule91.wtf` | ¥0.99 | $0.99 / $4.95 | 1 | CC-Kiro正价 (逆向) | claude-3-5-sonnet-20240620 |
-| 13 | `api.wamwuai.com` | ¥1.05 | $1.05 / $5.25 | 1 | claude-C逆向 | claude-3-5-sonnet-20240620 |
-| 14 | `api.banyane.top` | ¥1.197 | $1.1968 / $5.984 | 1 | Kiro-CCMax-高缓存 (逆向) | claude-3-5-sonnet-20241022 |
-| 15 | `api.mxwell.ai` | ¥1.2 | $1.2 / $6 | 1 | Kiro-正价-power池 (逆向) | claude-3-5-sonnet-20240620 |
-| 16 | `windapi.cc` | ¥1.2 | $1.2 / $6 | 1 | kiro-cc (逆向) | claude-3-5-sonnet-20240620 |
-| 17 | `new.yihubang.top` | ¥1.35 | $1.35 / $6.75 | 1 | ccmax外接渠道1 | claude-3-5-sonnet-20240620 |
-| 18 | `api.luoqianyi.qzz.io` | ¥1.496 | $2.992 / $14.96 | 0.5 | default | claude-3-5-sonnet-20241022 |
-| 19 | `sub2api.atomflow.vip` | ¥1.496 | $1.496 / $7.48 | 1 | claude | claude-3-5-sonnet-20240620 |
-| 20 | `ai-pixel.online` | ¥1.5 | $1.5 / $7.5 | 1 | room-1826 | claude-3-5-sonnet-20240620 |
-| 21 | `api.aliyunfuwu.top` | ¥1.5 | $1.5 / $7.5 | 1 | relay | claude-3-5-sonnet-20241022 |
-| 22 | `longjinapi.com` | ¥1.5 | $1.5 / $7.5 | 1 | kiro-高缓 (逆向) | claude-3-5-sonnet-20241022 |
-| 23 | `newapi.link` | ¥1.5 | $1.5 / $7.5 | 1 | default | claude-3-5-sonnet-20240620 |
-| 24 | `www.token.me.uk` | ¥1.5 | $1.5 / $7.5 | 1 | Claude-Kiro企业号-多池透传 (逆向) | claude-3-5-sonnet-20240620 |
-| 25 | `api.yourapi.cn` | ¥1.8 | $1.8 / $9 | 1 | 逆向cc | claude-3-5-sonnet-20240620 |
-| 26 | `big.sbgpt.site` | ¥1.8 | $1.8 / $9 | 1 | openai逆向 | claude-3-5-sonnet-20240620 |
-| 27 | `codexopenai.cloud` | ¥1.8 | $1.8 / $9 | 1 | 融合-cc | claude-3-5-sonnet-20240620 |
-| 28 | `pro.gemai.cc` | ¥1.8 | $1.8 / $9 | 1 | Claude Mix | claude-3-5-sonnet-20240620 |
-| 29 | `magic666.top` | ¥2.1 | $2.1 / $10.5 | 1 | claude-code-remix | claude-3-5-sonnet-20240620 |
-| 30 | `code4ai.top` | ¥2.19 | $0.3 / $1.5 | 7.3 | 01a18662-0cd5-7590-a04b-4b09f0b13015 | claude-3-5-sonnet-20240620 |
-| 31 | `gpt-api.soruxgpt.com` | ¥2.85 | $1.425 / $7.125 | 2 | vip | claude-3-5-sonnet-20240620 |
-| 32 | `i-sh.v1api.cc` | ¥2.992 | $2.992 / $14.96 | 1 | default | claude-3-5-sonnet-20240620 |
-| 33 | `i.v1api.cc` | ¥2.992 | $2.992 / $14.96 | 1 | default | claude-3-5-sonnet-20240620 |
-| 34 | `ai.soruxgpt.com` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 35 | `api.bltcy.ai` | ¥3 | $3 / $15 | 1 | claude-10 | claude-3-5-sonnet-20240620 |
-| 36 | `api.chatgptid.net` | ¥3 | $6 / $30 | 0.5 | default | claude-3-5-sonnet-20240620 |
-| 37 | `api.eido.top` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 38 | `api.hopeai.cc` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 39 | `api.hoxkai.top` | ¥3 | $3 / $15 | 1 | kiro (逆向) | claude-3-5-sonnet-20240620 |
-| 40 | `api.juaihub.cn` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 41 | `apilio.ai` | ¥3 | $3 / $15 | 1 | claude-10 | claude-3-5-sonnet-20240620 |
-| 42 | `claudeed.ysaikeji.cn` | ¥3 | $3 / $15 | 1 | claude | claude-3-5-sonnet-20240620 |
-| 43 | `dev.novaapi.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20241022 |
-| 44 | `keypool.space` | ¥3 | $3 / $15 | 1 | vip | claude-3-5-sonnet-20240620 |
-| 45 | `newapi.tu-zi.com` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 46 | `newapi.zone` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 47 | `test-ssl.bltcy.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 48 | `www.ggwk1.online` | ¥3 | $3 / $15 | 1 | a全模型综合组-1倍率 | claude-3-5-sonnet-20240620 |
-| 49 | `xiaoma.best` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
-| 50 | `newapi.xingqiaoapi.cn` | ¥3.036 | $3.036 / $15.18 | 1 | CC MAX | claude-3-5-sonnet-20240620 |
+| 1 | `menghuan.si` | ¥0.165 | $0.165 / $0.825 | 1 | Claude Kiro 有缓90 (逆向) | claude-3-5-sonnet-20240620 |
+| 2 | `api.ciyuanshen.top` | ¥0.24 | $0.24 / $1.2 | 1 | Claude Kiro 90缓 (逆向) | claude-3-5-sonnet-20240620 |
+| 3 | `airouter.mxyhi.com` | ¥0.243 | $0.243 / $1.215 | 1 | kiro (逆向) | claude-3-5-sonnet-20240620 |
+| 4 | `api.guaiyun.cc` | ¥0.3 | $0.3 / $1.5 | 1 | ClaudeCode-廉价渠道 | claude-3-5-sonnet-20240620 |
+| 5 | `ce.aibridgea.com` | ¥0.3708 | $0.36 / $1.8 | 1.03 | Claude-Kiro[高并发-纯Kiro反代] (逆向) | claude-3-5-sonnet-20240620 |
+| 6 | `api.hopeplay.online` | ¥0.42 | $0.42 / $2.1 | 1 | Kiro高缓 (逆向) | claude-3-5-sonnet-20240620 |
+| 7 | `ai.gpt666claude.top` | ¥0.45 | $0.45 / $2.25 | 1 | kiro claude (逆向) | claude-3-5-sonnet-20240620 |
+| 8 | `api.arithcore.com` | ¥0.48 | $0.48 / $2.4 | 1 | claude-kiro超缓95 (逆向) | claude-3-5-sonnet-20240620 |
+| 9 | `webmart.tech` | ¥0.6 | $0.6 / $3 | 1 | CLAUDE | claude-3-5-sonnet-20241022 |
+| 10 | `kfcv50.link` | ¥0.75 | $0.75 / $3.75 | 1 | claude_kiro_025 (逆向) | claude-3-5-sonnet-20240620 |
+| 11 | `new.gateway.icu` | ¥0.9 | $0.9 / $4.5 | 1 | windsurf (逆向) | claude-3-5-sonnet-20241022 |
+| 12 | `zl.wonderful.edu.kg` | ¥0.96 | $0.96 / $4.8 | 1 | Claude-Kiro满血版 (逆向) | claude-3-5-sonnet-20240620 |
+| 13 | `cf.rule91.wtf` | ¥0.99 | $0.99 / $4.95 | 1 | CC-Kiro正价 (逆向) | claude-3-5-sonnet-20240620 |
+| 14 | `api.wamwuai.com` | ¥1.05 | $1.05 / $5.25 | 1 | claude-C逆向 | claude-3-5-sonnet-20240620 |
+| 15 | `api.banyane.top` | ¥1.197 | $1.1968 / $5.984 | 1 | Kiro-CCMax-高缓存 (逆向) | claude-3-5-sonnet-20241022 |
+| 16 | `api.mxwell.ai` | ¥1.2 | $1.2 / $6 | 1 | Kiro-正价-power池 (逆向) | claude-3-5-sonnet-20240620 |
+| 17 | `windapi.cc` | ¥1.2 | $1.2 / $6 | 1 | kiro-cc (逆向) | claude-3-5-sonnet-20240620 |
+| 18 | `new.yihubang.top` | ¥1.35 | $1.35 / $6.75 | 1 | ccmax外接渠道1 | claude-3-5-sonnet-20240620 |
+| 19 | `api.luoqianyi.qzz.io` | ¥1.496 | $2.992 / $14.96 | 0.5 | default | claude-3-5-sonnet-20241022 |
+| 20 | `sub2api.atomflow.vip` | ¥1.496 | $1.496 / $7.48 | 1 | claude | claude-3-5-sonnet-20240620 |
+| 21 | `ai-pixel.online` | ¥1.5 | $1.5 / $7.5 | 1 | room-1826 | claude-3-5-sonnet-20240620 |
+| 22 | `api.aliyunfuwu.top` | ¥1.5 | $1.5 / $7.5 | 1 | relay | claude-3-5-sonnet-20241022 |
+| 23 | `longjinapi.com` | ¥1.5 | $1.5 / $7.5 | 1 | kiro-高缓 (逆向) | claude-3-5-sonnet-20241022 |
+| 24 | `newapi.link` | ¥1.5 | $1.5 / $7.5 | 1 | default | claude-3-5-sonnet-20240620 |
+| 25 | `www.token.me.uk` | ¥1.5 | $1.5 / $7.5 | 1 | Claude-Kiro企业号-多池透传 (逆向) | claude-3-5-sonnet-20240620 |
+| 26 | `api.yourapi.cn` | ¥1.8 | $1.8 / $9 | 1 | 逆向cc | claude-3-5-sonnet-20240620 |
+| 27 | `big.sbgpt.site` | ¥1.8 | $1.8 / $9 | 1 | openai逆向 | claude-3-5-sonnet-20240620 |
+| 28 | `codexopenai.cloud` | ¥1.8 | $1.8 / $9 | 1 | 融合-cc | claude-3-5-sonnet-20240620 |
+| 29 | `pro.gemai.cc` | ¥1.8 | $1.8 / $9 | 1 | Claude Mix | claude-3-5-sonnet-20240620 |
+| 30 | `magic666.top` | ¥2.1 | $2.1 / $10.5 | 1 | claude-code-remix | claude-3-5-sonnet-20240620 |
+| 31 | `code4ai.top` | ¥2.19 | $0.3 / $1.5 | 7.3 | 01a18662-0cd5-7590-a04b-4b09f0b13015 | claude-3-5-sonnet-20240620 |
+| 32 | `gpt-api.soruxgpt.com` | ¥2.85 | $1.425 / $7.125 | 2 | vip | claude-3-5-sonnet-20240620 |
+| 33 | `i-sh.v1api.cc` | ¥2.992 | $2.992 / $14.96 | 1 | default | claude-3-5-sonnet-20240620 |
+| 34 | `i.v1api.cc` | ¥2.992 | $2.992 / $14.96 | 1 | default | claude-3-5-sonnet-20240620 |
+| 35 | `ai.soruxgpt.com` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 36 | `api.bltcy.ai` | ¥3 | $3 / $15 | 1 | claude-10 | claude-3-5-sonnet-20240620 |
+| 37 | `api.chatgptid.net` | ¥3 | $6 / $30 | 0.5 | default | claude-3-5-sonnet-20240620 |
+| 38 | `api.eido.top` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 39 | `api.hopeai.cc` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 40 | `api.hoxkai.top` | ¥3 | $3 / $15 | 1 | kiro (逆向) | claude-3-5-sonnet-20240620 |
+| 41 | `api.juaihub.cn` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 42 | `apilio.ai` | ¥3 | $3 / $15 | 1 | claude-10 | claude-3-5-sonnet-20240620 |
+| 43 | `claudeed.ysaikeji.cn` | ¥3 | $3 / $15 | 1 | claude | claude-3-5-sonnet-20240620 |
+| 44 | `dev.novaapi.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20241022 |
+| 45 | `keypool.space` | ¥3 | $3 / $15 | 1 | vip | claude-3-5-sonnet-20240620 |
+| 46 | `newapi.tu-zi.com` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 47 | `newapi.zone` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 48 | `test-ssl.bltcy.ai` | ¥3 | $3 / $15 | 1 | default | claude-3-5-sonnet-20240620 |
+| 49 | `www.ggwk1.online` | ¥3 | $3 / $15 | 1 | a全模型综合组-1倍率 | claude-3-5-sonnet-20240620 |
+| 50 | `www.gptapis.xyz` | ¥3 | $3 / $15 | 1 | ccmax | claude-3-5-sonnet-20240620 |
 
-> 另有 87 站未列出。
+> 另有 89 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
