@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-15 每日候选（PR #23）逐站核验](2026-12-15/README.md) — 核验 PR #23 新增的 1 个每日候选域名（`api.star-mc.top`）：新增 1 站（Sub2API/TokenRouter `/api/pricing` 暂不适配扫描器，记 `n_models=0`）；主表 +1，报价 +0 条。
 - [2026-12-14 每日候选（PR #22）逐站核验](2026-12-14/README.md) — 核验 PR #22 新增的 8 个每日候选域名（`brocod.ing`、`impact-relay.com`、`interflow.lumemodo.com`、`menghuan.si`、`t7api.com`、`token.3dpclub.com`、`totoapi.cc`、`www.gptapis.xyz`）：新增 8 站（其中 6 站共合入 366 条公开报价，`interflow.lumemodo.com` 与 `token.3dpclub.com` 暂记 `n_models=0`）；主表 +8，报价 +366 条。
 - [2026-12-13 每日候选（PR #21）与社区 Issue #17–#20 核验](2026-12-13/README.md) — 核验 PR #21 新增的 `logicbitapi.top`、`venustoria.com` 与社区 Issue #17（`dunduntoken.com` 复核）、Issue #18（`coneverse.com → infistar.ai` 归并）、Issue #19/#20（`v1.apitokens.market`）：新增 3 站（`venustoria.com` 合入 107 条公开报价，其余 2 站 `n_models=0`）、归并既有重复站 1 家（清理重复 215 条报价）；主表净增 +2，别名 +1，报价净变化 -108 条。
 - [2026-12-12 每日候选（PR #15）与社区 Issue #16 核验](2026-12-12/README.md) — 核验 PR #15 新增的 `byterill.com`、`maodouapi.cc` 与社区 Issue #16（`www.cscxigua.com`）：新增 3 站（均因 `tiered_expr` / 占位 `model_ratio=37.5` 或自定义目录接口暂记 `n_models=0`）；主表 +3，报价 +0 条。

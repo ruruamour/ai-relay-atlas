@@ -1486,6 +1486,7 @@ api.ssopen.top,,SSOPEN,New-API/One-API,20261119-154554,,directory,,0,,0,,200,374
 api.ssstoken.net,,sss token,Sub2API,v0.2.20,,veridrop,,0,,2,,200,4419,2026-11-19,,,,
 api.ssstoken.top,,SSSToken,Sub2API,0.2.23,,veridrop,,0,,1,,200,1221,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 api.ssycai.com,,数森员创-api聚合平台,Sub2API,0.2.22,,veridrop,,11,openai/deepseek/glm,0,B057,200,3445,2026-11-19,,,,
+api.star-mc.top,,Helstare,Sub2API,0.7.6,,directory,,0,,0,,200,3906,2026-12-15,,API中转站；官网、/llms.txt、/docs、/v1/models（401）与公开 Sub2API/TokenRouter /api/v1/settings/public（0.7.6，api_base_url=https://api.star-mc.top，custom_endpoints 含加速入口 https://cdn.helstera.com）确认规范主域与主调用主机均为 api.star-mc.top，提供 OpenAI/Anthropic 兼容多厂商接口（美元余额计价，未披露人民币汇率）；公开 /api/pricing 含 284 模型（quota_type=0 仅填 input_price/output_price 且 model_ratio=0，/api/v1/model-plaza 返回 404），暂不适配当前扫描器口径，本次主表记 n_models=0,0,Y
 api.starchenapi.xyz,image.starchenapi.xyz,StarchenAPI,New-API,v1.0.0-rc.42-starchen.12-gpt,1,veridrop,,53,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,2,,200,5358,2026-11-19,,,,
 api.stareovo.top,,星绎-Starray,Sub2API,0.2.19,,veridrop,,0,,0,,200,4634,2026-11-19,,,,
 api.starrylab.top,,StarryAPI,New-API,sha-80b0d8e56967,1,veridrop,,17,openai/grok/deepseek,0,,530,1378,2026-11-19,,,,
