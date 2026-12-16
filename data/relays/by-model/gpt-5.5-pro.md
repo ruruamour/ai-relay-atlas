@@ -1,6 +1,6 @@
 # gpt-5.5-pro
 
-> 285 站提供 · 正常价 248 站 · 名义中位价 **$75**/1M 输入 · 实付中位价 **¥160.7**/1M 输入（172 站公开充值价） · 推算，未对账
+> 286 站提供 · 正常价 249 站 · 名义中位价 **$75**/1M 输入 · 实付中位价 **¥160.7**/1M 输入（172 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -70,54 +70,54 @@
 | 1 | `api.clawhud.com` | $3 / $18 | Nvidia | 0.1 | gpt-5.5-pro |
 | 2 | `api.socode.cc` | $3 / $18 | GPT[Main] | 0.1 | gpt-5.5-pro |
 | 3 | `test-sub2.sjapi.top` | $4.5 / $27 | plus | 0.15 | gpt-5.5-pro |
-| 4 | `aixhub.shop` | $5.1 / $30.6 | Codex 混合池子 | 0.17 | gpt-5.5-pro |
-| 5 | `saletoken.org` | $6 / $36 | CODEX-pro | 0.2 | gpt-5.5-pro |
-| 6 | `sub2api.hyl2api.com` | $6 / $36 | GPT | 0.2 | gpt-5.5-pro |
-| 7 | `new.984275579.xyz` | $6.9 / $41.4 | Codex-官KEY | 0.23 | gpt-5.5-pro |
-| 8 | `api.geniuscoder.net` | $7.5 / $45 | gpt优惠 | 0.25 | gpt-5.5-pro |
-| 9 | `api.jiguang.me` | $15 / $90 | gpt-超稳 | 0.5 | gpt-5.5-pro |
-| 10 | `supersubscribe689.com` | $15 / $90 | chatgpt美区版 | 0.5 | gpt-5.5-pro |
-| 11 | `api.zhimigy.cn` | $21 / $126 | pro | 0.7 | gpt-5.5-pro |
-| 12 | `momoai.asia` | $24 / $144 | codex余额分组 | 0.8 | gpt-5.5-pro |
-| 13 | `xclaude.cn` | $30 / $180 | 按量计费-OpenAI | 1 | gpt-5.5-pro |
-| 14 | `subkkai.com` | $45 / $270 | GPT官key分组 | 1.5 | gpt-5.5-pro |
-| 15 | `api.xiaojue.cloud` | $48 / $288 | az-gpt懂的来 (AZ) | 1.6 | gpt-5.5-pro |
-| 16 | `api.akko.space` | $75 / $450 | Codex Azure (AZ) | 2.5 | gpt-5.5-pro |
-| 17 | `meta-api.vip` | $75 / $450 | 企业级 (官转) | 1 | gpt-5.5-pro |
-| 18 | `fugui.im` | $108 / $648 | 【官渠】OAI-GPT-满血官渠 (官转) | 3.6 | gpt-5.5-pro |
-| 19 | `⚠️www.hejuapi.com` | $210 / $1260 | GPT 官方 API (官转) | 7 | gpt-5.5-pro |
-| 20 | `sub.hongyun.chat` | $225 / $1350 | gpt | 7.5 | gpt-5.5-pro |
-| 21 | `aiapihub.cloud` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 22 | `aiyiwei.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 23 | `anyaigc.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 24 | `api-hub.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 25 | `api.aibh.site` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 26 | `api.aicso.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 27 | `api.antmoo.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 28 | `api.apiplus.org` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 29 | `api.bitidea.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 30 | `api.clai.click` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 31 | `api.cloudmist.cloud` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 32 | `api.gpt666claude.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 33 | `api.mumuverse.space` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 34 | `api.qingyuntop.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 35 | `api.token173.net` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 36 | `api.vectorengine.ai` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 37 | `api.winfull.cloud-ip.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 38 | `api.wlai.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 39 | `api.xueai.me` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 40 | `api.zhiyikeji.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 41 | `api.zhongzhuan.chat` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 42 | `api.zhongzhuan.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 43 | `api123.eu.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 44 | `apilink.shop` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 45 | `apixin.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 46 | `juapi.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 47 | `juhe.34ku.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 48 | `lemonapi.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 49 | `linxingran.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
-| 50 | `minitoken.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 4 | `zxj1api.com` | $4.5 / $27 | GPT不降智0.15 | 0.15 | gpt-5.5-pro |
+| 5 | `aixhub.shop` | $5.1 / $30.6 | Codex 混合池子 | 0.17 | gpt-5.5-pro |
+| 6 | `saletoken.org` | $6 / $36 | CODEX-pro | 0.2 | gpt-5.5-pro |
+| 7 | `sub2api.hyl2api.com` | $6 / $36 | GPT | 0.2 | gpt-5.5-pro |
+| 8 | `new.984275579.xyz` | $6.9 / $41.4 | Codex-官KEY | 0.23 | gpt-5.5-pro |
+| 9 | `api.geniuscoder.net` | $7.5 / $45 | gpt优惠 | 0.25 | gpt-5.5-pro |
+| 10 | `api.jiguang.me` | $15 / $90 | gpt-超稳 | 0.5 | gpt-5.5-pro |
+| 11 | `supersubscribe689.com` | $15 / $90 | chatgpt美区版 | 0.5 | gpt-5.5-pro |
+| 12 | `api.zhimigy.cn` | $21 / $126 | pro | 0.7 | gpt-5.5-pro |
+| 13 | `momoai.asia` | $24 / $144 | codex余额分组 | 0.8 | gpt-5.5-pro |
+| 14 | `xclaude.cn` | $30 / $180 | 按量计费-OpenAI | 1 | gpt-5.5-pro |
+| 15 | `subkkai.com` | $45 / $270 | GPT官key分组 | 1.5 | gpt-5.5-pro |
+| 16 | `api.xiaojue.cloud` | $48 / $288 | az-gpt懂的来 (AZ) | 1.6 | gpt-5.5-pro |
+| 17 | `api.akko.space` | $75 / $450 | Codex Azure (AZ) | 2.5 | gpt-5.5-pro |
+| 18 | `meta-api.vip` | $75 / $450 | 企业级 (官转) | 1 | gpt-5.5-pro |
+| 19 | `fugui.im` | $108 / $648 | 【官渠】OAI-GPT-满血官渠 (官转) | 3.6 | gpt-5.5-pro |
+| 20 | `⚠️www.hejuapi.com` | $210 / $1260 | GPT 官方 API (官转) | 7 | gpt-5.5-pro |
+| 21 | `sub.hongyun.chat` | $225 / $1350 | gpt | 7.5 | gpt-5.5-pro |
+| 22 | `aiapihub.cloud` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 23 | `aiyiwei.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 24 | `anyaigc.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 25 | `api-hub.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 26 | `api.aibh.site` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 27 | `api.aicso.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 28 | `api.antmoo.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 29 | `api.apiplus.org` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 30 | `api.bitidea.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 31 | `api.clai.click` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 32 | `api.cloudmist.cloud` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 33 | `api.gpt666claude.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 34 | `api.mumuverse.space` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 35 | `api.qingyuntop.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 36 | `api.token173.net` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 37 | `api.vectorengine.ai` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 38 | `api.winfull.cloud-ip.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 39 | `api.wlai.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 40 | `api.xueai.me` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 41 | `api.zhiyikeji.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 42 | `api.zhongzhuan.chat` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 43 | `api.zhongzhuan.vip` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 44 | `api123.eu.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 45 | `apilink.shop` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 46 | `apixin.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 47 | `juapi.cc` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 48 | `juhe.34ku.com` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 49 | `lemonapi.cn` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
+| 50 | `linxingran.top` | $240 / $1440 | 优质官转OpenAI | 8 | gpt-5.5-pro |
 
-> 另有 26 站未列出。
+> 另有 27 站未列出。
 
 > 37 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

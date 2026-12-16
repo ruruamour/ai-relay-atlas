@@ -1,6 +1,6 @@
 # gpt-5.3-codex-spark
 
-> 444 站提供 · 正常价 295 站 · 名义中位价 **$0.875**/1M 输入 · 实付中位价 **¥1.4**/1M 输入（155 站公开充值价） · 推算，未对账
+> 445 站提供 · 正常价 296 站 · 名义中位价 **$0.875**/1M 输入 · 实付中位价 **¥1.4**/1M 输入（155 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -97,27 +97,27 @@
 | 28 | `sub2api.yunquedev.online` | $0.2625 / $2.1 | GPT 稳定池 | 0.15 | gpt-5.3-codex-spark |
 | 29 | `test-sub2.sjapi.top` | $0.2625 / $2.1 | plus | 0.15 | gpt-5.3-codex-spark |
 | 30 | `wqdsjhaoai.site` | $0.2625 / $2.1 | newgpt | 0.15 | new-gpt-5.3-codex-spark |
-| 31 | `ai.mzlone.top` | $0.28 / $2.24 | Codex - Pro | 0.16 | gpt-5.3-codex-spark |
-| 32 | `api.bingoapi.top` | $0.28 / $2.24 | gpt pro （主推） | 0.16 | gpt-5.3-codex-spark |
-| 33 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.3-codex-spark |
-| 34 | `sub2api.luchikey.com` | $0.315 / $2.52 | GPT-Pro(不降智包括gpt-6-astra和gpt-6.1-sol和gpt-6.1-terra)88%缓存左右 | 0.18 | gpt-5.3-codex-spark |
-| 35 | `supersubscribe689.com` | $0.315 / $2.52 | Plus Discount Group Plus 优惠分组 | 0.18 | gpt-5.3-codex-spark |
-| 36 | `wandefu.ai` | $0.315 / $2.52 | Codex | 0.18 | gpt-5.3-codex-spark |
-| 37 | `ai.kunkun.chat` | $0.35 / $2.8 | workbuddy | 0.2 | gpt-5.3-codex-spark |
-| 38 | `cdn.hanhanai.cc` | $0.35 / $2.8 | Codex-luna | 0.2 | gpt-5.3-codex-spark |
-| 39 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.3-codex-spark |
-| 40 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.3-codex-spark |
-| 41 | `cuicuimianhua.top` | $0.3675 / $2.94 | GPT-Pro | 0.21 | gpt-5.3-codex-spark |
-| 42 | `api.akko.space` | $0.385 / $3.08 | Codex Pro | 0.22 | gpt-5.3-codex-spark |
-| 43 | `officesai.top` | $0.4025 / $3.22 | Claude - Codex 代码专线 | 0.23 | gpt-5.3-codex-spark |
-| 44 | `yyds.chybenzun.top` | $0.42 / $3.36 | 【文本模型】GPT 兜底分组 | 0.24 | gpt-5.3-codex-spark |
-| 45 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.3-codex-spark |
-| 46 | `api.khaix.net` | $0.4375 / $3.5 | GPT-Pro | 0.25 | gpt-5.3-codex-spark |
-| 47 | `api.aixingialaire.shop` | $0.455 / $3.64 | ChatGPT | 0.26 | gpt-5.3-codex-spark |
-| 48 | `fengchao-api.com` | $0.49 / $3.92 | 企业专属定制分组 (官转) | 0.28 | gpt-5.3-codex-spark |
-| 49 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.3-codex-spark |
-| 50 | `loveapi.top` | $0.6125 / $4.9 | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-5.3-codex-spark |
+| 31 | `zxj1api.com` | $0.2625 / $2.1 | GPT不降智0.15 | 0.15 | gpt-5.3-codex-spark |
+| 32 | `ai.mzlone.top` | $0.28 / $2.24 | Codex - Pro | 0.16 | gpt-5.3-codex-spark |
+| 33 | `api.bingoapi.top` | $0.28 / $2.24 | gpt pro （主推） | 0.16 | gpt-5.3-codex-spark |
+| 34 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.3-codex-spark |
+| 35 | `sub2api.luchikey.com` | $0.315 / $2.52 | GPT-Pro(不降智包括gpt-6-astra和gpt-6.1-sol和gpt-6.1-terra)88%缓存左右 | 0.18 | gpt-5.3-codex-spark |
+| 36 | `supersubscribe689.com` | $0.315 / $2.52 | Plus Discount Group Plus 优惠分组 | 0.18 | gpt-5.3-codex-spark |
+| 37 | `wandefu.ai` | $0.315 / $2.52 | Codex | 0.18 | gpt-5.3-codex-spark |
+| 38 | `ai.kunkun.chat` | $0.35 / $2.8 | workbuddy | 0.2 | gpt-5.3-codex-spark |
+| 39 | `cdn.hanhanai.cc` | $0.35 / $2.8 | Codex-luna | 0.2 | gpt-5.3-codex-spark |
+| 40 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.3-codex-spark |
+| 41 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.3-codex-spark |
+| 42 | `cuicuimianhua.top` | $0.3675 / $2.94 | GPT-Pro | 0.21 | gpt-5.3-codex-spark |
+| 43 | `api.akko.space` | $0.385 / $3.08 | Codex Pro | 0.22 | gpt-5.3-codex-spark |
+| 44 | `officesai.top` | $0.4025 / $3.22 | Claude - Codex 代码专线 | 0.23 | gpt-5.3-codex-spark |
+| 45 | `yyds.chybenzun.top` | $0.42 / $3.36 | 【文本模型】GPT 兜底分组 | 0.24 | gpt-5.3-codex-spark |
+| 46 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.3-codex-spark |
+| 47 | `api.khaix.net` | $0.4375 / $3.5 | GPT-Pro | 0.25 | gpt-5.3-codex-spark |
+| 48 | `api.aixingialaire.shop` | $0.455 / $3.64 | ChatGPT | 0.26 | gpt-5.3-codex-spark |
+| 49 | `fengchao-api.com` | $0.49 / $3.92 | 企业专属定制分组 (官转) | 0.28 | gpt-5.3-codex-spark |
+| 50 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.3-codex-spark |
 
-> 另有 90 站未列出。
+> 另有 91 站未列出。
 
 > 149 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

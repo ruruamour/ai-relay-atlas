@@ -1,6 +1,6 @@
 # claude-fable-5
 
-> 1968 站提供 · 正常价 1588 站 · 名义中位价 **$8.5**/1M 输入 · 实付中位价 **¥13.21**/1M 输入（1180 站公开充值价） · 推算，未对账
+> 1972 站提供 · 正常价 1591 站 · 名义中位价 **$8.5**/1M 输入 · 实付中位价 **¥13.26**/1M 输入（1180 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -112,12 +112,12 @@
 | 43 | `api.relaylink.cloud` | $1.2 / $6 | claude kiro组 (逆向) | 0.12 | claude-fable-5 |
 | 44 | `api.tmiaow.cn` | $1.2 / $6 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-fable-5 |
 | 45 | `change2pro.com` | $1.2 / $6 | 【Claude】Kiro(90+缓存) (逆向) | 0.12 | claude-fable-5 |
-| 46 | `create.99ai.club` | $1.2 / $6 | Kiro (逆向) | 0.12 | claude-fable-5 |
-| 47 | `halion.asia` | $1.2 / $6 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-fable-5 |
-| 48 | `riyuexy.cc` | $1.2 / $6 | Kiro 012 (逆向) | 0.12 | claude-fable-5 |
-| 49 | `subapi.ishuhang.top` | $1.2 / $6 | kiro (逆向) | 0.12 | claude-fable-5 |
-| 50 | `www.shitapi.cn` | $1.2 / $6 | CLAUDE-KIRO[0.1~0.2动态调整] (逆向) | 0.12 | claude-fable-5 |
+| 46 | `chaselux.com` | $1.2 / $6 | Claude-Kiro丨0.12x (逆向) | 0.12 | claude-fable-5 |
+| 47 | `create.99ai.club` | $1.2 / $6 | Kiro (逆向) | 0.12 | claude-fable-5 |
+| 48 | `halion.asia` | $1.2 / $6 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-fable-5 |
+| 49 | `riyuexy.cc` | $1.2 / $6 | Kiro 012 (逆向) | 0.12 | claude-fable-5 |
+| 50 | `subapi.ishuhang.top` | $1.2 / $6 | kiro (逆向) | 0.12 | claude-fable-5 |
 
-> 另有 358 站未列出。
+> 另有 361 站未列出。
 
-> 380 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 381 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

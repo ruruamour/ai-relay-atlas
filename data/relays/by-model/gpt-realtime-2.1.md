@@ -1,6 +1,6 @@
 # gpt-realtime-2.1
 
-> 59 站提供 · 正常价 39 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥14**/1M 输入（23 站公开充值价） · 推算，未对账
+> 60 站提供 · 正常价 40 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥14**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,17 +42,18 @@
 | 2 | `api.clawhud.com` | $0.4 / $2.4 | Nvidia | 0.1 | gpt-realtime-2.1 |
 | 3 | `api.socode.cc` | $0.4 / $2.4 | GPT[Main] | 0.1 | gpt-realtime-2.1 |
 | 4 | `test-sub2.sjapi.top` | $0.6 / $3.6 | plus | 0.15 | gpt-realtime-2.1 |
-| 5 | `aixhub.shop` | $0.68 / $4.08 | Codex 混合池子 | 0.17 | gpt-realtime-2.1 |
-| 6 | `saletoken.org` | $0.8 / $4.8 | CODEX-pro | 0.2 | gpt-realtime-2.1 |
-| 7 | `sub2api.hyl2api.com` | $0.8 / $4.8 | GPT | 0.2 | gpt-realtime-2.1 |
-| 8 | `new.984275579.xyz` | $0.92 / $5.52 | Codex-官KEY | 0.23 | gpt-realtime-2.1 |
-| 9 | `api.geniuscoder.net` | $1 / $6 | gpt优惠 | 0.25 | gpt-realtime-2.1 |
-| 10 | `supersubscribe689.com` | $2 / $12 | chatgpt美区版 | 0.5 | gpt-realtime-2.1 |
-| 11 | `momoai.asia` | $3.2 / $19.2 | codex余额分组 | 0.8 | gpt-realtime-2.1 |
-| 12 | `xclaude.cn` | $4 / $24 | 按量计费-OpenAI | 1 | gpt-realtime-2.1 |
-| 13 | `api.akko.space` | $10 / $60 | Codex Azure (AZ) | 2.5 | gpt-realtime-2.1 |
-| 14 | `sub.hongyun.chat` | $30 / $180 | gpt | 7.5 | gpt-realtime-2.1 |
-| 15 | `api.aabao.ai` | $32 / $192 | OpenAI直连 (官转) | 8 | gpt-realtime-2.1 |
-| 16 | `vip.zen-ai.top` | $220 / $1320 | Azure正价 (AZ) | 55 | gpt-realtime-2.1 |
+| 5 | `zxj1api.com` | $0.6 / $3.6 | GPT不降智0.15 | 0.15 | gpt-realtime-2.1 |
+| 6 | `aixhub.shop` | $0.68 / $4.08 | Codex 混合池子 | 0.17 | gpt-realtime-2.1 |
+| 7 | `saletoken.org` | $0.8 / $4.8 | CODEX-pro | 0.2 | gpt-realtime-2.1 |
+| 8 | `sub2api.hyl2api.com` | $0.8 / $4.8 | GPT | 0.2 | gpt-realtime-2.1 |
+| 9 | `new.984275579.xyz` | $0.92 / $5.52 | Codex-官KEY | 0.23 | gpt-realtime-2.1 |
+| 10 | `api.geniuscoder.net` | $1 / $6 | gpt优惠 | 0.25 | gpt-realtime-2.1 |
+| 11 | `supersubscribe689.com` | $2 / $12 | chatgpt美区版 | 0.5 | gpt-realtime-2.1 |
+| 12 | `momoai.asia` | $3.2 / $19.2 | codex余额分组 | 0.8 | gpt-realtime-2.1 |
+| 13 | `xclaude.cn` | $4 / $24 | 按量计费-OpenAI | 1 | gpt-realtime-2.1 |
+| 14 | `api.akko.space` | $10 / $60 | Codex Azure (AZ) | 2.5 | gpt-realtime-2.1 |
+| 15 | `sub.hongyun.chat` | $30 / $180 | gpt | 7.5 | gpt-realtime-2.1 |
+| 16 | `api.aabao.ai` | $32 / $192 | OpenAI直连 (官转) | 8 | gpt-realtime-2.1 |
+| 17 | `vip.zen-ai.top` | $220 / $1320 | Azure正价 (AZ) | 55 | gpt-realtime-2.1 |
 
 > 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

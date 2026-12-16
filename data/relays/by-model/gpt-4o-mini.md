@@ -1,6 +1,6 @@
 # gpt-4o-mini
 
-> 509 站提供 · 正常价 380 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（338 站公开充值价） · 推算，未对账
+> 510 站提供 · 正常价 381 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（338 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,43 +71,44 @@
 | 2 | `api.clawhud.com` | $0.015 / $0.06 | Nvidia | 0.1 | gpt-4o-mini |
 | 3 | `api.socode.cc` | $0.015 / $0.06 | GPT[Main] | 0.1 | gpt-4o-mini |
 | 4 | `test-sub2.sjapi.top` | $0.0225 / $0.09 | plus | 0.15 | gpt-4o-mini |
-| 5 | `aixhub.shop` | $0.0255 / $0.102 | Codex 混合池子 | 0.17 | gpt-4o-mini |
-| 6 | `saletoken.org` | $0.03 / $0.12 | CODEX-pro | 0.2 | gpt-4o-mini |
-| 7 | `sub2api.hyl2api.com` | $0.03 / $0.12 | GPT | 0.2 | gpt-4o-mini |
-| 8 | `xigong.cloud` | $0.033 / $0.132 | GPT-模拟官key | 0.22 | gpt-4o-mini |
-| 9 | `new.984275579.xyz` | $0.0345 / $0.138 | Codex-官KEY | 0.23 | gpt-4o-mini |
-| 10 | `api.999555999.com` | $0.0375 / $0.15 | openai官key！！破限直接封！！ | 0.25 | gpt-4o-mini |
-| 11 | `api.geniuscoder.net` | $0.0375 / $0.15 | gpt优惠 | 0.25 | gpt-4o-mini |
-| 12 | `sub.sixoner.com` | $0.0375 / $0.15 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-4o-mini |
-| 13 | `api.xiaojue.cloud` | $0.042 / $0.168 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-4o-mini |
-| 14 | `fugui.im` | $0.042 / $0.168 | 【土豆】GPT-PRO-企业组 (官转) | 0.28 | gpt-4o-mini |
-| 15 | `dmit.yyrouter.cc` | $0.0525 / $0.21 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-mini |
-| 16 | `api.boluomiapi.cc` | $0.075 / $0.3 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-4o-mini |
-| 17 | `supersubscribe689.com` | $0.075 / $0.3 | chatgpt美区版 | 0.5 | gpt-4o-mini |
-| 18 | `www.appkaola.com` | $0.075 / $0.3 | GPT-官Key渠道（99%缓存-不降智） | 0.5 | gpt-4o-mini |
-| 19 | `api.hy88.my` | $0.09 / $0.36 | gpt_high | 0.6 | gpt-4o-mini |
-| 20 | `api.zhimigy.cn` | $0.105 / $0.42 | pro | 0.7 | gpt-4o-mini |
-| 21 | `momoai.asia` | $0.12 / $0.48 | codex余额分组 | 0.8 | gpt-4o-mini |
-| 22 | `api.apigiare.vn` | $0.15 / $0.6 | default | 1 | gpt-4o-mini |
-| 23 | `api.yescale.io` | $0.15 / $0.6 | openai | 1 | gpt-4o-mini |
-| 24 | `api.zhiyikeji.cn` | $0.15 / $0.6 | default | 1 | gpt-4o-mini |
-| 25 | `lobe.zen-ai.top` | $0.15 / $0.6 | momo | 1 | gpt-4o-mini |
-| 26 | `cccode.pro` | $0.255 / $1.02 | azgpt | 1.7 | gpt-4o-mini |
-| 27 | `api.hyhawang.com` | $0.2775 / $1.11 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-4o-mini |
-| 28 | `www.qianweikeji.fun` | $0.2775 / $1.11 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-4o-mini |
-| 29 | `codexauv.com` | $0.3 / $1.2 | GPT-Azure (AZ) | 2 | gpt-4o-mini |
-| 30 | `relaybases.com` | $0.3 / $1.2 | azure-gpt (AZ) | 2 | gpt-4o-mini |
-| 31 | `api.akko.space` | $0.375 / $1.5 | Codex Azure (AZ) | 2.5 | gpt-4o-mini |
-| 32 | `ai.lazymo.qzz.io` | $0.405 / $1.62 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4o-mini |
-| 33 | `vip.zen-ai.top` | $0.45 / $1.8 | default | 3 | gpt-4o-mini |
-| 34 | `g.openai365.top` | $0.5 / $2 | default | 1 | gpt-4o-mini |
-| 35 | `sub.hongyun.chat` | $1.125 / $4.5 | gpt | 7.5 | gpt-4o-mini |
-| 36 | `bob-api.com` | $3.9 / $15.6 | 官方渠道 (官转) | 26 | gpt-4o-mini |
-| 37 | `www.taijiai.online` | $3.9 / $15.6 | 官方渠道 (官转) | 26 | gpt-4o-mini |
-| 38 | `liangjiewis.com` | $4.218 / $16.8 | default | 1 | gpt-4o-mini |
-| 39 | `meta-api.vip` | $4.95 / $19.8 | 企业级 (官转) | 1 | gpt-4o-mini |
-| 40 | `cdn.juaiapi.com` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
-| 41 | `www.juapi.net` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
-| 42 | `www.tokenrouter.tech` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
+| 5 | `zxj1api.com` | $0.0225 / $0.09 | GPT不降智0.15 | 0.15 | gpt-4o-mini |
+| 6 | `aixhub.shop` | $0.0255 / $0.102 | Codex 混合池子 | 0.17 | gpt-4o-mini |
+| 7 | `saletoken.org` | $0.03 / $0.12 | CODEX-pro | 0.2 | gpt-4o-mini |
+| 8 | `sub2api.hyl2api.com` | $0.03 / $0.12 | GPT | 0.2 | gpt-4o-mini |
+| 9 | `xigong.cloud` | $0.033 / $0.132 | GPT-模拟官key | 0.22 | gpt-4o-mini |
+| 10 | `new.984275579.xyz` | $0.0345 / $0.138 | Codex-官KEY | 0.23 | gpt-4o-mini |
+| 11 | `api.999555999.com` | $0.0375 / $0.15 | openai官key！！破限直接封！！ | 0.25 | gpt-4o-mini |
+| 12 | `api.geniuscoder.net` | $0.0375 / $0.15 | gpt优惠 | 0.25 | gpt-4o-mini |
+| 13 | `sub.sixoner.com` | $0.0375 / $0.15 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-4o-mini |
+| 14 | `api.xiaojue.cloud` | $0.042 / $0.168 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-4o-mini |
+| 15 | `fugui.im` | $0.042 / $0.168 | 【土豆】GPT-PRO-企业组 (官转) | 0.28 | gpt-4o-mini |
+| 16 | `dmit.yyrouter.cc` | $0.0525 / $0.21 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-mini |
+| 17 | `api.boluomiapi.cc` | $0.075 / $0.3 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-4o-mini |
+| 18 | `supersubscribe689.com` | $0.075 / $0.3 | chatgpt美区版 | 0.5 | gpt-4o-mini |
+| 19 | `www.appkaola.com` | $0.075 / $0.3 | GPT-官Key渠道（99%缓存-不降智） | 0.5 | gpt-4o-mini |
+| 20 | `api.hy88.my` | $0.09 / $0.36 | gpt_high | 0.6 | gpt-4o-mini |
+| 21 | `api.zhimigy.cn` | $0.105 / $0.42 | pro | 0.7 | gpt-4o-mini |
+| 22 | `momoai.asia` | $0.12 / $0.48 | codex余额分组 | 0.8 | gpt-4o-mini |
+| 23 | `api.apigiare.vn` | $0.15 / $0.6 | default | 1 | gpt-4o-mini |
+| 24 | `api.yescale.io` | $0.15 / $0.6 | openai | 1 | gpt-4o-mini |
+| 25 | `api.zhiyikeji.cn` | $0.15 / $0.6 | default | 1 | gpt-4o-mini |
+| 26 | `lobe.zen-ai.top` | $0.15 / $0.6 | momo | 1 | gpt-4o-mini |
+| 27 | `cccode.pro` | $0.255 / $1.02 | azgpt | 1.7 | gpt-4o-mini |
+| 28 | `api.hyhawang.com` | $0.2775 / $1.11 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-4o-mini |
+| 29 | `www.qianweikeji.fun` | $0.2775 / $1.11 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-4o-mini |
+| 30 | `codexauv.com` | $0.3 / $1.2 | GPT-Azure (AZ) | 2 | gpt-4o-mini |
+| 31 | `relaybases.com` | $0.3 / $1.2 | azure-gpt (AZ) | 2 | gpt-4o-mini |
+| 32 | `api.akko.space` | $0.375 / $1.5 | Codex Azure (AZ) | 2.5 | gpt-4o-mini |
+| 33 | `ai.lazymo.qzz.io` | $0.405 / $1.62 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4o-mini |
+| 34 | `vip.zen-ai.top` | $0.45 / $1.8 | default | 3 | gpt-4o-mini |
+| 35 | `g.openai365.top` | $0.5 / $2 | default | 1 | gpt-4o-mini |
+| 36 | `sub.hongyun.chat` | $1.125 / $4.5 | gpt | 7.5 | gpt-4o-mini |
+| 37 | `bob-api.com` | $3.9 / $15.6 | 官方渠道 (官转) | 26 | gpt-4o-mini |
+| 38 | `www.taijiai.online` | $3.9 / $15.6 | 官方渠道 (官转) | 26 | gpt-4o-mini |
+| 39 | `liangjiewis.com` | $4.218 / $16.8 | default | 1 | gpt-4o-mini |
+| 40 | `meta-api.vip` | $4.95 / $19.8 | 企业级 (官转) | 1 | gpt-4o-mini |
+| 41 | `cdn.juaiapi.com` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
+| 42 | `www.juapi.net` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
+| 43 | `www.tokenrouter.tech` | $31.5 / $126 | GPT官方转发 (官转) | 210 | gpt-4o-mini |
 
 > 129 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

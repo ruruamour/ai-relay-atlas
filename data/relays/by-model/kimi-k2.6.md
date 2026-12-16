@@ -1,6 +1,6 @@
 # kimi-k2.6
 
-> 749 站提供 · 正常价 589 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（419 站公开充值价） · 推算，未对账
+> 750 站提供 · 正常价 590 站 · 名义中位价 **$1.95**/1M 输入 · 实付中位价 **¥3.9**/1M 输入（419 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,56 +68,56 @@
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `newapi.relayport17.asia` | $0.095 / $0.4 | 国产模型 | 0.1 | kimi-k2.6 |
-| 2 | `tken.lol` | $0.1235 / $0.52 | 低价 GPT PLUS 账号 | 0.13 | moonshotai/kimi-k2.6 |
-| 3 | `kuafushe.cc` | $0.13 / $0.54 | 国模-王炸组 | 0.02 | kimi-k2.6 |
-| 4 | `poolai.chat` | $0.1431 / $0.59415 | KIMI | 0.15 | kimi-k2.6 |
-| 5 | `hongai.co` | $0.26 / $1.08 | 国模 牛逼渠道【超级源头】 | 0.04 | kimi-k2.6 |
-| 6 | `ai.mggoo.com` | $0.2862 / $1.1883 | Kimi | 0.3 | kimi-k2.6 |
-| 7 | `api4.baobaodns.com` | $0.2862 / $1.1883 | Kimi+Qwen+Deepseek | 0.3 | kimi-k2.6 |
-| 8 | `mgoole.com` | $0.2862 / $1.1883 | Kimi | 0.3 | kimi-k2.6 |
-| 9 | `api.inktandwkx.top` | $0.325 / $1.35 | 国模 | 0.05 | kimi-k2.6 |
-| 10 | `dabai.one` | $0.325 / $1.35 | 国模-企业级稳定 (官转) | 0.05 | kimi-k2.6 |
-| 11 | `kimera.cc` | $0.325 / $1.35 | 国模稳定分组 | 0.05 | kimi-k2.6 |
-| 12 | `supersubscribe689.com` | $0.342 / $1.539 | KIMI k3 | 0.057 | kimi-k2.6 |
-| 13 | `z30.top` | $0.39 / $1.62 | Kimi | 0.06 | kimi-k2.6 |
-| 14 | `ai.kunkun.chat` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.6 |
-| 15 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.6 |
-| 16 | `sub.geiliapi.com` | $0.40625 / $1.6875 | 国模 Flex | 0.25 | kimi-k2.6 |
-| 17 | `api.168box.xyz` | $0.4293 / $1.78245 | china | 0.45 | kimi-k2.6 |
-| 18 | `api.www-cx-api.cn.mt` | $0.455 / $1.89 | 国模 0.07 | 0.07 | kimi-k2.6 |
-| 19 | `loveapi.top` | $0.477 / $1.9805 | 国模0.5x | 0.5 | kimi-k2.6 |
-| 20 | `subapi.ishuhang.top` | $0.477 / $1.9805 | k3 | 0.5 | kimi-k2.6 |
-| 21 | `api.dreamaitoken.cloud` | $0.5 / $1.5 | kimi k3 | 1 | kimi-k2.6 |
-| 22 | `api.tcvps.cn` | $0.52 / $2.16 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | kimi-k2.6 |
-| 23 | `flashcoding.ai` | $0.52 / $2.16 | 国产低价-均价0.1x | 1 | kimi-k2.6 |
-| 24 | `www.kk-vibe.top` | $0.52 / $2.16 | 国产大模型 0.08倍率 | 0.08 | kimi-k2.6 |
-| 25 | `you.loveme.space` | $0.52 / $2.16 | 国产模型-workbuddy | 0.08 | kimi-k2.6 |
-| 26 | `www.alaiapi.top` | $0.6201 / $2.57465 | Kimi全能按量组 | 0.65 | kimi-k2.6 |
-| 27 | `ai.dyc.im` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
-| 28 | `ai.websee.top` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
-| 29 | `aixhub.shop` | $0.65 / $2.7 | deepseek | 0.1 | kimi-k2.6 |
-| 30 | `codexpert.top` | $0.65 / $2.7 | Kimi分组 | 0.1 | kimi-k2.6 |
-| 31 | `lingzhanai.top` | $0.65 / $2.7 | 国模（华为渠道） | 0.1 | kimi-k2.6 |
-| 32 | `nexapi.store` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
-| 33 | `sub.pikaqiu.shop` | $0.65 / $2.7 | 国模大杂烩 | 0.1 | kimi-k2.6 |
-| 34 | `sub.vcnovb.cn` | $0.65 / $2.7 | KIMI | 0.1 | kimi-k2.6 |
-| 35 | `xinyue.mom` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
-| 36 | `api.akko.space` | $0.6678 / $2.7727 | 国产 Kimi | 0.7 | kimi-k2.6 |
-| 37 | `api.chuangxiangai.asia` | $0.6678 / $2.7727 | kimi 0.07x | 0.7 | kimi-k2.6 |
-| 38 | `officesai.top` | $0.75 / $3 | 基础普及通道 | 0.15 | kimi-k2.6 |
-| 39 | `luckyapi.online` | $0.76 / $3.2 | LuckyAPI | 0.8 | kimi-k2.6 |
-| 40 | `redapi.vip` | $0.78 / $3.24 | 国模按量分组 | 0.12 | kimi-k2.6 |
-| 41 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.6 |
-| 42 | `maxapi.tech` | $0.95 / $4 | Default | 1 | moonshotai/kimi-k2.6 |
-| 43 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.6 |
-| 44 | `8888.name` | $0.954 / $3.961 | 国模 | 1 | kimi-k2.6 |
-| 45 | `api.clawhud.com` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
-| 46 | `inferaichat.com` | $0.954 / $3.961 | auto分组 | 1 | kimi-k2.6 |
-| 47 | `joyda.store` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
-| 48 | `sub2api.hyl2api.com` | $0.954 / $3.961 | Az-K3 (AZ) | 1 | kimi-k2.6 |
-| 49 | `xclaude.cn` | $0.954 / $3.961 | kimi-按量计费 | 1 | kimi-k2.6 |
-| 50 | `88.scxai.top` | $0.975 / $4.05 | 创世の鑫元 | 0.15 | kimi-k2.6 |
+| 2 | `niceai.dev` | $0.114 / $0.48 | 国模【99缓存分组】 | 0.12 | kimi-k2.6 |
+| 3 | `tken.lol` | $0.1235 / $0.52 | 低价 GPT PLUS 账号 | 0.13 | moonshotai/kimi-k2.6 |
+| 4 | `kuafushe.cc` | $0.13 / $0.54 | 国模-王炸组 | 0.02 | kimi-k2.6 |
+| 5 | `poolai.chat` | $0.1431 / $0.59415 | KIMI | 0.15 | kimi-k2.6 |
+| 6 | `hongai.co` | $0.26 / $1.08 | 国模 牛逼渠道【超级源头】 | 0.04 | kimi-k2.6 |
+| 7 | `ai.mggoo.com` | $0.2862 / $1.1883 | Kimi | 0.3 | kimi-k2.6 |
+| 8 | `api4.baobaodns.com` | $0.2862 / $1.1883 | Kimi+Qwen+Deepseek | 0.3 | kimi-k2.6 |
+| 9 | `mgoole.com` | $0.2862 / $1.1883 | Kimi | 0.3 | kimi-k2.6 |
+| 10 | `api.inktandwkx.top` | $0.325 / $1.35 | 国模 | 0.05 | kimi-k2.6 |
+| 11 | `dabai.one` | $0.325 / $1.35 | 国模-企业级稳定 (官转) | 0.05 | kimi-k2.6 |
+| 12 | `kimera.cc` | $0.325 / $1.35 | 国模稳定分组 | 0.05 | kimi-k2.6 |
+| 13 | `supersubscribe689.com` | $0.342 / $1.539 | KIMI k3 | 0.057 | kimi-k2.6 |
+| 14 | `z30.top` | $0.39 / $1.62 | Kimi | 0.06 | kimi-k2.6 |
+| 15 | `ai.kunkun.chat` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.6 |
+| 16 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.6 |
+| 17 | `sub.geiliapi.com` | $0.40625 / $1.6875 | 国模 Flex | 0.25 | kimi-k2.6 |
+| 18 | `api.168box.xyz` | $0.4293 / $1.78245 | china | 0.45 | kimi-k2.6 |
+| 19 | `api.www-cx-api.cn.mt` | $0.455 / $1.89 | 国模 0.07 | 0.07 | kimi-k2.6 |
+| 20 | `loveapi.top` | $0.477 / $1.9805 | 国模0.5x | 0.5 | kimi-k2.6 |
+| 21 | `subapi.ishuhang.top` | $0.477 / $1.9805 | k3 | 0.5 | kimi-k2.6 |
+| 22 | `api.dreamaitoken.cloud` | $0.5 / $1.5 | kimi k3 | 1 | kimi-k2.6 |
+| 23 | `api.tcvps.cn` | $0.52 / $2.16 | 稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.08 | kimi-k2.6 |
+| 24 | `flashcoding.ai` | $0.52 / $2.16 | 国产低价-均价0.1x | 1 | kimi-k2.6 |
+| 25 | `www.kk-vibe.top` | $0.52 / $2.16 | 国产大模型 0.08倍率 | 0.08 | kimi-k2.6 |
+| 26 | `you.loveme.space` | $0.52 / $2.16 | 国产模型-workbuddy | 0.08 | kimi-k2.6 |
+| 27 | `www.alaiapi.top` | $0.6201 / $2.57465 | Kimi全能按量组 | 0.65 | kimi-k2.6 |
+| 28 | `ai.dyc.im` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
+| 29 | `ai.websee.top` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
+| 30 | `aixhub.shop` | $0.65 / $2.7 | deepseek | 0.1 | kimi-k2.6 |
+| 31 | `codexpert.top` | $0.65 / $2.7 | Kimi分组 | 0.1 | kimi-k2.6 |
+| 32 | `lingzhanai.top` | $0.65 / $2.7 | 国模（华为渠道） | 0.1 | kimi-k2.6 |
+| 33 | `nexapi.store` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
+| 34 | `sub.pikaqiu.shop` | $0.65 / $2.7 | 国模大杂烩 | 0.1 | kimi-k2.6 |
+| 35 | `sub.vcnovb.cn` | $0.65 / $2.7 | KIMI | 0.1 | kimi-k2.6 |
+| 36 | `xinyue.mom` | $0.65 / $2.7 | Kimi | 0.1 | kimi-k2.6 |
+| 37 | `api.akko.space` | $0.6678 / $2.7727 | 国产 Kimi | 0.7 | kimi-k2.6 |
+| 38 | `api.chuangxiangai.asia` | $0.6678 / $2.7727 | kimi 0.07x | 0.7 | kimi-k2.6 |
+| 39 | `officesai.top` | $0.75 / $3 | 基础普及通道 | 0.15 | kimi-k2.6 |
+| 40 | `luckyapi.online` | $0.76 / $3.2 | LuckyAPI | 0.8 | kimi-k2.6 |
+| 41 | `redapi.vip` | $0.78 / $3.24 | 国模按量分组 | 0.12 | kimi-k2.6 |
+| 42 | `wahaapi.top` | $0.78 / $3.24 | 国模-自营 | 0.12 | kimi-k2.6 |
+| 43 | `maxapi.tech` | $0.95 / $4 | Default | 1 | moonshotai/kimi-k2.6 |
+| 44 | `pro.fan142.top` | $0.95 / $4 | coding api | 1 | moonshotai/Kimi-K2.6 |
+| 45 | `8888.name` | $0.954 / $3.961 | 国模 | 1 | kimi-k2.6 |
+| 46 | `api.clawhud.com` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
+| 47 | `inferaichat.com` | $0.954 / $3.961 | auto分组 | 1 | kimi-k2.6 |
+| 48 | `joyda.store` | $0.954 / $3.961 | kimi | 1 | kimi-k2.6 |
+| 49 | `sub2api.hyl2api.com` | $0.954 / $3.961 | Az-K3 (AZ) | 1 | kimi-k2.6 |
+| 50 | `xclaude.cn` | $0.954 / $3.961 | kimi-按量计费 | 1 | kimi-k2.6 |
 
-> 另有 120 站未列出。
+> 另有 121 站未列出。
 
 > 160 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

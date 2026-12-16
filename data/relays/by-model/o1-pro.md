@@ -1,6 +1,6 @@
 # o1-pro
 
-> 169 站提供 · 正常价 94 站 · 名义中位价 **$161.25**/1M 输入 · 实付中位价 **¥403.5**/1M 输入（70 站公开充值价） · 推算，未对账
+> 170 站提供 · 正常价 95 站 · 名义中位价 **$150**/1M 输入 · 实付中位价 **¥403.5**/1M 输入（70 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,25 +71,26 @@
 | 2 | `api.clawhud.com` | $15 / $60 | Nvidia | 0.1 | o1-pro |
 | 3 | `api.socode.cc` | $15 / $60 | GPT[Main] | 0.1 | o1-pro |
 | 4 | `test-sub2.sjapi.top` | $22.5 / $90 | plus | 0.15 | o1-pro |
-| 5 | `aixhub.shop` | $25.5 / $102 | Codex 混合池子 | 0.17 | o1-pro |
-| 6 | `saletoken.org` | $30 / $120 | CODEX-pro | 0.2 | o1-pro |
-| 7 | `sub2api.hyl2api.com` | $30 / $120 | GPT | 0.2 | o1-pro |
-| 8 | `new.984275579.xyz` | $34.5 / $138 | Codex-官KEY | 0.23 | o1-pro |
-| 9 | `api.geniuscoder.net` | $37.5 / $150 | gpt优惠 | 0.25 | o1-pro |
-| 10 | `api.openai365.top` | $75 / $300 | default | 1 | o1-pro |
-| 11 | `supersubscribe689.com` | $75 / $300 | chatgpt美区版 | 0.5 | o1-pro |
-| 12 | `api.zhimigy.cn` | $105 / $420 | pro | 0.7 | o1-pro |
-| 13 | `momoai.asia` | $120 / $480 | codex余额分组 | 0.8 | o1-pro |
-| 14 | `api.akko.space` | $375 / $1500 | Codex Azure (AZ) | 2.5 | o1-pro |
-| 15 | `api.gpt666claude.top` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 16 | `api.token173.net` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 17 | `api.vectorengine.ai` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 18 | `api.zhiyikeji.cn` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 19 | `api.zhongzhuan.vip` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 20 | `juhe.34ku.com` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 21 | `one.chatshare.one` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 22 | `ruishiglobal.com` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 23 | `yuli.host` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
-| 24 | `sub.hongyun.chat` | $1125 / $4500 | gpt | 7.5 | o1-pro |
+| 5 | `zxj1api.com` | $22.5 / $90 | GPT不降智0.15 | 0.15 | o1-pro |
+| 6 | `aixhub.shop` | $25.5 / $102 | Codex 混合池子 | 0.17 | o1-pro |
+| 7 | `saletoken.org` | $30 / $120 | CODEX-pro | 0.2 | o1-pro |
+| 8 | `sub2api.hyl2api.com` | $30 / $120 | GPT | 0.2 | o1-pro |
+| 9 | `new.984275579.xyz` | $34.5 / $138 | Codex-官KEY | 0.23 | o1-pro |
+| 10 | `api.geniuscoder.net` | $37.5 / $150 | gpt优惠 | 0.25 | o1-pro |
+| 11 | `api.openai365.top` | $75 / $300 | default | 1 | o1-pro |
+| 12 | `supersubscribe689.com` | $75 / $300 | chatgpt美区版 | 0.5 | o1-pro |
+| 13 | `api.zhimigy.cn` | $105 / $420 | pro | 0.7 | o1-pro |
+| 14 | `momoai.asia` | $120 / $480 | codex余额分组 | 0.8 | o1-pro |
+| 15 | `api.akko.space` | $375 / $1500 | Codex Azure (AZ) | 2.5 | o1-pro |
+| 16 | `api.gpt666claude.top` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 17 | `api.token173.net` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 18 | `api.vectorengine.ai` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 19 | `api.zhiyikeji.cn` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 20 | `api.zhongzhuan.vip` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 21 | `juhe.34ku.com` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 22 | `one.chatshare.one` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 23 | `ruishiglobal.com` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 24 | `yuli.host` | $450 / $1800 | 官转OpenAI | 6 | o1-pro |
+| 25 | `sub.hongyun.chat` | $1125 / $4500 | gpt | 7.5 | o1-pro |
 
 > 75 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

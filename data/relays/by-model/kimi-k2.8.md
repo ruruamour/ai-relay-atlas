@@ -1,6 +1,6 @@
 # kimi-k2.8
 
-> 125 站提供 · 正常价 52 站 · 名义中位价 **$0.585**/1M 输入 · 实付中位价 **¥0.9875**/1M 输入（28 站公开充值价） · 推算，未对账
+> 126 站提供 · 正常价 53 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥0.9875**/1M 输入（28 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,19 +53,20 @@
 | 8 | `ai.dyc.im` | $0.375 / $1.5 | Kimi | 0.1 | kimi-k2.8 |
 | 9 | `ai.websee.top` | $0.375 / $1.5 | Kimi | 0.1 | kimi-k2.8 |
 | 10 | `z30.top` | $0.39 / $1.62 | Kimi | 0.06 | kimi-k2.8 |
-| 11 | `api.linkcode.site` | $0.52 / $2.16 | 国模百亿补贴-高缓存 | 0.08 | kimi-k2.8 |
-| 12 | `rapidapi.cc` | $0.52 / $2.16 | 科学家大雄 | 0.08 | kimi-k2.8 |
-| 13 | `heilovehei.com` | $0.65 / $2.7 | kimi | 0.1 | kimi-k2.8 |
-| 14 | `api.l4dder.dpdns.org` | $0.975 / $4.05 | kimi-官key-0.15x | 0.15 | kimi-k2.8 |
-| 15 | `business.starway.lol` | $0.975 / $4.05 | 国模大杂烩-P1组 | 0.15 | kimi-k2.8 |
-| 16 | `kedaya.ai` | $1.125 / $4.5 | Kimi 官key | 0.3 | kimi-k2.8 |
-| 17 | `8888.name` | $1.3 / $5.4 | 国模 | 1 | kimi-k2.8 |
-| 18 | `api.8888.name` | $1.3 / $5.4 | 国模 | 1 | kimi-k2.8 |
-| 19 | `api.dshapi.icu` | $1.9 / $9.5 | 国模分组 (单独号池极速-推荐) | 0.095 | kimi-k2.8 |
-| 20 | `aiapibank.com` | $1.95 / $8.1 | 月之暗面Kimi分组 | 0.3 | kimi-k2.8 |
-| 21 | `meilinn.xyz` | $2.25 / $9 | Kimi 官key | 0.6 | kimi-k2.8 |
-| 22 | `api.chi-yu-ai.com` | $2.6 / $13 | kimi【分组】① | 0.13 | kimi-k2.8 |
-| 23 | `big-model.smart-agi.com` | $6.5 / $27 | 1折国模（deepseek、glm、kimi） | 1 | kimi-k2.8 |
-| 24 | `api.xiebc.cc` | $12 / $60 | 国模【全家桶】 | 0.6 | kimi-k2.8 |
+| 11 | `chaselux.com` | $0.48 / $1.92 | 国模-临时丨0.12x | 0.12 | kimi-k2.8 |
+| 12 | `api.linkcode.site` | $0.52 / $2.16 | 国模百亿补贴-高缓存 | 0.08 | kimi-k2.8 |
+| 13 | `rapidapi.cc` | $0.52 / $2.16 | 科学家大雄 | 0.08 | kimi-k2.8 |
+| 14 | `heilovehei.com` | $0.65 / $2.7 | kimi | 0.1 | kimi-k2.8 |
+| 15 | `api.l4dder.dpdns.org` | $0.975 / $4.05 | kimi-官key-0.15x | 0.15 | kimi-k2.8 |
+| 16 | `business.starway.lol` | $0.975 / $4.05 | 国模大杂烩-P1组 | 0.15 | kimi-k2.8 |
+| 17 | `kedaya.ai` | $1.125 / $4.5 | Kimi 官key | 0.3 | kimi-k2.8 |
+| 18 | `8888.name` | $1.3 / $5.4 | 国模 | 1 | kimi-k2.8 |
+| 19 | `api.8888.name` | $1.3 / $5.4 | 国模 | 1 | kimi-k2.8 |
+| 20 | `api.dshapi.icu` | $1.9 / $9.5 | 国模分组 (单独号池极速-推荐) | 0.095 | kimi-k2.8 |
+| 21 | `aiapibank.com` | $1.95 / $8.1 | 月之暗面Kimi分组 | 0.3 | kimi-k2.8 |
+| 22 | `meilinn.xyz` | $2.25 / $9 | Kimi 官key | 0.6 | kimi-k2.8 |
+| 23 | `api.chi-yu-ai.com` | $2.6 / $13 | kimi【分组】① | 0.13 | kimi-k2.8 |
+| 24 | `big-model.smart-agi.com` | $6.5 / $27 | 1折国模（deepseek、glm、kimi） | 1 | kimi-k2.8 |
+| 25 | `api.xiebc.cc` | $12 / $60 | 国模【全家桶】 | 0.6 | kimi-k2.8 |
 
 > 73 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-5-codex
 
-> 262 站提供 · 正常价 162 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.875**/1M 输入（141 站公开充值价） · 推算，未对账
+> 263 站提供 · 正常价 163 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.875**/1M 输入（141 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,22 +71,23 @@
 | 2 | `api.clawhud.com` | $0.125 / $1 | Nvidia | 0.1 | gpt-5-codex |
 | 3 | `api.socode.cc` | $0.125 / $1 | GPT[Main] | 0.1 | gpt-5-codex |
 | 4 | `test-sub2.sjapi.top` | $0.1875 / $1.5 | plus | 0.15 | gpt-5-codex |
-| 5 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5-codex |
-| 6 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5-codex |
-| 7 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5-codex |
-| 8 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5-codex |
-| 9 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5-codex |
-| 10 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5-codex |
-| 11 | `www.alaiapi.top` | $0.625 / $5 | GLM全能按量组 | 0.5 | gpt-5-codex |
-| 12 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5-codex |
-| 13 | `api.zhiyikeji.cn` | $1 / $8 | Codex专属 | 0.8 | gpt-5-codex |
-| 14 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5-codex |
-| 15 | `lobe.zen-ai.top` | $1.25 / $10 | momo | 1 | gpt-5-codex |
-| 16 | `fugui.im` | $1.75 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5-codex |
-| 17 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5-codex |
-| 18 | `vip.zen-ai.top` | $3.75 / $30 | default | 3 | gpt-5-codex |
-| 19 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5-codex |
-| 20 | `liangjiewis.com` | $59.375 / $475 | default | 1 | gpt-5-codex |
-| 21 | `openai.sharkmagic.top` | $281.25 / $2250 | tier_3 | 0.9 | [ff]u\|gpt-5-codex |
+| 5 | `zxj1api.com` | $0.1875 / $1.5 | GPT不降智0.15 | 0.15 | gpt-5-codex |
+| 6 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5-codex |
+| 7 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5-codex |
+| 8 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5-codex |
+| 9 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5-codex |
+| 10 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5-codex |
+| 11 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5-codex |
+| 12 | `www.alaiapi.top` | $0.625 / $5 | GLM全能按量组 | 0.5 | gpt-5-codex |
+| 13 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5-codex |
+| 14 | `api.zhiyikeji.cn` | $1 / $8 | Codex专属 | 0.8 | gpt-5-codex |
+| 15 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5-codex |
+| 16 | `lobe.zen-ai.top` | $1.25 / $10 | momo | 1 | gpt-5-codex |
+| 17 | `fugui.im` | $1.75 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5-codex |
+| 18 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5-codex |
+| 19 | `vip.zen-ai.top` | $3.75 / $30 | default | 3 | gpt-5-codex |
+| 20 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5-codex |
+| 21 | `liangjiewis.com` | $59.375 / $475 | default | 1 | gpt-5-codex |
+| 22 | `openai.sharkmagic.top` | $281.25 / $2250 | tier_3 | 0.9 | [ff]u\|gpt-5-codex |
 
 > 100 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-5-search-api
 
-> 205 站提供 · 正常价 170 站 · 名义中位价 **$2.375**/1M 输入 · 实付中位价 **¥6.393**/1M 输入（105 站公开充值价） · 推算，未对账
+> 206 站提供 · 正常价 171 站 · 名义中位价 **$2.25**/1M 输入 · 实付中位价 **¥6.393**/1M 输入（105 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -70,54 +70,54 @@
 | 1 | `api.clawhud.com` | $0.125 / $1 | Nvidia | 0.1 | gpt-5-search-api |
 | 2 | `api.socode.cc` | $0.125 / $1 | GPT[Main] | 0.1 | gpt-5-search-api |
 | 3 | `test-sub2.sjapi.top` | $0.1875 / $1.5 | plus | 0.15 | gpt-5-search-api |
-| 4 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5-search-api |
-| 5 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5-search-api |
-| 6 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5-search-api |
-| 7 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5-search-api |
-| 8 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5-search-api |
-| 9 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5-search-api |
-| 10 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5-search-api |
-| 11 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5-search-api |
-| 12 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5-search-api |
-| 13 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5-search-api |
-| 14 | `aiapihub.cloud` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 15 | `aiyiwei.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 16 | `anyaigc.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 17 | `api-hub.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 18 | `api.aibh.site` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 19 | `api.aicso.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 20 | `api.antmoo.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 21 | `api.apiplus.org` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 22 | `api.bitidea.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 23 | `api.clai.click` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 24 | `api.cloudmist.cloud` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 25 | `api.gpt666claude.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 26 | `api.mumuverse.space` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 27 | `api.qingyuntop.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 28 | `api.token173.net` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 29 | `api.vectorengine.ai` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 30 | `api.winfull.cloud-ip.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 31 | `api.wlai.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 32 | `api.xueai.me` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 33 | `api.zhiyikeji.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 34 | `api.zhongzhuan.chat` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 35 | `api.zhongzhuan.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 36 | `api123.eu.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 37 | `apilink.shop` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 38 | `apixin.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 39 | `juapi.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 40 | `juhe.34ku.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 41 | `lemonapi.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 42 | `linxingran.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 43 | `minitoken.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 44 | `new.xhuoai.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 45 | `next.aigc2d.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 46 | `one.chatshare.one` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 47 | `qianfufu.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 48 | `ruishiglobal.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 49 | `s.qweapi.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
-| 50 | `solidapi.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 4 | `zxj1api.com` | $0.1875 / $1.5 | GPT不降智0.15 | 0.15 | gpt-5-search-api |
+| 5 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5-search-api |
+| 6 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5-search-api |
+| 7 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5-search-api |
+| 8 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5-search-api |
+| 9 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5-search-api |
+| 10 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5-search-api |
+| 11 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5-search-api |
+| 12 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5-search-api |
+| 13 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5-search-api |
+| 14 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5-search-api |
+| 15 | `aiapihub.cloud` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 16 | `aiyiwei.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 17 | `anyaigc.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 18 | `api-hub.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 19 | `api.aibh.site` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 20 | `api.aicso.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 21 | `api.antmoo.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 22 | `api.apiplus.org` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 23 | `api.bitidea.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 24 | `api.clai.click` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 25 | `api.cloudmist.cloud` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 26 | `api.gpt666claude.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 27 | `api.mumuverse.space` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 28 | `api.qingyuntop.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 29 | `api.token173.net` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 30 | `api.vectorengine.ai` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 31 | `api.winfull.cloud-ip.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 32 | `api.wlai.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 33 | `api.xueai.me` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 34 | `api.zhiyikeji.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 35 | `api.zhongzhuan.chat` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 36 | `api.zhongzhuan.vip` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 37 | `api123.eu.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 38 | `apilink.shop` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 39 | `apixin.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 40 | `juapi.cc` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 41 | `juhe.34ku.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 42 | `lemonapi.cn` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 43 | `linxingran.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 44 | `minitoken.top` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 45 | `new.xhuoai.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 46 | `next.aigc2d.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 47 | `one.chatshare.one` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 48 | `qianfufu.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 49 | `ruishiglobal.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
+| 50 | `s.qweapi.com` | $10 / $80 | 优质官转OpenAI | 8 | gpt-5-search-api |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 > 35 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

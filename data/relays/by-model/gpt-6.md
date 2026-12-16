@@ -1,6 +1,6 @@
 # gpt-6
 
-> 262 站提供 · 正常价 90 站 · 名义中位价 **$1.55**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（21 站公开充值价） · 推算，未对账
+> 263 站提供 · 正常价 91 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（22 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,15 +22,16 @@
 | 10 | `1rr.top` | ¥4.5 | $4.5 / $9 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-6 |
 | 11 | `ai.m-hao.com` | ¥4.5 | $4.5 / $9 | 1 | Codex Plus | gpt-6 |
 | 12 | `ikun.love` | ¥4.5 | $4.5 / $9 | 1 | ChatGPT Pro | gpt-6 |
-| 13 | `jennyapi.site` | ¥10.95 | $1.5 / $7.5 | 7.3 | GPT-自建pro号池 | gpt-6 |
-| 14 | `aineapi.com` | ¥11.73 | $1.725 / $3.45 | 6.8 | GTP Codex 全家桶 | gpt-6 |
-| 15 | `ai.mowen.vip` | ¥13.37 | $2 / $10 | 6.68494 | default | gpt-6 |
-| 16 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
-| 17 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
-| 18 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
-| 19 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
-| 20 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
-| 21 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
+| 13 | `superai.sbs` | ¥10.8 | $1.5 / $7.5 | 7.2 | gpt plus号池 | gpt-6 |
+| 14 | `jennyapi.site` | ¥10.95 | $1.5 / $7.5 | 7.3 | GPT-自建pro号池 | gpt-6 |
+| 15 | `aineapi.com` | ¥11.73 | $1.725 / $3.45 | 6.8 | GTP Codex 全家桶 | gpt-6 |
+| 16 | `ai.mowen.vip` | ¥13.37 | $2 / $10 | 6.68494 | default | gpt-6 |
+| 17 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
+| 18 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
+| 19 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
+| 20 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
+| 21 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
+| 22 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

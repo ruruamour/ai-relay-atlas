@@ -1,6 +1,6 @@
 # claude-mythos-5-1
 
-> 35 站提供 · 正常价 24 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥43**/1M 输入（2 站公开充值价） · 推算，未对账
+> 36 站提供 · 正常价 25 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥43**/1M 输入（2 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -26,18 +26,19 @@
 | 7 | `api.xudiansuanli.com` | $3 / $15 | Claude kiro 号池 (逆向) | 0.3 | claude-mythos-5-1 |
 | 8 | `pureai.ink` | $3.5 / $17.5 | Z-Claude-破限专享 | 0.35 | claude-mythos-5-1 |
 | 9 | `www.xmapi.cc` | $6.8 / $34 | 反重力 | 0.68 | claude-mythos-5-1 |
-| 10 | `ai.mggoo.com` | $10 / $50 | cc-max-号池-稳定组 | 1 | claude-mythos-5-1 |
-| 11 | `api.clawhud.com` | $10 / $50 | Anthropic | 1 | claude-mythos-5-1 |
-| 12 | `gpt.juhecode.cn` | $10 / $50 | default | 1 | claude-mythos-5-1 |
-| 13 | `mgoole.com` | $10 / $50 | cc-max-号池-稳定组 | 1 | claude-mythos-5-1 |
-| 14 | `xclaude.cn` | $10 / $50 | 按量计费-claude | 1 | claude-mythos-5-1 |
-| 15 | `ikuncode.top` | $11 / $55 | cc-max | 1.1 | claude-mythos-5-1 |
-| 16 | `api.01yapi.com` | $12 / $60 | Claude Max 20X | 1.2 | claude-mythos-5-1 |
-| 17 | `spacetimeai.cc` | $13 / $65 | Claude AWS | 1.3 | claude-mythos-5-1 |
-| 18 | `momoai.asia` | $14 / $70 | ClaudeMax余额分组 | 1.4 | claude-mythos-5-1 |
-| 19 | `ai.aiaimark.com` | $15 / $75 | claude-优惠分组 | 1.5 | claude-mythos-5-1 |
-| 20 | `magicai.click` | $18 / $90 | Claude-负载均衡1 | 1.8 | claude-mythos-5-1 |
-| 21 | `ai.hongyun.chat` | $55 / $275 | Claude-Kiro分组 (逆向) | 5.5 | claude-mythos-5-1 |
-| 22 | `big-model.smart-agi.com` | $100 / $500 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-mythos-5-1 |
+| 10 | `zxj1api.com` | $8 / $40 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-mythos-5-1 |
+| 11 | `ai.mggoo.com` | $10 / $50 | cc-max-号池-稳定组 | 1 | claude-mythos-5-1 |
+| 12 | `api.clawhud.com` | $10 / $50 | Anthropic | 1 | claude-mythos-5-1 |
+| 13 | `gpt.juhecode.cn` | $10 / $50 | default | 1 | claude-mythos-5-1 |
+| 14 | `mgoole.com` | $10 / $50 | cc-max-号池-稳定组 | 1 | claude-mythos-5-1 |
+| 15 | `xclaude.cn` | $10 / $50 | 按量计费-claude | 1 | claude-mythos-5-1 |
+| 16 | `ikuncode.top` | $11 / $55 | cc-max | 1.1 | claude-mythos-5-1 |
+| 17 | `api.01yapi.com` | $12 / $60 | Claude Max 20X | 1.2 | claude-mythos-5-1 |
+| 18 | `spacetimeai.cc` | $13 / $65 | Claude AWS | 1.3 | claude-mythos-5-1 |
+| 19 | `momoai.asia` | $14 / $70 | ClaudeMax余额分组 | 1.4 | claude-mythos-5-1 |
+| 20 | `ai.aiaimark.com` | $15 / $75 | claude-优惠分组 | 1.5 | claude-mythos-5-1 |
+| 21 | `magicai.click` | $18 / $90 | Claude-负载均衡1 | 1.8 | claude-mythos-5-1 |
+| 22 | `ai.hongyun.chat` | $55 / $275 | Claude-Kiro分组 (逆向) | 5.5 | claude-mythos-5-1 |
+| 23 | `big-model.smart-agi.com` | $100 / $500 | 满血 Claude CC-MAX- 有防封注入【稳定】 | 10 | claude-mythos-5-1 |
 
 > 11 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

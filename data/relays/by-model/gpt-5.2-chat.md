@@ -1,6 +1,6 @@
 # gpt-5.2-chat
 
-> 339 站提供 · 正常价 217 站 · 名义中位价 **$1.75**/1M 输入 · 实付中位价 **¥7.573**/1M 输入（188 站公开充值价） · 推算，未对账
+> 340 站提供 · 正常价 218 站 · 名义中位价 **$1.74633**/1M 输入 · 实付中位价 **¥7.573**/1M 输入（188 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -74,27 +74,28 @@
 | 5 | `api.168box.xyz` | $0.23625 / $1.89 | codex | 0.135 | gpt-5.2-chat-latest |
 | 6 | `ai.455000.xyz` | $0.2625 / $2.1 | OpenAI | 1 | gpt-5.2-chat-latest |
 | 7 | `test-sub2.sjapi.top` | $0.2625 / $2.1 | plus | 0.15 | gpt-5.2-chat-latest |
-| 8 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.2-chat-latest |
-| 9 | `dmit.yyrouter.cc` | $0.315 / $2.52 | OpenAI-Pro | 0.18 | gpt-5.2-chat-latest |
-| 10 | `poolai.chat` | $0.35 / $2.8 | 生图分组 | 0.2 | gpt-5.2-chat-latest |
-| 11 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.2-chat-latest |
-| 12 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.2-chat-latest |
-| 13 | `new.984275579.xyz` | $0.4025 / $3.22 | Codex-官KEY | 0.23 | gpt-5.2-chat-latest |
-| 14 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.2-chat-latest |
-| 15 | `api.bingoapi.top` | $0.525 / $4.2 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-5.2-chat-latest |
-| 16 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.2-chat-latest |
-| 17 | `sub.hotapi.top` | $0.6125 / $4.9 | gpt-官key | 0.35 | gpt-5.2-chat-latest |
-| 18 | `cc2.cx` | $0.7 / $5.6 | 优化极速通道 | 0.4 | gpt-5.2-chat-latest |
-| 19 | `niceapi.ai` | $0.7 / $5.6 | GPT 按量 | 0.4 | gpt-5.2-chat-latest |
-| 20 | `supersubscribe689.com` | $0.875 / $7 | chatgpt美区版 | 0.5 | gpt-5.2-chat-latest |
-| 21 | `api.zhimigy.cn` | $1.225 / $9.8 | pro | 0.7 | gpt-5.2-chat-latest |
-| 22 | `api.zhiyikeji.cn` | $1.4 / $11.2 | Codex专属 | 0.8 | gpt-5.2-chat-latest |
-| 23 | `momoai.asia` | $1.4 / $11.2 | codex余额分组 | 0.8 | gpt-5.2-chat-latest |
-| 24 | `api.feifeimiao.top` | $1.75 / $14 | 生图 | 1 | gpt-5.2-chat-latest |
-| 25 | `lobe.zen-ai.top` | $1.75 / $14 | mt | 1 | gpt-5.2-chat |
-| 26 | `ai.nodeseek.in` | $3.5 / $28 | GPT-Pro | 2 | gpt-5.2-chat-latest |
-| 27 | `api.akko.space` | $4.375 / $35 | Codex Azure (AZ) | 2.5 | gpt-5.2-chat-latest |
-| 28 | `vip.zen-ai.top` | $5.25 / $42 | default | 3 | gpt-5.2-chat-2025-12-11 |
-| 29 | `sub.hongyun.chat` | $13.125 / $105 | gpt | 7.5 | gpt-5.2-chat-latest |
+| 8 | `zxj1api.com` | $0.2625 / $2.1 | GPT不降智0.15 | 0.15 | gpt-5.2-chat-latest |
+| 9 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.2-chat-latest |
+| 10 | `dmit.yyrouter.cc` | $0.315 / $2.52 | OpenAI-Pro | 0.18 | gpt-5.2-chat-latest |
+| 11 | `poolai.chat` | $0.35 / $2.8 | 生图分组 | 0.2 | gpt-5.2-chat-latest |
+| 12 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.2-chat-latest |
+| 13 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.2-chat-latest |
+| 14 | `new.984275579.xyz` | $0.4025 / $3.22 | Codex-官KEY | 0.23 | gpt-5.2-chat-latest |
+| 15 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.2-chat-latest |
+| 16 | `api.bingoapi.top` | $0.525 / $4.2 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-5.2-chat-latest |
+| 17 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.2-chat-latest |
+| 18 | `sub.hotapi.top` | $0.6125 / $4.9 | gpt-官key | 0.35 | gpt-5.2-chat-latest |
+| 19 | `cc2.cx` | $0.7 / $5.6 | 优化极速通道 | 0.4 | gpt-5.2-chat-latest |
+| 20 | `niceapi.ai` | $0.7 / $5.6 | GPT 按量 | 0.4 | gpt-5.2-chat-latest |
+| 21 | `supersubscribe689.com` | $0.875 / $7 | chatgpt美区版 | 0.5 | gpt-5.2-chat-latest |
+| 22 | `api.zhimigy.cn` | $1.225 / $9.8 | pro | 0.7 | gpt-5.2-chat-latest |
+| 23 | `api.zhiyikeji.cn` | $1.4 / $11.2 | Codex专属 | 0.8 | gpt-5.2-chat-latest |
+| 24 | `momoai.asia` | $1.4 / $11.2 | codex余额分组 | 0.8 | gpt-5.2-chat-latest |
+| 25 | `api.feifeimiao.top` | $1.75 / $14 | 生图 | 1 | gpt-5.2-chat-latest |
+| 26 | `lobe.zen-ai.top` | $1.75 / $14 | mt | 1 | gpt-5.2-chat |
+| 27 | `ai.nodeseek.in` | $3.5 / $28 | GPT-Pro | 2 | gpt-5.2-chat-latest |
+| 28 | `api.akko.space` | $4.375 / $35 | Codex Azure (AZ) | 2.5 | gpt-5.2-chat-latest |
+| 29 | `vip.zen-ai.top` | $5.25 / $42 | default | 3 | gpt-5.2-chat-2025-12-11 |
+| 30 | `sub.hongyun.chat` | $13.125 / $105 | gpt | 7.5 | gpt-5.2-chat-latest |
 
 > 122 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

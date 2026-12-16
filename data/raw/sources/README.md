@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2026-12-16 每日候选（PR #25）与 Issue #24 核验](batches/2026-12-16/README.md) | [每日候选队列增量 15 条](daily-candidates.jsonl) + Issue #24 | [16 条队列记录](batches/2026-12-16/directory-review.jsonl) · [1 条 Issue 记录](batches/2026-12-16/directory-review-issues.jsonl) | 站点主表 +12，别名 +1，报价 +461，候选索引 +1 |
 | [2026-12-15 每日候选（PR #23）核验](batches/2026-12-15/README.md) | [每日候选队列增量 1 域](daily-candidates.jsonl) | [1 条队列记录](batches/2026-12-15/directory-review.jsonl) | 站点主表 +1（`n_models=0`） |
 | [2026-12-14 每日候选（PR #22）核验](batches/2026-12-14/README.md) | [每日候选队列增量 8 域](daily-candidates.jsonl) | [8 条队列记录](batches/2026-12-14/directory-review.jsonl) | 站点主表 +8，报价 +366 条 |
 | [2026-12-13 每日候选（PR #21）与 Issue #17–#20 核验](batches/2026-12-13/README.md) | [每日候选队列增量 2 域](daily-candidates.jsonl) + Issue #17–#20 | [2 条队列记录](batches/2026-12-13/directory-review.jsonl) · [3 条 Issue 记录](batches/2026-12-13/directory-review-issues.jsonl) | 站点主表 +2（新增 3、归并 1），别名 +1，报价 -108，候选索引 +1 |

@@ -1,6 +1,6 @@
 # gpt-4
 
-> 249 站提供 · 正常价 233 站 · 名义中位价 **$30**/1M 输入 · 实付中位价 **¥45**/1M 输入（162 站公开充值价） · 推算，未对账
+> 250 站提供 · 正常价 234 站 · 名义中位价 **$30**/1M 输入 · 实付中位价 **¥45**/1M 输入（162 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -72,52 +72,52 @@
 | 3 | `api.clawhud.com` | $3 / $6 | Nvidia | 0.1 | gpt-4 |
 | 4 | `api.socode.cc` | $3 / $6 | GPT[Main] | 0.1 | gpt-4 |
 | 5 | `test-sub2.sjapi.top` | $4.5 / $9 | plus | 0.15 | gpt-4 |
-| 6 | `aixhub.shop` | $5.1 / $10.2 | Codex 混合池子 | 0.17 | gpt-4 |
-| 7 | `saletoken.org` | $6 / $12 | CODEX-pro | 0.2 | gpt-4 |
-| 8 | `sub2api.hyl2api.com` | $6 / $12 | GPT | 0.2 | gpt-4 |
-| 9 | `api.geniuscoder.net` | $7.5 / $15 | gpt优惠 | 0.25 | gpt-4 |
-| 10 | `supersubscribe689.com` | $15 / $30 | chatgpt美区版 | 0.5 | gpt-4 |
-| 11 | `api.zhimigy.cn` | $21 / $42 | pro | 0.7 | gpt-4 |
-| 12 | `momoai.asia` | $24 / $48 | codex余额分组 | 0.8 | gpt-4 |
-| 13 | `aiapihub.cloud` | $30 / $60 | default | 1 | gpt-4 |
-| 14 | `aiyiwei.vip` | $30 / $60 | default | 1 | gpt-4 |
-| 15 | `anyaigc.com` | $30 / $60 | default | 1 | gpt-4 |
-| 16 | `api-hub.vip` | $30 / $60 | default | 1 | gpt-4 |
-| 17 | `api.aibh.site` | $30 / $60 | default | 1 | gpt-4 |
-| 18 | `api.aicso.top` | $30 / $60 | default | 1 | gpt-4 |
-| 19 | `api.antmoo.com` | $30 / $60 | default | 1 | gpt-4 |
-| 20 | `api.apiplus.org` | $30 / $60 | default | 1 | gpt-4 |
-| 21 | `api.bitidea.cn` | $30 / $60 | default | 1 | gpt-4 |
-| 22 | `api.clai.click` | $30 / $60 | default | 1 | gpt-4 |
-| 23 | `api.cloudmist.cloud` | $30 / $60 | default | 1 | gpt-4 |
-| 24 | `api.gpt666claude.top` | $30 / $60 | default | 1 | gpt-4 |
-| 25 | `api.mumuverse.space` | $30 / $60 | default | 1 | gpt-4 |
-| 26 | `api.qingyuntop.top` | $30 / $60 | default | 1 | gpt-4 |
-| 27 | `api.token173.net` | $30 / $60 | default | 1 | gpt-4 |
-| 28 | `api.vectorengine.ai` | $30 / $60 | default | 1 | gpt-4 |
-| 29 | `api.winfull.cloud-ip.cc` | $30 / $60 | default | 1 | gpt-4 |
-| 30 | `api.wlai.vip` | $30 / $60 | default | 1 | gpt-4 |
-| 31 | `api.xueai.me` | $30 / $60 | default | 1 | gpt-4 |
-| 32 | `api.yescale.io` | $30 / $60 | starter | 1 | gpt-4 |
-| 33 | `api.zhiyikeji.cn` | $30 / $60 | default | 1 | gpt-4 |
-| 34 | `api.zhongzhuan.chat` | $30 / $60 | default | 1 | gpt-4 |
-| 35 | `api.zhongzhuan.vip` | $30 / $60 | default | 1 | gpt-4 |
-| 36 | `api123.eu.cc` | $30 / $60 | default | 1 | gpt-4 |
-| 37 | `apilink.shop` | $30 / $60 | default | 1 | gpt-4 |
-| 38 | `apixin.cn` | $30 / $60 | default | 1 | gpt-4 |
-| 39 | `juapi.cc` | $30 / $60 | default | 1 | gpt-4 |
-| 40 | `juhe.34ku.com` | $30 / $60 | default | 1 | gpt-4 |
-| 41 | `lemonapi.cn` | $30 / $60 | default | 1 | gpt-4 |
-| 42 | `linxingran.top` | $30 / $60 | default | 1 | gpt-4 |
-| 43 | `minitoken.top` | $30 / $60 | default | 1 | gpt-4 |
-| 44 | `new.xhuoai.com` | $30 / $60 | default | 1 | gpt-4 |
-| 45 | `next.aigc2d.com` | $30 / $60 | default | 1 | gpt-4 |
-| 46 | `one.chatshare.one` | $30 / $60 | default | 1 | gpt-4 |
-| 47 | `qianfufu.com` | $30 / $60 | default | 1 | gpt-4 |
-| 48 | `ruishiglobal.com` | $30 / $60 | default | 1 | gpt-4 |
-| 49 | `s.qweapi.com` | $30 / $60 | default | 1 | gpt-4 |
-| 50 | `solidapi.cc` | $30 / $60 | default | 1 | gpt-4 |
+| 6 | `zxj1api.com` | $4.5 / $9 | GPT不降智0.15 | 0.15 | gpt-4 |
+| 7 | `aixhub.shop` | $5.1 / $10.2 | Codex 混合池子 | 0.17 | gpt-4 |
+| 8 | `saletoken.org` | $6 / $12 | CODEX-pro | 0.2 | gpt-4 |
+| 9 | `sub2api.hyl2api.com` | $6 / $12 | GPT | 0.2 | gpt-4 |
+| 10 | `api.geniuscoder.net` | $7.5 / $15 | gpt优惠 | 0.25 | gpt-4 |
+| 11 | `supersubscribe689.com` | $15 / $30 | chatgpt美区版 | 0.5 | gpt-4 |
+| 12 | `api.zhimigy.cn` | $21 / $42 | pro | 0.7 | gpt-4 |
+| 13 | `momoai.asia` | $24 / $48 | codex余额分组 | 0.8 | gpt-4 |
+| 14 | `aiapihub.cloud` | $30 / $60 | default | 1 | gpt-4 |
+| 15 | `aiyiwei.vip` | $30 / $60 | default | 1 | gpt-4 |
+| 16 | `anyaigc.com` | $30 / $60 | default | 1 | gpt-4 |
+| 17 | `api-hub.vip` | $30 / $60 | default | 1 | gpt-4 |
+| 18 | `api.aibh.site` | $30 / $60 | default | 1 | gpt-4 |
+| 19 | `api.aicso.top` | $30 / $60 | default | 1 | gpt-4 |
+| 20 | `api.antmoo.com` | $30 / $60 | default | 1 | gpt-4 |
+| 21 | `api.apiplus.org` | $30 / $60 | default | 1 | gpt-4 |
+| 22 | `api.bitidea.cn` | $30 / $60 | default | 1 | gpt-4 |
+| 23 | `api.clai.click` | $30 / $60 | default | 1 | gpt-4 |
+| 24 | `api.cloudmist.cloud` | $30 / $60 | default | 1 | gpt-4 |
+| 25 | `api.gpt666claude.top` | $30 / $60 | default | 1 | gpt-4 |
+| 26 | `api.mumuverse.space` | $30 / $60 | default | 1 | gpt-4 |
+| 27 | `api.qingyuntop.top` | $30 / $60 | default | 1 | gpt-4 |
+| 28 | `api.token173.net` | $30 / $60 | default | 1 | gpt-4 |
+| 29 | `api.vectorengine.ai` | $30 / $60 | default | 1 | gpt-4 |
+| 30 | `api.winfull.cloud-ip.cc` | $30 / $60 | default | 1 | gpt-4 |
+| 31 | `api.wlai.vip` | $30 / $60 | default | 1 | gpt-4 |
+| 32 | `api.xueai.me` | $30 / $60 | default | 1 | gpt-4 |
+| 33 | `api.yescale.io` | $30 / $60 | starter | 1 | gpt-4 |
+| 34 | `api.zhiyikeji.cn` | $30 / $60 | default | 1 | gpt-4 |
+| 35 | `api.zhongzhuan.chat` | $30 / $60 | default | 1 | gpt-4 |
+| 36 | `api.zhongzhuan.vip` | $30 / $60 | default | 1 | gpt-4 |
+| 37 | `api123.eu.cc` | $30 / $60 | default | 1 | gpt-4 |
+| 38 | `apilink.shop` | $30 / $60 | default | 1 | gpt-4 |
+| 39 | `apixin.cn` | $30 / $60 | default | 1 | gpt-4 |
+| 40 | `juapi.cc` | $30 / $60 | default | 1 | gpt-4 |
+| 41 | `juhe.34ku.com` | $30 / $60 | default | 1 | gpt-4 |
+| 42 | `lemonapi.cn` | $30 / $60 | default | 1 | gpt-4 |
+| 43 | `linxingran.top` | $30 / $60 | default | 1 | gpt-4 |
+| 44 | `minitoken.top` | $30 / $60 | default | 1 | gpt-4 |
+| 45 | `new.xhuoai.com` | $30 / $60 | default | 1 | gpt-4 |
+| 46 | `next.aigc2d.com` | $30 / $60 | default | 1 | gpt-4 |
+| 47 | `one.chatshare.one` | $30 / $60 | default | 1 | gpt-4 |
+| 48 | `qianfufu.com` | $30 / $60 | default | 1 | gpt-4 |
+| 49 | `ruishiglobal.com` | $30 / $60 | default | 1 | gpt-4 |
+| 50 | `s.qweapi.com` | $30 / $60 | default | 1 | gpt-4 |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 16 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

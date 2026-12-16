@@ -1,6 +1,6 @@
 # gpt-4o-realtime-preview
 
-> 191 站提供 · 正常价 146 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥10**/1M 输入（111 站公开充值价） · 推算，未对账
+> 192 站提供 · 正常价 147 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥10**/1M 输入（111 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -75,32 +75,33 @@
 | 6 | `api.168box.xyz` | $0.675 / $2.7 | codex | 0.135 | gpt-4o-realtime-preview |
 | 7 | `ai.455000.xyz` | $0.75 / $3 | OpenAI | 1 | gpt-4o-realtime-preview |
 | 8 | `test-sub2.sjapi.top` | $0.75 / $3 | plus | 0.15 | gpt-4o-realtime-preview |
-| 9 | `api.tyasai.com` | $1 / $4 | 混合 GPT Grok Claude纯血 Gemini | 1 | gpt-4o-realtime-preview |
-| 10 | `chain888.vip` | $1 / $4 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-4o-realtime-preview |
-| 11 | `poolai.chat` | $1 / $4 | 生图分组 | 0.2 | gpt-4o-realtime-preview |
-| 12 | `saletoken.org` | $1 / $4 | CODEX-pro | 0.2 | gpt-4o-realtime-preview |
-| 13 | `sub2api.hyl2api.com` | $1 / $4 | GPT | 0.2 | gpt-4o-realtime-preview |
-| 14 | `api.geniuscoder.net` | $1.25 / $5 | gpt优惠 | 0.25 | gpt-4o-realtime-preview |
-| 15 | `api.bingoapi.top` | $1.5 / $6 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-4o-realtime-preview |
-| 16 | `dmit.yyrouter.cc` | $1.75 / $7 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-realtime-preview |
-| 17 | `cc2.cx` | $2 / $8 | 优化极速通道 | 0.4 | gpt-4o-realtime-preview |
-| 18 | `momoai.asia` | $2 / $12 | codex余额分组 | 0.8 | gpt-4o-realtime-preview |
-| 19 | `supersubscribe689.com` | $2.5 / $10 | chatgpt美区版 | 0.5 | gpt-4o-realtime-preview |
-| 20 | `api.zhimigy.cn` | $3.5 / $14 | pro | 0.7 | gpt-4o-realtime-preview |
-| 21 | `api.gpt666claude.top` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 22 | `api.token173.net` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 23 | `api.vectorengine.ai` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 24 | `api.zhiyikeji.cn` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 25 | `api.zhongzhuan.vip` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 26 | `juhe.34ku.com` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 27 | `one.chatshare.one` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 28 | `ruishiglobal.com` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 29 | `yuli.host` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
-| 30 | `api4.baobaodns.com` | $5 / $20 | Codex | 1.0 | gpt-4o-realtime-preview |
-| 31 | `cuicuimianhua.top` | $5 / $20 | 生图 | 1 | gpt-4o-realtime-preview |
-| 32 | `api.akko.space` | $6.25 / $37.5 | Codex Azure (AZ) | 2.5 | gpt-4o-realtime-preview |
-| 33 | `ai.nodeseek.in` | $10 / $40 | GPT-Pro | 2 | gpt-4o-realtime-preview |
-| 34 | `vip.zen-ai.top` | $15 / $60 | default | 3 | gpt-4o-realtime-preview |
-| 35 | `sub.hongyun.chat` | $37.5 / $150 | gpt | 7.5 | gpt-4o-realtime-preview |
+| 9 | `zxj1api.com` | $0.75 / $3 | GPT不降智0.15 | 0.15 | gpt-4o-realtime-preview |
+| 10 | `api.tyasai.com` | $1 / $4 | 混合 GPT Grok Claude纯血 Gemini | 1 | gpt-4o-realtime-preview |
+| 11 | `chain888.vip` | $1 / $4 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-4o-realtime-preview |
+| 12 | `poolai.chat` | $1 / $4 | 生图分组 | 0.2 | gpt-4o-realtime-preview |
+| 13 | `saletoken.org` | $1 / $4 | CODEX-pro | 0.2 | gpt-4o-realtime-preview |
+| 14 | `sub2api.hyl2api.com` | $1 / $4 | GPT | 0.2 | gpt-4o-realtime-preview |
+| 15 | `api.geniuscoder.net` | $1.25 / $5 | gpt优惠 | 0.25 | gpt-4o-realtime-preview |
+| 16 | `api.bingoapi.top` | $1.5 / $6 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-4o-realtime-preview |
+| 17 | `dmit.yyrouter.cc` | $1.75 / $7 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-realtime-preview |
+| 18 | `cc2.cx` | $2 / $8 | 优化极速通道 | 0.4 | gpt-4o-realtime-preview |
+| 19 | `momoai.asia` | $2 / $12 | codex余额分组 | 0.8 | gpt-4o-realtime-preview |
+| 20 | `supersubscribe689.com` | $2.5 / $10 | chatgpt美区版 | 0.5 | gpt-4o-realtime-preview |
+| 21 | `api.zhimigy.cn` | $3.5 / $14 | pro | 0.7 | gpt-4o-realtime-preview |
+| 22 | `api.gpt666claude.top` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 23 | `api.token173.net` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 24 | `api.vectorengine.ai` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 25 | `api.zhiyikeji.cn` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 26 | `api.zhongzhuan.vip` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 27 | `juhe.34ku.com` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 28 | `one.chatshare.one` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 29 | `ruishiglobal.com` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 30 | `yuli.host` | $4 / $16 | Codex专属 | 0.8 | gpt-4o-realtime-preview |
+| 31 | `api4.baobaodns.com` | $5 / $20 | Codex | 1.0 | gpt-4o-realtime-preview |
+| 32 | `cuicuimianhua.top` | $5 / $20 | 生图 | 1 | gpt-4o-realtime-preview |
+| 33 | `api.akko.space` | $6.25 / $37.5 | Codex Azure (AZ) | 2.5 | gpt-4o-realtime-preview |
+| 34 | `ai.nodeseek.in` | $10 / $40 | GPT-Pro | 2 | gpt-4o-realtime-preview |
+| 35 | `vip.zen-ai.top` | $15 / $60 | default | 3 | gpt-4o-realtime-preview |
+| 36 | `sub.hongyun.chat` | $37.5 / $150 | gpt | 7.5 | gpt-4o-realtime-preview |
 
 > 45 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

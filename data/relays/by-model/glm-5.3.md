@@ -1,6 +1,6 @@
 # glm-5.3
 
-> 1304 站提供 · 正常价 941 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4.494**/1M 输入（693 站公开充值价） · 推算，未对账
+> 1307 站提供 · 正常价 944 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4.497**/1M 输入（692 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,63 +61,63 @@
 | 49 | `api.ginka.cloud` | ¥0.7056 | $0.7056 / $2.21558 | 1 | A002 | glm-5.3 |
 | 50 | `ai.furry.vg` | ¥0.72 | $0.72 / $2.52 | 1 | default | glm-5.3 |
 
-> 另有 643 站未列出。
+> 另有 642 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `staging-sub.geiliapi.com` | $0.0875 / $0.275 | 国模 Flex | 0.25 | glm-5.3 |
-| 2 | `api.socode.cc` | $0.14 / $0.44 | GLM | 0.1 | glm-5.3 |
-| 3 | `huanyuf.top` | $0.14 / $0.44 | 「国模」ds-glm-minimax | 0.1 | glm-5.3 |
-| 4 | `nb.deepsb.com` | $0.14 / $0.44 | 一折国模大杂烩 | 0.1 | glm-5.3 |
-| 5 | `newapi.relayport17.asia` | $0.14 / $0.44 | 国产模型 | 0.1 | glm-5.3 |
-| 6 | `sub.jui87.com` | $0.15 / $0.48 | 国模分组 | 0.15 | glm-5.3 |
-| 7 | `kuafushe.cc` | $0.16 / $0.56 | 国模-王炸组 | 0.02 | glm-5.3 |
-| 8 | `abinapi.com` | $0.168 / $0.528 | 国模系列 | 0.12 | glm-5.3 |
-| 9 | `supersubscribe689.com` | $0.2 / $0.64 | GLM | 0.2 | glm-5.3 |
-| 10 | `99ai.club` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
-| 11 | `ai777.ai` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
-| 12 | `api.text168.com` | $0.21 / $0.66 | glm | 0.15 | glm-5.3 |
-| 13 | `fengchao-api.com` | $0.21 / $0.66 | 国模大混合 （015） | 0.15 | glm-5.3 |
-| 14 | `sub2api.yunquedev.online` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
-| 15 | `corealgos.com` | $0.2133 / $1.0665 | Glm 计量分组（余额消费） | 0.2 | glm-5.3 |
-| 16 | `ai.kunkun.chat` | $0.24 / $0.836 | workbuddy | 0.2 | GLM-5.3 |
-| 17 | `sub2.molytea.ccwu.cc` | $0.276 / $1.104 | 智普glm | 0.23 | glm-5.3 |
-| 18 | `ican-gpt.com` | $0.277778 / $0.972222 | GLM | 0.25 | glm-5.3 |
-| 19 | `www.appkaola.com` | $0.28 / $0.88 | 国模全模型90%以上缓存 | 0.2 | glm-5.3 |
-| 20 | `hongai.co` | $0.32 / $1.12 | 国模 牛逼渠道【超级源头】 | 0.04 | glm-5.3 |
-| 21 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:glm-5.3 |
-| 22 | `api.inktandwkx.top` | $0.4 / $1.4 | 国模 | 0.05 | glm-5.3 |
-| 23 | `api.zayuapi.com` | $0.4 / $1.4 | GLM-自营分组 | 0.05 | glm-5.3 |
-| 24 | `dabai.one` | $0.4 / $1.4 | 国模-企业级稳定 (官转) | 0.05 | glm-5.3 |
-| 25 | `qwer069.com` | $0.4 / $1.4 | plus | 0.05 | glm-5.3 |
-| 26 | `tntapi.com` | $0.4 / $1.4 | GLM | 0.05 | GLM-5.3 |
-| 27 | `api2.nf66.cn` | $0.42 / $1.32 | 国产模型 | 0.3 | glm-5.3 |
-| 28 | `api4.baobaodns.com` | $0.42 / $1.32 | Kimi+Qwen+Deepseek | 0.3 | glm-5.3 |
-| 29 | `kedaya.ai` | $0.42 / $1.32 | Kimi 官key | 0.3 | glm-5.3 |
-| 30 | `supercodes.vip` | $0.42 / $1.32 | 微软 | 0.3 | CSCS-Inference/zai-org/GLM-5.3 |
-| 31 | `api.apiz.vn` | $0.434615 / $1.30769 | China | 0.2 | glm-5.3 |
-| 32 | `api.qiuming-ai.com` | $0.448 / $1.408 | Kimi | 0.32 | glm-5.3 |
-| 33 | `api.qiuming-web.com` | $0.448 / $1.408 | Kimi | 0.32 | glm-5.3 |
-| 34 | `api.biuapi.com` | $0.48 / $1.68 | 国模 | 0.06 | glm-5.3 |
-| 35 | `api.relaycore.cn` | $0.48 / $1.68 | 国模-临时 | 0.06 | glm-5.3 |
-| 36 | `o10.top` | $0.48 / $1.68 | 国模 | 0.06 | glm-5.3 |
-| 37 | `xinyue.mom` | $0.48 / $1.68 | GLM | 0.06 | glm-5.3 |
-| 38 | `z30.top` | $0.48 / $1.68 | GLM | 0.06 | glm-5.3 |
-| 39 | `api.hyhawang.com` | $0.49 / $1.54 | kimi 65%off | 0.35 | glm-5.3 |
-| 40 | `api.lumenai.cc` | $0.49 / $1.54 | Zhipu GLM | 0.35 | glm-5.3 |
-| 41 | `www.qianweikeji.fun` | $0.49 / $1.54 | kimi 65%off | 0.35 | glm-5.3 |
-| 42 | `sub.geiliapi.com` | $0.5 / $1.75 | 国模 Flex | 0.25 | glm-5.3 |
-| 43 | `sub2api.xybbz.xyz` | $0.52 / $1.82 | ds-4.1 | 0.065 | glm-5.3 |
-| 44 | `mzeapi.top` | $0.544 / $1.904 | 国模-【GLM】 | 0.068 | glm-5.3 |
-| 45 | `api.www-cx-api.cn.mt` | $0.56 / $1.96 | 国模 0.07 | 0.07 | glm-5.3 |
-| 46 | `cfjwlpro.com` | $0.56 / $1.76 | glm | 0.4 | glm-5.3 |
-| 47 | `www.deponia.me` | $0.56 / $1.96 | 国模分组 | 0.07 | glm-5.3 |
-| 48 | `api.168box.xyz` | $0.63 / $1.98 | china | 0.45 | glm-5.3 |
-| 49 | `api.aisj.ai` | $0.64 / $2.24 | glm | 0.08 | glm-5.3 |
-| 50 | `api.linkcode.site` | $0.64 / $2.24 | 国模百亿补贴-高缓存 | 0.08 | glm-5.3 |
+| 2 | `niceai.dev` | $0.112 / $0.352 | 国模【B300机房自建】 | 0.08 | glm-5.3 |
+| 3 | `api.socode.cc` | $0.14 / $0.44 | GLM | 0.1 | glm-5.3 |
+| 4 | `huanyuf.top` | $0.14 / $0.44 | 「国模」ds-glm-minimax | 0.1 | glm-5.3 |
+| 5 | `nb.deepsb.com` | $0.14 / $0.44 | 一折国模大杂烩 | 0.1 | glm-5.3 |
+| 6 | `newapi.relayport17.asia` | $0.14 / $0.44 | 国产模型 | 0.1 | glm-5.3 |
+| 7 | `sub.jui87.com` | $0.15 / $0.48 | 国模分组 | 0.15 | glm-5.3 |
+| 8 | `kuafushe.cc` | $0.16 / $0.56 | 国模-王炸组 | 0.02 | glm-5.3 |
+| 9 | `abinapi.com` | $0.168 / $0.528 | 国模系列 | 0.12 | glm-5.3 |
+| 10 | `supersubscribe689.com` | $0.2 / $0.64 | GLM | 0.2 | glm-5.3 |
+| 11 | `99ai.club` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
+| 12 | `ai777.ai` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
+| 13 | `api.text168.com` | $0.21 / $0.66 | glm | 0.15 | glm-5.3 |
+| 14 | `fengchao-api.com` | $0.21 / $0.66 | 国模大混合 （015） | 0.15 | glm-5.3 |
+| 15 | `sub2api.yunquedev.online` | $0.21 / $0.66 | GLM | 0.15 | glm-5.3 |
+| 16 | `corealgos.com` | $0.2133 / $1.0665 | Glm 计量分组（余额消费） | 0.2 | glm-5.3 |
+| 17 | `ai.kunkun.chat` | $0.24 / $0.836 | workbuddy | 0.2 | GLM-5.3 |
+| 18 | `sub2.molytea.ccwu.cc` | $0.276 / $1.104 | 智普glm | 0.23 | glm-5.3 |
+| 19 | `ican-gpt.com` | $0.277778 / $0.972222 | GLM | 0.25 | glm-5.3 |
+| 20 | `www.appkaola.com` | $0.28 / $0.88 | 国模全模型90%以上缓存 | 0.2 | glm-5.3 |
+| 21 | `hongai.co` | $0.32 / $1.12 | 国模 牛逼渠道【超级源头】 | 0.04 | glm-5.3 |
+| 22 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:glm-5.3 |
+| 23 | `api.inktandwkx.top` | $0.4 / $1.4 | 国模 | 0.05 | glm-5.3 |
+| 24 | `api.zayuapi.com` | $0.4 / $1.4 | GLM-自营分组 | 0.05 | glm-5.3 |
+| 25 | `dabai.one` | $0.4 / $1.4 | 国模-企业级稳定 (官转) | 0.05 | glm-5.3 |
+| 26 | `qwer069.com` | $0.4 / $1.4 | plus | 0.05 | glm-5.3 |
+| 27 | `tntapi.com` | $0.4 / $1.4 | GLM | 0.05 | GLM-5.3 |
+| 28 | `api2.nf66.cn` | $0.42 / $1.32 | 国产模型 | 0.3 | glm-5.3 |
+| 29 | `api4.baobaodns.com` | $0.42 / $1.32 | Kimi+Qwen+Deepseek | 0.3 | glm-5.3 |
+| 30 | `kedaya.ai` | $0.42 / $1.32 | Kimi 官key | 0.3 | glm-5.3 |
+| 31 | `supercodes.vip` | $0.42 / $1.32 | 微软 | 0.3 | CSCS-Inference/zai-org/GLM-5.3 |
+| 32 | `api.apiz.vn` | $0.434615 / $1.30769 | China | 0.2 | glm-5.3 |
+| 33 | `api.qiuming-ai.com` | $0.448 / $1.408 | Kimi | 0.32 | glm-5.3 |
+| 34 | `api.qiuming-web.com` | $0.448 / $1.408 | Kimi | 0.32 | glm-5.3 |
+| 35 | `api.biuapi.com` | $0.48 / $1.68 | 国模 | 0.06 | glm-5.3 |
+| 36 | `api.relaycore.cn` | $0.48 / $1.68 | 国模-临时 | 0.06 | glm-5.3 |
+| 37 | `o10.top` | $0.48 / $1.68 | 国模 | 0.06 | glm-5.3 |
+| 38 | `xinyue.mom` | $0.48 / $1.68 | GLM | 0.06 | glm-5.3 |
+| 39 | `z30.top` | $0.48 / $1.68 | GLM | 0.06 | glm-5.3 |
+| 40 | `api.hyhawang.com` | $0.49 / $1.54 | kimi 65%off | 0.35 | glm-5.3 |
+| 41 | `api.lumenai.cc` | $0.49 / $1.54 | Zhipu GLM | 0.35 | glm-5.3 |
+| 42 | `www.qianweikeji.fun` | $0.49 / $1.54 | kimi 65%off | 0.35 | glm-5.3 |
+| 43 | `sub.geiliapi.com` | $0.5 / $1.75 | 国模 Flex | 0.25 | glm-5.3 |
+| 44 | `sub2api.xybbz.xyz` | $0.52 / $1.82 | ds-4.1 | 0.065 | glm-5.3 |
+| 45 | `mzeapi.top` | $0.544 / $1.904 | 国模-【GLM】 | 0.068 | glm-5.3 |
+| 46 | `api.www-cx-api.cn.mt` | $0.56 / $1.96 | 国模 0.07 | 0.07 | glm-5.3 |
+| 47 | `cfjwlpro.com` | $0.56 / $1.76 | glm | 0.4 | glm-5.3 |
+| 48 | `www.deponia.me` | $0.56 / $1.96 | 国模分组 | 0.07 | glm-5.3 |
+| 49 | `api.tdcqcx.cn` | $0.6 / $1.6 | 企业2 (官转) | 1 | glm-5.3 |
+| 50 | `api.168box.xyz` | $0.63 / $1.98 | china | 0.45 | glm-5.3 |
 
-> 另有 198 站未列出。
+> 另有 202 站未列出。
 
 > 363 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

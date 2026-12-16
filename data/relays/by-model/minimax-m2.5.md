@@ -1,6 +1,6 @@
 # minimax-m2.5
 
-> 418 站提供 · 正常价 333 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.68**/1M 输入（256 站公开充值价） · 推算，未对账
+> 419 站提供 · 正常价 334 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.68**/1M 输入（256 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -82,42 +82,42 @@
 | 13 | `rapidapi.cc` | $0.80625 / $2.9625 | 国模二组（官key） | 0.15 | minimax-m2.5 |
 | 14 | `api.jiguang.me` | $1.47 / $5.88 | MiniMax | 0.7 | MiniMax-M2.5 |
 | 15 | `openclawroot.com` | $1.5 / $8 | default | 1 | MiniMax-M2.5 |
-| 16 | `api.lmuai.ai` | $1.575 / $6.3 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.5 |
-| 17 | `api.jucode.cn` | $1.995 / $7.98 | 国产模型 · 官方 (官转) | 0.95 | MiniMax-M2.5 |
-| 18 | `aiapihub.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 19 | `aiyiwei.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 20 | `anyaigc.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 21 | `api-hub.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 22 | `api.aibh.site` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 23 | `api.aicso.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 24 | `api.antmoo.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 25 | `api.apiplus.org` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 26 | `api.bitidea.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 27 | `api.clai.click` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 28 | `api.cloudmist.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 29 | `api.gpt666claude.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 30 | `api.mumuverse.space` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 31 | `api.qingyuntop.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 32 | `api.token173.net` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 33 | `api.vectorengine.ai` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 34 | `api.winfull.cloud-ip.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 35 | `api.wlai.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 36 | `api.xueai.me` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 37 | `api.zhiyikeji.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 38 | `api.zhongzhuan.chat` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 39 | `api.zhongzhuan.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 40 | `api123.eu.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 41 | `apilink.shop` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 42 | `apixin.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 43 | `juapi.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 44 | `juhe.34ku.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 45 | `lemonapi.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 46 | `linxingran.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 47 | `minitoken.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 48 | `new.xhuoai.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 49 | `next.aigc2d.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
-| 50 | `one.chatshare.one` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 16 | `key.x-dun.com` | $1.56078 / $6.24312 | MiniMax | 1 | MiniMax-M2.5 |
+| 17 | `api.lmuai.ai` | $1.575 / $6.3 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.5 |
+| 18 | `api.jucode.cn` | $1.995 / $7.98 | 国产模型 · 官方 (官转) | 0.95 | MiniMax-M2.5 |
+| 19 | `aiapihub.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 20 | `aiyiwei.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 21 | `anyaigc.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 22 | `api-hub.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 23 | `api.aibh.site` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 24 | `api.aicso.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 25 | `api.antmoo.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 26 | `api.apiplus.org` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 27 | `api.bitidea.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 28 | `api.clai.click` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 29 | `api.cloudmist.cloud` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 30 | `api.gpt666claude.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 31 | `api.mumuverse.space` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 32 | `api.qingyuntop.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 33 | `api.token173.net` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 34 | `api.vectorengine.ai` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 35 | `api.winfull.cloud-ip.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 36 | `api.wlai.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 37 | `api.xueai.me` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 38 | `api.zhiyikeji.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 39 | `api.zhongzhuan.chat` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 40 | `api.zhongzhuan.vip` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 41 | `api123.eu.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 42 | `apilink.shop` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 43 | `apixin.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 44 | `juapi.cc` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 45 | `juhe.34ku.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 46 | `lemonapi.cn` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 47 | `linxingran.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 48 | `minitoken.top` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 49 | `new.xhuoai.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
+| 50 | `next.aigc2d.com` | $2.1 / $8.4 | default | 1 | MiniMax-M2.5 |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 > 85 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

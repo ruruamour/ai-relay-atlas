@@ -1,6 +1,6 @@
 # minimax-m3
 
-> 808 站提供 · 正常价 518 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.304**/1M 输入（350 站公开充值价） · 推算，未对账
+> 811 站提供 · 正常价 521 站 · 名义中位价 **$0.525**/1M 输入 · 实付中位价 **¥1.304**/1M 输入（350 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -69,55 +69,55 @@
 |---|---|---|---|---|---|
 | 1 | `newapi.relayport17.asia` | $0.03 / $0.12 | 国产模型 | 0.1 | minimax-m3 |
 | 2 | `kukuai.ai` | $0.032758 / $0.131362 | 线路14 | 1 | minimax-m3 |
-| 3 | `2api.app` | $0.039 / $0.156 | 国模按量分组（0.13稳定组） | 0.13 | MiniMax-M3 |
-| 4 | `kuafushe.cc` | $0.042 / $0.168 | 国模-王炸组 | 0.02 | minimax-m3 |
-| 5 | `aixhub.shop` | $0.06 / $0.24 | deepseek | 0.1 | minimax-m3 |
-| 6 | `nb.deepsb.com` | $0.06 / $0.24 | 一折国模大杂烩 | 0.1 | minimax-m3 |
-| 7 | `www.appkaola.com` | $0.06 / $0.24 | 国模全模型90%以上缓存 | 0.2 | minimax-m3 |
-| 8 | `hongai.co` | $0.084 / $0.336 | 国模 牛逼渠道【超级源头】 | 0.04 | minimax-m3 |
-| 9 | `kedaya.ai` | $0.084 / $0.336 | GLM | 0.14 | minimax-m3 |
-| 10 | `sub.jui87.com` | $0.09 / $0.36 | 国模分组 | 0.15 | minimax-m3 |
-| 11 | `api.hyhawang.com` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
-| 12 | `dabai.one` | $0.105 / $0.42 | 国模-企业级稳定 (官转) | 0.05 | minimax-m3 |
-| 13 | `redapi.vip` | $0.105 / $0.42 | 官key MiniMax | 0.35 | MiniMax-M3 |
-| 14 | `www.qianweikeji.fun` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
-| 15 | `www.starapi.cc` | $0.108 / $0.432 | MiniMax Cheap | 0.18 | minimax-m3 |
-| 16 | `api.inktandwkx.top` | $0.11 / $0.42 | 国模 | 0.05 | minimax-m3 |
-| 17 | `api.168box.xyz` | $0.135 / $0.54 | china-kimi | 0.45 | minimax-m3 |
-| 18 | `mzeapi.top` | $0.1428 / $0.5712 | 国模-【MINIMAX】 | 0.068 | minimax-m3 |
-| 19 | `api.www-cx-api.cn.mt` | $0.147 / $0.588 | 国模 0.07 | 0.07 | minimax-m3 |
-| 20 | `loveapi.top` | $0.15 / $0.6 | 国模0.5x | 0.5 | MiniMax-M3 |
-| 21 | `officesai.top` | $0.15 / $0.6 | 基础普及通道 | 0.15 | minimax-m3 |
-| 22 | `tuzkiapi.tuzki.online` | $0.15 / $0.589 | 国模兜底 | 0.1 | MiniMax-M3 |
-| 23 | `api.linkcode.site` | $0.168 / $0.672 | 国模百亿补贴-高缓存 | 0.08 | minimax-m3 |
-| 24 | `flashcoding.ai` | $0.168 / $0.672 | 国产低价-均价0.1x | 1 | MiniMax-M3 |
-| 25 | `www.kk-vibe.top` | $0.168 / $0.672 | 国产大模型 0.08倍率 | 0.08 | minimax-m3 |
-| 26 | `you.loveme.space` | $0.168 / $0.672 | 国产模型-workbuddy | 0.08 | MiniMax-M3 |
-| 27 | `api2.nf66.cn` | $0.18 / $0.72 | 国产模型 | 0.3 | minimax-m3 |
-| 28 | `api.dshapi.icu` | $0.1995 / $0.798 | 国模分组 (单独号池极速-推荐) | 0.095 | minimax-m3 |
-| 29 | `sub2.molytea.ccwu.cc` | $0.2 / $0.8 | MIMO | 0.1 | minimax-m3 |
-| 30 | `kimera.cc` | $0.21 / $0.84 | 国模稳定分组 | 0.05 | minimax-m3 |
-| 31 | `lingzhanai.top` | $0.21 / $0.84 | 国模（华为渠道） | 0.1 | minimax-m3 |
-| 32 | `llm.twinight.co` | $0.21 / $0.84 | 国产模型 · 0.10x 稳定 | 0.1 | MiniMax-M3 |
-| 33 | `sub.pikaqiu.shop` | $0.21 / $0.84 | 国模大杂烩 | 0.1 | minimax-m3 |
-| 34 | `rapidapi.cc` | $0.225 / $0.8835 | 国模二组（官key） | 0.15 | MiniMax-M3 |
-| 35 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m3 |
-| 36 | `wahaapi.top` | $0.24 / $0.96 | 国模-自营 | 0.12 | minimax-m3 |
-| 37 | `ai.mggoo.com` | $0.273 / $1.092 | 国模(聚合分组) | 0.13 | minimax-m3 |
-| 38 | `hetune.top` | $0.273 / $1.092 | 国模统一分组 | 1 | MiniMax-M3 |
-| 39 | `mgoole.com` | $0.273 / $1.092 | 国模(聚合分组) | 0.13 | minimax-m3 |
-| 40 | `qwer069.com` | $0.28 / $1.05 | deepseek | 0.07 | minimax-m3 |
-| 41 | `inferaichat.com` | $0.3 / $1.2 | auto分组 | 1 | minimax-m3 |
-| 42 | `pro.fan142.top` | $0.3 / $1.2 | coding api | 1 | MiniMaxAI/MiniMax-M3 |
-| 43 | `88.scxai.top` | $0.315 / $1.26 | 创世の鑫元 | 0.15 | MiniMax-M3 |
-| 44 | `api.123uq.com` | $0.315 / $1.26 | 国产模型 | 0.15 | MiniMax-M3 |
-| 45 | `api.xiaojue.cloud` | $0.315 / $1.26 | 国模 | 0.15 | minimax-m3 |
-| 46 | `business.starway.lol` | $0.315 / $1.26 | 国模大杂烩-P1组 | 0.15 | minimax-m3 |
-| 47 | `fugui.im` | $0.315 / $1.26 | 【极速】MiniMa-智谱-自部-无侵权 | 0.15 | minimax-m3 |
-| 48 | `hahacode.com` | $0.315 / $1.26 | Minimax | 0.15 | minimax-m3 |
-| 49 | `kuai.dmxcode.com` | $0.315 / $1.26 | 国模-c | 0.15 | MiniMax-M3 |
-| 50 | `zhiyuanapis.top` | $0.315 / $1.26 | 国内模型 | 0.15 | MiniMax-M3 |
+| 3 | `niceai.dev` | $0.036 / $0.144 | 国模【99缓存分组】 | 0.12 | minimax-m3 |
+| 4 | `2api.app` | $0.039 / $0.156 | 国模按量分组（0.13稳定组） | 0.13 | MiniMax-M3 |
+| 5 | `kuafushe.cc` | $0.042 / $0.168 | 国模-王炸组 | 0.02 | minimax-m3 |
+| 6 | `aixhub.shop` | $0.06 / $0.24 | deepseek | 0.1 | minimax-m3 |
+| 7 | `nb.deepsb.com` | $0.06 / $0.24 | 一折国模大杂烩 | 0.1 | minimax-m3 |
+| 8 | `www.appkaola.com` | $0.06 / $0.24 | 国模全模型90%以上缓存 | 0.2 | minimax-m3 |
+| 9 | `hongai.co` | $0.084 / $0.336 | 国模 牛逼渠道【超级源头】 | 0.04 | minimax-m3 |
+| 10 | `kedaya.ai` | $0.084 / $0.336 | GLM | 0.14 | minimax-m3 |
+| 11 | `sub.jui87.com` | $0.09 / $0.36 | 国模分组 | 0.15 | minimax-m3 |
+| 12 | `api.hyhawang.com` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
+| 13 | `dabai.one` | $0.105 / $0.42 | 国模-企业级稳定 (官转) | 0.05 | minimax-m3 |
+| 14 | `redapi.vip` | $0.105 / $0.42 | 官key MiniMax | 0.35 | MiniMax-M3 |
+| 15 | `www.qianweikeji.fun` | $0.105 / $0.42 | kimi 65%off | 0.35 | minimax-m3 |
+| 16 | `www.starapi.cc` | $0.108 / $0.432 | MiniMax Cheap | 0.18 | minimax-m3 |
+| 17 | `api.inktandwkx.top` | $0.11 / $0.42 | 国模 | 0.05 | minimax-m3 |
+| 18 | `api.168box.xyz` | $0.135 / $0.54 | china-kimi | 0.45 | minimax-m3 |
+| 19 | `mzeapi.top` | $0.1428 / $0.5712 | 国模-【MINIMAX】 | 0.068 | minimax-m3 |
+| 20 | `api.www-cx-api.cn.mt` | $0.147 / $0.588 | 国模 0.07 | 0.07 | minimax-m3 |
+| 21 | `loveapi.top` | $0.15 / $0.6 | 国模0.5x | 0.5 | MiniMax-M3 |
+| 22 | `officesai.top` | $0.15 / $0.6 | 基础普及通道 | 0.15 | minimax-m3 |
+| 23 | `tuzkiapi.tuzki.online` | $0.15 / $0.589 | 国模兜底 | 0.1 | MiniMax-M3 |
+| 24 | `api.linkcode.site` | $0.168 / $0.672 | 国模百亿补贴-高缓存 | 0.08 | minimax-m3 |
+| 25 | `flashcoding.ai` | $0.168 / $0.672 | 国产低价-均价0.1x | 1 | MiniMax-M3 |
+| 26 | `www.kk-vibe.top` | $0.168 / $0.672 | 国产大模型 0.08倍率 | 0.08 | minimax-m3 |
+| 27 | `you.loveme.space` | $0.168 / $0.672 | 国产模型-workbuddy | 0.08 | MiniMax-M3 |
+| 28 | `api2.nf66.cn` | $0.18 / $0.72 | 国产模型 | 0.3 | minimax-m3 |
+| 29 | `api.dshapi.icu` | $0.1995 / $0.798 | 国模分组 (单独号池极速-推荐) | 0.095 | minimax-m3 |
+| 30 | `sub2.molytea.ccwu.cc` | $0.2 / $0.8 | MIMO | 0.1 | minimax-m3 |
+| 31 | `kimera.cc` | $0.21 / $0.84 | 国模稳定分组 | 0.05 | minimax-m3 |
+| 32 | `lingzhanai.top` | $0.21 / $0.84 | 国模（华为渠道） | 0.1 | minimax-m3 |
+| 33 | `llm.twinight.co` | $0.21 / $0.84 | 国产模型 · 0.10x 稳定 | 0.1 | MiniMax-M3 |
+| 34 | `sub.pikaqiu.shop` | $0.21 / $0.84 | 国模大杂烩 | 0.1 | minimax-m3 |
+| 35 | `rapidapi.cc` | $0.225 / $0.8835 | 国模二组（官key） | 0.15 | MiniMax-M3 |
+| 36 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m3 |
+| 37 | `wahaapi.top` | $0.24 / $0.96 | 国模-自营 | 0.12 | minimax-m3 |
+| 38 | `ai.mggoo.com` | $0.273 / $1.092 | 国模(聚合分组) | 0.13 | minimax-m3 |
+| 39 | `hetune.top` | $0.273 / $1.092 | 国模统一分组 | 1 | MiniMax-M3 |
+| 40 | `mgoole.com` | $0.273 / $1.092 | 国模(聚合分组) | 0.13 | minimax-m3 |
+| 41 | `qwer069.com` | $0.28 / $1.05 | deepseek | 0.07 | minimax-m3 |
+| 42 | `inferaichat.com` | $0.3 / $1.2 | auto分组 | 1 | minimax-m3 |
+| 43 | `pro.fan142.top` | $0.3 / $1.2 | coding api | 1 | MiniMaxAI/MiniMax-M3 |
+| 44 | `88.scxai.top` | $0.315 / $1.26 | 创世の鑫元 | 0.15 | MiniMax-M3 |
+| 45 | `api.123uq.com` | $0.315 / $1.26 | 国产模型 | 0.15 | MiniMax-M3 |
+| 46 | `api.xiaojue.cloud` | $0.315 / $1.26 | 国模 | 0.15 | minimax-m3 |
+| 47 | `business.starway.lol` | $0.315 / $1.26 | 国模大杂烩-P1组 | 0.15 | minimax-m3 |
+| 48 | `fugui.im` | $0.315 / $1.26 | 【极速】MiniMa-智谱-自部-无侵权 | 0.15 | minimax-m3 |
+| 49 | `hahacode.com` | $0.315 / $1.26 | Minimax | 0.15 | minimax-m3 |
+| 50 | `kuai.dmxcode.com` | $0.315 / $1.26 | 国模-c | 0.15 | MiniMax-M3 |
 
-> 另有 118 站未列出。
+> 另有 121 站未列出。
 
 > 290 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

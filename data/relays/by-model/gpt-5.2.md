@@ -1,6 +1,6 @@
 # gpt-5.2
 
-> 644 站提供 · 正常价 455 站 · 名义中位价 **$1.75**/1M 输入 · 实付中位价 **¥3.605**/1M 输入（384 站公开充值价） · 推算，未对账
+> 645 站提供 · 正常价 456 站 · 名义中位价 **$1.75**/1M 输入 · 实付中位价 **¥3.605**/1M 输入（384 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -83,41 +83,41 @@
 | 14 | `sub2api.yunquedev.online` | $0.2625 / $2.1 | GPT 稳定池 | 0.15 | gpt-5.2 |
 | 15 | `test-sub2.sjapi.top` | $0.2625 / $2.1 | plus | 0.15 | gpt-5.2 |
 | 16 | `wqdsjhaoai.site` | $0.2625 / $2.1 | newgpt | 0.15 | new-gpt-5.2 |
-| 17 | `api.bingoapi.top` | $0.28 / $2.24 | gpt pro （主推） | 0.16 | gpt-5.2 |
-| 18 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.2 |
-| 19 | `api.tcvps.cn` | $0.315 / $2.52 | GPT【Pro池大客户组】几乎1人1号/稳定性最优★★★★★ | 0.18 | gpt-5.2 |
-| 20 | `dmit.yyrouter.cc` | $0.315 / $2.52 | OpenAI-Pro | 0.18 | gpt-5.2-2025-12-11 |
-| 21 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.2 |
-| 22 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.2 |
-| 23 | `cuicuimianhua.top` | $0.3675 / $2.94 | GPT-Pro | 0.21 | gpt-5.2 |
-| 24 | `xigong.cloud` | $0.385 / $3.08 | GPT-模拟官key | 0.22 | gpt-5.2 |
-| 25 | `new.984275579.xyz` | $0.4025 / $3.22 | Codex-官KEY | 0.23 | gpt-5.2 |
-| 26 | `aichronos.xyz` | $0.43 / $4.3 | GPT | 0.43 | gpt-5.2 |
-| 27 | `api.999555999.com` | $0.4375 / $3.5 | openai官key！！破限直接封！！ | 0.25 | gpt-5.2 |
-| 28 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.2 |
-| 29 | `sub.sixoner.com` | $0.4375 / $3.5 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-5.2 |
-| 30 | `api.aixingialaire.shop` | $0.455 / $3.64 | ChatGPT | 0.26 | gpt-5.2 |
-| 31 | `api.xiaojue.cloud` | $0.49 / $3.92 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-5.2 |
-| 32 | `fengchao-api.com` | $0.49 / $3.92 | 企业专属定制分组 (官转) | 0.28 | gpt-5.2 |
-| 33 | `ai.nodeseek.in` | $0.5 / $4 | GPT-Pro | 2 | gpt-5.2 |
-| 34 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.2 |
-| 35 | `loveapi.top` | $0.6125 / $4.9 | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-5.2 |
-| 36 | `sub.hotapi.top` | $0.6125 / $4.9 | gpt-官key | 0.35 | gpt-5.2-2025-12-11 |
-| 37 | `api.jiguang.me` | $0.7 / $5.6 | gpt-pro-稳定 | 0.4 | gpt-5.2 |
-| 38 | `cc2.cx` | $0.7 / $5.6 | 优化极速通道 | 0.4 | gpt-5.2 |
-| 39 | `niceapi.ai` | $0.7 / $5.6 | GPT 按量 | 0.4 | gpt-5.2-2025-12-11 |
-| 40 | `api.milesai.pro` | $0.7875 / $6.3 | GPT-Plus铂金版 | 0.45 | gpt-5.2 |
-| 41 | `api.boluomiapi.cc` | $0.875 / $7 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-5.2 |
-| 42 | `jinglin.cc` | $0.875 / $7 | GPT官key | 0.5 | gpt-5.2 |
-| 43 | `supersubscribe689.com` | $0.875 / $7 | chatgpt美区版 | 0.5 | gpt-5.2 |
-| 44 | `tkcreazy.top` | $0.875 / $7 | pro | 0.5 | gpt-5.2 |
-| 45 | `api.zhimigy.cn` | $1.225 / $9.8 | pro | 0.7 | gpt-5.2 |
-| 46 | `api.zhiyikeji.cn` | $1.4 / $11.2 | Codex专属 | 0.8 | gpt-5.2 |
-| 47 | `momoai.asia` | $1.4 / $11.2 | codex余额分组 | 0.8 | gpt-5.2 |
-| 48 | `api.feifeimiao.top` | $1.75 / $14 | 生图 | 1 | gpt-5.2 |
-| 49 | `api.yescale.io` | $1.75 / $14 | starter | 1 | gpt-5.2 |
-| 50 | `lobe.zen-ai.top` | $1.75 / $14 | momo | 1 | gpt-5.2 |
+| 17 | `zxj1api.com` | $0.2625 / $2.1 | GPT不降智0.15 | 0.15 | gpt-5.2 |
+| 18 | `api.bingoapi.top` | $0.28 / $2.24 | gpt pro （主推） | 0.16 | gpt-5.2 |
+| 19 | `aixhub.shop` | $0.2975 / $2.38 | Codex 混合池子 | 0.17 | gpt-5.2 |
+| 20 | `api.tcvps.cn` | $0.315 / $2.52 | GPT【Pro池大客户组】几乎1人1号/稳定性最优★★★★★ | 0.18 | gpt-5.2 |
+| 21 | `dmit.yyrouter.cc` | $0.315 / $2.52 | OpenAI-Pro | 0.18 | gpt-5.2-2025-12-11 |
+| 22 | `saletoken.org` | $0.35 / $2.8 | CODEX-pro | 0.2 | gpt-5.2 |
+| 23 | `sub2api.hyl2api.com` | $0.35 / $2.8 | GPT | 0.2 | gpt-5.2 |
+| 24 | `cuicuimianhua.top` | $0.3675 / $2.94 | GPT-Pro | 0.21 | gpt-5.2 |
+| 25 | `xigong.cloud` | $0.385 / $3.08 | GPT-模拟官key | 0.22 | gpt-5.2 |
+| 26 | `new.984275579.xyz` | $0.4025 / $3.22 | Codex-官KEY | 0.23 | gpt-5.2 |
+| 27 | `aichronos.xyz` | $0.43 / $4.3 | GPT | 0.43 | gpt-5.2 |
+| 28 | `api.999555999.com` | $0.4375 / $3.5 | openai官key！！破限直接封！！ | 0.25 | gpt-5.2 |
+| 29 | `api.geniuscoder.net` | $0.4375 / $3.5 | gpt优惠 | 0.25 | gpt-5.2 |
+| 30 | `sub.sixoner.com` | $0.4375 / $3.5 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-5.2 |
+| 31 | `api.aixingialaire.shop` | $0.455 / $3.64 | ChatGPT | 0.26 | gpt-5.2 |
+| 32 | `api.xiaojue.cloud` | $0.49 / $3.92 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-5.2 |
+| 33 | `fengchao-api.com` | $0.49 / $3.92 | 企业专属定制分组 (官转) | 0.28 | gpt-5.2 |
+| 34 | `ai.nodeseek.in` | $0.5 / $4 | GPT-Pro | 2 | gpt-5.2 |
+| 35 | `kekeshop.top` | $0.525 / $4.2 | GPT 不降智池 | 0.3 | gpt-5.2 |
+| 36 | `loveapi.top` | $0.6125 / $4.9 | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-5.2 |
+| 37 | `sub.hotapi.top` | $0.6125 / $4.9 | gpt-官key | 0.35 | gpt-5.2-2025-12-11 |
+| 38 | `api.jiguang.me` | $0.7 / $5.6 | gpt-pro-稳定 | 0.4 | gpt-5.2 |
+| 39 | `cc2.cx` | $0.7 / $5.6 | 优化极速通道 | 0.4 | gpt-5.2 |
+| 40 | `niceapi.ai` | $0.7 / $5.6 | GPT 按量 | 0.4 | gpt-5.2-2025-12-11 |
+| 41 | `api.milesai.pro` | $0.7875 / $6.3 | GPT-Plus铂金版 | 0.45 | gpt-5.2 |
+| 42 | `api.boluomiapi.cc` | $0.875 / $7 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-5.2 |
+| 43 | `jinglin.cc` | $0.875 / $7 | GPT官key | 0.5 | gpt-5.2 |
+| 44 | `supersubscribe689.com` | $0.875 / $7 | chatgpt美区版 | 0.5 | gpt-5.2 |
+| 45 | `tkcreazy.top` | $0.875 / $7 | pro | 0.5 | gpt-5.2 |
+| 46 | `api.zhimigy.cn` | $1.225 / $9.8 | pro | 0.7 | gpt-5.2 |
+| 47 | `api.zhiyikeji.cn` | $1.4 / $11.2 | Codex专属 | 0.8 | gpt-5.2 |
+| 48 | `momoai.asia` | $1.4 / $11.2 | codex余额分组 | 0.8 | gpt-5.2 |
+| 49 | `api.feifeimiao.top` | $1.75 / $14 | 生图 | 1 | gpt-5.2 |
+| 50 | `api.yescale.io` | $1.75 / $14 | starter | 1 | gpt-5.2 |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 189 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

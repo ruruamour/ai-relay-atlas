@@ -1,6 +1,6 @@
 # claude-3-opus
 
-> 96 站提供 · 正常价 85 站 · 名义中位价 **$15**/1M 输入 · 实付中位价 **¥90**/1M 输入（65 站公开充值价） · 推算，未对账
+> 97 站提供 · 正常价 86 站 · 名义中位价 **$15**/1M 输入 · 实付中位价 **¥90**/1M 输入（65 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -77,15 +77,16 @@
 | 8 | `api.xudiansuanli.com` | $4.5 / $22.5 | Claude kiro 号池 (逆向) | 0.3 | claude-3-opus-20240229 |
 | 9 | `momoai.asia` | $7 / $35 | ClaudeMax余额分组 | 1.4 | claude-3-opus-20240229 |
 | 10 | `ai.aiaimark.com` | $7.5 / $37.5 | claude-优惠分组 | 1.5 | claude-3-opus-20240229 |
-| 11 | `ai.mggoo.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-3-opus-20240229 |
-| 12 | `api.clawhud.com` | $15 / $75 | Anthropic | 1 | claude-3-opus-20240229 |
-| 13 | `gpt.juhecode.cn` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
-| 14 | `happyapi.org` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
-| 15 | `juhecode.cn` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
-| 16 | `mgoole.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-3-opus-20240229 |
-| 17 | `ikuncode.top` | $16.5 / $82.5 | cc-max | 1.1 | claude-3-opus-20240229 |
-| 18 | `api.01yapi.com` | $18 / $90 | Claude Max 20X | 1.2 | claude-3-opus-20240229 |
-| 19 | `g.openai365.top` | $30 / $150 | default | 1 | claude-3-opus-20240229 |
-| 20 | `ai.hongyun.chat` | $82.5 / $412.5 | Claude-Kiro分组 (逆向) | 5.5 | claude-3-opus-20240229 |
+| 11 | `zxj1api.com` | $12 / $60 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-3-opus-20240229 |
+| 12 | `ai.mggoo.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-3-opus-20240229 |
+| 13 | `api.clawhud.com` | $15 / $75 | Anthropic | 1 | claude-3-opus-20240229 |
+| 14 | `gpt.juhecode.cn` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
+| 15 | `happyapi.org` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
+| 16 | `juhecode.cn` | $15 / $75 | default | 1 | claude-3-opus-20240229 |
+| 17 | `mgoole.com` | $15 / $75 | cc-max-号池-稳定组 | 1 | claude-3-opus-20240229 |
+| 18 | `ikuncode.top` | $16.5 / $82.5 | cc-max | 1.1 | claude-3-opus-20240229 |
+| 19 | `api.01yapi.com` | $18 / $90 | Claude Max 20X | 1.2 | claude-3-opus-20240229 |
+| 20 | `g.openai365.top` | $30 / $150 | default | 1 | claude-3-opus-20240229 |
+| 21 | `ai.hongyun.chat` | $82.5 / $412.5 | Claude-Kiro分组 (逆向) | 5.5 | claude-3-opus-20240229 |
 
 > 11 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

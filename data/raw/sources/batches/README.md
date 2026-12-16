@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-16 每日候选（PR #25）与社区 Issue #24 逐站核验](2026-12-16/README.md) — 核验 PR #25 每日候选（14 新域 + `pingcode.ai` 复核）与 Issue #24（`api.linktoagi.com` 报价刷新）：新增 12 站（6 站含 472 条公开报价，6 站 `n_models=0`）、归并 1 别名（`pingcode.ai → picode.ai`）、暂缓 2 域、排除单厂商 1 域，刷新 `api.linktoagi.com`（58 → 47 行，含 `gpt-6.3-astra`）；主表 +12，别名 +1，报价净增 +461 条。
 - [2026-12-15 每日候选（PR #23）逐站核验](2026-12-15/README.md) — 核验 PR #23 新增的 1 个每日候选域名（`api.star-mc.top`）：新增 1 站（Sub2API/TokenRouter `/api/pricing` 暂不适配扫描器，记 `n_models=0`）；主表 +1，报价 +0 条。
 - [2026-12-14 每日候选（PR #22）逐站核验](2026-12-14/README.md) — 核验 PR #22 新增的 8 个每日候选域名（`brocod.ing`、`impact-relay.com`、`interflow.lumemodo.com`、`menghuan.si`、`t7api.com`、`token.3dpclub.com`、`totoapi.cc`、`www.gptapis.xyz`）：新增 8 站（其中 6 站共合入 366 条公开报价，`interflow.lumemodo.com` 与 `token.3dpclub.com` 暂记 `n_models=0`）；主表 +8，报价 +366 条。
 - [2026-12-13 每日候选（PR #21）与社区 Issue #17–#20 核验](2026-12-13/README.md) — 核验 PR #21 新增的 `logicbitapi.top`、`venustoria.com` 与社区 Issue #17（`dunduntoken.com` 复核）、Issue #18（`coneverse.com → infistar.ai` 归并）、Issue #19/#20（`v1.apitokens.market`）：新增 3 站（`venustoria.com` 合入 107 条公开报价，其余 2 站 `n_models=0`）、归并既有重复站 1 家（清理重复 215 条报价）；主表净增 +2，别名 +1，报价净变化 -108 条。

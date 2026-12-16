@@ -1,6 +1,6 @@
 # gpt-5
 
-> 481 站提供 · 正常价 367 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（332 站公开充值价） · 推算，未对账
+> 482 站提供 · 正常价 368 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（332 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,36 +71,37 @@
 | 2 | `api.clawhud.com` | $0.125 / $1 | Nvidia | 0.1 | gpt-5 |
 | 3 | `api.socode.cc` | $0.125 / $1 | GPT[Main] | 0.1 | gpt-5 |
 | 4 | `test-sub2.sjapi.top` | $0.1875 / $1.5 | plus | 0.15 | gpt-5 |
-| 5 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5 |
-| 6 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5 |
-| 7 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5 |
-| 8 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5 |
-| 9 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5 |
-| 10 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5 |
-| 11 | `api.hy88.my` | $0.642 / $5.1 | gpt_high | 0.6 | gpt-5 |
-| 12 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5 |
-| 13 | `api.zhiyikeji.cn` | $1 / $8 | Codex专属 | 0.8 | gpt-5 |
-| 14 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5 |
-| 15 | `api.yescale.io` | $1.25 / $10 | starter | 1 | gpt-5 |
-| 16 | `lobe.zen-ai.top` | $1.25 / $10 | momo | 1 | gpt-5 |
-| 17 | `happyapi.org` | $1.5 / $12 | codex | 1 | gpt-5-2025-08-07 |
-| 18 | `fugui.im` | $1.75 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5 |
-| 19 | `business.starway.lol` | $2.125 / $17 | GPT-美东-Aurze-T5 | 1.7 | gpt-5 |
-| 20 | `cccode.pro` | $2.125 / $17 | azgpt | 1.7 | gpt-5 |
-| 21 | `8888.name` | $2.5 / $20 | GPT—Azure (AZ) | 2 | gpt-5 |
-| 22 | `relaybases.com` | $2.5 / $20 | azure-gpt (AZ) | 2 | gpt-5 |
-| 23 | `liangjiewis.com` | $2.929 / $23.432 | default | 1 | gpt-5-minimal |
-| 24 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5 |
-| 25 | `ai.lazymo.qzz.io` | $3.375 / $27 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-5 |
-| 26 | `tokenshengsheng.com` | $3.75 / $30 | GPT模型Plus | 3 | gpt-5 |
-| 27 | `vip.zen-ai.top` | $3.75 / $30 | default | 3 | gpt-5 |
-| 28 | `api.hyhawang.com` | $8 / $48 | GPT offical | 3.2 | gpt-5 |
-| 29 | `www.qianweikeji.fun` | $8 / $48 | GPT offical | 3.2 | gpt-5 |
-| 30 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5 |
-| 31 | `api.nionio2026.xyz` | $10 / $80 | codex_企业GPT原生 (官转) | 8 | gpt-5 |
-| 32 | `meta-api.vip` | $41.25 / $330 | 企业级 (官转) | 1 | gpt-5 |
-| 33 | `cdn.juaiapi.com` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
-| 34 | `www.juapi.net` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
-| 35 | `www.tokenrouter.tech` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
+| 5 | `zxj1api.com` | $0.1875 / $1.5 | GPT不降智0.15 | 0.15 | gpt-5 |
+| 6 | `aixhub.shop` | $0.2125 / $1.7 | Codex 混合池子 | 0.17 | gpt-5 |
+| 7 | `saletoken.org` | $0.25 / $2 | CODEX-pro | 0.2 | gpt-5 |
+| 8 | `sub2api.hyl2api.com` | $0.25 / $2 | GPT | 0.2 | gpt-5 |
+| 9 | `new.984275579.xyz` | $0.2875 / $2.3 | Codex-官KEY | 0.23 | gpt-5 |
+| 10 | `api.geniuscoder.net` | $0.3125 / $2.5 | gpt优惠 | 0.25 | gpt-5 |
+| 11 | `supersubscribe689.com` | $0.625 / $5 | chatgpt美区版 | 0.5 | gpt-5 |
+| 12 | `api.hy88.my` | $0.642 / $5.1 | gpt_high | 0.6 | gpt-5 |
+| 13 | `api.zhimigy.cn` | $0.875 / $7 | pro | 0.7 | gpt-5 |
+| 14 | `api.zhiyikeji.cn` | $1 / $8 | Codex专属 | 0.8 | gpt-5 |
+| 15 | `momoai.asia` | $1 / $8 | codex余额分组 | 0.8 | gpt-5 |
+| 16 | `api.yescale.io` | $1.25 / $10 | starter | 1 | gpt-5 |
+| 17 | `lobe.zen-ai.top` | $1.25 / $10 | momo | 1 | gpt-5 |
+| 18 | `happyapi.org` | $1.5 / $12 | codex | 1 | gpt-5-2025-08-07 |
+| 19 | `fugui.im` | $1.75 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5 |
+| 20 | `business.starway.lol` | $2.125 / $17 | GPT-美东-Aurze-T5 | 1.7 | gpt-5 |
+| 21 | `cccode.pro` | $2.125 / $17 | azgpt | 1.7 | gpt-5 |
+| 22 | `8888.name` | $2.5 / $20 | GPT—Azure (AZ) | 2 | gpt-5 |
+| 23 | `relaybases.com` | $2.5 / $20 | azure-gpt (AZ) | 2 | gpt-5 |
+| 24 | `liangjiewis.com` | $2.929 / $23.432 | default | 1 | gpt-5-minimal |
+| 25 | `api.akko.space` | $3.125 / $25 | Codex Azure (AZ) | 2.5 | gpt-5 |
+| 26 | `ai.lazymo.qzz.io` | $3.375 / $27 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-5 |
+| 27 | `tokenshengsheng.com` | $3.75 / $30 | GPT模型Plus | 3 | gpt-5 |
+| 28 | `vip.zen-ai.top` | $3.75 / $30 | default | 3 | gpt-5 |
+| 29 | `api.hyhawang.com` | $8 / $48 | GPT offical | 3.2 | gpt-5 |
+| 30 | `www.qianweikeji.fun` | $8 / $48 | GPT offical | 3.2 | gpt-5 |
+| 31 | `sub.hongyun.chat` | $9.375 / $75 | gpt | 7.5 | gpt-5 |
+| 32 | `api.nionio2026.xyz` | $10 / $80 | codex_企业GPT原生 (官转) | 8 | gpt-5 |
+| 33 | `meta-api.vip` | $41.25 / $330 | 企业级 (官转) | 1 | gpt-5 |
+| 34 | `cdn.juaiapi.com` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
+| 35 | `www.juapi.net` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
+| 36 | `www.tokenrouter.tech` | $262.5 / $2100 | GPT官方转发 (官转) | 210 | gpt-5 |
 
 > 114 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

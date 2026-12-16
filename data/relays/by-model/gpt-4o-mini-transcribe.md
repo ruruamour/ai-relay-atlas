@@ -1,6 +1,6 @@
 # gpt-4o-mini-transcribe
 
-> 170 站提供 · 正常价 79 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（61 站公开充值价） · 推算，未对账
+> 171 站提供 · 正常价 80 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（61 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -70,20 +70,21 @@
 | 1 | `api.clawhud.com` | $0.125 / $0.5 | Nvidia | 0.1 | gpt-4o-mini-transcribe |
 | 2 | `api.socode.cc` | $0.125 / $0.5 | GPT[Main] | 0.1 | gpt-4o-mini-transcribe |
 | 3 | `test-sub2.sjapi.top` | $0.1875 / $0.75 | plus | 0.15 | gpt-4o-mini-transcribe |
-| 4 | `aixhub.shop` | $0.2125 / $0.85 | Codex 混合池子 | 0.17 | gpt-4o-mini-transcribe |
-| 5 | `saletoken.org` | $0.25 / $1 | CODEX-pro | 0.2 | gpt-4o-mini-transcribe |
-| 6 | `sub2api.hyl2api.com` | $0.25 / $1 | GPT | 0.2 | gpt-4o-mini-transcribe |
-| 7 | `new.984275579.xyz` | $0.2875 / $1.15 | Codex-官KEY | 0.23 | gpt-4o-mini-transcribe |
-| 8 | `api.geniuscoder.net` | $0.3125 / $1.25 | gpt优惠 | 0.25 | gpt-4o-mini-transcribe |
-| 9 | `supersubscribe689.com` | $0.625 / $2.5 | chatgpt美区版 | 0.5 | gpt-4o-mini-transcribe |
-| 10 | `api.zhimigy.cn` | $0.875 / $3.5 | pro | 0.7 | gpt-4o-mini-transcribe |
-| 11 | `momoai.asia` | $1 / $4 | codex余额分组 | 0.8 | gpt-4o-mini-transcribe |
-| 12 | `api.zhiyikeji.cn` | $1.5 / $6 | default | 1 | gpt-4o-mini-transcribe |
-| 13 | `lobe.zen-ai.top` | $1.5 / $6 | momo | 1 | gpt-4o-mini-transcribe |
-| 14 | `api.yescale.io` | $1.5625 / $6.25 | openai | 1 | gpt-4o-mini-transcribe |
-| 15 | `fugui.im` | $1.75 / $7 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4o-mini-transcribe |
-| 16 | `api.akko.space` | $3.125 / $12.5 | Codex Azure (AZ) | 2.5 | gpt-4o-mini-transcribe |
-| 17 | `vip.zen-ai.top` | $4.5 / $18 | default | 3 | gpt-4o-mini-transcribe |
-| 18 | `sub.hongyun.chat` | $9.375 / $37.5 | gpt | 7.5 | gpt-4o-mini-transcribe |
+| 4 | `zxj1api.com` | $0.1875 / $0.75 | GPT不降智0.15 | 0.15 | gpt-4o-mini-transcribe |
+| 5 | `aixhub.shop` | $0.2125 / $0.85 | Codex 混合池子 | 0.17 | gpt-4o-mini-transcribe |
+| 6 | `saletoken.org` | $0.25 / $1 | CODEX-pro | 0.2 | gpt-4o-mini-transcribe |
+| 7 | `sub2api.hyl2api.com` | $0.25 / $1 | GPT | 0.2 | gpt-4o-mini-transcribe |
+| 8 | `new.984275579.xyz` | $0.2875 / $1.15 | Codex-官KEY | 0.23 | gpt-4o-mini-transcribe |
+| 9 | `api.geniuscoder.net` | $0.3125 / $1.25 | gpt优惠 | 0.25 | gpt-4o-mini-transcribe |
+| 10 | `supersubscribe689.com` | $0.625 / $2.5 | chatgpt美区版 | 0.5 | gpt-4o-mini-transcribe |
+| 11 | `api.zhimigy.cn` | $0.875 / $3.5 | pro | 0.7 | gpt-4o-mini-transcribe |
+| 12 | `momoai.asia` | $1 / $4 | codex余额分组 | 0.8 | gpt-4o-mini-transcribe |
+| 13 | `api.zhiyikeji.cn` | $1.5 / $6 | default | 1 | gpt-4o-mini-transcribe |
+| 14 | `lobe.zen-ai.top` | $1.5 / $6 | momo | 1 | gpt-4o-mini-transcribe |
+| 15 | `api.yescale.io` | $1.5625 / $6.25 | openai | 1 | gpt-4o-mini-transcribe |
+| 16 | `fugui.im` | $1.75 / $7 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4o-mini-transcribe |
+| 17 | `api.akko.space` | $3.125 / $12.5 | Codex Azure (AZ) | 2.5 | gpt-4o-mini-transcribe |
+| 18 | `vip.zen-ai.top` | $4.5 / $18 | default | 3 | gpt-4o-mini-transcribe |
+| 19 | `sub.hongyun.chat` | $9.375 / $37.5 | gpt | 7.5 | gpt-4o-mini-transcribe |
 
 > 91 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

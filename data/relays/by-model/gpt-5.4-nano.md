@@ -1,6 +1,6 @@
 # gpt-5.4-nano
 
-> 422 站提供 · 正常价 366 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（274 站公开充值价） · 推算，未对账
+> 423 站提供 · 正常价 367 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4**/1M 输入（274 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,53 +71,53 @@
 | 2 | `api.clawhud.com` | $0.02 / $0.125 | Nvidia | 0.1 | gpt-5.4-nano |
 | 3 | `api.socode.cc` | $0.02 / $0.125 | GPT[Main] | 0.1 | gpt-5.4-nano |
 | 4 | `test-sub2.sjapi.top` | $0.03 / $0.1875 | plus | 0.15 | gpt-5.4-nano |
-| 5 | `aixhub.shop` | $0.034 / $0.2125 | Codex 混合池子 | 0.17 | gpt-5.4-nano |
-| 6 | `saletoken.org` | $0.04 / $0.25 | CODEX-pro | 0.2 | gpt-5.4-nano |
-| 7 | `sub2api.hyl2api.com` | $0.04 / $0.25 | GPT | 0.2 | gpt-5.4-nano |
-| 8 | `xigong.cloud` | $0.044 / $0.275 | GPT-模拟官key | 0.22 | gpt-5.4-nano |
-| 9 | `new.984275579.xyz` | $0.046 / $0.2875 | Codex-官KEY | 0.23 | gpt-5.4-nano |
-| 10 | `api.999555999.com` | $0.05 / $0.3125 | openai官key！！破限直接封！！ | 0.25 | gpt-5.4-nano |
-| 11 | `api.geniuscoder.net` | $0.05 / $0.3125 | gpt优惠 | 0.25 | gpt-5.4-nano |
-| 12 | `sub.sixoner.com` | $0.05 / $0.3125 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-5.4-nano |
-| 13 | `api.xiaojue.cloud` | $0.056 / $0.35 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-5.4-nano |
-| 14 | `fugui.im` | $0.056 / $0.35 | 【土豆】GPT-PRO-企业组 (官转) | 0.28 | gpt-5.4-nano |
-| 15 | `dmit.yyrouter.cc` | $0.07 / $0.4375 | OpenAI-Pro稳定版 | 0.35 | gpt-5.4-nano |
-| 16 | `api.boluomiapi.cc` | $0.1 / $0.625 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-5.4-nano |
-| 17 | `supersubscribe689.com` | $0.1 / $0.625 | chatgpt美区版 | 0.5 | gpt-5.4-nano |
-| 18 | `www.appkaola.com` | $0.1 / $0.625 | GPT-官Key渠道（99%缓存-不降智） | 0.5 | gpt-5.4-nano |
-| 19 | `api.hy88.my` | $0.12 / $0.75 | gpt_high | 0.6 | gpt-5.4-nano |
-| 20 | `api.zhimigy.cn` | $0.14 / $0.875 | pro | 0.7 | gpt-5.4-nano |
-| 21 | `momoai.asia` | $0.16 / $1 | codex余额分组 | 0.8 | gpt-5.4-nano |
-| 22 | `aiapihub.cloud` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 23 | `aiyiwei.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 24 | `anyaigc.com` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 25 | `api-hub.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 26 | `api.aibh.site` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 27 | `api.aicso.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 28 | `api.antmoo.com` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 29 | `api.apiplus.org` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 30 | `api.bitidea.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 31 | `api.clai.click` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 32 | `api.cloudmist.cloud` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 33 | `api.gpt666claude.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 34 | `api.mumuverse.space` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 35 | `api.qingyuntop.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 36 | `api.token173.net` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 37 | `api.vectorengine.ai` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 38 | `api.winfull.cloud-ip.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 39 | `api.wlai.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 40 | `api.xueai.me` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 41 | `api.yescale.io` | $0.2 / $1.6 | starter | 1 | gpt-5.4-nano |
-| 42 | `api.zhiyikeji.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano |
-| 43 | `api.zhongzhuan.chat` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 44 | `api.zhongzhuan.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 45 | `api123.eu.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 46 | `apilink.shop` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 47 | `apixin.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 48 | `inferaichat.com` | $0.2 / $1.25 | auto分组 | 1 | gpt-5.4-nano |
-| 49 | `juapi.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
-| 50 | `juhe.34ku.com` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 5 | `zxj1api.com` | $0.03 / $0.1875 | GPT不降智0.15 | 0.15 | gpt-5.4-nano |
+| 6 | `aixhub.shop` | $0.034 / $0.2125 | Codex 混合池子 | 0.17 | gpt-5.4-nano |
+| 7 | `saletoken.org` | $0.04 / $0.25 | CODEX-pro | 0.2 | gpt-5.4-nano |
+| 8 | `sub2api.hyl2api.com` | $0.04 / $0.25 | GPT | 0.2 | gpt-5.4-nano |
+| 9 | `xigong.cloud` | $0.044 / $0.275 | GPT-模拟官key | 0.22 | gpt-5.4-nano |
+| 10 | `new.984275579.xyz` | $0.046 / $0.2875 | Codex-官KEY | 0.23 | gpt-5.4-nano |
+| 11 | `api.999555999.com` | $0.05 / $0.3125 | openai官key！！破限直接封！！ | 0.25 | gpt-5.4-nano |
+| 12 | `api.geniuscoder.net` | $0.05 / $0.3125 | gpt优惠 | 0.25 | gpt-5.4-nano |
+| 13 | `sub.sixoner.com` | $0.05 / $0.3125 | ChatGPT-Pro 企业 (官转) | 0.25 | gpt-5.4-nano |
+| 14 | `api.xiaojue.cloud` | $0.056 / $0.35 | gpt纯官key禁止破限蒸馏 | 0.28 | gpt-5.4-nano |
+| 15 | `fugui.im` | $0.056 / $0.35 | 【土豆】GPT-PRO-企业组 (官转) | 0.28 | gpt-5.4-nano |
+| 16 | `dmit.yyrouter.cc` | $0.07 / $0.4375 | OpenAI-Pro稳定版 | 0.35 | gpt-5.4-nano |
+| 17 | `api.boluomiapi.cc` | $0.1 / $0.625 | A03-Openai官key满血不降智(三方直出非oauth，无惧官方路由) (官转) | 0.5 | gpt-5.4-nano |
+| 18 | `supersubscribe689.com` | $0.1 / $0.625 | chatgpt美区版 | 0.5 | gpt-5.4-nano |
+| 19 | `www.appkaola.com` | $0.1 / $0.625 | GPT-官Key渠道（99%缓存-不降智） | 0.5 | gpt-5.4-nano |
+| 20 | `api.hy88.my` | $0.12 / $0.75 | gpt_high | 0.6 | gpt-5.4-nano |
+| 21 | `api.zhimigy.cn` | $0.14 / $0.875 | pro | 0.7 | gpt-5.4-nano |
+| 22 | `momoai.asia` | $0.16 / $1 | codex余额分组 | 0.8 | gpt-5.4-nano |
+| 23 | `aiapihub.cloud` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 24 | `aiyiwei.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 25 | `anyaigc.com` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 26 | `api-hub.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 27 | `api.aibh.site` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 28 | `api.aicso.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 29 | `api.antmoo.com` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 30 | `api.apiplus.org` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 31 | `api.bitidea.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 32 | `api.clai.click` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 33 | `api.cloudmist.cloud` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 34 | `api.gpt666claude.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 35 | `api.mumuverse.space` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 36 | `api.qingyuntop.top` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 37 | `api.token173.net` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 38 | `api.vectorengine.ai` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 39 | `api.winfull.cloud-ip.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 40 | `api.wlai.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 41 | `api.xueai.me` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 42 | `api.yescale.io` | $0.2 / $1.6 | starter | 1 | gpt-5.4-nano |
+| 43 | `api.zhiyikeji.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano |
+| 44 | `api.zhongzhuan.chat` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 45 | `api.zhongzhuan.vip` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 46 | `api123.eu.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 47 | `apilink.shop` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 48 | `apixin.cn` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
+| 49 | `inferaichat.com` | $0.2 / $1.25 | auto分组 | 1 | gpt-5.4-nano |
+| 50 | `juapi.cc` | $0.2 / $1.25 | default | 1 | gpt-5.4-nano-2026-03-17 |
 
-> 另有 42 站未列出。
+> 另有 43 站未列出。
 
 > 56 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

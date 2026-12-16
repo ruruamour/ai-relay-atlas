@@ -1,6 +1,6 @@
 # gemini-3.1-pro
 
-> 421 站提供 · 正常价 285 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2**/1M 输入（217 站公开充值价） · 推算，未对账
+> 423 站提供 · 正常价 287 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2**/1M 输入（218 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `ai.sofurry.cloud` | ¥0.72 | $0.72 / $4.32 | 1 | Gemini 通道 反重力 | gemini-3.1-pro |
 | 50 | `ai.kdysite.cloud` | ¥0.76 | $0.76 / $4.56 | 1 | Gemini-2 | gemini-3.1-pro |
 
-> 另有 167 站未列出。
+> 另有 168 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -114,10 +114,10 @@
 | 45 | `sub.yancc.cloud` | $0.8 / $4.8 | Gemini | 0.4 | gemini-3.1-pro |
 | 46 | `www.ohmycodex.cn` | $0.86 / $5.16 | Gemini - Ultra | 0.43 | gemini-3.1-pro-high |
 | 47 | `api.boluomiapi.cc` | $1 / $6 | AG01-Gemini ultra | 0.5 | gemini-3.1-pro |
-| 48 | `llmp.cc` | $1 / $6 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.1-pro-high |
-| 49 | `onehop.ai` | $1 / $6 | - | 0.5 | Gemini 3.1 Pro |
-| 50 | `sub2api.luchikey.com` | $1 / $6 | gemini-Ultra | 0.5 | gemini-3.1-pro-high |
+| 48 | `chaselux.com` | $1 / $6 | Gemini丨0.5x | 0.5 | gemini-3.1-pro |
+| 49 | `llmp.cc` | $1 / $6 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.1-pro-high |
+| 50 | `onehop.ai` | $1 / $6 | - | 0.5 | Gemini 3.1 Pro |
 
-> 另有 18 站未列出。
+> 另有 19 站未列出。
 
 > 136 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

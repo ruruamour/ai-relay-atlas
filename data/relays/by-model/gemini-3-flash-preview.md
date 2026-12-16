@@ -1,6 +1,6 @@
 # gemini-3-flash-preview
 
-> 890 站提供 · 正常价 688 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.7463**/1M 输入（550 站公开充值价） · 推算，未对账
+> 892 站提供 · 正常价 690 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.75**/1M 输入（551 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `otterl.com` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini | gemini-3-flash-preview |
 | 50 | `pro.gemai.cc` | ¥0.2 | $0.2 / $1.2 | 1 | Gemini Antigravity (逆向) | gemini-3-flash-preview |
 
-> 另有 500 站未列出。
+> 另有 501 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `aiyiwei.vip` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
 | 50 | `anyaigc.com` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
 
-> 另有 88 站未列出。
+> 另有 89 站未列出。
 
 > 202 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

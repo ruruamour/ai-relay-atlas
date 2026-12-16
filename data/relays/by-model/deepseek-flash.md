@@ -1,6 +1,6 @@
 # deepseek-flash
 
-> 417 站提供 · 正常价 227 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（129 站公开充值价） · 推算，未对账
+> 421 站提供 · 正常价 231 站 · 名义中位价 **$0.42**/1M 输入 · 实付中位价 **¥1**/1M 输入（130 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `open.xiaojingai.com` | ¥0.8712 | $0.8712 / $3.4848 | 1 | DeepSeek_Balance | deepseek-flash |
 | 50 | `dragon3api.com` | ¥0.9 | $0.9 / $3.6 | 1 | 国模-原厂 | deepseek-flash |
 
-> 另有 79 站未列出。
+> 另有 80 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -100,24 +100,24 @@
 | 31 | `abinapi.com` | $0.2 / $0.8 | deepseek4.1模型 | 0.1 | deepseek-flash |
 | 32 | `ai.ttchi.online` | $0.2 / $0.8 | DeepSeek 优惠 | 0.1 | deepseek-flash |
 | 33 | `api.relaycore.cn` | $0.2 / $0.8 | DeepSeek | 0.2 | deepseek-flash |
-| 34 | `nextpro.top` | $0.2 / $0.8 | DeepSeek（自部署） | 0.2 | deepseek-flash |
-| 35 | `tuzkiapi.tuzki.online` | $0.2 / $0.8 | 国模兜底 | 0.1 | deepseek-flash |
-| 36 | `api.kcne.top` | $0.21 / $0.84 | 国模组 | 1.4 | deepseek-flash |
-| 37 | `790053500.com` | $0.23 / $0.92 | Deepseek《官key》 | 0.23 | deepseek-flash |
-| 38 | `ai.beimo.cc` | $0.3 / $1.2 | 【按量】DeepSeek | 0.3 | deepseek-flash |
-| 39 | `api.laogou8.com` | $0.3 / $1.2 | deepseek官key | 0.15 | deepseek-flash |
-| 40 | `api.opkaa.com` | $0.3 / $1.2 | DeepSeek | 0.3 | deepseek-flash |
-| 41 | `heilovehei.com` | $0.3 / $1.2 | DeepSeek | 0.15 | deepseek-flash |
-| 42 | `momoapi.cn` | $0.3 / $1.2 | DeepSeek | 0.3 | deepseek-flash |
-| 43 | `sub.sixoner.com` | $0.3 / $1.2 | Deepseek 官key | 0.3 | deepseek-flash |
-| 44 | `worldcodes.online` | $0.3 / $1.2 | DS 官Key | 0.3 | deepseek-flash |
-| 45 | `www.yzcld.com` | $0.3 / $1.2 | 【按量】DeepSeek | 0.3 | deepseek-flash |
-| 46 | `aigw.store` | $0.35 / $1.4 | DeepSeek【官Key】 | 0.35 | deepseek-flash |
-| 47 | `sub.yunhuai.sbs` | $0.35 / $1.4 | DeepSeek【官Key】 | 0.35 | deepseek-flash |
-| 48 | `www.yydsapi.uno` | $0.35 / $1.4 | DeepSeek 官key | 0.35 | deepseek-flash |
-| 49 | `api.chuangxiangai.asia` | $0.375 / $1.5 | 国模官key 0.25x | 2.5 | deepseek-flash |
-| 50 | `ai.bayunzi.shop` | $0.4 / $1.6 | DeepSeek【官Key】 | 0.4 | deepseek-flash |
+| 34 | `api.tdcqcx.cn` | $0.2 / $0.6 | opencode | 1 | deepseek-flash |
+| 35 | `nextpro.top` | $0.2 / $0.8 | DeepSeek（自部署） | 0.2 | deepseek-flash |
+| 36 | `tuzkiapi.tuzki.online` | $0.2 / $0.8 | 国模兜底 | 0.1 | deepseek-flash |
+| 37 | `api.kcne.top` | $0.21 / $0.84 | 国模组 | 1.4 | deepseek-flash |
+| 38 | `790053500.com` | $0.23 / $0.92 | Deepseek《官key》 | 0.23 | deepseek-flash |
+| 39 | `ai.beimo.cc` | $0.3 / $1.2 | 【按量】DeepSeek | 0.3 | deepseek-flash |
+| 40 | `api.laogou8.com` | $0.3 / $1.2 | deepseek官key | 0.15 | deepseek-flash |
+| 41 | `api.opkaa.com` | $0.3 / $1.2 | DeepSeek | 0.3 | deepseek-flash |
+| 42 | `heilovehei.com` | $0.3 / $1.2 | DeepSeek | 0.15 | deepseek-flash |
+| 43 | `momoapi.cn` | $0.3 / $1.2 | DeepSeek | 0.3 | deepseek-flash |
+| 44 | `sub.sixoner.com` | $0.3 / $1.2 | Deepseek 官key | 0.3 | deepseek-flash |
+| 45 | `worldcodes.online` | $0.3 / $1.2 | DS 官Key | 0.3 | deepseek-flash |
+| 46 | `www.yzcld.com` | $0.3 / $1.2 | 【按量】DeepSeek | 0.3 | deepseek-flash |
+| 47 | `aigw.store` | $0.35 / $1.4 | DeepSeek【官Key】 | 0.35 | deepseek-flash |
+| 48 | `sub.yunhuai.sbs` | $0.35 / $1.4 | DeepSeek【官Key】 | 0.35 | deepseek-flash |
+| 49 | `www.yydsapi.uno` | $0.35 / $1.4 | DeepSeek 官key | 0.35 | deepseek-flash |
+| 50 | `api.chuangxiangai.asia` | $0.375 / $1.5 | 国模官key 0.25x | 2.5 | deepseek-flash |
 
-> 另有 48 站未列出。
+> 另有 51 站未列出。
 
 > 190 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

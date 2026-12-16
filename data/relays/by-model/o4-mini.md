@@ -1,6 +1,6 @@
 # o4-mini
 
-> 352 站提供 · 正常价 265 站 · 名义中位价 **$1.1**/1M 输入 · 实付中位价 **¥1.65**/1M 输入（241 站公开充值价） · 推算，未对账
+> 353 站提供 · 正常价 266 站 · 名义中位价 **$1.1**/1M 输入 · 实付中位价 **¥1.65**/1M 输入（241 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,25 +71,26 @@
 | 2 | `api.clawhud.com` | $0.11 / $0.44 | Nvidia | 0.1 | o4-mini |
 | 3 | `api.socode.cc` | $0.11 / $0.44 | GPT[Main] | 0.1 | o4-mini |
 | 4 | `test-sub2.sjapi.top` | $0.165 / $0.66 | plus | 0.15 | o4-mini |
-| 5 | `aixhub.shop` | $0.187 / $0.748 | Codex 混合池子 | 0.17 | o4-mini |
-| 6 | `saletoken.org` | $0.22 / $0.88 | CODEX-pro | 0.2 | o4-mini |
-| 7 | `sub2api.hyl2api.com` | $0.22 / $0.88 | GPT | 0.2 | o4-mini |
-| 8 | `new.984275579.xyz` | $0.253 / $1.012 | Codex-官KEY | 0.23 | o4-mini |
-| 9 | `api.geniuscoder.net` | $0.275 / $1.1 | gpt优惠 | 0.25 | o4-mini |
-| 10 | `supersubscribe689.com` | $0.55 / $2.2 | chatgpt美区版 | 0.5 | o4-mini |
-| 11 | `api.zhimigy.cn` | $0.77 / $3.08 | pro | 0.7 | o4-mini |
-| 12 | `momoai.asia` | $0.88 / $3.52 | codex余额分组 | 0.8 | o4-mini |
-| 13 | `api.yescale.io` | $1.1 / $4.4 | starter | 1 | o4-mini |
-| 14 | `api.zhiyikeji.cn` | $1.1 / $4.4 | default | 1 | o4-mini |
-| 15 | `lobe.zen-ai.top` | $1.1 / $4.4 | momo | 1 | o4-mini |
-| 16 | `xclaude.cn` | $1.1 / $4.4 | 按量计费-OpenAI | 1 | o4-mini |
-| 17 | `fugui.im` | $1.54 / $6.16 | 【官渠】AZ-GPT-满血官渠 | 1.4 | o4-mini |
-| 18 | `cccode.pro` | $1.87 / $7.48 | azgpt | 1.7 | o4-mini |
-| 19 | `relaybases.com` | $2.2 / $8.8 | azure-gpt (AZ) | 2 | o4-mini |
-| 20 | `api.akko.space` | $2.75 / $11 | Codex Azure (AZ) | 2.5 | o4-mini |
-| 21 | `ai.lazymo.qzz.io` | $2.97 / $11.88 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | o4-mini |
-| 22 | `vip.zen-ai.top` | $3.3 / $13.2 | default | 3 | o4-mini |
-| 23 | `sub.hongyun.chat` | $8.25 / $33 | gpt | 7.5 | o4-mini |
-| 24 | `liangjiewis.com` | $52.25 / $209 | default | 1 | o4-mini |
+| 5 | `zxj1api.com` | $0.165 / $0.66 | GPT不降智0.15 | 0.15 | o4-mini |
+| 6 | `aixhub.shop` | $0.187 / $0.748 | Codex 混合池子 | 0.17 | o4-mini |
+| 7 | `saletoken.org` | $0.22 / $0.88 | CODEX-pro | 0.2 | o4-mini |
+| 8 | `sub2api.hyl2api.com` | $0.22 / $0.88 | GPT | 0.2 | o4-mini |
+| 9 | `new.984275579.xyz` | $0.253 / $1.012 | Codex-官KEY | 0.23 | o4-mini |
+| 10 | `api.geniuscoder.net` | $0.275 / $1.1 | gpt优惠 | 0.25 | o4-mini |
+| 11 | `supersubscribe689.com` | $0.55 / $2.2 | chatgpt美区版 | 0.5 | o4-mini |
+| 12 | `api.zhimigy.cn` | $0.77 / $3.08 | pro | 0.7 | o4-mini |
+| 13 | `momoai.asia` | $0.88 / $3.52 | codex余额分组 | 0.8 | o4-mini |
+| 14 | `api.yescale.io` | $1.1 / $4.4 | starter | 1 | o4-mini |
+| 15 | `api.zhiyikeji.cn` | $1.1 / $4.4 | default | 1 | o4-mini |
+| 16 | `lobe.zen-ai.top` | $1.1 / $4.4 | momo | 1 | o4-mini |
+| 17 | `xclaude.cn` | $1.1 / $4.4 | 按量计费-OpenAI | 1 | o4-mini |
+| 18 | `fugui.im` | $1.54 / $6.16 | 【官渠】AZ-GPT-满血官渠 | 1.4 | o4-mini |
+| 19 | `cccode.pro` | $1.87 / $7.48 | azgpt | 1.7 | o4-mini |
+| 20 | `relaybases.com` | $2.2 / $8.8 | azure-gpt (AZ) | 2 | o4-mini |
+| 21 | `api.akko.space` | $2.75 / $11 | Codex Azure (AZ) | 2.5 | o4-mini |
+| 22 | `ai.lazymo.qzz.io` | $2.97 / $11.88 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | o4-mini |
+| 23 | `vip.zen-ai.top` | $3.3 / $13.2 | default | 3 | o4-mini |
+| 24 | `sub.hongyun.chat` | $8.25 / $33 | gpt | 7.5 | o4-mini |
+| 25 | `liangjiewis.com` | $52.25 / $209 | default | 1 | o4-mini |
 
 > 87 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

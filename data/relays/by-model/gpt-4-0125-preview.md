@@ -1,6 +1,6 @@
 # gpt-4-0125-preview
 
-> 133 站提供 · 正常价 114 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥15.5**/1M 输入（90 站公开充值价） · 推算，未对账
+> 134 站提供 · 正常价 115 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥15.5**/1M 输入（90 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,25 +71,26 @@
 | 2 | `api.clawhud.com` | $1 / $3 | Nvidia | 0.1 | gpt-4-0125-preview |
 | 3 | `api.socode.cc` | $1 / $3 | GPT[Main] | 0.1 | gpt-4-0125-preview |
 | 4 | `test-sub2.sjapi.top` | $1.5 / $4.5 | plus | 0.15 | gpt-4-0125-preview |
-| 5 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-0125-preview |
-| 6 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-0125-preview |
-| 7 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-0125-preview |
-| 8 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-0125-preview |
-| 9 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-0125-preview |
-| 10 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-0125-preview |
-| 11 | `api.gpt666claude.top` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 12 | `api.token173.net` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 13 | `api.vectorengine.ai` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 14 | `api.zhiyikeji.cn` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 15 | `api.zhongzhuan.vip` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 16 | `happyapi.org` | $10 / $20 | vip | 1 | gpt-4-0125-preview |
-| 17 | `juhe.34ku.com` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 18 | `one.chatshare.one` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 19 | `ruishiglobal.com` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 20 | `yuli.host` | $10 / $20 | default | 1 | gpt-4-0125-preview |
-| 21 | `momoai.asia` | $24 / $48 | codex余额分组 | 0.8 | gpt-4-0125-preview |
-| 22 | `vip.zen-ai.top` | $30 / $60 | default | 3 | gpt-4-0125-preview |
-| 23 | `api.akko.space` | $75 / $150 | Codex Azure (AZ) | 2.5 | gpt-4-0125-preview |
-| 24 | `sub.hongyun.chat` | $75 / $225 | gpt | 7.5 | gpt-4-0125-preview |
+| 5 | `zxj1api.com` | $1.5 / $4.5 | GPT不降智0.15 | 0.15 | gpt-4-0125-preview |
+| 6 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-0125-preview |
+| 7 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-0125-preview |
+| 8 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-0125-preview |
+| 9 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-0125-preview |
+| 10 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-0125-preview |
+| 11 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-0125-preview |
+| 12 | `api.gpt666claude.top` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 13 | `api.token173.net` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 14 | `api.vectorengine.ai` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 15 | `api.zhiyikeji.cn` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 16 | `api.zhongzhuan.vip` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 17 | `happyapi.org` | $10 / $20 | vip | 1 | gpt-4-0125-preview |
+| 18 | `juhe.34ku.com` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 19 | `one.chatshare.one` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 20 | `ruishiglobal.com` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 21 | `yuli.host` | $10 / $20 | default | 1 | gpt-4-0125-preview |
+| 22 | `momoai.asia` | $24 / $48 | codex余额分组 | 0.8 | gpt-4-0125-preview |
+| 23 | `vip.zen-ai.top` | $30 / $60 | default | 3 | gpt-4-0125-preview |
+| 24 | `api.akko.space` | $75 / $150 | Codex Azure (AZ) | 2.5 | gpt-4-0125-preview |
+| 25 | `sub.hongyun.chat` | $75 / $225 | gpt | 7.5 | gpt-4-0125-preview |
 
 > 19 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

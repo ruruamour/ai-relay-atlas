@@ -1,6 +1,6 @@
 # gpt-4.1-nano
 
-> 390 站提供 · 正常价 300 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.18**/1M 输入（273 站公开充值价） · 推算，未对账
+> 391 站提供 · 正常价 301 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.18**/1M 输入（273 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,28 +71,29 @@
 | 2 | `api.clawhud.com` | $0.01 / $0.04 | Nvidia | 0.1 | gpt-4.1-nano |
 | 3 | `api.socode.cc` | $0.01 / $0.04 | GPT[Main] | 0.1 | gpt-4.1-nano |
 | 4 | `test-sub2.sjapi.top` | $0.015 / $0.06 | plus | 0.15 | gpt-4.1-nano |
-| 5 | `aixhub.shop` | $0.017 / $0.068 | Codex 混合池子 | 0.17 | gpt-4.1-nano |
-| 6 | `saletoken.org` | $0.02 / $0.08 | CODEX-pro | 0.2 | gpt-4.1-nano |
-| 7 | `sub2api.hyl2api.com` | $0.02 / $0.08 | GPT | 0.2 | gpt-4.1-nano |
-| 8 | `new.984275579.xyz` | $0.023 / $0.092 | Codex-官KEY | 0.23 | gpt-4.1-nano |
-| 9 | `api.geniuscoder.net` | $0.025 / $0.1 | gpt优惠 | 0.25 | gpt-4.1-nano |
-| 10 | `supersubscribe689.com` | $0.05 / $0.2 | chatgpt美区版 | 0.5 | gpt-4.1-nano |
-| 11 | `api.hy88.my` | $0.06 / $0.24 | gpt_high | 0.6 | gpt-4.1-nano |
-| 12 | `api.zhimigy.cn` | $0.07 / $0.28 | pro | 0.7 | gpt-4.1-nano |
-| 13 | `momoai.asia` | $0.08 / $0.32 | codex余额分组 | 0.8 | gpt-4.1-nano |
-| 14 | `api.yescale.io` | $0.1 / $0.4 | starter | 1 | gpt-4.1-nano |
-| 15 | `api.zhiyikeji.cn` | $0.1 / $0.4 | default | 1 | gpt-4.1-nano |
-| 16 | `lobe.zen-ai.top` | $0.1 / $0.4 | momo | 1 | gpt-4.1-nano |
-| 17 | `fugui.im` | $0.14 / $0.56 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4.1-nano |
-| 18 | `cccode.pro` | $0.17 / $0.68 | azgpt | 1.7 | gpt-4.1-nano |
-| 19 | `8888.name` | $0.2 / $0.8 | GPT—Azure (AZ) | 2 | gpt-4.1-nano |
-| 20 | `api.akko.space` | $0.25 / $1 | Codex Azure (AZ) | 2.5 | gpt-4.1-nano |
-| 21 | `ai.lazymo.qzz.io` | $0.27 / $1.08 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4.1-nano |
-| 22 | `vip.zen-ai.top` | $0.3 / $1.2 | default | 3 | gpt-4.1-nano |
-| 23 | `api.hyhawang.com` | $0.32 / $1.28 | GPT offical | 3.2 | gpt-4.1-nano |
-| 24 | `www.qianweikeji.fun` | $0.32 / $1.28 | GPT offical | 3.2 | gpt-4.1-nano |
-| 25 | `relaybases.com` | $0.7 / $1.4 | openai-official (官转) | 7 | gpt-4.1-nano |
-| 26 | `sub.hongyun.chat` | $0.75 / $3 | gpt | 7.5 | gpt-4.1-nano |
-| 27 | `liangjiewis.com` | $56.25 / $225 | default | 1 | gpt-4.1-nano |
+| 5 | `zxj1api.com` | $0.015 / $0.06 | GPT不降智0.15 | 0.15 | gpt-4.1-nano |
+| 6 | `aixhub.shop` | $0.017 / $0.068 | Codex 混合池子 | 0.17 | gpt-4.1-nano |
+| 7 | `saletoken.org` | $0.02 / $0.08 | CODEX-pro | 0.2 | gpt-4.1-nano |
+| 8 | `sub2api.hyl2api.com` | $0.02 / $0.08 | GPT | 0.2 | gpt-4.1-nano |
+| 9 | `new.984275579.xyz` | $0.023 / $0.092 | Codex-官KEY | 0.23 | gpt-4.1-nano |
+| 10 | `api.geniuscoder.net` | $0.025 / $0.1 | gpt优惠 | 0.25 | gpt-4.1-nano |
+| 11 | `supersubscribe689.com` | $0.05 / $0.2 | chatgpt美区版 | 0.5 | gpt-4.1-nano |
+| 12 | `api.hy88.my` | $0.06 / $0.24 | gpt_high | 0.6 | gpt-4.1-nano |
+| 13 | `api.zhimigy.cn` | $0.07 / $0.28 | pro | 0.7 | gpt-4.1-nano |
+| 14 | `momoai.asia` | $0.08 / $0.32 | codex余额分组 | 0.8 | gpt-4.1-nano |
+| 15 | `api.yescale.io` | $0.1 / $0.4 | starter | 1 | gpt-4.1-nano |
+| 16 | `api.zhiyikeji.cn` | $0.1 / $0.4 | default | 1 | gpt-4.1-nano |
+| 17 | `lobe.zen-ai.top` | $0.1 / $0.4 | momo | 1 | gpt-4.1-nano |
+| 18 | `fugui.im` | $0.14 / $0.56 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4.1-nano |
+| 19 | `cccode.pro` | $0.17 / $0.68 | azgpt | 1.7 | gpt-4.1-nano |
+| 20 | `8888.name` | $0.2 / $0.8 | GPT—Azure (AZ) | 2 | gpt-4.1-nano |
+| 21 | `api.akko.space` | $0.25 / $1 | Codex Azure (AZ) | 2.5 | gpt-4.1-nano |
+| 22 | `ai.lazymo.qzz.io` | $0.27 / $1.08 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4.1-nano |
+| 23 | `vip.zen-ai.top` | $0.3 / $1.2 | default | 3 | gpt-4.1-nano |
+| 24 | `api.hyhawang.com` | $0.32 / $1.28 | GPT offical | 3.2 | gpt-4.1-nano |
+| 25 | `www.qianweikeji.fun` | $0.32 / $1.28 | GPT offical | 3.2 | gpt-4.1-nano |
+| 26 | `relaybases.com` | $0.7 / $1.4 | openai-official (官转) | 7 | gpt-4.1-nano |
+| 27 | `sub.hongyun.chat` | $0.75 / $3 | gpt | 7.5 | gpt-4.1-nano |
+| 28 | `liangjiewis.com` | $56.25 / $225 | default | 1 | gpt-4.1-nano |
 
 > 90 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # minimax-m2.7-highspeed
 
-> 211 站提供 · 正常价 139 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（100 站公开充值价） · 推算，未对账
+> 212 站提供 · 正常价 140 站 · 名义中位价 **$0.96**/1M 输入 · 实付中位价 **¥2.1**/1M 输入（100 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,43 +68,44 @@
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `nb.deepsb.com` | $0.06 / $0.24 | 一折国模大杂烩 | 0.1 | MiniMax-M2.7-highspeed |
-| 2 | `2api.app` | $0.078 / $0.312 | 国模按量分组（0.13稳定组） | 0.13 | MiniMax-M2.7-highspeed |
-| 3 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m2.7-highspeed |
-| 4 | `wahaapi.top` | $0.24 / $0.96 | 国模-自营 | 0.12 | MiniMax-M2.7-highspeed |
-| 5 | `loveapi.top` | $0.3 / $1.2 | 国模0.5x | 0.5 | MiniMax-M2.7-highspeed |
-| 6 | `flashcoding.ai` | $0.336 / $1.344 | 国产低价-均价0.1x | 1 | MiniMax-M2.7-highspeed |
-| 7 | `tokenkey.vip` | $0.336 / $1.344 | 【国模大全分组】 | 1 | minimax-m2.7-highspeed |
-| 8 | `pureai.ink` | $0.4 / $1 | A-国产模型-量-国家超算平台 | 0.4 | MiniMax-M2.7-highspeed |
-| 9 | `api.247kan.com` | $0.42 / $1.68 | 国模按量分组（0.1稳定组）全天稳定 | 0.1 | MiniMax-M2.7-highspeed |
-| 10 | `llm.twinight.co` | $0.42 / $1.68 | 国产模型 · 0.10x 稳定 | 0.1 | MiniMax-M2.7-highspeed |
-| 11 | `okmcode.com` | $0.42 / $1.68 | 国模cc兼容 | 0.2 | MiniMax-M2.7-highspeed |
-| 12 | `api.hy88.my` | $0.4944 / $1.9776 | minimax | 0.8 | MiniMax-M2.7-highspeed |
-| 13 | `redapi.vip` | $0.504 / $2.016 | 国模按量分组 | 0.12 | MiniMax-M2.7-highspeed |
-| 14 | `hetune.top` | $0.546 / $2.184 | 国模统一分组 | 1 | MiniMax-M2.7-highspeed |
-| 15 | `88.scxai.top` | $0.63 / $2.52 | 创世の鑫元 | 0.15 | MiniMax-M2.7-highspeed |
-| 16 | `hahacode.com` | $0.63 / $2.52 | Minimax | 0.15 | minimax-m2.7-highspeed |
-| 17 | `sub.flashcode.cc` | $0.63 / $2.52 | MiniMax 官转 | 0.15 | MiniMax-M2.7-highspeed |
-| 18 | `zhiyuanapis.top` | $0.63 / $2.52 | 国内模型 | 0.15 | MiniMax-M2.7-highspeed |
-| 19 | `api.nornless.com` | $0.7225 / $2.86167 | 国产模型 按量 | 1 | MiniMax-M2.7-highspeed |
-| 20 | `sub.skypoem.top` | $0.756 / $3.024 | qwen-自部署 | 0.18 | MiniMax-M2.7-highspeed |
-| 21 | `8888.name` | $0.84 / $3.36 | 国模 | 1 | MiniMax-M2.7-highspeed |
-| 22 | `api.8888.name` | $0.84 / $3.36 | 国模 | 1 | MiniMax-M2.7-highspeed |
-| 23 | `api.relaylink.cloud` | $0.84 / $3.36 | 国模分组 | 0.2 | MiniMax-M2.7-highspeed |
-| 24 | `nuoapi.net` | $0.84 / $3.36 | 国模 (Chinese LLMs) | 0.2 | MiniMax-M2.7-highspeed |
-| 25 | `tokai.cc` | $0.84 / $3.36 | 国模 | 0.2 | MiniMax-M2.7-highspeed |
-| 26 | `xindu.xyz` | $0.84 / $3.36 | 国模全系列 | 0.2 | MiniMax-M2.7-highspeed |
-| 27 | `api.boluomiapi.cc` | $1.05 / $4.2 | Z04-其他国模 | 0.25 | MiniMax-M2.7-highspeed |
-| 28 | `rivora.cc` | $1.08 / $4.32 | default | 1.8 | MiniMax-M2.7-highspeed |
-| 29 | `codexauv.com` | $1.386 / $5.544 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | MiniMax-M2.7-highspeed |
-| 30 | `goforai.top` | $1.68 / $6.72 | Kimi K3 | 0.4 | MiniMax-M2.7-highspeed |
-| 31 | `www.likeai520.cc` | $1.68 / $6.72 | 国模分组 | 0.4 | MiniMax-M2.7-highspeed |
-| 32 | `api.mytokenland.com` | $2 / $10 | default | 1 | MiniMax-M2.7-highspeed |
-| 33 | `ent.mmkg.cloud` | $2.1 / $8.4 | MiniMax | 1 | minimax-m2.7-highspeed |
-| 34 | `openclawroot.com` | $2.33 / $10.22 | default | 1 | MiniMax-M2.7-highspeed |
-| 35 | `api.bestai.chat` | $2.52 / $10.08 | 国产模型（Anthropic协议） | 0.6 | MiniMax-M2.7-highspeed |
-| 36 | `api.lmuai.ai` | $3.15 / $12.6 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.7-highspeed |
-| 37 | `api.apikl.ai` | $3.36 / $13.44 | MiniMax | 0.8 | MiniMax-M2.7-highspeed |
-| 38 | `apiai.fun` | $3.36 / $13.44 | MiniMax | 0.8 | MiniMax-M2.7-highspeed |
-| 39 | `fanapi.cbbmax.com` | $8.61 / $34.44 | 国模合集-自部署 | 2.05 | MiniMax-M2.7-highspeed |
+| 2 | `niceai.dev` | $0.072 / $0.288 | 国模【99缓存分组】 | 0.12 | minimax-m2.7-highspeed |
+| 3 | `2api.app` | $0.078 / $0.312 | 国模按量分组（0.13稳定组） | 0.13 | MiniMax-M2.7-highspeed |
+| 4 | `api.coderplan.ai` | $0.24 / $0.96 | open | 0.8 | minimax-m2.7-highspeed |
+| 5 | `wahaapi.top` | $0.24 / $0.96 | 国模-自营 | 0.12 | MiniMax-M2.7-highspeed |
+| 6 | `loveapi.top` | $0.3 / $1.2 | 国模0.5x | 0.5 | MiniMax-M2.7-highspeed |
+| 7 | `flashcoding.ai` | $0.336 / $1.344 | 国产低价-均价0.1x | 1 | MiniMax-M2.7-highspeed |
+| 8 | `tokenkey.vip` | $0.336 / $1.344 | 【国模大全分组】 | 1 | minimax-m2.7-highspeed |
+| 9 | `pureai.ink` | $0.4 / $1 | A-国产模型-量-国家超算平台 | 0.4 | MiniMax-M2.7-highspeed |
+| 10 | `api.247kan.com` | $0.42 / $1.68 | 国模按量分组（0.1稳定组）全天稳定 | 0.1 | MiniMax-M2.7-highspeed |
+| 11 | `llm.twinight.co` | $0.42 / $1.68 | 国产模型 · 0.10x 稳定 | 0.1 | MiniMax-M2.7-highspeed |
+| 12 | `okmcode.com` | $0.42 / $1.68 | 国模cc兼容 | 0.2 | MiniMax-M2.7-highspeed |
+| 13 | `api.hy88.my` | $0.4944 / $1.9776 | minimax | 0.8 | MiniMax-M2.7-highspeed |
+| 14 | `redapi.vip` | $0.504 / $2.016 | 国模按量分组 | 0.12 | MiniMax-M2.7-highspeed |
+| 15 | `hetune.top` | $0.546 / $2.184 | 国模统一分组 | 1 | MiniMax-M2.7-highspeed |
+| 16 | `88.scxai.top` | $0.63 / $2.52 | 创世の鑫元 | 0.15 | MiniMax-M2.7-highspeed |
+| 17 | `hahacode.com` | $0.63 / $2.52 | Minimax | 0.15 | minimax-m2.7-highspeed |
+| 18 | `sub.flashcode.cc` | $0.63 / $2.52 | MiniMax 官转 | 0.15 | MiniMax-M2.7-highspeed |
+| 19 | `zhiyuanapis.top` | $0.63 / $2.52 | 国内模型 | 0.15 | MiniMax-M2.7-highspeed |
+| 20 | `api.nornless.com` | $0.7225 / $2.86167 | 国产模型 按量 | 1 | MiniMax-M2.7-highspeed |
+| 21 | `sub.skypoem.top` | $0.756 / $3.024 | qwen-自部署 | 0.18 | MiniMax-M2.7-highspeed |
+| 22 | `8888.name` | $0.84 / $3.36 | 国模 | 1 | MiniMax-M2.7-highspeed |
+| 23 | `api.8888.name` | $0.84 / $3.36 | 国模 | 1 | MiniMax-M2.7-highspeed |
+| 24 | `api.relaylink.cloud` | $0.84 / $3.36 | 国模分组 | 0.2 | MiniMax-M2.7-highspeed |
+| 25 | `nuoapi.net` | $0.84 / $3.36 | 国模 (Chinese LLMs) | 0.2 | MiniMax-M2.7-highspeed |
+| 26 | `tokai.cc` | $0.84 / $3.36 | 国模 | 0.2 | MiniMax-M2.7-highspeed |
+| 27 | `xindu.xyz` | $0.84 / $3.36 | 国模全系列 | 0.2 | MiniMax-M2.7-highspeed |
+| 28 | `api.boluomiapi.cc` | $1.05 / $4.2 | Z04-其他国模 | 0.25 | MiniMax-M2.7-highspeed |
+| 29 | `rivora.cc` | $1.08 / $4.32 | default | 1.8 | MiniMax-M2.7-highspeed |
+| 30 | `codexauv.com` | $1.386 / $5.544 | 阿里渠道-国模满血聚合【严禁破甲】 | 0.33 | MiniMax-M2.7-highspeed |
+| 31 | `goforai.top` | $1.68 / $6.72 | Kimi K3 | 0.4 | MiniMax-M2.7-highspeed |
+| 32 | `www.likeai520.cc` | $1.68 / $6.72 | 国模分组 | 0.4 | MiniMax-M2.7-highspeed |
+| 33 | `api.mytokenland.com` | $2 / $10 | default | 1 | MiniMax-M2.7-highspeed |
+| 34 | `ent.mmkg.cloud` | $2.1 / $8.4 | MiniMax | 1 | minimax-m2.7-highspeed |
+| 35 | `openclawroot.com` | $2.33 / $10.22 | default | 1 | MiniMax-M2.7-highspeed |
+| 36 | `api.bestai.chat` | $2.52 / $10.08 | 国产模型（Anthropic协议） | 0.6 | MiniMax-M2.7-highspeed |
+| 37 | `api.lmuai.ai` | $3.15 / $12.6 | MiniMax(Anthropic协议) | 0.75 | MiniMax-M2.7-highspeed |
+| 38 | `api.apikl.ai` | $3.36 / $13.44 | MiniMax | 0.8 | MiniMax-M2.7-highspeed |
+| 39 | `apiai.fun` | $3.36 / $13.44 | MiniMax | 0.8 | MiniMax-M2.7-highspeed |
+| 40 | `fanapi.cbbmax.com` | $8.61 / $34.44 | 国模合集-自部署 | 2.05 | MiniMax-M2.7-highspeed |
 
 > 72 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

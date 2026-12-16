@@ -1,6 +1,6 @@
 # claude-sonnet-5-5
 
-> 1734 站提供 · 正常价 1049 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2**/1M 输入（754 站公开充值价） · 推算，未对账
+> 1739 站提供 · 正常价 1053 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2**/1M 输入（754 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -109,15 +109,15 @@
 | 40 | `api.ofapp.cn` | $0.24 / $1.2 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-sonnet-5-5 |
 | 41 | `api.relaylink.cloud` | $0.24 / $1.2 | claude kiro组 (逆向) | 0.12 | claude-sonnet-5-5 |
 | 42 | `api.tmiaow.cn` | $0.24 / $1.2 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-sonnet-5-5 |
-| 43 | `foxbeeai.com` | $0.24 / $1.2 | Claude Kiro (逆向) | 0.12 | claude-sonnet-5-5 |
-| 44 | `halion.asia` | $0.24 / $1.2 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-sonnet-5-5 |
-| 45 | `riyuexy.cc` | $0.24 / $1.2 | Kiro 012 (逆向) | 0.12 | claude-sonnet-5-5 |
-| 46 | `subapi.ishuhang.top` | $0.24 / $1.2 | kiro (逆向) | 0.12 | claude-sonnet-5-5 |
-| 47 | `worldcodes.online` | $0.24 / $1.2 | Claude · Kiro · Bug Power (逆向) | 0.12 | claude-sonnet-5-5 |
-| 48 | `all-api.ccode.dev` | $0.26 / $1.3 | Claude-Lite | 0.13 | claude-sonnet-5-5 |
-| 49 | `api.aiportx.com` | $0.26 / $1.3 | Claude-稳定 | 0.13 | claude-sonnet-5-5 |
-| 50 | `fugui.im` | $0.26 / $1.3 | 【LV】Claude Kiro 专业稳定 (逆向) | 0.13 | claude-sonnet-5-5 |
+| 43 | `chaselux.com` | $0.24 / $1.2 | Claude-Kiro丨0.12x (逆向) | 0.12 | claude-sonnet-5-5 |
+| 44 | `foxbeeai.com` | $0.24 / $1.2 | Claude Kiro (逆向) | 0.12 | claude-sonnet-5-5 |
+| 45 | `halion.asia` | $0.24 / $1.2 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-sonnet-5-5 |
+| 46 | `riyuexy.cc` | $0.24 / $1.2 | Kiro 012 (逆向) | 0.12 | claude-sonnet-5-5 |
+| 47 | `subapi.ishuhang.top` | $0.24 / $1.2 | kiro (逆向) | 0.12 | claude-sonnet-5-5 |
+| 48 | `worldcodes.online` | $0.24 / $1.2 | Claude · Kiro · Bug Power (逆向) | 0.12 | claude-sonnet-5-5 |
+| 49 | `all-api.ccode.dev` | $0.26 / $1.3 | Claude-Lite | 0.13 | claude-sonnet-5-5 |
+| 50 | `api.aiportx.com` | $0.26 / $1.3 | Claude-稳定 | 0.13 | claude-sonnet-5-5 |
 
-> 另有 245 站未列出。
+> 另有 249 站未列出。
 
-> 685 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 686 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

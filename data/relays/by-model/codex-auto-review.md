@@ -1,6 +1,6 @@
 # codex-auto-review
 
-> 1191 站提供 · 正常价 684 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（531 站公开充值价） · 推算，未对账
+> 1193 站提供 · 正常价 685 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（531 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -84,40 +84,40 @@
 | 15 | `test-sub2.sjapi.top` | $0.03 / $0.18 | plus | 0.15 | codex-auto-review |
 | 16 | `weilai.chat` | $0.03 / $0.18 | ChatGPT-PRO | 0.15 | codex-auto-review |
 | 17 | `www.likeai520.cc` | $0.03 / $0.18 | GPT | 0.15 | codex-auto-review |
-| 18 | `ai.bayunzi.shop` | $0.032 / $0.192 | ChatGPT-UltraFast【官方急速】 (官转) | 0.16 | codex-auto-review |
-| 19 | `ai.mzlone.top` | $0.032 / $0.192 | Codex - Pro | 0.16 | codex-auto-review |
-| 20 | `llmp.cc` | $0.032 / $0.192 | gpt pro号池 不降智 0.16 | 0.16 | codex-auto-review |
-| 21 | `api.www-cx-api.cn.mt` | $0.034 / $0.204 | pro混池 0.17 | 0.17 | codex-auto-review |
-| 22 | `77api.top` | $0.036 / $0.216 | ChatGpt-满血【高并发-不降智】 | 0.18 | codex-auto-review |
-| 23 | `api.tmiaow.cn` | $0.036 / $0.216 | ChatGpt-满血【高并发-不降智】 | 0.18 | codex-auto-review |
-| 24 | `supersubscribe689.com` | $0.036 / $0.216 | Plus Discount Group Plus 优惠分组 | 0.18 | codex-auto-review |
-| 25 | `wandefu.ai` | $0.036 / $0.216 | Codex | 0.18 | codex-auto-review |
-| 26 | `aodo.ai` | $0.04 / $0.24 | GPT Pro | 0.2 | codex-auto-review |
-| 27 | `chat.aiprox.net` | $0.04 / $0.24 | GPT-PRO号池（非焚诀) | 0.2 | codex-auto-review |
-| 28 | `ebondai.com` | $0.04 / $0.24 | GPT Pro | 0.2 | codex-auto-review |
-| 29 | `sub2api.hyl2api.com` | $0.04 / $0.24 | GPT | 0.2 | codex-auto-review |
-| 30 | `sub2api.simplaj.top` | $0.04 / $0.24 | GPT 纯血 Pro 余额分组 | 0.2 | codex-auto-review |
-| 31 | `tf.91token.com` | $0.04 / $0.24 | GPT-PLUS | 0.2 | codex-auto-review |
-| 32 | `vibeloop.cc` | $0.04 / $0.24 | ChatGPT-Pro 主力分组 | 0.2 | codex-auto-review |
-| 33 | `xindu.xyz` | $0.04 / $0.24 | GPT-pro（自动踢降智号，高智商） | 0.2 | Codex Auto Review |
-| 34 | `cuicuimianhua.top` | $0.042 / $0.252 | GPT-Pro | 0.21 | Codex Auto Review |
-| 35 | `spacetimeai.cc` | $0.048 / $0.288 | Codex Pro | 0.24 | codex-auto-review |
-| 36 | `aipixapi.art` | $0.05 / $0.3 | luna 可蒸馏 | 0.25 | codex-auto-review |
-| 37 | `ai.lazymo.qzz.io` | $0.06 / $0.36 | 【GPT 官key】渠道key-禁破限、违规，发现封停且不退款 | 0.3 | codex-auto-review |
-| 38 | `cfjwlpro.com` | $0.06 / $0.36 | openai | 0.3 | codex-auto-review |
-| 39 | `kekeshop.top` | $0.06 / $0.36 | GPT 不降智池 | 0.3 | codex-auto-review |
-| 40 | `lianjieai.top` | $0.06 / $0.36 | ChatGPT Plus（性价比） | 0.3 | codex-auto-review |
-| 41 | `worldcodes.online` | $0.06 / $0.36 | Codex 企业对接 (官转) | 0.3 | codex-auto-review |
-| 42 | `www.ccgpai.com` | $0.06 / $0.36 | Codex-自营 | 0.3 | codex-auto-review |
-| 43 | `hrouter.net` | $0.064 / $0.384 | GPT Pro | 0.32 | codex-auto-review |
-| 44 | `api.jiangxinmao.com` | $0.07 / $0.42 | 稳定 企业级 GPT Pro号池 智能调度----推理极强！ | 0.35 | codex-auto-review |
-| 45 | `www.lingqiaotech.com` | $0.07 / $0.42 | [Openai] Codex | 0.35 | codex-auto-review |
-| 46 | `api-hub.asia` | $0.08 / $0.48 | 004不降智 | 0.04 | codex-auto-review |
-| 47 | `api.hpeak.net` | $0.08 / $0.48 | GPT - Cyber | 0.4 | codex-auto-review |
-| 48 | `api.keytunnels.com` | $0.08 / $0.48 | 【企业级】GPTPro-004-鹈鹕糖果 (官转) | 0.4 | codex-auto-review |
-| 49 | `cc2.cx` | $0.08 / $0.48 | 优化极速通道 | 0.4 | codex-auto-review |
-| 50 | `chain888.vip` | $0.08 / $0.48 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | codex-auto-review |
+| 18 | `zxj1api.com` | $0.03 / $0.18 | GPT不降智0.15 | 0.15 | codex-auto-review |
+| 19 | `ai.bayunzi.shop` | $0.032 / $0.192 | ChatGPT-UltraFast【官方急速】 (官转) | 0.16 | codex-auto-review |
+| 20 | `ai.mzlone.top` | $0.032 / $0.192 | Codex - Pro | 0.16 | codex-auto-review |
+| 21 | `llmp.cc` | $0.032 / $0.192 | gpt pro号池 不降智 0.16 | 0.16 | codex-auto-review |
+| 22 | `api.www-cx-api.cn.mt` | $0.034 / $0.204 | pro混池 0.17 | 0.17 | codex-auto-review |
+| 23 | `77api.top` | $0.036 / $0.216 | ChatGpt-满血【高并发-不降智】 | 0.18 | codex-auto-review |
+| 24 | `api.tmiaow.cn` | $0.036 / $0.216 | ChatGpt-满血【高并发-不降智】 | 0.18 | codex-auto-review |
+| 25 | `supersubscribe689.com` | $0.036 / $0.216 | Plus Discount Group Plus 优惠分组 | 0.18 | codex-auto-review |
+| 26 | `wandefu.ai` | $0.036 / $0.216 | Codex | 0.18 | codex-auto-review |
+| 27 | `aodo.ai` | $0.04 / $0.24 | GPT Pro | 0.2 | codex-auto-review |
+| 28 | `chat.aiprox.net` | $0.04 / $0.24 | GPT-PRO号池（非焚诀) | 0.2 | codex-auto-review |
+| 29 | `ebondai.com` | $0.04 / $0.24 | GPT Pro | 0.2 | codex-auto-review |
+| 30 | `sub2api.hyl2api.com` | $0.04 / $0.24 | GPT | 0.2 | codex-auto-review |
+| 31 | `sub2api.simplaj.top` | $0.04 / $0.24 | GPT 纯血 Pro 余额分组 | 0.2 | codex-auto-review |
+| 32 | `tf.91token.com` | $0.04 / $0.24 | GPT-PLUS | 0.2 | codex-auto-review |
+| 33 | `vibeloop.cc` | $0.04 / $0.24 | ChatGPT-Pro 主力分组 | 0.2 | codex-auto-review |
+| 34 | `xindu.xyz` | $0.04 / $0.24 | GPT-pro（自动踢降智号，高智商） | 0.2 | Codex Auto Review |
+| 35 | `cuicuimianhua.top` | $0.042 / $0.252 | GPT-Pro | 0.21 | Codex Auto Review |
+| 36 | `spacetimeai.cc` | $0.048 / $0.288 | Codex Pro | 0.24 | codex-auto-review |
+| 37 | `aipixapi.art` | $0.05 / $0.3 | luna 可蒸馏 | 0.25 | codex-auto-review |
+| 38 | `ai.lazymo.qzz.io` | $0.06 / $0.36 | 【GPT 官key】渠道key-禁破限、违规，发现封停且不退款 | 0.3 | codex-auto-review |
+| 39 | `cfjwlpro.com` | $0.06 / $0.36 | openai | 0.3 | codex-auto-review |
+| 40 | `kekeshop.top` | $0.06 / $0.36 | GPT 不降智池 | 0.3 | codex-auto-review |
+| 41 | `lianjieai.top` | $0.06 / $0.36 | ChatGPT Plus（性价比） | 0.3 | codex-auto-review |
+| 42 | `worldcodes.online` | $0.06 / $0.36 | Codex 企业对接 (官转) | 0.3 | codex-auto-review |
+| 43 | `www.ccgpai.com` | $0.06 / $0.36 | Codex-自营 | 0.3 | codex-auto-review |
+| 44 | `hrouter.net` | $0.064 / $0.384 | GPT Pro | 0.32 | codex-auto-review |
+| 45 | `api.jiangxinmao.com` | $0.07 / $0.42 | 稳定 企业级 GPT Pro号池 智能调度----推理极强！ | 0.35 | codex-auto-review |
+| 46 | `www.lingqiaotech.com` | $0.07 / $0.42 | [Openai] Codex | 0.35 | codex-auto-review |
+| 47 | `api-hub.asia` | $0.08 / $0.48 | 004不降智 | 0.04 | codex-auto-review |
+| 48 | `api.hpeak.net` | $0.08 / $0.48 | GPT - Cyber | 0.4 | codex-auto-review |
+| 49 | `api.keytunnels.com` | $0.08 / $0.48 | 【企业级】GPTPro-004-鹈鹕糖果 (官转) | 0.4 | codex-auto-review |
+| 50 | `cc2.cx` | $0.08 / $0.48 | 优化极速通道 | 0.4 | codex-auto-review |
 
-> 另有 103 站未列出。
+> 另有 104 站未列出。
 
-> 507 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 508 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

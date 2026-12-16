@@ -1,6 +1,6 @@
 # claude-haiku-5-5
 
-> 1320 站提供 · 正常价 621 站 · 名义中位价 **$0.098**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（422 站公开充值价） · 推算，未对账
+> 1324 站提供 · 正常价 624 站 · 名义中位价 **$0.0965**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（422 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,19 +47,19 @@
 | 35 | `llmhub.ltd` | ¥0.035 | $0.035 / $0.175 | 1 | Claude-Max-Kiro (逆向) | claude-haiku-5-5 |
 | 36 | `yzapi.dev` | ¥0.035 | $0.035 / $0.175 | 1 | C002-Claude【品质组】【Kiro企业】【中缓】【高智商】 (逆向) | claude-haiku-5-5 |
 | 37 | `aipaiai.cn` | ¥0.036 | $0.036 / $0.18 | 1 | Claude（Amazon Bedrock渠道） (AWS) | claude-haiku-5-5 |
-| 38 | `api.mxwell.ai` | ¥0.04 | $0.04 / $0.2 | 1 | Kiro-正价-power池 (逆向) | claude-haiku-5-5 |
-| 39 | `ccdox.0755.click` | ¥0.04 | $0.04 / $0.2 | 1 | KIRO (逆向) | claude-haiku-5-5 |
-| 40 | `mv88.cn` | ¥0.04 | $0.04 / $0.2 | 1 | Claude特殊渠道 | claude-haiku-5-5 |
-| 41 | `www.omniroute.cc` | ¥0.042 | $0.042 / $0.21 | 1 | Claude-kiro 【正价池】 (逆向) | claude-haiku-5-5 |
-| 42 | `cortexlane.cloud` | ¥0.045 | $0.045 / $0.225 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-haiku-5-5 |
-| 43 | `shangyou.zhuozaiya.top` | ¥0.045 | $0.045 / $0.225 | 1 | CC【华强北】 | claude-haiku-5-5 |
-| 44 | `ai.lgdfort.com` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-kiro (逆向) | claude-haiku-5-5 |
-| 45 | `anylink.top` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 46 | `claude360.xyz` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
-| 47 | `new2.ailjf.cc` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
-| 48 | `newapi.aiopus.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 49 | `newapi.aisonnet.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
-| 50 | `routerra.ai` | ¥0.05 | $0.05 / $0.25 | 1 | default | claude-haiku-5-5 |
+| 38 | `api.linktoagi.com` | ¥0.04 | $0.04 / $0.2 | 1 | Claude-Awsq | claude-haiku-5-5 |
+| 39 | `api.mxwell.ai` | ¥0.04 | $0.04 / $0.2 | 1 | Kiro-正价-power池 (逆向) | claude-haiku-5-5 |
+| 40 | `ccdox.0755.click` | ¥0.04 | $0.04 / $0.2 | 1 | KIRO (逆向) | claude-haiku-5-5 |
+| 41 | `mv88.cn` | ¥0.04 | $0.04 / $0.2 | 1 | Claude特殊渠道 | claude-haiku-5-5 |
+| 42 | `www.omniroute.cc` | ¥0.042 | $0.042 / $0.21 | 1 | Claude-kiro 【正价池】 (逆向) | claude-haiku-5-5 |
+| 43 | `cortexlane.cloud` | ¥0.045 | $0.045 / $0.225 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-haiku-5-5 |
+| 44 | `shangyou.zhuozaiya.top` | ¥0.045 | $0.045 / $0.225 | 1 | CC【华强北】 | claude-haiku-5-5 |
+| 45 | `ai.lgdfort.com` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-kiro (逆向) | claude-haiku-5-5 |
+| 46 | `anylink.top` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 47 | `claude360.xyz` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
+| 48 | `new2.ailjf.cc` | ¥0.05 | $0.05 / $0.25 | 1 | Claude-Kiro (逆向) | claude-haiku-5-5 |
+| 49 | `newapi.aiopus.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
+| 50 | `newapi.aisonnet.org` | ¥0.05 | $0.05 / $0.25 | 1 | kiro (逆向) | claude-haiku-5-5 |
 
 > 另有 372 站未列出。
 
@@ -91,33 +91,33 @@
 | 22 | `api.lumenai.cc` | $0.012 / $0.06 | Kiro 分组 (逆向) | 0.12 | claude-haiku-5-5 |
 | 23 | `api.ofapp.cn` | $0.012 / $0.06 | Anthropic - Claude Max - 余额计费 | 0.12 | claude-haiku-5-5 |
 | 24 | `api.tmiaow.cn` | $0.012 / $0.06 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-haiku-5-5 |
-| 25 | `halion.asia` | $0.012 / $0.06 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-haiku-5-5 |
-| 26 | `riyuexy.cc` | $0.012 / $0.06 | Kiro 012 (逆向) | 0.12 | claude-haiku-5-5 |
-| 27 | `all-api.ccode.dev` | $0.013 / $0.065 | Claude-Lite | 0.13 | claude-haiku-5-5 |
-| 28 | `88token.net` | $0.015 / $0.075 | A002 kiro (逆向) | 0.15 | claude-haiku-5-5 |
-| 29 | `api.sanbailab.com` | $0.015 / $0.075 | Claude Kiro 分组 (逆向) | 0.15 | claude-haiku-5-5 |
-| 30 | `cn.fluxtoken.ai` | $0.015 / $0.075 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-haiku-5-5 |
-| 31 | `levelup.mom` | $0.015 / $0.075 | Claude Kiro反代贫血号池 (逆向) | 0.15 | claude-haiku-5-5 |
-| 32 | `linfengx.xyz` | $0.015 / $0.075 | Claude kiro 高缓 接的上游（自测） (逆向) | 0.15 | claude-haiku-5-5 |
-| 33 | `momoapi.cn` | $0.015 / $0.075 | Kiro (逆向) | 0.15 | claude-haiku-5-5 |
-| 34 | `xigong.cloud` | $0.017 / $0.085 | 企业KIRO (逆向) | 0.17 | claude-haiku-5-5 |
-| 35 | `api-ap.onemini.top` | $0.018 / $0.09 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-haiku-5-5 |
-| 36 | `api.onemini.top` | $0.018 / $0.09 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-haiku-5-5 |
-| 37 | `bbapi.ainivox.cn` | $0.018 / $0.09 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.18 | claude-haiku-5-5 |
-| 38 | `meilinn.xyz` | $0.018 / $0.09 | kiro 克劳德 (逆向) | 0.18 | claude-haiku-5-5 |
-| 39 | `www.xmapi.cc` | $0.018 / $0.09 | Kiro (逆向) | 0.18 | claude-haiku-5-5 |
-| 40 | `aichronos.xyz` | $0.02 / $0.1 | Cluade官转混合Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 41 | `api.hpeak.net` | $0.02 / $0.1 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-5-5 |
-| 42 | `api.rumeng-ai.com` | $0.02 / $0.1 | Claude | 0.2 | claude-haiku-5-5 |
-| 43 | `codexpert.top` | $0.02 / $0.1 | Claude-Kiro渠道 (逆向) | 0.2 | claude-haiku-5-5 |
-| 44 | `fast1.bbroot.com` | $0.02 / $0.1 | Claude-kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 45 | `kuafushe.cc` | $0.02 / $0.1 | Claude Kiro Plan (逆向) | 0.2 | claude-haiku-5-5 |
-| 46 | `ltgpt.xyz` | $0.02 / $0.1 | Claude Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 47 | `sub.kkdmx.com` | $0.02 / $0.1 | Claude-Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 48 | `xindu.xyz` | $0.02 / $0.1 | Claude kiro破甲分组 (逆向) | 0.2 | claude-haiku-5-5 |
-| 49 | `gptcodex.top` | $0.024 / $0.12 | Claude-Kiro (逆向) | 0.24 | claude-haiku-5-5 |
-| 50 | `6666679.xyz` | $0.025 / $0.125 | Kiro (逆向) | 0.25 | claude-haiku-5-5 |
+| 25 | `chaselux.com` | $0.012 / $0.06 | Claude-Kiro丨0.12x (逆向) | 0.12 | claude-haiku-5-5 |
+| 26 | `halion.asia` | $0.012 / $0.06 | Claude-Kiro-高缓 (逆向) | 0.12 | claude-haiku-5-5 |
+| 27 | `riyuexy.cc` | $0.012 / $0.06 | Kiro 012 (逆向) | 0.12 | claude-haiku-5-5 |
+| 28 | `all-api.ccode.dev` | $0.013 / $0.065 | Claude-Lite | 0.13 | claude-haiku-5-5 |
+| 29 | `88token.net` | $0.015 / $0.075 | A002 kiro (逆向) | 0.15 | claude-haiku-5-5 |
+| 30 | `api.sanbailab.com` | $0.015 / $0.075 | Claude Kiro 分组 (逆向) | 0.15 | claude-haiku-5-5 |
+| 31 | `cn.fluxtoken.ai` | $0.015 / $0.075 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-haiku-5-5 |
+| 32 | `levelup.mom` | $0.015 / $0.075 | Claude Kiro反代贫血号池 (逆向) | 0.15 | claude-haiku-5-5 |
+| 33 | `linfengx.xyz` | $0.015 / $0.075 | Claude kiro 高缓 接的上游（自测） (逆向) | 0.15 | claude-haiku-5-5 |
+| 34 | `momoapi.cn` | $0.015 / $0.075 | Kiro (逆向) | 0.15 | claude-haiku-5-5 |
+| 35 | `xigong.cloud` | $0.017 / $0.085 | 企业KIRO (逆向) | 0.17 | claude-haiku-5-5 |
+| 36 | `api-ap.onemini.top` | $0.018 / $0.09 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-haiku-5-5 |
+| 37 | `api.onemini.top` | $0.018 / $0.09 | claude-kiro [90%+缓存] (逆向) | 0.18 | claude-haiku-5-5 |
+| 38 | `bbapi.ainivox.cn` | $0.018 / $0.09 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.18 | claude-haiku-5-5 |
+| 39 | `meilinn.xyz` | $0.018 / $0.09 | kiro 克劳德 (逆向) | 0.18 | claude-haiku-5-5 |
+| 40 | `www.xmapi.cc` | $0.018 / $0.09 | Kiro (逆向) | 0.18 | claude-haiku-5-5 |
+| 41 | `aichronos.xyz` | $0.02 / $0.1 | Cluade官转混合Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 42 | `api.hpeak.net` | $0.02 / $0.1 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-5-5 |
+| 43 | `api.rumeng-ai.com` | $0.02 / $0.1 | Claude | 0.2 | claude-haiku-5-5 |
+| 44 | `codexpert.top` | $0.02 / $0.1 | Claude-Kiro渠道 (逆向) | 0.2 | claude-haiku-5-5 |
+| 45 | `fast1.bbroot.com` | $0.02 / $0.1 | Claude-kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 46 | `kuafushe.cc` | $0.02 / $0.1 | Claude Kiro Plan (逆向) | 0.2 | claude-haiku-5-5 |
+| 47 | `ltgpt.xyz` | $0.02 / $0.1 | Claude Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 48 | `sub.kkdmx.com` | $0.02 / $0.1 | Claude-Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 49 | `xindu.xyz` | $0.02 / $0.1 | Claude kiro破甲分组 (逆向) | 0.2 | claude-haiku-5-5 |
+| 50 | `gptcodex.top` | $0.024 / $0.12 | Claude-Kiro (逆向) | 0.24 | claude-haiku-5-5 |
 
-> 另有 149 站未列出。
+> 另有 152 站未列出。
 
-> 699 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 700 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-5.6
 
-> 527 站提供 · 正常价 258 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.25**/1M 输入（146 站公开充值价） · 推算，未对账
+> 529 站提供 · 正常价 260 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（147 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -26,42 +26,42 @@
 | 14 | `xiaoniu.nervers.com` | ¥0.27 | $0.27 / $2.16 | 1 | s11:gpt-plus-高品质 | gpt-5.6 |
 | 15 | `1rr.top` | ¥0.3 | $0.3 / $1.8 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-5.6 |
 | 16 | `maxapi.nervers.com` | ¥0.3 | $0.3 / $2.4 | 1 | s48:gpt-pro | gpt-5.6 |
-| 17 | `api.linktoagi.com` | ¥0.32 | $0.32 / $1.6 | 1 | Codex \| Sale号池 | gpt-5.6 |
-| 18 | `api.aimasterkey.net` | ¥0.375 | $0.375 / $3 | 1 | default | gpt-5.6 |
-| 19 | `aimoniker.top` | ¥0.4 | $0.4 / $2.4 | 1 | codex-cheap | gpt-5.6 |
-| 20 | `api9.bjhuiqu.net` | ¥0.4 | $0.4 / $2.4 | 1 | gpt-pro-vip2 | gpt-5.6 |
-| 21 | `freegiand.com` | ¥0.4 | $0.4 / $2.4 | 1 | GPTPlus | gpt-5.6 |
-| 22 | `www.youzi11.com` | ¥0.4 | $0.4 / $2.4 | 1 | ChatGPT-plus组 | gpt-5.6 |
-| 23 | `yuanfang.nervers.com` | ¥0.45 | $0.45 / $3.6 | 1 | s22:gpt-plus | gpt-5.6 |
-| 24 | `api.arithcore.com` | ¥0.48 | $0.48 / $2.4 | 1 | codex-gpt猛蹬 | gpt-5.6 |
-| 25 | `api.vshex.com` | ¥0.5 | $0.5 / $3 | 1 | GPT Plus | gpt-5.6 |
-| 26 | `api.yanai.it.com` | ¥0.5 | $0.5 / $3 | 1 | codex-plus | gpt-5.6 |
-| 27 | `allaitoken.com` | ¥0.6 | $0.6 / $3.6 | 1 | GPT专线4(Team和Plus混池) | gpt-5.6 |
-| 28 | `api.zhehentiaohe.cn` | ¥0.6 | $0.6 / $3.6 | 1 | default | gpt-5.6 |
-| 29 | `cortexlane.cloud` | ¥0.6 | $0.6 / $3 | 1 | grp_d8114de5-7ba5-4b77-b277-af2764368a24 | gpt-5.6 |
-| 30 | `jony.nervers.com` | ¥0.6 | $0.6 / $4.8 | 1 | s34:gptpro高品质-0.4 | gpt-5.6 |
-| 31 | `wyh.apijing.com` | ¥0.6 | $0.6 / $4.8 | 1 | gpt-plus | gpt-5.6 |
-| 32 | `synapse-ai.uk` | ¥0.65 | $0.65 / $3.9 | 1 | Codex-GPT Pro高速 | gpt-5.6 |
-| 33 | `webmart.tech` | ¥0.66 | $0.66 / $3.3 | 1 | GPT | gpt-5.6-reasoning |
-| 34 | `feiyuanapi.com` | ¥0.7 | $0.7 / $4.2 | 1 | default | gpt-5.6 |
-| 35 | `itkk.cc` | ¥0.7 | $0.7 / $4.2 | 1 | gpt_plus | gpt-5.6 |
-| 36 | `moliapi.cloud` | ¥0.7 | $0.7 / $4.2 | 1 | gpt plus 0.14 | gpt-5.6 |
-| 37 | `8stoken.com` | ¥0.75 | $0.75 / $4.5 | 1 | Codex-Plus | gpt-5.6 |
-| 38 | `api.yuaiapi.com` | ¥0.75 | $0.75 / $6 | 1 | GPT-PRO正价 (官转) | gpt-5.6 |
-| 39 | `www.gptapis.xyz` | ¥0.75 | $0.75 / $4.5 | 1 | 生图分组1k2K4K | gpt-5.6 |
-| 40 | `www.onetopai.com` | ¥0.8 | $0.8 / $4.8 | 1 | GPT-不降智分组 | gpt-5.6 |
-| 41 | `aws.baby` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
-| 42 | `biezou.com` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
-| 43 | `lingtianai.com` | ¥0.84 | $0.84 / $4.2 | 1 | Codex-Gpt Plus | gpt-5.6 |
-| 44 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-5.6 |
-| 45 | `api.tokenbits.net` | ¥0.9 | $0.9 / $5.4 | 1 | codex-高智商 | gpt-5.6 |
-| 46 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-5.6 |
-| 47 | `modelgate.app` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
-| 48 | `www.llmhub.me` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
-| 49 | `yunbay.xyz` | ¥0.9855 | $0.135 / $0.81 | 7.3 | GPT鸡蛋分组【plus】 | gpt-5.6 |
+| 17 | `api.aimasterkey.net` | ¥0.375 | $0.375 / $3 | 1 | default | gpt-5.6 |
+| 18 | `aimoniker.top` | ¥0.4 | $0.4 / $2.4 | 1 | codex-cheap | gpt-5.6 |
+| 19 | `api9.bjhuiqu.net` | ¥0.4 | $0.4 / $2.4 | 1 | gpt-pro-vip2 | gpt-5.6 |
+| 20 | `freegiand.com` | ¥0.4 | $0.4 / $2.4 | 1 | GPTPlus | gpt-5.6 |
+| 21 | `www.youzi11.com` | ¥0.4 | $0.4 / $2.4 | 1 | ChatGPT-plus组 | gpt-5.6 |
+| 22 | `yuanfang.nervers.com` | ¥0.45 | $0.45 / $3.6 | 1 | s22:gpt-plus | gpt-5.6 |
+| 23 | `api.arithcore.com` | ¥0.48 | $0.48 / $2.4 | 1 | codex-gpt猛蹬 | gpt-5.6 |
+| 24 | `api.vshex.com` | ¥0.5 | $0.5 / $3 | 1 | GPT Plus | gpt-5.6 |
+| 25 | `api.yanai.it.com` | ¥0.5 | $0.5 / $3 | 1 | codex-plus | gpt-5.6 |
+| 26 | `allaitoken.com` | ¥0.6 | $0.6 / $3.6 | 1 | GPT专线4(Team和Plus混池) | gpt-5.6 |
+| 27 | `api.zhehentiaohe.cn` | ¥0.6 | $0.6 / $3.6 | 1 | default | gpt-5.6 |
+| 28 | `cortexlane.cloud` | ¥0.6 | $0.6 / $3 | 1 | grp_d8114de5-7ba5-4b77-b277-af2764368a24 | gpt-5.6 |
+| 29 | `jony.nervers.com` | ¥0.6 | $0.6 / $4.8 | 1 | s34:gptpro高品质-0.4 | gpt-5.6 |
+| 30 | `wyh.apijing.com` | ¥0.6 | $0.6 / $4.8 | 1 | gpt-plus | gpt-5.6 |
+| 31 | `synapse-ai.uk` | ¥0.65 | $0.65 / $3.9 | 1 | Codex-GPT Pro高速 | gpt-5.6 |
+| 32 | `webmart.tech` | ¥0.66 | $0.66 / $3.3 | 1 | GPT | gpt-5.6-reasoning |
+| 33 | `feiyuanapi.com` | ¥0.7 | $0.7 / $4.2 | 1 | default | gpt-5.6 |
+| 34 | `itkk.cc` | ¥0.7 | $0.7 / $4.2 | 1 | gpt_plus | gpt-5.6 |
+| 35 | `moliapi.cloud` | ¥0.7 | $0.7 / $4.2 | 1 | gpt plus 0.14 | gpt-5.6 |
+| 36 | `8stoken.com` | ¥0.75 | $0.75 / $4.5 | 1 | Codex-Plus | gpt-5.6 |
+| 37 | `api.yuaiapi.com` | ¥0.75 | $0.75 / $6 | 1 | GPT-PRO正价 (官转) | gpt-5.6 |
+| 38 | `www.gptapis.xyz` | ¥0.75 | $0.75 / $4.5 | 1 | 生图分组1k2K4K | gpt-5.6 |
+| 39 | `www.onetopai.com` | ¥0.8 | $0.8 / $4.8 | 1 | GPT-不降智分组 | gpt-5.6 |
+| 40 | `aws.baby` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
+| 41 | `biezou.com` | ¥0.84 | $0.84 / $5.04 | 1 | GPT Pro 纯 | gpt-5.6 |
+| 42 | `lingtianai.com` | ¥0.84 | $0.84 / $4.2 | 1 | Codex-Gpt Plus | gpt-5.6 |
+| 43 | `api.ciyuanshen.top` | ¥0.9 | $0.9 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-5.6 |
+| 44 | `api.tokenbits.net` | ¥0.9 | $0.9 / $5.4 | 1 | codex-高智商 | gpt-5.6 |
+| 45 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-5.6 |
+| 46 | `modelgate.app` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
+| 47 | `www.llmhub.me` | ¥0.9 | $0.9 / $7.2 | 1 | GPT专用分组 | gpt-5.6 |
+| 48 | `yunbay.xyz` | ¥0.9855 | $0.135 / $0.81 | 7.3 | GPT鸡蛋分组【plus】 | gpt-5.6 |
+| 49 | `api.linktoagi.com` | ¥1 | $1 / $5 | 1 | Codex \| Pro号池 | gpt-5.6 |
 | 50 | `api.xi-ai.cn` | ¥1 | $1 / $6 | 1 | gpt_codex_0 | gpt-5.6 |
 
-> 另有 96 站未列出。
+> 另有 97 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `oapi.shop` | $0.65 / $3.9 | Pro精选 | 0.13 | gpt-5.6 |
 | 50 | `www.hi-code.cc` | $0.65 / $3.9 | codex-plus | 0.13 | gpt-5.6 |
 
-> 另有 62 站未列出。
+> 另有 63 站未列出。
 
 > 269 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

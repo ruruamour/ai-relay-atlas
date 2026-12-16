@@ -1,6 +1,6 @@
 # kimi-k2.7
 
-> 88 站提供 · 正常价 48 站 · 名义中位价 **$0.8245**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（23 站公开充值价） · 推算，未对账
+> 89 站提供 · 正常价 49 站 · 名义中位价 **$0.804**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,29 @@
 |---|---|---|---|---|---|
 | 1 | `aixhub.shop` | $0.056 / $0.224 | deepseek | 0.1 | kimi-k2.7 |
 | 2 | `sub.vcnovb.cn` | $0.056 / $0.224 | KIMI | 0.1 | kimi-k2.7 |
-| 3 | `kedaya.ai` | $0.0784 / $0.3136 | GLM | 0.14 | kimi-k2.7 |
-| 4 | `api.text168.com` | $0.112 / $0.448 | kimi | 0.2 | kimi-k2.7 |
-| 5 | `token.54421666.xyz` | $0.112 / $0.448 | Kimi | 0.2 | kimi-k2.7 |
-| 6 | `api2.nf66.cn` | $0.168 / $0.672 | 国产模型 | 0.3 | kimi-k2.7 |
-| 7 | `api.inktandwkx.top` | $0.325 / $1.35 | 国模 | 0.05 | kimi-k2.7 |
-| 8 | `meilinn.xyz` | $0.336 / $1.344 | Kimi 官key | 0.6 | kimi-k2.7 |
-| 9 | `api.chuangxiangai.asia` | $0.392 / $1.568 | kimi 0.07x | 0.7 | kimi-k2.7 |
-| 10 | `ai.kunkun.chat` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.7 |
-| 11 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.7 |
-| 12 | `api.www-cx-api.cn.mt` | $0.455 / $1.89 | 国模 0.07 | 0.07 | kimi-k2.7 |
-| 13 | `8888.name` | $0.56 / $2.24 | 国模 | 1 | kimi-k2.7 |
-| 14 | `inferaichat.com` | $0.56 / $2.24 | auto分组 | 1 | kimi-k2.7 |
-| 15 | `lingzhanai.top` | $0.65 / $2.7 | 国模（华为渠道） | 0.1 | kimi-k2.7 |
-| 16 | `sub.pikaqiu.shop` | $0.65 / $2.7 | 国模大杂烩 | 0.1 | kimi-k2.7 |
-| 17 | `2btocken.xyz` | $0.784 / $3.136 | Devin 全模型 | 1.4 | kimi-k2-7 |
-| 18 | `wahaapi.top` | $0.804 / $3.24 | 国模-自营 | 0.12 | kimi-k2.7 |
-| 19 | `ai.mggoo.com` | $0.845 / $3.51 | 国模(聚合分组) | 0.13 | kimi-k2.7 |
-| 20 | `mgoole.com` | $0.845 / $3.51 | 国模(聚合分组) | 0.13 | kimi-k2.7 |
-| 21 | `sub.rkshadow.com` | $1.3 / $5.4 | 国模-高质量 | 0.2 | kimi-k2.7 |
-| 22 | `nodeai.cc` | $1.96 / $7.84 | Kimi | 0.5 | kimi-k2.7 |
-| 23 | `openclawroot.com` | $6.4 / $32 | default | 1 | kimi-k2.7 |
-| 24 | `api.xiebc.cc` | $12 / $60 | 国模【全家桶】 | 0.6 | kimi-k2.7 |
-| 25 | `big-model.smart-agi.com` | $13 / $54 | 2折国模（deepseek、glm、kimi） | 2 | kimi-k2.7 |
+| 3 | `niceai.dev` | $0.0672 / $0.2688 | 国模【99缓存分组】 | 0.12 | kimi-k2.7 |
+| 4 | `kedaya.ai` | $0.0784 / $0.3136 | GLM | 0.14 | kimi-k2.7 |
+| 5 | `api.text168.com` | $0.112 / $0.448 | kimi | 0.2 | kimi-k2.7 |
+| 6 | `token.54421666.xyz` | $0.112 / $0.448 | Kimi | 0.2 | kimi-k2.7 |
+| 7 | `api2.nf66.cn` | $0.168 / $0.672 | 国产模型 | 0.3 | kimi-k2.7 |
+| 8 | `api.inktandwkx.top` | $0.325 / $1.35 | 国模 | 0.05 | kimi-k2.7 |
+| 9 | `meilinn.xyz` | $0.336 / $1.344 | Kimi 官key | 0.6 | kimi-k2.7 |
+| 10 | `api.chuangxiangai.asia` | $0.392 / $1.568 | kimi 0.07x | 0.7 | kimi-k2.7 |
+| 11 | `ai.kunkun.chat` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.7 |
+| 12 | `ai.saigou.work` | $0.4 / $0.4 | workbuddy | 0.2 | cn:kimi-k2.7 |
+| 13 | `api.www-cx-api.cn.mt` | $0.455 / $1.89 | 国模 0.07 | 0.07 | kimi-k2.7 |
+| 14 | `8888.name` | $0.56 / $2.24 | 国模 | 1 | kimi-k2.7 |
+| 15 | `inferaichat.com` | $0.56 / $2.24 | auto分组 | 1 | kimi-k2.7 |
+| 16 | `lingzhanai.top` | $0.65 / $2.7 | 国模（华为渠道） | 0.1 | kimi-k2.7 |
+| 17 | `sub.pikaqiu.shop` | $0.65 / $2.7 | 国模大杂烩 | 0.1 | kimi-k2.7 |
+| 18 | `2btocken.xyz` | $0.784 / $3.136 | Devin 全模型 | 1.4 | kimi-k2-7 |
+| 19 | `wahaapi.top` | $0.804 / $3.24 | 国模-自营 | 0.12 | kimi-k2.7 |
+| 20 | `ai.mggoo.com` | $0.845 / $3.51 | 国模(聚合分组) | 0.13 | kimi-k2.7 |
+| 21 | `mgoole.com` | $0.845 / $3.51 | 国模(聚合分组) | 0.13 | kimi-k2.7 |
+| 22 | `sub.rkshadow.com` | $1.3 / $5.4 | 国模-高质量 | 0.2 | kimi-k2.7 |
+| 23 | `nodeai.cc` | $1.96 / $7.84 | Kimi | 0.5 | kimi-k2.7 |
+| 24 | `openclawroot.com` | $6.4 / $32 | default | 1 | kimi-k2.7 |
+| 25 | `api.xiebc.cc` | $12 / $60 | 国模【全家桶】 | 0.6 | kimi-k2.7 |
+| 26 | `big-model.smart-agi.com` | $13 / $54 | 2折国模（deepseek、glm、kimi） | 2 | kimi-k2.7 |
 
 > 40 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-4o-audio-preview
 
-> 242 站提供 · 正常价 193 站 · 名义中位价 **$2.48**/1M 输入 · 实付中位价 **¥4.562**/1M 输入（113 站公开充值价） · 推算，未对账
+> 243 站提供 · 正常价 194 站 · 名义中位价 **$2.48**/1M 输入 · 实付中位价 **¥4.562**/1M 输入（113 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -75,49 +75,49 @@
 | 6 | `api.168box.xyz` | $0.3375 / $1.35 | codex | 0.135 | gpt-4o-audio-preview |
 | 7 | `ai.455000.xyz` | $0.375 / $1.5 | OpenAI | 1 | gpt-4o-audio-preview |
 | 8 | `test-sub2.sjapi.top` | $0.375 / $1.5 | plus | 0.15 | gpt-4o-audio-preview |
-| 9 | `aixhub.shop` | $0.425 / $2.55 | Codex 混合池子 | 0.17 | gpt-4o-audio-preview |
-| 10 | `chain888.vip` | $0.5 / $2 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-4o-audio-preview |
-| 11 | `poolai.chat` | $0.5 / $2 | 生图分组 | 0.2 | gpt-4o-audio-preview |
-| 12 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-4o-audio-preview |
-| 13 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-4o-audio-preview |
-| 14 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-4o-audio-preview |
-| 15 | `api.bingoapi.top` | $0.75 / $3 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-4o-audio-preview |
-| 16 | `dmit.yyrouter.cc` | $0.875 / $3.5 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-audio-preview |
-| 17 | `cc2.cx` | $1 / $4 | 优化极速通道 | 0.4 | gpt-4o-audio-preview |
-| 18 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-4o-audio-preview |
-| 19 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-4o-audio-preview |
-| 20 | `api.gpt666claude.top` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 21 | `api.token173.net` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 22 | `api.vectorengine.ai` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 23 | `api.zhiyikeji.cn` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 24 | `api.zhongzhuan.vip` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 25 | `juhe.34ku.com` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 26 | `momoai.asia` | $2 / $12 | codex余额分组 | 0.8 | gpt-4o-audio-preview |
-| 27 | `one.chatshare.one` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 28 | `ruishiglobal.com` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 29 | `yuli.host` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
-| 30 | `aiapihub.cloud` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 31 | `aiyiwei.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 32 | `anyaigc.com` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 33 | `api-hub.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 34 | `api.aibh.site` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 35 | `api.aicso.top` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 36 | `api.antmoo.com` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 37 | `api.apiplus.org` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 38 | `api.bitidea.cn` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 39 | `api.clai.click` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 40 | `api.cloudmist.cloud` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 41 | `api.mumuverse.space` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 42 | `api.qingyuntop.top` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 43 | `api.winfull.cloud-ip.cc` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 44 | `api.wlai.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 45 | `api.xueai.me` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 46 | `api.zhongzhuan.chat` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 47 | `api123.eu.cc` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 48 | `apilink.shop` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 49 | `apixin.cn` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
-| 50 | `juapi.cc` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 9 | `zxj1api.com` | $0.375 / $1.5 | GPT不降智0.15 | 0.15 | gpt-4o-audio-preview |
+| 10 | `aixhub.shop` | $0.425 / $2.55 | Codex 混合池子 | 0.17 | gpt-4o-audio-preview |
+| 11 | `chain888.vip` | $0.5 / $2 | Pro 官方充值 【最稳、最快、最强】推荐！ (官转) | 0.2 | gpt-4o-audio-preview |
+| 12 | `poolai.chat` | $0.5 / $2 | 生图分组 | 0.2 | gpt-4o-audio-preview |
+| 13 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-4o-audio-preview |
+| 14 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-4o-audio-preview |
+| 15 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-4o-audio-preview |
+| 16 | `api.bingoapi.top` | $0.75 / $3 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-4o-audio-preview |
+| 17 | `dmit.yyrouter.cc` | $0.875 / $3.5 | OpenAI-Pro稳定版 | 0.35 | gpt-4o-audio-preview |
+| 18 | `cc2.cx` | $1 / $4 | 优化极速通道 | 0.4 | gpt-4o-audio-preview |
+| 19 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-4o-audio-preview |
+| 20 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-4o-audio-preview |
+| 21 | `api.gpt666claude.top` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 22 | `api.token173.net` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 23 | `api.vectorengine.ai` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 24 | `api.zhiyikeji.cn` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 25 | `api.zhongzhuan.vip` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 26 | `juhe.34ku.com` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 27 | `momoai.asia` | $2 / $12 | codex余额分组 | 0.8 | gpt-4o-audio-preview |
+| 28 | `one.chatshare.one` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 29 | `ruishiglobal.com` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 30 | `yuli.host` | $2 / $8 | Codex专属 | 0.8 | gpt-4o-audio-preview |
+| 31 | `aiapihub.cloud` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 32 | `aiyiwei.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 33 | `anyaigc.com` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 34 | `api-hub.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 35 | `api.aibh.site` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 36 | `api.aicso.top` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 37 | `api.antmoo.com` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 38 | `api.apiplus.org` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 39 | `api.bitidea.cn` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 40 | `api.clai.click` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 41 | `api.cloudmist.cloud` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 42 | `api.mumuverse.space` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 43 | `api.qingyuntop.top` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 44 | `api.winfull.cloud-ip.cc` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 45 | `api.wlai.vip` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 46 | `api.xueai.me` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 47 | `api.zhongzhuan.chat` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 48 | `api123.eu.cc` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 49 | `apilink.shop` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
+| 50 | `apixin.cn` | $2.48 / $9.92 | default | 1 | gpt-4o-audio-preview-2024-12-17 |
 
-> 另有 30 站未列出。
+> 另有 31 站未列出。
 
 > 49 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

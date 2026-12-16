@@ -1,6 +1,6 @@
 # gpt-audio-mini
 
-> 98 站提供 · 正常价 55 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥2.13**/1M 输入（40 站公开充值价） · 推算，未对账
+> 99 站提供 · 正常价 56 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥2.13**/1M 输入（40 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -59,16 +59,17 @@
 | 2 | `api.clawhud.com` | $0.06 / $0.24 | Nvidia | 0.1 | gpt-audio-mini |
 | 3 | `api.socode.cc` | $0.06 / $0.24 | GPT[Main] | 0.1 | gpt-audio-mini |
 | 4 | `test-sub2.sjapi.top` | $0.09 / $0.36 | plus | 0.15 | gpt-audio-mini |
-| 5 | `aixhub.shop` | $0.102 / $0.408 | Codex 混合池子 | 0.17 | gpt-audio-mini |
-| 6 | `saletoken.org` | $0.12 / $0.48 | CODEX-pro | 0.2 | gpt-audio-mini |
-| 7 | `sub2api.hyl2api.com` | $0.12 / $0.48 | GPT | 0.2 | gpt-audio-mini |
-| 8 | `new.984275579.xyz` | $0.138 / $0.552 | Codex-官KEY | 0.23 | gpt-audio-mini |
-| 9 | `api.geniuscoder.net` | $0.15 / $0.6 | gpt优惠 | 0.25 | gpt-audio-mini |
-| 10 | `supersubscribe689.com` | $0.3 / $1.2 | chatgpt美区版 | 0.5 | gpt-audio-mini |
-| 11 | `api.zhimigy.cn` | $0.42 / $1.68 | pro | 0.7 | gpt-audio-mini |
-| 12 | `momoai.asia` | $0.48 / $1.92 | codex余额分组 | 0.8 | gpt-audio-mini |
-| 13 | `api.akko.space` | $1.5 / $6 | Codex Azure (AZ) | 2.5 | gpt-audio-mini |
-| 14 | `sub.hongyun.chat` | $4.5 / $18 | gpt | 7.5 | gpt-audio-mini |
-| 15 | `vip.zen-ai.top` | $6 / $24 | AZ | 10 | gpt-audio-mini |
+| 5 | `zxj1api.com` | $0.09 / $0.36 | GPT不降智0.15 | 0.15 | gpt-audio-mini |
+| 6 | `aixhub.shop` | $0.102 / $0.408 | Codex 混合池子 | 0.17 | gpt-audio-mini |
+| 7 | `saletoken.org` | $0.12 / $0.48 | CODEX-pro | 0.2 | gpt-audio-mini |
+| 8 | `sub2api.hyl2api.com` | $0.12 / $0.48 | GPT | 0.2 | gpt-audio-mini |
+| 9 | `new.984275579.xyz` | $0.138 / $0.552 | Codex-官KEY | 0.23 | gpt-audio-mini |
+| 10 | `api.geniuscoder.net` | $0.15 / $0.6 | gpt优惠 | 0.25 | gpt-audio-mini |
+| 11 | `supersubscribe689.com` | $0.3 / $1.2 | chatgpt美区版 | 0.5 | gpt-audio-mini |
+| 12 | `api.zhimigy.cn` | $0.42 / $1.68 | pro | 0.7 | gpt-audio-mini |
+| 13 | `momoai.asia` | $0.48 / $1.92 | codex余额分组 | 0.8 | gpt-audio-mini |
+| 14 | `api.akko.space` | $1.5 / $6 | Codex Azure (AZ) | 2.5 | gpt-audio-mini |
+| 15 | `sub.hongyun.chat` | $4.5 / $18 | gpt | 7.5 | gpt-audio-mini |
+| 16 | `vip.zen-ai.top` | $6 / $24 | AZ | 10 | gpt-audio-mini |
 
 > 43 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

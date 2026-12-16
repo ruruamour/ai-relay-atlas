@@ -1,6 +1,6 @@
 # gpt-3.5-turbo
 
-> 351 站提供 · 正常价 324 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（247 站公开充值价） · 推算，未对账
+> 352 站提供 · 正常价 325 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（247 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,53 +71,53 @@
 | 2 | `api.clawhud.com` | $0.05 / $0.15 | Nvidia | 0.1 | gpt-3.5-turbo |
 | 3 | `api.socode.cc` | $0.05 / $0.15 | GPT[Main] | 0.1 | gpt-3.5-turbo |
 | 4 | `test-sub2.sjapi.top` | $0.075 / $0.225 | plus | 0.15 | gpt-3.5-turbo |
-| 5 | `aixhub.shop` | $0.085 / $0.255 | Codex 混合池子 | 0.17 | gpt-3.5-turbo |
-| 6 | `saletoken.org` | $0.1 / $0.3 | CODEX-pro | 0.2 | gpt-3.5-turbo |
-| 7 | `sub2api.hyl2api.com` | $0.1 / $0.3 | GPT | 0.2 | gpt-3.5-turbo |
-| 8 | `new.984275579.xyz` | $0.115 / $0.345 | Codex-官KEY | 0.23 | gpt-3.5-turbo |
-| 9 | `api.geniuscoder.net` | $0.125 / $0.375 | gpt优惠 | 0.25 | gpt-3.5-turbo |
-| 10 | `supersubscribe689.com` | $0.25 / $0.75 | chatgpt美区版 | 0.5 | gpt-3.5-turbo |
-| 11 | `api.hy88.my` | $0.3 / $0.9 | gpt_high | 0.6 | gpt-3.5-turbo-0125 |
-| 12 | `api.zhimigy.cn` | $0.35 / $1.05 | pro | 0.7 | gpt-3.5-turbo |
-| 13 | `momoai.asia` | $0.4 / $1.2 | codex余额分组 | 0.8 | gpt-3.5-turbo |
-| 14 | `lobe.zen-ai.top` | $0.5 / $1.5 | momo | 1 | gpt-3.5-turbo |
-| 15 | `fugui.im` | $0.7 / $2.1 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-3.5-turbo |
-| 16 | `api.gpt666claude.top` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 17 | `api.token173.net` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 18 | `api.vectorengine.ai` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 19 | `api.zhiyikeji.cn` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 20 | `api.zhongzhuan.vip` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 21 | `juhe.34ku.com` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 22 | `one.chatshare.one` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 23 | `ruishiglobal.com` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 24 | `yuli.host` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
-| 25 | `cccode.pro` | $0.85 / $2.55 | azgpt | 1.7 | gpt-3.5-turbo |
-| 26 | `aiapihub.cloud` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 27 | `aiyiwei.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 28 | `anyaigc.com` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 29 | `api-hub.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 30 | `api.aibh.site` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 31 | `api.aicso.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 32 | `api.antmoo.com` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 33 | `api.apiplus.org` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 34 | `api.bitidea.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 35 | `api.clai.click` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 36 | `api.cloudmist.cloud` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 37 | `api.mumuverse.space` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 38 | `api.qingyuntop.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 39 | `api.winfull.cloud-ip.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 40 | `api.wlai.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 41 | `api.xueai.me` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 42 | `api.zhongzhuan.chat` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 43 | `api123.eu.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 44 | `apilink.shop` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 45 | `apixin.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 46 | `juapi.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 47 | `lemonapi.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 48 | `linxingran.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 49 | `minitoken.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
-| 50 | `new.xhuoai.com` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 5 | `zxj1api.com` | $0.075 / $0.225 | GPT不降智0.15 | 0.15 | gpt-3.5-turbo |
+| 6 | `aixhub.shop` | $0.085 / $0.255 | Codex 混合池子 | 0.17 | gpt-3.5-turbo |
+| 7 | `saletoken.org` | $0.1 / $0.3 | CODEX-pro | 0.2 | gpt-3.5-turbo |
+| 8 | `sub2api.hyl2api.com` | $0.1 / $0.3 | GPT | 0.2 | gpt-3.5-turbo |
+| 9 | `new.984275579.xyz` | $0.115 / $0.345 | Codex-官KEY | 0.23 | gpt-3.5-turbo |
+| 10 | `api.geniuscoder.net` | $0.125 / $0.375 | gpt优惠 | 0.25 | gpt-3.5-turbo |
+| 11 | `supersubscribe689.com` | $0.25 / $0.75 | chatgpt美区版 | 0.5 | gpt-3.5-turbo |
+| 12 | `api.hy88.my` | $0.3 / $0.9 | gpt_high | 0.6 | gpt-3.5-turbo-0125 |
+| 13 | `api.zhimigy.cn` | $0.35 / $1.05 | pro | 0.7 | gpt-3.5-turbo |
+| 14 | `momoai.asia` | $0.4 / $1.2 | codex余额分组 | 0.8 | gpt-3.5-turbo |
+| 15 | `lobe.zen-ai.top` | $0.5 / $1.5 | momo | 1 | gpt-3.5-turbo |
+| 16 | `fugui.im` | $0.7 / $2.1 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-3.5-turbo |
+| 17 | `api.gpt666claude.top` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 18 | `api.token173.net` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 19 | `api.vectorengine.ai` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 20 | `api.zhiyikeji.cn` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 21 | `api.zhongzhuan.vip` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 22 | `juhe.34ku.com` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 23 | `one.chatshare.one` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 24 | `ruishiglobal.com` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 25 | `yuli.host` | $0.75 / $2.25 | 纯AZ | 1.5 | gpt-3.5-turbo |
+| 26 | `cccode.pro` | $0.85 / $2.55 | azgpt | 1.7 | gpt-3.5-turbo |
+| 27 | `aiapihub.cloud` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 28 | `aiyiwei.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 29 | `anyaigc.com` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 30 | `api-hub.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 31 | `api.aibh.site` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 32 | `api.aicso.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 33 | `api.antmoo.com` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 34 | `api.apiplus.org` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 35 | `api.bitidea.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 36 | `api.clai.click` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 37 | `api.cloudmist.cloud` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 38 | `api.mumuverse.space` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 39 | `api.qingyuntop.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 40 | `api.winfull.cloud-ip.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 41 | `api.wlai.vip` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 42 | `api.xueai.me` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 43 | `api.zhongzhuan.chat` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 44 | `api123.eu.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 45 | `apilink.shop` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 46 | `apixin.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 47 | `juapi.cc` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 48 | `lemonapi.cn` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 49 | `linxingran.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
+| 50 | `minitoken.top` | $1 / $2 | default | 1 | gpt-3.5-turbo-1106 |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 > 27 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

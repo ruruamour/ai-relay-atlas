@@ -1,6 +1,6 @@
 # gpt-4-turbo
 
-> 305 站提供 · 正常价 233 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥32.37**/1M 输入（213 站公开充值价） · 推算，未对账
+> 306 站提供 · 正常价 234 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥32.37**/1M 输入（213 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,21 +71,22 @@
 | 2 | `api.clawhud.com` | $1 / $3 | Nvidia | 0.1 | gpt-4-turbo |
 | 3 | `api.socode.cc` | $1 / $3 | GPT[Main] | 0.1 | gpt-4-turbo |
 | 4 | `test-sub2.sjapi.top` | $1.5 / $4.5 | plus | 0.15 | gpt-4-turbo |
-| 5 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-turbo |
-| 6 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-turbo |
-| 7 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-turbo |
-| 8 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-turbo |
-| 9 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-turbo |
-| 10 | `api.hy88.my` | $6 / $18 | gpt_high | 0.6 | gpt-4-turbo |
-| 11 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-turbo |
-| 12 | `momoai.asia` | $8 / $24 | codex余额分组 | 0.8 | gpt-4-turbo |
-| 13 | `api.yescale.io` | $10 / $30 | normal | 1 | gpt-4-turbo |
-| 14 | `api.zhiyikeji.cn` | $10 / $30 | default | 1 | gpt-4-turbo |
-| 15 | `happyapi.org` | $10 / $30 | default | 1 | gpt-4-turbo |
-| 16 | `lobe.zen-ai.top` | $10 / $30 | momo | 1 | gpt-4-turbo |
-| 17 | `fugui.im` | $14 / $42 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4-turbo |
-| 18 | `api.akko.space` | $25 / $75 | Codex Azure (AZ) | 2.5 | gpt-4-turbo |
-| 19 | `ai.lazymo.qzz.io` | $27 / $81 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4-turbo |
-| 20 | `sub.hongyun.chat` | $75 / $225 | gpt | 7.5 | gpt-4-turbo |
+| 5 | `zxj1api.com` | $1.5 / $4.5 | GPT不降智0.15 | 0.15 | gpt-4-turbo |
+| 6 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-turbo |
+| 7 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-turbo |
+| 8 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-turbo |
+| 9 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-turbo |
+| 10 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-turbo |
+| 11 | `api.hy88.my` | $6 / $18 | gpt_high | 0.6 | gpt-4-turbo |
+| 12 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-turbo |
+| 13 | `momoai.asia` | $8 / $24 | codex余额分组 | 0.8 | gpt-4-turbo |
+| 14 | `api.yescale.io` | $10 / $30 | normal | 1 | gpt-4-turbo |
+| 15 | `api.zhiyikeji.cn` | $10 / $30 | default | 1 | gpt-4-turbo |
+| 16 | `happyapi.org` | $10 / $30 | default | 1 | gpt-4-turbo |
+| 17 | `lobe.zen-ai.top` | $10 / $30 | momo | 1 | gpt-4-turbo |
+| 18 | `fugui.im` | $14 / $42 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4-turbo |
+| 19 | `api.akko.space` | $25 / $75 | Codex Azure (AZ) | 2.5 | gpt-4-turbo |
+| 20 | `ai.lazymo.qzz.io` | $27 / $81 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-4-turbo |
+| 21 | `sub.hongyun.chat` | $75 / $225 | gpt | 7.5 | gpt-4-turbo |
 
 > 72 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

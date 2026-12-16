@@ -1,6 +1,6 @@
 # gpt-audio
 
-> 179 站提供 · 正常价 85 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥7.5**/1M 输入（67 站公开充值价） · 推算，未对账
+> 180 站提供 · 正常价 86 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥7.5**/1M 输入（67 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,19 +71,20 @@
 | 2 | `api.clawhud.com` | $0.25 / $1 | Nvidia | 0.1 | gpt-audio |
 | 3 | `api.socode.cc` | $0.25 / $1 | GPT[Main] | 0.1 | gpt-audio |
 | 4 | `test-sub2.sjapi.top` | $0.375 / $1.5 | plus | 0.15 | gpt-audio |
-| 5 | `aixhub.shop` | $0.425 / $1.7 | Codex 混合池子 | 0.17 | gpt-audio |
-| 6 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-audio |
-| 7 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-audio |
-| 8 | `new.984275579.xyz` | $0.575 / $2.3 | Codex-官KEY | 0.23 | gpt-audio |
-| 9 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-audio |
-| 10 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-audio |
-| 11 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-audio |
-| 12 | `momoai.asia` | $2 / $8 | codex余额分组 | 0.8 | gpt-audio |
-| 13 | `api.zhiyikeji.cn` | $2.5 / $5 | default | 1 | gpt-audio-2025-08-28 |
-| 14 | `lobe.zen-ai.top` | $2.5 / $5 | momo | 1 | gpt-audio |
-| 15 | `xclaude.cn` | $2.5 / $10 | 按量计费-OpenAI | 1 | gpt-audio |
-| 16 | `api.akko.space` | $6.25 / $25 | Codex Azure (AZ) | 2.5 | gpt-audio |
-| 17 | `vip.zen-ai.top` | $7.5 / $15 | default | 3 | gpt-audio |
-| 18 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-audio |
+| 5 | `zxj1api.com` | $0.375 / $1.5 | GPT不降智0.15 | 0.15 | gpt-audio |
+| 6 | `aixhub.shop` | $0.425 / $1.7 | Codex 混合池子 | 0.17 | gpt-audio |
+| 7 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-audio |
+| 8 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-audio |
+| 9 | `new.984275579.xyz` | $0.575 / $2.3 | Codex-官KEY | 0.23 | gpt-audio |
+| 10 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-audio |
+| 11 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-audio |
+| 12 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-audio |
+| 13 | `momoai.asia` | $2 / $8 | codex余额分组 | 0.8 | gpt-audio |
+| 14 | `api.zhiyikeji.cn` | $2.5 / $5 | default | 1 | gpt-audio-2025-08-28 |
+| 15 | `lobe.zen-ai.top` | $2.5 / $5 | momo | 1 | gpt-audio |
+| 16 | `xclaude.cn` | $2.5 / $10 | 按量计费-OpenAI | 1 | gpt-audio |
+| 17 | `api.akko.space` | $6.25 / $25 | Codex Azure (AZ) | 2.5 | gpt-audio |
+| 18 | `vip.zen-ai.top` | $7.5 / $15 | default | 3 | gpt-audio |
+| 19 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-audio |
 
 > 94 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

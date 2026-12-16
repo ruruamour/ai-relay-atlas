@@ -1,6 +1,6 @@
 # gpt-5-mini
 
-> 476 站提供 · 正常价 378 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.625**/1M 输入（344 站公开充值价） · 推算，未对账
+> 477 站提供 · 正常价 379 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.625**/1M 输入（344 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,35 +71,36 @@
 | 2 | `api.clawhud.com` | $0.025 / $0.2 | Nvidia | 0.1 | gpt-5-mini |
 | 3 | `api.socode.cc` | $0.025 / $0.2 | GPT[Main] | 0.1 | gpt-5-mini |
 | 4 | `test-sub2.sjapi.top` | $0.0375 / $0.3 | plus | 0.15 | gpt-5-mini |
-| 5 | `aixhub.shop` | $0.0425 / $0.34 | Codex 混合池子 | 0.17 | gpt-5-mini |
-| 6 | `saletoken.org` | $0.05 / $0.4 | CODEX-pro | 0.2 | gpt-5-mini |
-| 7 | `sub2api.hyl2api.com` | $0.05 / $0.4 | GPT | 0.2 | gpt-5-mini |
-| 8 | `new.984275579.xyz` | $0.0575 / $0.46 | Codex-官KEY | 0.23 | gpt-5-mini |
-| 9 | `api.geniuscoder.net` | $0.0625 / $0.5 | gpt优惠 | 0.25 | gpt-5-mini |
-| 10 | `api.hy88.my` | $0.075 / $0.54375 | gpt_high | 0.6 | gpt-5-mini |
-| 11 | `tokenshengsheng.com` | $0.12 / $0.87 | GPT模型Plus | 3 | gpt-5-mini |
-| 12 | `supersubscribe689.com` | $0.125 / $1 | chatgpt美区版 | 0.5 | gpt-5-mini |
-| 13 | `api.zhimigy.cn` | $0.175 / $1.4 | pro | 0.7 | gpt-5-mini |
-| 14 | `momoai.asia` | $0.2 / $1.6 | codex余额分组 | 0.8 | gpt-5-mini |
-| 15 | `api.yescale.io` | $0.25 / $2 | starter | 1 | gpt-5-mini |
-| 16 | `api.zhiyikeji.cn` | $0.25 / $2 | default | 1 | gpt-5-mini |
-| 17 | `lobe.zen-ai.top` | $0.25 / $2 | momo | 1 | gpt-5-mini |
-| 18 | `tken.lol` | $0.265 / $2.12 | 官方全系稳定渠道 (官转) | 1.06 | openai/gpt-5-mini |
-| 19 | `fugui.im` | $0.35 / $2.8 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5-mini |
-| 20 | `cccode.pro` | $0.425 / $3.4 | azgpt | 1.7 | gpt-5-mini |
-| 21 | `api.hyhawang.com` | $0.4625 / $3.7 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-5-mini |
-| 22 | `www.qianweikeji.fun` | $0.4625 / $3.7 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-5-mini |
-| 23 | `8888.name` | $0.5 / $4 | GPT—Azure (AZ) | 2 | gpt-5-mini |
-| 24 | `codexauv.com` | $0.5 / $4 | GPT-Azure (AZ) | 2 | gpt-5-mini |
-| 25 | `relaybases.com` | $0.5 / $4 | azure-gpt (AZ) | 2 | gpt-5-mini |
-| 26 | `api.akko.space` | $0.625 / $5 | Codex Azure (AZ) | 2.5 | gpt-5-mini |
-| 27 | `ai.lazymo.qzz.io` | $0.675 / $5.4 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-5-mini |
-| 28 | `api.aabao.ai` | $0.75 / $6 | Azure-2 (AZ) | 3 | gpt-5-mini |
-| 29 | `vip.zen-ai.top` | $0.75 / $6 | default | 3 | gpt-5-mini |
-| 30 | `sub.hongyun.chat` | $1.875 / $15 | gpt | 7.5 | gpt-5-mini |
-| 31 | `bob-api.com` | $6.5 / $52 | 官方渠道 (官转) | 26 | gpt-5-mini |
-| 32 | `www.taijiai.online` | $6.5 / $52 | 官方渠道 (官转) | 26 | gpt-5-mini |
-| 33 | `meta-api.vip` | $8.25 / $66 | 企业级 (官转) | 1 | gpt-5-mini |
-| 34 | `liangjiewis.com` | $11.875 / $95 | default | 1 | gpt-5-mini |
+| 5 | `zxj1api.com` | $0.0375 / $0.3 | GPT不降智0.15 | 0.15 | gpt-5-mini |
+| 6 | `aixhub.shop` | $0.0425 / $0.34 | Codex 混合池子 | 0.17 | gpt-5-mini |
+| 7 | `saletoken.org` | $0.05 / $0.4 | CODEX-pro | 0.2 | gpt-5-mini |
+| 8 | `sub2api.hyl2api.com` | $0.05 / $0.4 | GPT | 0.2 | gpt-5-mini |
+| 9 | `new.984275579.xyz` | $0.0575 / $0.46 | Codex-官KEY | 0.23 | gpt-5-mini |
+| 10 | `api.geniuscoder.net` | $0.0625 / $0.5 | gpt优惠 | 0.25 | gpt-5-mini |
+| 11 | `api.hy88.my` | $0.075 / $0.54375 | gpt_high | 0.6 | gpt-5-mini |
+| 12 | `tokenshengsheng.com` | $0.12 / $0.87 | GPT模型Plus | 3 | gpt-5-mini |
+| 13 | `supersubscribe689.com` | $0.125 / $1 | chatgpt美区版 | 0.5 | gpt-5-mini |
+| 14 | `api.zhimigy.cn` | $0.175 / $1.4 | pro | 0.7 | gpt-5-mini |
+| 15 | `momoai.asia` | $0.2 / $1.6 | codex余额分组 | 0.8 | gpt-5-mini |
+| 16 | `api.yescale.io` | $0.25 / $2 | starter | 1 | gpt-5-mini |
+| 17 | `api.zhiyikeji.cn` | $0.25 / $2 | default | 1 | gpt-5-mini |
+| 18 | `lobe.zen-ai.top` | $0.25 / $2 | momo | 1 | gpt-5-mini |
+| 19 | `tken.lol` | $0.265 / $2.12 | 官方全系稳定渠道 (官转) | 1.06 | openai/gpt-5-mini |
+| 20 | `fugui.im` | $0.35 / $2.8 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-5-mini |
+| 21 | `cccode.pro` | $0.425 / $3.4 | azgpt | 1.7 | gpt-5-mini |
+| 22 | `api.hyhawang.com` | $0.4625 / $3.7 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-5-mini |
+| 23 | `www.qianweikeji.fun` | $0.4625 / $3.7 | Az gpt蒸馏(Distillation) (AZ) | 1.85 | gpt-5-mini |
+| 24 | `8888.name` | $0.5 / $4 | GPT—Azure (AZ) | 2 | gpt-5-mini |
+| 25 | `codexauv.com` | $0.5 / $4 | GPT-Azure (AZ) | 2 | gpt-5-mini |
+| 26 | `relaybases.com` | $0.5 / $4 | azure-gpt (AZ) | 2 | gpt-5-mini |
+| 27 | `api.akko.space` | $0.625 / $5 | Codex Azure (AZ) | 2.5 | gpt-5-mini |
+| 28 | `ai.lazymo.qzz.io` | $0.675 / $5.4 | 【GPT 官key】Azure官key-全模型-量大找管理 (AZ) | 2.7 | gpt-5-mini |
+| 29 | `api.aabao.ai` | $0.75 / $6 | Azure-2 (AZ) | 3 | gpt-5-mini |
+| 30 | `vip.zen-ai.top` | $0.75 / $6 | default | 3 | gpt-5-mini |
+| 31 | `sub.hongyun.chat` | $1.875 / $15 | gpt | 7.5 | gpt-5-mini |
+| 32 | `bob-api.com` | $6.5 / $52 | 官方渠道 (官转) | 26 | gpt-5-mini |
+| 33 | `www.taijiai.online` | $6.5 / $52 | 官方渠道 (官转) | 26 | gpt-5-mini |
+| 34 | `meta-api.vip` | $8.25 / $66 | 企业级 (官转) | 1 | gpt-5-mini |
+| 35 | `liangjiewis.com` | $11.875 / $95 | default | 1 | gpt-5-mini |
 
 > 98 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

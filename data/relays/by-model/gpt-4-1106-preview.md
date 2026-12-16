@@ -1,6 +1,6 @@
 # gpt-4-1106-preview
 
-> 238 站提供 · 正常价 220 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥10**/1M 输入（153 站公开充值价） · 推算，未对账
+> 239 站提供 · 正常价 221 站 · 名义中位价 **$10**/1M 输入 · 实付中位价 **¥10**/1M 输入（153 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,53 +71,53 @@
 | 2 | `api.clawhud.com` | $1 / $3 | Nvidia | 0.1 | gpt-4-1106-preview |
 | 3 | `api.socode.cc` | $1 / $3 | GPT[Main] | 0.1 | gpt-4-1106-preview |
 | 4 | `test-sub2.sjapi.top` | $1.5 / $4.5 | plus | 0.15 | gpt-4-1106-preview |
-| 5 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-1106-preview |
-| 6 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-1106-preview |
-| 7 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-1106-preview |
-| 8 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-1106-preview |
-| 9 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-1106-preview |
-| 10 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-1106-preview |
-| 11 | `momoai.asia` | $8 / $24 | codex余额分组 | 0.8 | gpt-4-1106-preview |
-| 12 | `aiapihub.cloud` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 13 | `aiyiwei.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 14 | `anyaigc.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 15 | `api-hub.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 16 | `api.aibh.site` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 17 | `api.aicso.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 18 | `api.antmoo.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 19 | `api.apiplus.org` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 20 | `api.bitidea.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 21 | `api.clai.click` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 22 | `api.cloudmist.cloud` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 23 | `api.gpt666claude.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 24 | `api.mumuverse.space` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 25 | `api.qingyuntop.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 26 | `api.token173.net` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 27 | `api.vectorengine.ai` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 28 | `api.winfull.cloud-ip.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 29 | `api.wlai.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 30 | `api.xueai.me` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 31 | `api.zhiyikeji.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 32 | `api.zhongzhuan.chat` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 33 | `api.zhongzhuan.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 34 | `api123.eu.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 35 | `apilink.shop` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 36 | `apixin.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 37 | `happyapi.org` | $10 / $20 | default | 1 | gpt-4-1106-preview |
-| 38 | `juapi.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 39 | `juhe.34ku.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 40 | `lemonapi.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 41 | `linxingran.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 42 | `minitoken.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 43 | `new.xhuoai.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 44 | `next.aigc2d.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 45 | `one.chatshare.one` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 46 | `qianfufu.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 47 | `ruishiglobal.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 48 | `s.qweapi.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 49 | `solidapi.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
-| 50 | `sparkapi.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 5 | `zxj1api.com` | $1.5 / $4.5 | GPT不降智0.15 | 0.15 | gpt-4-1106-preview |
+| 6 | `aixhub.shop` | $1.7 / $5.1 | Codex 混合池子 | 0.17 | gpt-4-1106-preview |
+| 7 | `saletoken.org` | $2 / $6 | CODEX-pro | 0.2 | gpt-4-1106-preview |
+| 8 | `sub2api.hyl2api.com` | $2 / $6 | GPT | 0.2 | gpt-4-1106-preview |
+| 9 | `api.geniuscoder.net` | $2.5 / $7.5 | gpt优惠 | 0.25 | gpt-4-1106-preview |
+| 10 | `supersubscribe689.com` | $5 / $15 | chatgpt美区版 | 0.5 | gpt-4-1106-preview |
+| 11 | `api.zhimigy.cn` | $7 / $21 | pro | 0.7 | gpt-4-1106-preview |
+| 12 | `momoai.asia` | $8 / $24 | codex余额分组 | 0.8 | gpt-4-1106-preview |
+| 13 | `aiapihub.cloud` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 14 | `aiyiwei.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 15 | `anyaigc.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 16 | `api-hub.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 17 | `api.aibh.site` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 18 | `api.aicso.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 19 | `api.antmoo.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 20 | `api.apiplus.org` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 21 | `api.bitidea.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 22 | `api.clai.click` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 23 | `api.cloudmist.cloud` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 24 | `api.gpt666claude.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 25 | `api.mumuverse.space` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 26 | `api.qingyuntop.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 27 | `api.token173.net` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 28 | `api.vectorengine.ai` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 29 | `api.winfull.cloud-ip.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 30 | `api.wlai.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 31 | `api.xueai.me` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 32 | `api.zhiyikeji.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 33 | `api.zhongzhuan.chat` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 34 | `api.zhongzhuan.vip` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 35 | `api123.eu.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 36 | `apilink.shop` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 37 | `apixin.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 38 | `happyapi.org` | $10 / $20 | default | 1 | gpt-4-1106-preview |
+| 39 | `juapi.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 40 | `juhe.34ku.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 41 | `lemonapi.cn` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 42 | `linxingran.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 43 | `minitoken.top` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 44 | `new.xhuoai.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 45 | `next.aigc2d.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 46 | `one.chatshare.one` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 47 | `qianfufu.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 48 | `ruishiglobal.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 49 | `s.qweapi.com` | $10 / $30 | default | 1 | gpt-4-1106-preview |
+| 50 | `solidapi.cc` | $10 / $30 | default | 1 | gpt-4-1106-preview |
 
-> 另有 17 站未列出。
+> 另有 18 站未列出。
 
 > 18 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

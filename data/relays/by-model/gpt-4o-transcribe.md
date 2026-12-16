@@ -1,6 +1,6 @@
 # gpt-4o-transcribe
 
-> 181 站提供 · 正常价 95 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥7.5**/1M 输入（75 站公开充值价） · 推算，未对账
+> 182 站提供 · 正常价 96 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥7.5**/1M 输入（75 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,21 +71,22 @@
 | 2 | `api.clawhud.com` | $0.25 / $1 | Nvidia | 0.1 | gpt-4o-transcribe |
 | 3 | `api.socode.cc` | $0.25 / $1 | GPT[Main] | 0.1 | gpt-4o-transcribe |
 | 4 | `test-sub2.sjapi.top` | $0.375 / $1.5 | plus | 0.15 | gpt-4o-transcribe |
-| 5 | `aixhub.shop` | $0.425 / $1.7 | Codex 混合池子 | 0.17 | gpt-4o-transcribe |
-| 6 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-4o-transcribe |
-| 7 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-4o-transcribe |
-| 8 | `new.984275579.xyz` | $0.575 / $2.3 | Codex-官KEY | 0.23 | gpt-4o-transcribe |
-| 9 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-4o-transcribe |
-| 10 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-4o-transcribe |
-| 11 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-4o-transcribe |
-| 12 | `momoai.asia` | $2 / $8 | codex余额分组 | 0.8 | gpt-4o-transcribe |
-| 13 | `api.zhiyikeji.cn` | $2.5 / $10 | default | 1 | gpt-4o-transcribe |
-| 14 | `lobe.zen-ai.top` | $2.5 / $10 | momo | 1 | gpt-4o-transcribe |
-| 15 | `api.yescale.io` | $3.125 / $12.5 | normal | 1 | gpt-4o-transcribe |
-| 16 | `fugui.im` | $3.5 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4o-transcribe |
-| 17 | `api.akko.space` | $6.25 / $25 | Codex Azure (AZ) | 2.5 | gpt-4o-transcribe |
-| 18 | `vip.zen-ai.top` | $7.5 / $30 | default | 3 | gpt-4o-transcribe |
-| 19 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-4o-transcribe |
-| 20 | `api.aabao.ai` | $20 / $80 | OpenAI直连 (官转) | 8 | gpt-4o-transcribe |
+| 5 | `zxj1api.com` | $0.375 / $1.5 | GPT不降智0.15 | 0.15 | gpt-4o-transcribe |
+| 6 | `aixhub.shop` | $0.425 / $1.7 | Codex 混合池子 | 0.17 | gpt-4o-transcribe |
+| 7 | `saletoken.org` | $0.5 / $2 | CODEX-pro | 0.2 | gpt-4o-transcribe |
+| 8 | `sub2api.hyl2api.com` | $0.5 / $2 | GPT | 0.2 | gpt-4o-transcribe |
+| 9 | `new.984275579.xyz` | $0.575 / $2.3 | Codex-官KEY | 0.23 | gpt-4o-transcribe |
+| 10 | `api.geniuscoder.net` | $0.625 / $2.5 | gpt优惠 | 0.25 | gpt-4o-transcribe |
+| 11 | `supersubscribe689.com` | $1.25 / $5 | chatgpt美区版 | 0.5 | gpt-4o-transcribe |
+| 12 | `api.zhimigy.cn` | $1.75 / $7 | pro | 0.7 | gpt-4o-transcribe |
+| 13 | `momoai.asia` | $2 / $8 | codex余额分组 | 0.8 | gpt-4o-transcribe |
+| 14 | `api.zhiyikeji.cn` | $2.5 / $10 | default | 1 | gpt-4o-transcribe |
+| 15 | `lobe.zen-ai.top` | $2.5 / $10 | momo | 1 | gpt-4o-transcribe |
+| 16 | `api.yescale.io` | $3.125 / $12.5 | normal | 1 | gpt-4o-transcribe |
+| 17 | `fugui.im` | $3.5 / $14 | 【官渠】AZ-GPT-满血官渠 | 1.4 | gpt-4o-transcribe |
+| 18 | `api.akko.space` | $6.25 / $25 | Codex Azure (AZ) | 2.5 | gpt-4o-transcribe |
+| 19 | `vip.zen-ai.top` | $7.5 / $30 | default | 3 | gpt-4o-transcribe |
+| 20 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-4o-transcribe |
+| 21 | `api.aabao.ai` | $20 / $80 | OpenAI直连 (官转) | 8 | gpt-4o-transcribe |
 
 > 86 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

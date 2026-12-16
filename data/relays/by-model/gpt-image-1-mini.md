@@ -1,6 +1,6 @@
 # gpt-image-1-mini
 
-> 187 站提供 · 正常价 86 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥6.212**/1M 输入（68 站公开充值价） · 推算，未对账
+> 188 站提供 · 正常价 87 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥6.212**/1M 输入（68 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,19 +71,20 @@
 | 2 | `api.clawhud.com` | $0.2 / - | Nvidia | 0.1 | gpt-image-1-mini |
 | 3 | `api.socode.cc` | $0.2 / - | GPT[Main] | 0.1 | gpt-image-1-mini |
 | 4 | `test-sub2.sjapi.top` | $0.3 / - | plus | 0.15 | gpt-image-1-mini |
-| 5 | `aixhub.shop` | $0.34 / - | Codex 混合池子 | 0.17 | gpt-image-1-mini |
-| 6 | `saletoken.org` | $0.4 / $0 | CODEX-pro | 0.2 | gpt-image-1-mini |
-| 7 | `sub2api.hyl2api.com` | $0.4 / - | GPT | 0.2 | gpt-image-1-mini |
-| 8 | `new.984275579.xyz` | $0.46 / - | Codex-官KEY | 0.23 | gpt-image-1-mini |
-| 9 | `api.geniuscoder.net` | $0.5 / - | gpt优惠 | 0.25 | gpt-image-1-mini |
-| 10 | `supersubscribe689.com` | $1 / - | chatgpt美区版 | 0.5 | gpt-image-1-mini |
-| 11 | `api.zhimigy.cn` | $1.4 / - | pro | 0.7 | gpt-image-1-mini |
-| 12 | `momoai.asia` | $1.6 / - | codex余额分组 | 0.8 | gpt-image-1-mini |
-| 13 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | gpt-image-1-mini |
-| 14 | `lobe.zen-ai.top` | $2 / $8 | momo | 1 | gpt-image-1-mini |
-| 15 | `api.akko.space` | $5 / - | Codex Azure (AZ) | 2.5 | gpt-image-1-mini |
-| 16 | `vip.zen-ai.top` | $8.8 / $35.2 | azure (AZ) | 4.4 | gpt-image-1-mini |
-| 17 | `sub.hongyun.chat` | $15 / - | gpt | 7.5 | gpt-image-1-mini |
-| 18 | `api.aabao.ai` | $16 / $64 | OpenAI直连 (官转) | 8 | gpt-image-1-mini |
+| 5 | `zxj1api.com` | $0.3 / - | GPT不降智0.15 | 0.15 | gpt-image-1-mini |
+| 6 | `aixhub.shop` | $0.34 / - | Codex 混合池子 | 0.17 | gpt-image-1-mini |
+| 7 | `saletoken.org` | $0.4 / $0 | CODEX-pro | 0.2 | gpt-image-1-mini |
+| 8 | `sub2api.hyl2api.com` | $0.4 / - | GPT | 0.2 | gpt-image-1-mini |
+| 9 | `new.984275579.xyz` | $0.46 / - | Codex-官KEY | 0.23 | gpt-image-1-mini |
+| 10 | `api.geniuscoder.net` | $0.5 / - | gpt优惠 | 0.25 | gpt-image-1-mini |
+| 11 | `supersubscribe689.com` | $1 / - | chatgpt美区版 | 0.5 | gpt-image-1-mini |
+| 12 | `api.zhimigy.cn` | $1.4 / - | pro | 0.7 | gpt-image-1-mini |
+| 13 | `momoai.asia` | $1.6 / - | codex余额分组 | 0.8 | gpt-image-1-mini |
+| 14 | `api.zhiyikeji.cn` | $2 / $8 | default | 1 | gpt-image-1-mini |
+| 15 | `lobe.zen-ai.top` | $2 / $8 | momo | 1 | gpt-image-1-mini |
+| 16 | `api.akko.space` | $5 / - | Codex Azure (AZ) | 2.5 | gpt-image-1-mini |
+| 17 | `vip.zen-ai.top` | $8.8 / $35.2 | azure (AZ) | 4.4 | gpt-image-1-mini |
+| 18 | `sub.hongyun.chat` | $15 / - | gpt | 7.5 | gpt-image-1-mini |
+| 19 | `api.aabao.ai` | $16 / $64 | OpenAI直连 (官转) | 8 | gpt-image-1-mini |
 
 > 101 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

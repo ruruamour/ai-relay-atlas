@@ -1,6 +1,6 @@
 # gpt-image-1
 
-> 469 站提供 · 正常价 305 站 · 名义中位价 **$4.875**/1M 输入 · 实付中位价 **¥10**/1M 输入（255 站公开充值价） · 推算，未对账
+> 470 站提供 · 正常价 306 站 · 名义中位价 **$4.8375**/1M 输入 · 实付中位价 **¥10**/1M 输入（255 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -79,43 +79,45 @@
 | 10 | `sub2api.yunquedev.online` | $0.75 / - | GPT 稳定池 | 0.15 | gpt-image-1 |
 | 11 | `test-sub2.sjapi.top` | $0.75 / - | plus | 0.15 | gpt-image-1 |
 | 12 | `wqdsjhaoai.site` | $0.75 / $0.75 | newgpt | 0.15 | new-gpt-image-1 |
-| 13 | `api.robinsonai.shop` | $0.769231 / - | image2.0/2.5 | 1 | gpt-image-1 |
-| 14 | `api.bingoapi.top` | $0.8 / - | gpt pro （主推） | 0.16 | gpt-image-1 |
-| 15 | `dmit.yyrouter.cc` | $0.9 / - | OpenAI-Pro | 0.18 | gpt-image-1 |
-| 16 | `kekeshop.top` | $0.9 / - | GPT 生图池 | 0.18 | gpt-image-1 |
-| 17 | `ai.kunkun.chat` | $1 / $8 | workbuddy | 0.2 | gpt-image-1 |
-| 18 | `saletoken.org` | $1 / $0 | CODEX-pro | 0.2 | gpt-image-1 |
-| 19 | `sub2api.hyl2api.com` | $1 / - | GPT | 0.2 | gpt-image-1 |
-| 20 | `new.984275579.xyz` | $1.15 / - | Codex-官KEY | 0.23 | gpt-image-1 |
-| 21 | `api.geniuscoder.net` | $1.25 / - | gpt优惠 | 0.25 | gpt-image-1 |
-| 22 | `api.aixingialaire.shop` | $1.3 / $0 | ChatGPT | 0.26 | gpt-image-1 |
-| 23 | `fengchao-api.com` | $1.4 / - | 企业专属定制分组 (官转) | 0.28 | gpt-image-1 |
-| 24 | `meilinn.xyz` | $1.5 / $0 | 生图专用分组 Image2 专用 | 0.3 | gpt-image-1 |
-| 25 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-image-1 |
-| 26 | `cc2.cx` | $2 / - | 优化极速通道 | 0.4 | gpt-image-1 |
-| 27 | `niceapi.ai` | $2 / - | GPT 按量 | 0.4 | gpt-image-1 |
-| 28 | `api.milesai.pro` | $2.25 / - | GPT-Plus铂金版 | 0.45 | gpt-image-1 |
-| 29 | `supersubscribe689.com` | $2.5 / - | chatgpt美区版 | 0.5 | gpt-image-1 |
-| 30 | `tkcreazy.top` | $2.5 / - | pro | 0.5 | gpt-image-1 |
-| 31 | `api.zhimigy.cn` | $3.5 / - | pro | 0.7 | gpt-image-1 |
-| 32 | `momoai.asia` | $4 / - | codex余额分组 | 0.8 | gpt-image-1 |
-| 33 | `api.nornless.com` | $5 / - | ChatGPT-生图（原生4k） | 1 | gpt-image-1 |
-| 34 | `api.zhiyikeji.cn` | $5 / $40 | default | 1 | gpt-image-1 |
-| 35 | `api4.baobaodns.com` | $5 / - | Codex | 1.0 | gpt-image-1 |
-| 36 | `holydreamshome.com` | $5 / - | HDH Aggregate API | 1 | gpt-image-1 |
-| 37 | `lobe.zen-ai.top` | $5 / $40 | momo | 1 | gpt-image-1 |
-| 38 | `nodeai.click` | $5 / - | 国际即梦 | 1 | gpt-image-1 |
-| 39 | `subapi.muxueai.pro` | $5 / - | Jsxposedx | 1 | gpt-image-1 |
-| 40 | `www.digitalcats.cc` | $5 / - | 生图分组 | 1 | gpt-image-1 |
-| 41 | `huanyuf.top` | $6 / - | 「Ultra Fast+不降智商」Chatgpt | 1.2 | gpt-image-1 |
-| 42 | `ciyuan.fast` | $10 / - | GPT-不降智【稳定高缓】 | 2 | gpt-image-1 |
-| 43 | `cmetricy.xyz` | $10 / $0 | gpt 普通 | 2 | gpt-image-1 |
-| 44 | `cqwlapi.com` | $10 / - | GPT-image | 2 | gpt-image-1 |
-| 45 | `api.akko.space` | $12.5 / - | Codex Azure (AZ) | 2.5 | gpt-image-1 |
-| 46 | `vip.zen-ai.top` | $15 / $120 | default | 3 | gpt-image-1 |
-| 47 | `ai.nodeseek.in` | $20 / $40 | GPT-Pro | 2 | gpt-image-1 |
-| 48 | `api.networkcloak.xyz` | $25 / $50 | 【标准2K】-生图 | 5 | gpt-image-1 |
-| 49 | `sub.hongyun.chat` | $37.5 / - | gpt | 7.5 | gpt-image-1 |
-| 50 | `tianyuai.lol` | $50 / $400 | image2 | 10 | gpt-image-1 |
+| 13 | `zxj1api.com` | $0.75 / - | GPT不降智0.15 | 0.15 | gpt-image-1 |
+| 14 | `api.robinsonai.shop` | $0.769231 / - | image2.0/2.5 | 1 | gpt-image-1 |
+| 15 | `api.bingoapi.top` | $0.8 / - | gpt pro （主推） | 0.16 | gpt-image-1 |
+| 16 | `dmit.yyrouter.cc` | $0.9 / - | OpenAI-Pro | 0.18 | gpt-image-1 |
+| 17 | `kekeshop.top` | $0.9 / - | GPT 生图池 | 0.18 | gpt-image-1 |
+| 18 | `ai.kunkun.chat` | $1 / $8 | workbuddy | 0.2 | gpt-image-1 |
+| 19 | `saletoken.org` | $1 / $0 | CODEX-pro | 0.2 | gpt-image-1 |
+| 20 | `sub2api.hyl2api.com` | $1 / - | GPT | 0.2 | gpt-image-1 |
+| 21 | `new.984275579.xyz` | $1.15 / - | Codex-官KEY | 0.23 | gpt-image-1 |
+| 22 | `api.geniuscoder.net` | $1.25 / - | gpt优惠 | 0.25 | gpt-image-1 |
+| 23 | `api.aixingialaire.shop` | $1.3 / $0 | ChatGPT | 0.26 | gpt-image-1 |
+| 24 | `fengchao-api.com` | $1.4 / - | 企业专属定制分组 (官转) | 0.28 | gpt-image-1 |
+| 25 | `meilinn.xyz` | $1.5 / $0 | 生图专用分组 Image2 专用 | 0.3 | gpt-image-1 |
+| 26 | `loveapi.top` | $1.75 / - | Codex-Plus 企业级分组 0.35x (官转) | 0.35 | gpt-image-1 |
+| 27 | `cc2.cx` | $2 / - | 优化极速通道 | 0.4 | gpt-image-1 |
+| 28 | `niceapi.ai` | $2 / - | GPT 按量 | 0.4 | gpt-image-1 |
+| 29 | `api.milesai.pro` | $2.25 / - | GPT-Plus铂金版 | 0.45 | gpt-image-1 |
+| 30 | `supersubscribe689.com` | $2.5 / - | chatgpt美区版 | 0.5 | gpt-image-1 |
+| 31 | `tkcreazy.top` | $2.5 / - | pro | 0.5 | gpt-image-1 |
+| 32 | `api.zhimigy.cn` | $3.5 / - | pro | 0.7 | gpt-image-1 |
+| 33 | `momoai.asia` | $4 / - | codex余额分组 | 0.8 | gpt-image-1 |
+| 34 | `api.nornless.com` | $5 / - | ChatGPT-生图（原生4k） | 1 | gpt-image-1 |
+| 35 | `api.zhiyikeji.cn` | $5 / $40 | default | 1 | gpt-image-1 |
+| 36 | `api4.baobaodns.com` | $5 / - | Codex | 1.0 | gpt-image-1 |
+| 37 | `holydreamshome.com` | $5 / - | HDH Aggregate API | 1 | gpt-image-1 |
+| 38 | `lobe.zen-ai.top` | $5 / $40 | momo | 1 | gpt-image-1 |
+| 39 | `nodeai.click` | $5 / - | 国际即梦 | 1 | gpt-image-1 |
+| 40 | `subapi.muxueai.pro` | $5 / - | Jsxposedx | 1 | gpt-image-1 |
+| 41 | `www.digitalcats.cc` | $5 / - | 生图分组 | 1 | gpt-image-1 |
+| 42 | `huanyuf.top` | $6 / - | 「Ultra Fast+不降智商」Chatgpt | 1.2 | gpt-image-1 |
+| 43 | `ciyuan.fast` | $10 / - | GPT-不降智【稳定高缓】 | 2 | gpt-image-1 |
+| 44 | `cmetricy.xyz` | $10 / $0 | gpt 普通 | 2 | gpt-image-1 |
+| 45 | `cqwlapi.com` | $10 / - | GPT-image | 2 | gpt-image-1 |
+| 46 | `api.akko.space` | $12.5 / - | Codex Azure (AZ) | 2.5 | gpt-image-1 |
+| 47 | `vip.zen-ai.top` | $15 / $120 | default | 3 | gpt-image-1 |
+| 48 | `ai.nodeseek.in` | $20 / $40 | GPT-Pro | 2 | gpt-image-1 |
+| 49 | `api.networkcloak.xyz` | $25 / $50 | 【标准2K】-生图 | 5 | gpt-image-1 |
+| 50 | `sub.hongyun.chat` | $37.5 / - | gpt | 7.5 | gpt-image-1 |
+
+> 另有 1 站未列出。
 
 > 164 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

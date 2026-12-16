@@ -1,6 +1,6 @@
 # gpt-5.2-pro
 
-> 331 站提供 · 正常价 215 站 · 名义中位价 **$20.8766**/1M 输入 · 实付中位价 **¥90.87**/1M 输入（182 站公开充值价） · 推算，未对账
+> 332 站提供 · 正常价 216 站 · 名义中位价 **$20.6296**/1M 输入 · 实付中位价 **¥90.87**/1M 输入（182 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -74,31 +74,32 @@
 | 5 | `api.168box.xyz` | $2.835 / $22.68 | codex | 0.135 | gpt-5.2-pro |
 | 6 | `ai.455000.xyz` | $3.15 / $25.2 | OpenAI | 1 | gpt-5.2-pro |
 | 7 | `test-sub2.sjapi.top` | $3.15 / $25.2 | plus | 0.15 | gpt-5.2-pro |
-| 8 | `aixhub.shop` | $3.57 / $28.56 | Codex 混合池子 | 0.17 | gpt-5.2-pro |
-| 9 | `dmit.yyrouter.cc` | $3.78 / $30.24 | OpenAI-Pro | 0.18 | gpt-5.2-pro |
-| 10 | `poolai.chat` | $4.2 / $33.6 | 生图分组 | 0.2 | gpt-5.2-pro |
-| 11 | `saletoken.org` | $4.2 / $33.6 | CODEX-pro | 0.2 | gpt-5.2-pro |
-| 12 | `sub2api.hyl2api.com` | $4.2 / $33.6 | GPT | 0.2 | gpt-5.2-pro |
-| 13 | `new.984275579.xyz` | $4.83 / $38.64 | Codex-官KEY | 0.23 | gpt-5.2-pro |
-| 14 | `api.geniuscoder.net` | $5.25 / $42 | gpt优惠 | 0.25 | gpt-5.2-pro |
-| 15 | `api.bingoapi.top` | $6.3 / $50.4 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-5.2-pro |
-| 16 | `kekeshop.top` | $6.3 / $50.4 | GPT 不降智池 | 0.3 | gpt-5.2-pro |
-| 17 | `sub.hotapi.top` | $7.35 / $58.8 | gpt-官key | 0.35 | gpt-5.2-pro-2025-12-11 |
-| 18 | `cc2.cx` | $8.4 / $67.2 | 优化极速通道 | 0.4 | gpt-5.2-pro |
-| 19 | `niceapi.ai` | $8.4 / $67.2 | GPT 按量 | 0.4 | gpt-5.2-pro |
-| 20 | `supersubscribe689.com` | $10.5 / $84 | chatgpt美区版 | 0.5 | gpt-5.2-pro |
-| 21 | `api.zhimigy.cn` | $14.7 / $117.6 | pro | 0.7 | gpt-5.2-pro |
-| 22 | `api.zhiyikeji.cn` | $16.8 / $134.4 | Codex专属 | 0.8 | gpt-5.2-pro-2025-12-11 |
-| 23 | `momoai.asia` | $16.8 / $134.4 | codex余额分组 | 0.8 | gpt-5.2-pro |
-| 24 | `officesai.top` | $17.25 / $138 | Claude - Codex 代码专线 | 0.23 | gpt-5.2-pro |
-| 25 | `lobe.zen-ai.top` | $21 / $168 | momo | 1 | gpt-5.2-pro |
-| 26 | `subkkai.com` | $31.5 / $252 | GPT官key分组 | 1.5 | gpt-5.2-pro |
-| 27 | `api.xiaojue.cloud` | $33.6 / $268.8 | az-gpt懂的来 (AZ) | 1.6 | gpt-5.2-pro |
-| 28 | `ai.nodeseek.in` | $37.8 / $302.4 | GPT-Pro | 2 | gpt-5.2-pro |
-| 29 | `api.akko.space` | $52.5 / $420 | Codex Azure (AZ) | 2.5 | gpt-5.2-pro |
-| 30 | `vip.zen-ai.top` | $63 / $504 | default | 3 | gpt-5.2-pro |
-| 31 | `api.aabao.ai` | $126 / $1008 | OpenAI优质-1 | 6 | gpt-5.2-pro |
-| 32 | `sub.hongyun.chat` | $157.5 / $1260 | gpt | 7.5 | gpt-5.2-pro |
-| 33 | `meta-api.vip` | $693 / $5544 | 企业级 (官转) | 1 | gpt-5.2-pro |
+| 8 | `zxj1api.com` | $3.15 / $25.2 | GPT不降智0.15 | 0.15 | gpt-5.2-pro |
+| 9 | `aixhub.shop` | $3.57 / $28.56 | Codex 混合池子 | 0.17 | gpt-5.2-pro |
+| 10 | `dmit.yyrouter.cc` | $3.78 / $30.24 | OpenAI-Pro | 0.18 | gpt-5.2-pro |
+| 11 | `poolai.chat` | $4.2 / $33.6 | 生图分组 | 0.2 | gpt-5.2-pro |
+| 12 | `saletoken.org` | $4.2 / $33.6 | CODEX-pro | 0.2 | gpt-5.2-pro |
+| 13 | `sub2api.hyl2api.com` | $4.2 / $33.6 | GPT | 0.2 | gpt-5.2-pro |
+| 14 | `new.984275579.xyz` | $4.83 / $38.64 | Codex-官KEY | 0.23 | gpt-5.2-pro |
+| 15 | `api.geniuscoder.net` | $5.25 / $42 | gpt优惠 | 0.25 | gpt-5.2-pro |
+| 16 | `api.bingoapi.top` | $6.3 / $50.4 | gpt pro 20x正价号（最稳定） (官转) | 0.3 | gpt-5.2-pro |
+| 17 | `kekeshop.top` | $6.3 / $50.4 | GPT 不降智池 | 0.3 | gpt-5.2-pro |
+| 18 | `sub.hotapi.top` | $7.35 / $58.8 | gpt-官key | 0.35 | gpt-5.2-pro-2025-12-11 |
+| 19 | `cc2.cx` | $8.4 / $67.2 | 优化极速通道 | 0.4 | gpt-5.2-pro |
+| 20 | `niceapi.ai` | $8.4 / $67.2 | GPT 按量 | 0.4 | gpt-5.2-pro |
+| 21 | `supersubscribe689.com` | $10.5 / $84 | chatgpt美区版 | 0.5 | gpt-5.2-pro |
+| 22 | `api.zhimigy.cn` | $14.7 / $117.6 | pro | 0.7 | gpt-5.2-pro |
+| 23 | `api.zhiyikeji.cn` | $16.8 / $134.4 | Codex专属 | 0.8 | gpt-5.2-pro-2025-12-11 |
+| 24 | `momoai.asia` | $16.8 / $134.4 | codex余额分组 | 0.8 | gpt-5.2-pro |
+| 25 | `officesai.top` | $17.25 / $138 | Claude - Codex 代码专线 | 0.23 | gpt-5.2-pro |
+| 26 | `lobe.zen-ai.top` | $21 / $168 | momo | 1 | gpt-5.2-pro |
+| 27 | `subkkai.com` | $31.5 / $252 | GPT官key分组 | 1.5 | gpt-5.2-pro |
+| 28 | `api.xiaojue.cloud` | $33.6 / $268.8 | az-gpt懂的来 (AZ) | 1.6 | gpt-5.2-pro |
+| 29 | `ai.nodeseek.in` | $37.8 / $302.4 | GPT-Pro | 2 | gpt-5.2-pro |
+| 30 | `api.akko.space` | $52.5 / $420 | Codex Azure (AZ) | 2.5 | gpt-5.2-pro |
+| 31 | `vip.zen-ai.top` | $63 / $504 | default | 3 | gpt-5.2-pro |
+| 32 | `api.aabao.ai` | $126 / $1008 | OpenAI优质-1 | 6 | gpt-5.2-pro |
+| 33 | `sub.hongyun.chat` | $157.5 / $1260 | gpt | 7.5 | gpt-5.2-pro |
+| 34 | `meta-api.vip` | $693 / $5544 | 企业级 (官转) | 1 | gpt-5.2-pro |
 
 > 116 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
