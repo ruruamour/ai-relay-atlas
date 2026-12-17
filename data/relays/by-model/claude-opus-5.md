@@ -1,6 +1,6 @@
 # claude-opus-5
 
-> 2079 站提供 · 正常价 1560 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.868**/1M 输入（1171 站公开充值价） · 推算，未对账
+> 2080 站提供 · 正常价 1551 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.733**/1M 输入（1162 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `tk.8t.chat` | ¥0.45 | $0.45 / $2.25 | 1 | claude-kiro (逆向) | claude-opus-5 |
 | 50 | `www.dxlingxiapi.top` | ¥0.45 | $0.45 / $2.25 | 1 | Claude kiro (逆向) | claude-opus-5 |
 
-> 另有 1121 站未列出。
+> 另有 1112 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -71,53 +71,53 @@
 | 2 | `kukuai.ai` | $0.195222 / $0.976104 | 线路20 | 1 | claude-opus-5 |
 | 3 | `staging-sub.geiliapi.com` | $0.2 / $1 | CC-Kiro (逆向) | 0.2 | claude-opus-5 |
 | 4 | `sub.geiliapi.com` | $0.2 / $1 | CC-Kiro (逆向) | 0.2 | claude-opus-5 |
-| 5 | `api.247kan.com` | $0.25 / $1.25 | Claude Kiro (逆向) | 0.05 | claude-opus-5 |
-| 6 | `api.text168.com` | $0.25 / $1.25 | kiro正价99缓-power (逆向) | 0.05 | claude-opus-5 |
-| 7 | `llm.twinight.co` | $0.25 / $1.25 | Claude Kiro · 余额 0.05x (逆向) | 0.05 | claude-opus-5 |
-| 8 | `⚠️mhapi.net` | $0.25 / $1.25 | Claude Kiro 有缓90 (逆向) | 0.05 | claude-opus-5 |
-| 9 | `tntapi.com` | $0.25 / $1.25 | Claude Kiro 低价 (逆向) | 0.05 | claude-opus-5 |
-| 10 | `api.apikl.ai` | $0.3 / $1.5 | Krio | 0.06 | claude-opus-5 |
-| 11 | `api.relaycore.cn` | $0.3 / $1.5 | Claude-Kiro (逆向) | 0.06 | claude-opus-5 |
-| 12 | `apiai.fun` | $0.3 / $1.5 | Krio | 0.06 | claude-opus-5 |
-| 13 | `new.984275579.xyz` | $0.3 / $1.5 | claude kiro 99缓 (逆向) | 0.06 | claude-opus-5 |
-| 14 | `www.starapi.cc` | $0.325 / $1.625 | Kiro Cheap (逆向) | 0.065 | claude-opus-5 |
-| 15 | `api-hub.asia` | $0.35 / $1.75 | Claude-kiro (逆向) | 0.07 | claude-opus-5 |
-| 16 | `nb.deepsb.com` | $0.35 / $1.75 | kiro-高思考高缓存 (逆向) | 0.07 | claude-opus-5 |
-| 17 | `sub.skypoem.top` | $0.35 / $1.75 | kiro(华强北) (逆向) | 0.07 | claude-opus-5 |
-| 18 | `sub2.molytea.ccwu.cc` | $0.35 / $1.75 | cc 反重 | 0.07 | claude-opus-5 |
-| 19 | `xigong.cloud` | $0.36 / $1.8 | Kiro高缓存 (逆向) | 0.072 | claude-opus-5 |
-| 20 | `kktyh.com` | $0.375 / $1.875 | Kiro Claude 无缓存 (逆向) | 0.075 | claude-opus-5 |
-| 21 | `790053500.com` | $0.4 / $2 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.08 | claude-opus-5 |
-| 22 | `ai.entrylk.cn` | $0.4 / $2 | cc kiro (逆向) | 0.08 | claude-opus-5 |
-| 23 | `api.123uq.com` | $0.4 / $2 | kiro-99缓 (逆向) | 0.08 | claude-opus-5 |
-| 24 | `api.999555999.com` | $0.4 / $2 | Claude-Kiro(稳定) (逆向) | 0.08 | claude-opus-5 |
-| 25 | `api.bingyun.vip` | $0.4 / $2 | Kiro (逆向) | 0.08 | claude-opus-5 |
-| 26 | `api.socode.cc` | $0.4 / $2 | Claude[Kiro] (逆向) | 0.08 | claude-opus-5 |
-| 27 | `api.tcvps.cn` | $0.4 / $2 | Claude组【Kiro定制专线】低价线路★★★ (逆向) | 0.08 | claude-opus-5 |
-| 28 | `hahacode.com` | $0.4 / $2 | claude-kiro-有缓 (逆向) | 0.08 | claude-opus-5 |
-| 29 | `hhw1231.com` | $0.4 / $2 | Kiro (逆向) | 0.08 | claude-opus-5 |
-| 30 | `supercodes.vip` | $0.4 / $2 | notion反代 | 0.1 | claude-opus-5 |
-| 31 | `www.civilian.asia` | $0.4 / $2 | claude-kiro (逆向) | 0.08 | claude-opus-5 |
-| 32 | `xinyue.mom` | $0.4 / $2 | Claude-Kiro (逆向) | 0.08 | claude-opus-5 |
-| 33 | `x.ailzd.com` | $0.42 / $2.1 | 高缓kiro (逆向) | 0.084 | claude-opus-5 |
-| 34 | `api.gguuai.com` | $0.425 / $2.125 | Claude-Kiro (逆向) | 0.085 | claude-opus-5 |
-| 35 | `api.bigsnake.xyz` | $0.45 / $2.25 | kiro (逆向) | 0.09 | claude-opus-5 |
-| 36 | `sub.bulita.net` | $0.45 / $2.25 | kiro (逆向) | 0.09 | claude-opus-5 |
-| 37 | `ahao.online` | $0.5 / $2.5 | Claude-kiro (逆向) | 0.1 | claude-opus-5 |
-| 38 | `aigw.store` | $0.5 / $2.5 | Claude Kiro (逆向) | 0.1 | claude-opus-5 |
-| 39 | `aodo.ai` | $0.5 / $2.5 | Claude Kiro (逆向) | 0.1 | claude-opus-5 |
-| 40 | `api.kcne.top` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-5 |
-| 41 | `api.tokenfree.chat` | $0.5 / $2.5 | KIRO 高缓 (逆向) | 0.1 | claude-opus-5 |
-| 42 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-5 |
-| 43 | `hetune.top` | $0.5 / $2.5 | Krio稳定 | 0.1 | claude-opus-5 |
-| 44 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-5 |
-| 45 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-5 |
-| 46 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-5 |
-| 47 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-5 |
-| 48 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
-| 49 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-5 |
-| 50 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-5 |
+| 5 | `www.apaiai.com` | $0.2 / $1 | 【A/004】CCkiro (逆向) | 0.04 | claude-opus-5 |
+| 6 | `api.247kan.com` | $0.25 / $1.25 | Claude Kiro (逆向) | 0.05 | claude-opus-5 |
+| 7 | `api.text168.com` | $0.25 / $1.25 | kiro正价99缓-power (逆向) | 0.05 | claude-opus-5 |
+| 8 | `llm.twinight.co` | $0.25 / $1.25 | Claude Kiro · 余额 0.05x (逆向) | 0.05 | claude-opus-5 |
+| 9 | `⚠️mhapi.net` | $0.25 / $1.25 | Claude Kiro 有缓90 (逆向) | 0.05 | claude-opus-5 |
+| 10 | `tntapi.com` | $0.25 / $1.25 | Claude Kiro 低价 (逆向) | 0.05 | claude-opus-5 |
+| 11 | `api.apikl.ai` | $0.3 / $1.5 | Krio | 0.06 | claude-opus-5 |
+| 12 | `api.relaycore.cn` | $0.3 / $1.5 | Claude-Kiro (逆向) | 0.06 | claude-opus-5 |
+| 13 | `apiai.fun` | $0.3 / $1.5 | Krio | 0.06 | claude-opus-5 |
+| 14 | `new.984275579.xyz` | $0.3 / $1.5 | claude kiro 99缓 (逆向) | 0.06 | claude-opus-5 |
+| 15 | `www.starapi.cc` | $0.325 / $1.625 | Kiro Cheap (逆向) | 0.065 | claude-opus-5 |
+| 16 | `api-hub.asia` | $0.35 / $1.75 | Claude-kiro (逆向) | 0.07 | claude-opus-5 |
+| 17 | `nb.deepsb.com` | $0.35 / $1.75 | kiro-高思考高缓存 (逆向) | 0.07 | claude-opus-5 |
+| 18 | `sub.skypoem.top` | $0.35 / $1.75 | kiro(华强北) (逆向) | 0.07 | claude-opus-5 |
+| 19 | `sub2.molytea.ccwu.cc` | $0.35 / $1.75 | cc 反重 | 0.07 | claude-opus-5 |
+| 20 | `xigong.cloud` | $0.36 / $1.8 | Kiro高缓存 (逆向) | 0.072 | claude-opus-5 |
+| 21 | `kktyh.com` | $0.375 / $1.875 | Kiro Claude 无缓存 (逆向) | 0.075 | claude-opus-5 |
+| 22 | `790053500.com` | $0.4 / $2 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.08 | claude-opus-5 |
+| 23 | `ai.entrylk.cn` | $0.4 / $2 | cc kiro (逆向) | 0.08 | claude-opus-5 |
+| 24 | `api.123uq.com` | $0.4 / $2 | kiro-99缓 (逆向) | 0.08 | claude-opus-5 |
+| 25 | `api.999555999.com` | $0.4 / $2 | Claude-Kiro(稳定) (逆向) | 0.08 | claude-opus-5 |
+| 26 | `api.bingyun.vip` | $0.4 / $2 | Kiro (逆向) | 0.08 | claude-opus-5 |
+| 27 | `api.socode.cc` | $0.4 / $2 | Claude[Kiro] (逆向) | 0.08 | claude-opus-5 |
+| 28 | `api.tcvps.cn` | $0.4 / $2 | Claude组【Kiro定制专线】低价线路★★★ (逆向) | 0.08 | claude-opus-5 |
+| 29 | `hahacode.com` | $0.4 / $2 | claude-kiro-有缓 (逆向) | 0.08 | claude-opus-5 |
+| 30 | `hhw1231.com` | $0.4 / $2 | Kiro (逆向) | 0.08 | claude-opus-5 |
+| 31 | `supercodes.vip` | $0.4 / $2 | notion反代 | 0.1 | claude-opus-5 |
+| 32 | `www.civilian.asia` | $0.4 / $2 | claude-kiro (逆向) | 0.08 | claude-opus-5 |
+| 33 | `xinyue.mom` | $0.4 / $2 | Claude-Kiro (逆向) | 0.08 | claude-opus-5 |
+| 34 | `x.ailzd.com` | $0.42 / $2.1 | 高缓kiro (逆向) | 0.084 | claude-opus-5 |
+| 35 | `api.gguuai.com` | $0.425 / $2.125 | Claude-Kiro (逆向) | 0.085 | claude-opus-5 |
+| 36 | `api.bigsnake.xyz` | $0.45 / $2.25 | kiro (逆向) | 0.09 | claude-opus-5 |
+| 37 | `sub.bulita.net` | $0.45 / $2.25 | kiro (逆向) | 0.09 | claude-opus-5 |
+| 38 | `ahao.online` | $0.5 / $2.5 | Claude-kiro (逆向) | 0.1 | claude-opus-5 |
+| 39 | `aigw.store` | $0.5 / $2.5 | Claude Kiro (逆向) | 0.1 | claude-opus-5 |
+| 40 | `aodo.ai` | $0.5 / $2.5 | Claude Kiro (逆向) | 0.1 | claude-opus-5 |
+| 41 | `api.kcne.top` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-5 |
+| 42 | `api.tokenfree.chat` | $0.5 / $2.5 | KIRO 高缓 (逆向) | 0.1 | claude-opus-5 |
+| 43 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-5 |
+| 44 | `hetune.top` | $0.5 / $2.5 | Krio稳定 | 0.1 | claude-opus-5 |
+| 45 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-5 |
+| 46 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-5 |
+| 47 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-5 |
+| 48 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-5 |
+| 49 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
+| 50 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-5 |
 
 > 另有 339 站未列出。
 
-> 519 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 529 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

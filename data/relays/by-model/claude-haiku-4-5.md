@@ -1,6 +1,6 @@
 # claude-haiku-4-5
 
-> 1811 站提供 · 正常价 1509 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1131 站公开充值价） · 推算，未对账
+> 1812 站提供 · 正常价 1510 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1**/1M 输入（1131 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -71,53 +71,53 @@
 | 2 | `cn.fluxtoken.ai` | $0.0375 / $0.1875 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-haiku-4-5 |
 | 3 | `staging-sub.geiliapi.com` | $0.04 / $0.2 | CC-Kiro (逆向) | 0.2 | claude-haiku-4-5 |
 | 4 | `sub.geiliapi.com` | $0.04 / $0.2 | CC-Kiro (逆向) | 0.2 | claude-haiku-4-5 |
-| 5 | `jinglin.cc` | $0.045 / $0.225 | kiro 95缓 (逆向) | 0.18 | claude-haiku-4.5 |
-| 6 | `www.xmapi.cc` | $0.045 / $0.225 | Kiro (逆向) | 0.18 | claude-haiku-4.5 |
-| 7 | `api.247kan.com` | $0.05 / $0.25 | Claude Kiro (逆向) | 0.05 | claude-haiku-4-5 |
-| 8 | `api.hpeak.net` | $0.05 / $0.25 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-4.5 |
-| 9 | `api.text168.com` | $0.05 / $0.25 | kiro正价99缓-power (逆向) | 0.05 | claude-haiku-4.5 |
-| 10 | `llm.twinight.co` | $0.05 / $0.25 | Claude Kiro · 余额 0.05x (逆向) | 0.05 | claude-haiku-4-5 |
-| 11 | `⚠️mhapi.net` | $0.05 / $0.25 | Claude Kiro 有缓90 (逆向) | 0.05 | claude-haiku-4-5 |
-| 12 | `cc2.cx` | $0.055 / $0.275 | 高缓正价kiro (逆向) | 0.22 | claude-haiku-4-5-20251001-thinking |
-| 13 | `api.apikl.ai` | $0.06 / $0.3 | Krio | 0.06 | claude-haiku-4-5 |
-| 14 | `api.relaycore.cn` | $0.06 / $0.3 | Claude-Kiro (逆向) | 0.06 | claude-haiku-4-5 |
-| 15 | `apiai.fun` | $0.06 / $0.3 | Krio | 0.06 | claude-haiku-4-5 |
-| 16 | `new.984275579.xyz` | $0.06 / $0.3 | claude kiro 99缓 (逆向) | 0.06 | claude-haiku-4-5 |
-| 17 | `api-hub.asia` | $0.07 / $0.35 | Claude-kiro (逆向) | 0.07 | claude-haiku-4-5 |
-| 18 | `nb.deepsb.com` | $0.07 / $0.35 | kiro-高思考高缓存 (逆向) | 0.07 | claude-haiku-4-5 |
-| 19 | `sub.skypoem.top` | $0.07 / $0.35 | kiro(华强北) (逆向) | 0.07 | claude-haiku-4-5 |
-| 20 | `sub.vcnovb.cn` | $0.07 / $0.35 | 90缓kiro (逆向) | 0.07 | claude-haiku-4-5-20251001 |
-| 21 | `xigong.cloud` | $0.072 / $0.36 | Kiro高缓存 (逆向) | 0.072 | claude-haiku-4-5 |
-| 22 | `api.xag-api.com` | $0.075 / $0.375 | Claude 官纯 AWS Kiro (逆向) | 0.75 | claude-haiku-4-5 |
-| 23 | `kktyh.com` | $0.075 / $0.375 | Kiro Claude 无缓存 (逆向) | 0.075 | claude-haiku-4-5-20251001 |
-| 24 | `ai.entrylk.cn` | $0.08 / $0.4 | cc kiro (逆向) | 0.08 | claude-haiku-4-5 |
-| 25 | `api.999555999.com` | $0.08 / $0.4 | Claude-Kiro(稳定) (逆向) | 0.08 | claude-haiku-4-5-20251001 |
-| 26 | `api.socode.cc` | $0.08 / $0.4 | Claude[Kiro] (逆向) | 0.08 | claude-haiku-4-5 |
-| 27 | `api.tcvps.cn` | $0.08 / $0.4 | Claude组【Kiro定制专线】低价线路★★★ (逆向) | 0.08 | claude-haiku-4-5 |
-| 28 | `hhw1231.com` | $0.08 / $0.4 | Kiro (逆向) | 0.08 | claude-haiku-4-5-20251001 |
-| 29 | `www.civilian.asia` | $0.08 / $0.4 | claude-kiro (逆向) | 0.08 | claude-haiku-4-5 |
-| 30 | `xinyue.mom` | $0.08 / $0.4 | Claude-Kiro (逆向) | 0.08 | claude-haiku-4-5 |
-| 31 | `yzstudio.vip` | $0.08 / $0.4 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 32 | `x.ailzd.com` | $0.084 / $0.42 | 高缓kiro (逆向) | 0.084 | claude-haiku-4-5 |
-| 33 | `99ai.club` | $0.0875 / $0.4375 | Kiro企业 (逆向) | 0.35 | claude-haiku-4.5 |
-| 34 | `api.apiz.vn` | $0.0961538 / $0.480769 | Claude | 0.0625 | claude-haiku-4-5 |
-| 35 | `ahao.online` | $0.1 / $0.5 | Claude-kiro (逆向) | 0.1 | claude-haiku-4-5 |
-| 36 | `aigw.store` | $0.1 / $0.5 | Claude Kiro (逆向) | 0.1 | claude-haiku-4-5 |
-| 37 | `api.kcne.top` | $0.1 / $0.5 | Claude-Kiro (逆向) | 0.1 | claude-haiku-4-5 |
-| 38 | `api.tokenfree.chat` | $0.1 / $0.5 | KIRO 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
-| 39 | `emooo.cc` | $0.1 / $0.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 40 | `hetune.top` | $0.1 / $0.5 | Krio稳定 | 0.1 | claude-haiku-4-5 |
-| 41 | `llm-coding.space` | $0.1 / $0.5 | kiro (逆向) | 0.1 | claude-haiku-4-5 |
-| 42 | `pureai.ink` | $0.1 / $0.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-haiku-4-5 |
-| 43 | `redapi.vip` | $0.1 / $0.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-haiku-4-5 |
-| 44 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
-| 45 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
-| 46 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 47 | `www.largechestnut.com` | $0.1 / $0.5 | claude-kiro (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 48 | `www.nmoon.cc` | $0.1 / $0.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 49 | `yyds.chybenzun.top` | $0.1 / $0.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-haiku-4-5 |
-| 50 | `77api.top` | $0.12 / $0.6 | ClaudeKiro【高并发-90%缓存】 (逆向) | 0.12 | claude-haiku-4-5-20251001 |
+| 5 | `www.apaiai.com` | $0.04 / $0.2 | 【A/004】CCkiro (逆向) | 0.04 | claude-haiku-4-5 |
+| 6 | `jinglin.cc` | $0.045 / $0.225 | kiro 95缓 (逆向) | 0.18 | claude-haiku-4.5 |
+| 7 | `www.xmapi.cc` | $0.045 / $0.225 | Kiro (逆向) | 0.18 | claude-haiku-4.5 |
+| 8 | `api.247kan.com` | $0.05 / $0.25 | Claude Kiro (逆向) | 0.05 | claude-haiku-4-5 |
+| 9 | `api.hpeak.net` | $0.05 / $0.25 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-4.5 |
+| 10 | `api.text168.com` | $0.05 / $0.25 | kiro正价99缓-power (逆向) | 0.05 | claude-haiku-4.5 |
+| 11 | `llm.twinight.co` | $0.05 / $0.25 | Claude Kiro · 余额 0.05x (逆向) | 0.05 | claude-haiku-4-5 |
+| 12 | `⚠️mhapi.net` | $0.05 / $0.25 | Claude Kiro 有缓90 (逆向) | 0.05 | claude-haiku-4-5 |
+| 13 | `cc2.cx` | $0.055 / $0.275 | 高缓正价kiro (逆向) | 0.22 | claude-haiku-4-5-20251001-thinking |
+| 14 | `api.apikl.ai` | $0.06 / $0.3 | Krio | 0.06 | claude-haiku-4-5 |
+| 15 | `api.relaycore.cn` | $0.06 / $0.3 | Claude-Kiro (逆向) | 0.06 | claude-haiku-4-5 |
+| 16 | `apiai.fun` | $0.06 / $0.3 | Krio | 0.06 | claude-haiku-4-5 |
+| 17 | `new.984275579.xyz` | $0.06 / $0.3 | claude kiro 99缓 (逆向) | 0.06 | claude-haiku-4-5 |
+| 18 | `api-hub.asia` | $0.07 / $0.35 | Claude-kiro (逆向) | 0.07 | claude-haiku-4-5 |
+| 19 | `nb.deepsb.com` | $0.07 / $0.35 | kiro-高思考高缓存 (逆向) | 0.07 | claude-haiku-4-5 |
+| 20 | `sub.skypoem.top` | $0.07 / $0.35 | kiro(华强北) (逆向) | 0.07 | claude-haiku-4-5 |
+| 21 | `sub.vcnovb.cn` | $0.07 / $0.35 | 90缓kiro (逆向) | 0.07 | claude-haiku-4-5-20251001 |
+| 22 | `xigong.cloud` | $0.072 / $0.36 | Kiro高缓存 (逆向) | 0.072 | claude-haiku-4-5 |
+| 23 | `api.xag-api.com` | $0.075 / $0.375 | Claude 官纯 AWS Kiro (逆向) | 0.75 | claude-haiku-4-5 |
+| 24 | `kktyh.com` | $0.075 / $0.375 | Kiro Claude 无缓存 (逆向) | 0.075 | claude-haiku-4-5-20251001 |
+| 25 | `ai.entrylk.cn` | $0.08 / $0.4 | cc kiro (逆向) | 0.08 | claude-haiku-4-5 |
+| 26 | `api.999555999.com` | $0.08 / $0.4 | Claude-Kiro(稳定) (逆向) | 0.08 | claude-haiku-4-5-20251001 |
+| 27 | `api.socode.cc` | $0.08 / $0.4 | Claude[Kiro] (逆向) | 0.08 | claude-haiku-4-5 |
+| 28 | `api.tcvps.cn` | $0.08 / $0.4 | Claude组【Kiro定制专线】低价线路★★★ (逆向) | 0.08 | claude-haiku-4-5 |
+| 29 | `hhw1231.com` | $0.08 / $0.4 | Kiro (逆向) | 0.08 | claude-haiku-4-5-20251001 |
+| 30 | `www.civilian.asia` | $0.08 / $0.4 | claude-kiro (逆向) | 0.08 | claude-haiku-4-5 |
+| 31 | `xinyue.mom` | $0.08 / $0.4 | Claude-Kiro (逆向) | 0.08 | claude-haiku-4-5 |
+| 32 | `yzstudio.vip` | $0.08 / $0.4 | Claude kiro反代 95缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 33 | `x.ailzd.com` | $0.084 / $0.42 | 高缓kiro (逆向) | 0.084 | claude-haiku-4-5 |
+| 34 | `99ai.club` | $0.0875 / $0.4375 | Kiro企业 (逆向) | 0.35 | claude-haiku-4.5 |
+| 35 | `api.apiz.vn` | $0.0961538 / $0.480769 | Claude | 0.0625 | claude-haiku-4-5 |
+| 36 | `ahao.online` | $0.1 / $0.5 | Claude-kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 37 | `aigw.store` | $0.1 / $0.5 | Claude Kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 38 | `api.kcne.top` | $0.1 / $0.5 | Claude-Kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 39 | `api.tokenfree.chat` | $0.1 / $0.5 | KIRO 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
+| 40 | `emooo.cc` | $0.1 / $0.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 41 | `hetune.top` | $0.1 / $0.5 | Krio稳定 | 0.1 | claude-haiku-4-5 |
+| 42 | `llm-coding.space` | $0.1 / $0.5 | kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 43 | `pureai.ink` | $0.1 / $0.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-haiku-4-5 |
+| 44 | `redapi.vip` | $0.1 / $0.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-haiku-4-5 |
+| 45 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
+| 46 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
+| 47 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 48 | `www.largechestnut.com` | $0.1 / $0.5 | claude-kiro (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 49 | `www.nmoon.cc` | $0.1 / $0.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 50 | `yyds.chybenzun.top` | $0.1 / $0.5 | 【文本模型】Claude Kiro · 高缓存 按量 (逆向) | 0.1 | claude-haiku-4-5 |
 
-> 另有 328 站未列出。
+> 另有 329 站未列出。
 
 > 302 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

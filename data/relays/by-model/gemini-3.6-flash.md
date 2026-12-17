@@ -1,6 +1,6 @@
 # gemini-3.6-flash
 
-> 1036 站提供 · 正常价 781 站 · 名义中位价 **$0.75**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（596 站公开充值价） · 推算，未对账
+> 1037 站提供 · 正常价 782 站 · 名义中位价 **$0.75**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（596 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -105,19 +105,19 @@
 | 36 | `sub.sixoner.com` | $0.2625 / $1.3125 | Gemini Ultra | 0.35 | gemini-3.6-flash |
 | 37 | `sub.vcnovb.cn` | $0.2625 / $1.3125 | Ultra Anti Gemini | 0.35 | gemini-3.6-flash |
 | 38 | `sub2api.luchikey.com` | $0.2625 / $1.3125 | Gemini-Pro(支持并且包括生图) | 0.35 | gemini-3.6-flash |
-| 39 | `www.xmapi.cc` | $0.2625 / $1.3125 | GM-Gemini 满血反重力 | 0.35 | gemini-3.6-flash |
-| 40 | `api.biuapi.com` | $0.27 / $1.35 | 反重力gemini | 0.18 | gemini-3.6-flash |
-| 41 | `codexauv.com` | $0.27 / $1.35 | Gemini-Ultra-支持4a4c4H | 0.36 | gemini-3.6-flash |
-| 42 | `o10.top` | $0.27 / $1.35 | 反重力gemini | 0.18 | gemini-3.6-flash |
-| 43 | `z30.top` | $0.27 / $1.35 | Gemini | 0.18 | gemini-3.6-flash |
-| 44 | `cn.fluxtoken.ai` | $0.285 / $1.425 | 【Gemini】Google Antigravity (逆向) | 0.38 | gemini-3.6-flash |
-| 45 | `sub.skypoem.top` | $0.285 / $1.425 | Gemini Ultra | 0.38 | gemini-3.6-flash |
-| 46 | `api.123uq.com` | $0.3 / $1.5 | 反重力gemini | 0.2 | gemini-3.6-flash |
-| 47 | `api.aicatstudios.com` | $0.3 / $1.5 | gemini分组（无审核） | 0.4 | gemini-3.6-flash |
-| 48 | `api.aliuapi.top` | $0.3 / $1.5 | NL - Gemini - 反代无缓 | 0.4 | gemini-3.6-flash |
-| 49 | `api.tohoqing.com` | $0.3 / $1.5 | gemini cli（支持所有客户端） (逆向) | 0.4 | gemini-3.6-flash |
-| 50 | `api.wopally.cn` | $0.3 / $1.5 | Gemini 官号｜0.3x | 0.4 | gemini-3.6-flash |
+| 39 | `www.apaiai.com` | $0.2625 / $1.3125 | 【G/035】Gemini酒馆 | 0.35 | gemini-3.6-flash |
+| 40 | `www.xmapi.cc` | $0.2625 / $1.3125 | GM-Gemini 满血反重力 | 0.35 | gemini-3.6-flash |
+| 41 | `api.biuapi.com` | $0.27 / $1.35 | 反重力gemini | 0.18 | gemini-3.6-flash |
+| 42 | `codexauv.com` | $0.27 / $1.35 | Gemini-Ultra-支持4a4c4H | 0.36 | gemini-3.6-flash |
+| 43 | `o10.top` | $0.27 / $1.35 | 反重力gemini | 0.18 | gemini-3.6-flash |
+| 44 | `z30.top` | $0.27 / $1.35 | Gemini | 0.18 | gemini-3.6-flash |
+| 45 | `cn.fluxtoken.ai` | $0.285 / $1.425 | 【Gemini】Google Antigravity (逆向) | 0.38 | gemini-3.6-flash |
+| 46 | `sub.skypoem.top` | $0.285 / $1.425 | Gemini Ultra | 0.38 | gemini-3.6-flash |
+| 47 | `api.123uq.com` | $0.3 / $1.5 | 反重力gemini | 0.2 | gemini-3.6-flash |
+| 48 | `api.aicatstudios.com` | $0.3 / $1.5 | gemini分组（无审核） | 0.4 | gemini-3.6-flash |
+| 49 | `api.aliuapi.top` | $0.3 / $1.5 | NL - Gemini - 反代无缓 | 0.4 | gemini-3.6-flash |
+| 50 | `api.tohoqing.com` | $0.3 / $1.5 | gemini cli（支持所有客户端） (逆向) | 0.4 | gemini-3.6-flash |
 
-> 另有 135 站未列出。
+> 另有 136 站未列出。
 
 > 255 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

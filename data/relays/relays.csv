@@ -4620,6 +4620,7 @@ www.allrouter.xyz,,token用量,Sub2API,0.2.23,,veridrop,,0,,1,,200,1418,2026-11-
 www.amutes.com,,阿姆特斯,New-API,v1.0.0-rc.47+sanhu.iplog.1,7.3,veridrop,,200,openai/claude/gemini/grok/kimi/other,0,,200,709,2026-11-19,,,,
 www.anthropicai.cc,,Arcade Code,Sub2API,0.2.23,,veridrop,,0,,1,,200,4439,2026-11-19,,,,
 www.anyfast.ai,admin.anyfast.ai,Anyfast,New-API,2.4.2,1,veridrop,,168,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/media/other,1,,200,5072,2026-11-19,,,,
+www.apaiai.com,,艾派API,Sub2API,0.2.26-bb82be63546-userstats-modules,,directory,,63,openai/claude/gemini/grok/deepseek/glm/kimi,0,,200,1132,2026-12-17,,API中转站；官网（apaiai.com 亦同站部署，api.apaiai.com TLS 握手异常）、/docs、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.26-bb82be63546-userstats-modules）及 /api/v1/model-plaza（63 个模型）确认规范主域为 www.apaiai.com，已采集报价,0,Y
 www.api-codex.cn,,API聚合平台,Sub2API,0.2.1-codex-fast-qr,,veridrop,,0,,1,,200,694,2026-11-19,,,,
 www.api-info.net,,老哥中转,Sub2API,0.2.23,,veridrop,,0,,1,,200,7531,2026-11-19,,,,
 www.api-route.com,,API Route,New-API,,6.6613,github-list,,43,openai/claude/gemini/grok/deepseek/qwen/glm/kimi,3,,200,1191,2026-11-19,,,,
