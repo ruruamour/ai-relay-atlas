@@ -1,6 +1,6 @@
 # gpt-6-luna
 
-> 1264 站提供 · 正常价 616 站 · 名义中位价 **$0.08**/1M 输入 · 实付中位价 **¥0.286**/1M 输入（410 站公开充值价） · 推算，未对账
+> 1266 站提供 · 正常价 617 站 · 名义中位价 **$0.08**/1M 输入 · 实付中位价 **¥0.28**/1M 输入（411 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,54 +14,54 @@
 | 2 | `tuokeapi.com` | ¥0.006 | $0.006 / $0.03 | 1 | gpt稳定不降智90%缓存 | gpt-6-luna |
 | 3 | `cortexlane.cloud` | ¥0.008 | $0.008 / $0.04 | 1 | grp_e678ac72-88de-4f40-8198-4a7ab68e276a | gpt-6-luna |
 | 4 | `ai.lgdfort.com` | ¥0.01 | $0.01 / $0.05 | 1 | ChatGPT-Lite | gpt-6-luna |
-| 5 | `api.yanai.it.com` | ¥0.01 | $0.01 / $0.05 | 1 | codex-plus | gpt-6-luna |
-| 6 | `api.zzswitch.com` | ¥0.01 | $0.01 / $0.05 | 1 | 纯plus | gpt-6-luna |
-| 7 | `ikik.net` | ¥0.01 | $0.01 / $0.05 | 1 | 1折 | gpt-6-luna |
-| 8 | `mv88.cn` | ¥0.01 | $0.01 / $0.0025 | 1 | Codex-Plus | gpt-6-luna |
-| 9 | `aiai.160219.xyz` | ¥0.012 | $0.012 / $0.06 | 1 | codex plus | gpt-6-luna |
-| 10 | `aimgen.tech` | ¥0.012 | $0.012 / $0.06 | 1 | GPT不稳定分组 | gpt-6-luna |
-| 11 | `api.shuaiapi.com` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
-| 12 | `cdn.hlool.top` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
-| 13 | `liliapi.siphot.com` | ¥0.012 | $0.012 / $0.06 | 1 | gpt pro企业 (官转) | gpt-6-luna |
-| 14 | `oai.sb` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
-| 15 | `nbgpt.eu.cc` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
-| 16 | `nbgpt.xyz` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
-| 17 | `rivoapi.com` | ¥0.013 | $0.013 / $0.065 | 1 | OpenAI 官方 (官转) | gpt-6-luna |
-| 18 | `xckjj.com` | ¥0.013 | $0.013 / $0.065 | 1 | GPTPRO混池 | gpt-6-luna |
-| 19 | `kapibala.asia` | ¥0.015 | $0.05 / $0.25 | 0.3 | GPT-混池 | gpt-6-luna |
-| 20 | `www.nexotoken.net` | ¥0.015 | $0.015 / $0.075 | 1 | GPT·Codex Plus分组 | gpt-6-luna |
-| 21 | `xcode.best` | ¥0.015 | $0.015 / $0.075 | 1 | ChatGPT-PLUS | gpt-6-luna |
-| 22 | `vip.brioi.com` | ¥0.016 | $0.016 / $0.08 | 1 | GPT 专线 | gpt-6-luna |
-| 23 | `yujianwudi.top` | ¥0.0165 | $0.0165 / $0.0825 | 1 | GPT-pro | gpt-6-luna |
-| 24 | `ai.711ev.com` | ¥0.017 | $0.017 / $0.085 | 1 | 【GPT】Plus号池-稳定 | gpt-6-luna |
-| 25 | `api.token-hacker.com` | ¥0.017 | $0.017 / $0.085 | 1 | ChatGPT | gpt-6-luna |
-| 26 | `ai.furry.vg` | ¥0.02 | $0.02 / $0.1 | 1 | Go Plan | go/gpt-6-luna |
-| 27 | `api.relyx.cc` | ¥0.02 | $0.02 / $0.1 | 1 | Codex 混池 | gpt-6-luna |
-| 28 | `api.xi-ai.cn` | ¥0.02 | $0.02 / $0.1 | 1 | gpt_codex_0 | gpt-6-luna |
-| 29 | `api.zhehentiaohe.cn` | ¥0.02 | $0.02 / $0.1 | 1 | advanced-0.1 | gpt-6-luna |
-| 30 | `beehears.com` | ¥0.02 | $0.02 / $0.1 | 1 | 🆙 GPT - Codex - Pro | gpt-6-luna |
-| 31 | `code.ciyuanapi.xyz` | ¥0.02 | $0.02 / $0.04 | 1 | GPT不降智 | gpt-6-luna |
-| 32 | `mzhcloud.com` | ¥0.02 | $0.02 / $0.1 | 1 | codex_vip | gpt-6-luna |
-| 33 | `ooioo.work` | ¥0.02 | $0.02 / $0.1 | 1 | codex-pro | gpt-6-luna |
-| 34 | `orange-ai.online` | ¥0.02 | $0.02 / $0.1 | 1 | Codex-0.15 | gpt-6-luna |
-| 35 | `ucenter.beehears.com` | ¥0.02 | $0.02 / $0.1 | 1 | 🆙 GPT - Codex - Pro | gpt-6-luna |
-| 36 | `www.cctq.ai` | ¥0.02 | $0.02 / $0.1 | 1 | Codex-Plus | gpt-6-luna |
-| 37 | `www.yysc.top` | ¥0.02 | $0.02 / $0.1 | 1 | codex_vip | gpt-6-luna |
-| 38 | `api.unorouter.com` | ¥0.021 | $0.021 / $0.105 | 1 | CX-Sale-duck-gpt-6-luna | gpt-6-luna |
-| 39 | `cgapi.top` | ¥0.022 | $0.022 / $0.33 | 1 | GPT plus轻量入门 | gpt-6-luna |
-| 40 | `code.oai1.online` | ¥0.023 | $0.023 / $0.115 | 1 | Codex | gpt-6-luna |
-| 41 | `laysoai.com` | ¥0.023 | $0.023 / $0.115 | 1 | Codex-Gpt | gpt-6-luna |
-| 42 | `aws.baby` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
-| 43 | `biezou.com` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
-| 44 | `api.zyai.online` | ¥0.025 | $0.025 / $0.125 | 1 | CodeX | gpt-6-luna |
-| 45 | `autorouter.top` | ¥0.025 | $0.025 / $0.125 | 1 | gpt-pro | gpt-6-luna |
-| 46 | `business.newcli.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex | gpt-6-luna |
-| 47 | `www.jishuya.net` | ¥0.025 | $0.025 / $0.125 | 1 | Codex-Plus | gpt-6-luna |
-| 48 | `www.wyy22.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex-pro | gpt-6-luna |
-| 49 | `api.ikhdev.xyz` | ¥0.02803 | $0.00384 / $0.0144 | 7.3 | default | gpt-6-luna |
-| 50 | `api.aimasterkey.net` | ¥0.03 | $0.03 / $0.15 | 1 | pro&plus | gpt-6-luna |
+| 5 | `ai.wfpromax.xyz` | ¥0.01 | $0.01 / $0.05 | 1 | GPT-Plus-实惠 | gpt-6-luna |
+| 6 | `api.yanai.it.com` | ¥0.01 | $0.01 / $0.05 | 1 | codex-plus | gpt-6-luna |
+| 7 | `api.zzswitch.com` | ¥0.01 | $0.01 / $0.05 | 1 | 纯plus | gpt-6-luna |
+| 8 | `ikik.net` | ¥0.01 | $0.01 / $0.05 | 1 | 1折 | gpt-6-luna |
+| 9 | `mv88.cn` | ¥0.01 | $0.01 / $0.0025 | 1 | Codex-Plus | gpt-6-luna |
+| 10 | `aiai.160219.xyz` | ¥0.012 | $0.012 / $0.06 | 1 | codex plus | gpt-6-luna |
+| 11 | `aimgen.tech` | ¥0.012 | $0.012 / $0.06 | 1 | GPT不稳定分组 | gpt-6-luna |
+| 12 | `api.shuaiapi.com` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
+| 13 | `cdn.hlool.top` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
+| 14 | `liliapi.siphot.com` | ¥0.012 | $0.012 / $0.06 | 1 | gpt pro企业 (官转) | gpt-6-luna |
+| 15 | `oai.sb` | ¥0.012 | $0.012 / $0.06 | 1 | 【GPT】plus分组 | gpt-6-luna |
+| 16 | `nbgpt.eu.cc` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
+| 17 | `nbgpt.xyz` | ¥0.013 | $0.013 / $0.065 | 1 | gpt-plus分组 | gpt-6-luna |
+| 18 | `rivoapi.com` | ¥0.013 | $0.013 / $0.065 | 1 | OpenAI 官方 (官转) | gpt-6-luna |
+| 19 | `xckjj.com` | ¥0.013 | $0.013 / $0.065 | 1 | GPTPRO混池 | gpt-6-luna |
+| 20 | `kapibala.asia` | ¥0.015 | $0.05 / $0.25 | 0.3 | GPT-混池 | gpt-6-luna |
+| 21 | `www.nexotoken.net` | ¥0.015 | $0.015 / $0.075 | 1 | GPT·Codex Plus分组 | gpt-6-luna |
+| 22 | `xcode.best` | ¥0.015 | $0.015 / $0.075 | 1 | ChatGPT-PLUS | gpt-6-luna |
+| 23 | `vip.brioi.com` | ¥0.016 | $0.016 / $0.08 | 1 | GPT 专线 | gpt-6-luna |
+| 24 | `yujianwudi.top` | ¥0.0165 | $0.0165 / $0.0825 | 1 | GPT-pro | gpt-6-luna |
+| 25 | `ai.711ev.com` | ¥0.017 | $0.017 / $0.085 | 1 | 【GPT】Plus号池-稳定 | gpt-6-luna |
+| 26 | `api.token-hacker.com` | ¥0.017 | $0.017 / $0.085 | 1 | ChatGPT | gpt-6-luna |
+| 27 | `ai.furry.vg` | ¥0.02 | $0.02 / $0.1 | 1 | Go Plan | go/gpt-6-luna |
+| 28 | `api.relyx.cc` | ¥0.02 | $0.02 / $0.1 | 1 | Codex 混池 | gpt-6-luna |
+| 29 | `api.xi-ai.cn` | ¥0.02 | $0.02 / $0.1 | 1 | gpt_codex_0 | gpt-6-luna |
+| 30 | `api.zhehentiaohe.cn` | ¥0.02 | $0.02 / $0.1 | 1 | advanced-0.1 | gpt-6-luna |
+| 31 | `beehears.com` | ¥0.02 | $0.02 / $0.1 | 1 | 🆙 GPT - Codex - Pro | gpt-6-luna |
+| 32 | `code.ciyuanapi.xyz` | ¥0.02 | $0.02 / $0.04 | 1 | GPT不降智 | gpt-6-luna |
+| 33 | `mzhcloud.com` | ¥0.02 | $0.02 / $0.1 | 1 | codex_vip | gpt-6-luna |
+| 34 | `ooioo.work` | ¥0.02 | $0.02 / $0.1 | 1 | codex-pro | gpt-6-luna |
+| 35 | `orange-ai.online` | ¥0.02 | $0.02 / $0.1 | 1 | Codex-0.15 | gpt-6-luna |
+| 36 | `ucenter.beehears.com` | ¥0.02 | $0.02 / $0.1 | 1 | 🆙 GPT - Codex - Pro | gpt-6-luna |
+| 37 | `www.cctq.ai` | ¥0.02 | $0.02 / $0.1 | 1 | Codex-Plus | gpt-6-luna |
+| 38 | `www.yysc.top` | ¥0.02 | $0.02 / $0.1 | 1 | codex_vip | gpt-6-luna |
+| 39 | `api.unorouter.com` | ¥0.021 | $0.021 / $0.105 | 1 | CX-Sale-duck-gpt-6-luna | gpt-6-luna |
+| 40 | `cgapi.top` | ¥0.022 | $0.022 / $0.33 | 1 | GPT plus轻量入门 | gpt-6-luna |
+| 41 | `code.oai1.online` | ¥0.023 | $0.023 / $0.115 | 1 | Codex | gpt-6-luna |
+| 42 | `laysoai.com` | ¥0.023 | $0.023 / $0.115 | 1 | Codex-Gpt | gpt-6-luna |
+| 43 | `aws.baby` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
+| 44 | `biezou.com` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
+| 45 | `api.zyai.online` | ¥0.025 | $0.025 / $0.125 | 1 | CodeX | gpt-6-luna |
+| 46 | `autorouter.top` | ¥0.025 | $0.025 / $0.125 | 1 | gpt-pro | gpt-6-luna |
+| 47 | `business.newcli.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex | gpt-6-luna |
+| 48 | `www.jishuya.net` | ¥0.025 | $0.025 / $0.125 | 1 | Codex-Plus | gpt-6-luna |
+| 49 | `www.wyy22.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex-pro | gpt-6-luna |
+| 50 | `api.ikhdev.xyz` | ¥0.02803 | $0.00384 / $0.0144 | 7.3 | default | gpt-6-luna |
 
-> 另有 360 站未列出。
+> 另有 361 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 156 站未列出。
 
-> 648 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 649 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # deepseek-v4-flash
 
-> 1287 站提供 · 正常价 933 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（670 站公开充值价） · 推算，未对账
+> 1288 站提供 · 正常价 934 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1**/1M 输入（671 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,43 +25,43 @@
 | 13 | `ymeng.cc` | ¥0.06 | $0.06 / $0.12 | 1 | 国模遥遥领先 | deepseek-v4-flash |
 | 14 | `api.tokenfreeperday.com` | ¥0.066 | $0.066 / $0.198 | 1 | ALL | deepseek-v4-flash |
 | 15 | `api.aliyunfuwu.top` | ¥0.07 | $0.07 / $0.14 | 1 | relay | AITC-DeepSeek-V4-flash |
-| 16 | `router.hctopup.com` | ¥0.075 | $0.075 / $0.225 | 1 | Default | deepseek-v4-flash |
-| 17 | `nexa.buycodekey.com` | ¥0.08 | $0.08 / $0.1 | 1 | deepseek | deepseek-v4-flash-0731 |
-| 18 | `oneapi.gptnb.ai` | ¥0.0852 | $0.0852 / $0.2556 | 1 | CN_discount | deepseek-v4-flash |
-| 19 | `tiantianai.pro` | ¥0.088 | $0.088 / $0.264 | 1 | deepseek-wav | deepseek-v4-flash |
-| 20 | `ai.kdysite.cloud` | ¥0.09 | $0.09 / $0.27 | 1 | 数据处理 | deepseek-v4-flash |
-| 21 | `apijing.com` | ¥0.09 | $0.09 / $0.18 | 1 | default | deepseek/deepseek-v4-flash |
-| 22 | `www.token.me.uk` | ¥0.09 | $0.09 / $0.36 | 1 | DeepSeek 稳定-海外版 | deepseek-v4-flash |
-| 23 | `www.aiide.com` | ¥0.09286 | $0.0928571 / $0.185714 | 1 | deepseek | deepseek-v4-flash |
-| 24 | `rockapi.ai` | ¥0.098 | $0.098 / $0.196 | 1 | 0.7x | deepseek-v4-flash |
-| 25 | `api.xwsz.top` | ¥0.099 | $0.099 / $0.297 | 1 | deepseek[0066] | deepseek-v4-flash |
-| 26 | `api.cingsi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 国模 | cn:deepseek-v4-flash |
-| 27 | `crowllm.com` | ¥0.1 | $0.1 / $0.99 | 1 | pro | DeepSeek-V4-Flash-0731 |
-| 28 | `shendun.vip` | ¥0.1 | $0.1 / $0.4 | 1 | deepseek-v4-flash | deepseek-v4-flash |
-| 29 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4-flash-0731 |
-| 30 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4-flash |
-| 31 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-6429252574db3a8d3f10c52f | deepseek-v4-flash |
-| 32 | `sailapi.com` | ¥0.105 | $0.105 / $0.21 | 1 | default | deepseek-v4-flash |
-| 33 | `layso.ai` | ¥0.11 | $0.11 / $0.33 | 1 | DeepSeek-1 | deepseek-v4-flash |
-| 34 | `oai2api.com` | ¥0.11 | $0.11 / $0.33 | 1 | china_modal | deepseek-v4-flash-0731 |
-| 35 | `cn.gptapi.asia` | ¥0.112 | $0.112 / $0.224 | 1 | default | deepseek-v4-flash-0731 |
-| 36 | `yutoapi.com` | ¥0.112 | $0.112 / $0.224 | 1 | default | deepseek-v4-flash-0731 |
-| 37 | `aizzz.shop` | ¥0.12 | $0.12 / $0.36 | 1 | default | deepseek-v4-flash |
-| 38 | `api.mcapple.top` | ¥0.12 | $0.12 / $0.36 | 1 | workbuddy | deepseek-v4-flash-0731 |
-| 39 | `apiqd.com` | ¥0.12 | $0.12 / $0.36 | 1 | deepseek | deepseek-v4-flash |
-| 40 | `feiniu-ai.cn` | ¥0.12 | $0.12 / $0.21 | 1 | default | deepseek-v4-flash |
-| 41 | `new.ainat.qzz.io` | ¥0.13 | $0.13 / $0.52 | 1 | 国模 | deepseek-v4-flash |
-| 42 | `feiniu-ai.xyz` | ¥0.133 | $0.133 / $0.266 | 1 | default | deepseek-v4-flash |
-| 43 | `ai.ppaet.top` | ¥0.14 | $0.14 / $0.28 | 1 | DeepSeek官方 (官转) | deepseek-v4-flash |
-| 44 | `gptapi.app` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
-| 45 | `otoken.pro` | ¥0.14 | $0.14 / $0.28 | 1 | default | DeepSeek-V4-Flash-0731 |
-| 46 | `tokenflux.cloud` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
-| 47 | `tokensupply.ai` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
-| 48 | `tuokeapi.com` | ¥0.14 | $0.14 / $0.56 | 1 | deep seek | deepseek-v4-flash |
-| 49 | `e.fishxcode.com` | ¥0.1429 | $0.142857 / $0.285714 | 1 | default | deepseek-v4-flash-0731 |
-| 50 | `ai.38yun.cn` | ¥0.147 | $0.147 / $0.294 | 1 | 官方全系稳定渠道 (官转) | deepseek/deepseek-v4-flash |
+| 16 | `ai.wfpromax.xyz` | ¥0.07485 | $0.0748542 / $0.299417 | 1 | 顶配国模 | deepseek-v4-flash |
+| 17 | `router.hctopup.com` | ¥0.075 | $0.075 / $0.225 | 1 | Default | deepseek-v4-flash |
+| 18 | `nexa.buycodekey.com` | ¥0.08 | $0.08 / $0.1 | 1 | deepseek | deepseek-v4-flash-0731 |
+| 19 | `oneapi.gptnb.ai` | ¥0.0852 | $0.0852 / $0.2556 | 1 | CN_discount | deepseek-v4-flash |
+| 20 | `tiantianai.pro` | ¥0.088 | $0.088 / $0.264 | 1 | deepseek-wav | deepseek-v4-flash |
+| 21 | `ai.kdysite.cloud` | ¥0.09 | $0.09 / $0.27 | 1 | 数据处理 | deepseek-v4-flash |
+| 22 | `apijing.com` | ¥0.09 | $0.09 / $0.18 | 1 | default | deepseek/deepseek-v4-flash |
+| 23 | `www.token.me.uk` | ¥0.09 | $0.09 / $0.36 | 1 | DeepSeek 稳定-海外版 | deepseek-v4-flash |
+| 24 | `www.aiide.com` | ¥0.09286 | $0.0928571 / $0.185714 | 1 | deepseek | deepseek-v4-flash |
+| 25 | `rockapi.ai` | ¥0.098 | $0.098 / $0.196 | 1 | 0.7x | deepseek-v4-flash |
+| 26 | `api.xwsz.top` | ¥0.099 | $0.099 / $0.297 | 1 | deepseek[0066] | deepseek-v4-flash |
+| 27 | `api.cingsi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 国模 | cn:deepseek-v4-flash |
+| 28 | `crowllm.com` | ¥0.1 | $0.1 / $0.99 | 1 | pro | DeepSeek-V4-Flash-0731 |
+| 29 | `shendun.vip` | ¥0.1 | $0.1 / $0.4 | 1 | deepseek-v4-flash | deepseek-v4-flash |
+| 30 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4-flash-0731 |
+| 31 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4-flash |
+| 32 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-6429252574db3a8d3f10c52f | deepseek-v4-flash |
+| 33 | `sailapi.com` | ¥0.105 | $0.105 / $0.21 | 1 | default | deepseek-v4-flash |
+| 34 | `layso.ai` | ¥0.11 | $0.11 / $0.33 | 1 | DeepSeek-1 | deepseek-v4-flash |
+| 35 | `oai2api.com` | ¥0.11 | $0.11 / $0.33 | 1 | china_modal | deepseek-v4-flash-0731 |
+| 36 | `cn.gptapi.asia` | ¥0.112 | $0.112 / $0.224 | 1 | default | deepseek-v4-flash-0731 |
+| 37 | `yutoapi.com` | ¥0.112 | $0.112 / $0.224 | 1 | default | deepseek-v4-flash-0731 |
+| 38 | `aizzz.shop` | ¥0.12 | $0.12 / $0.36 | 1 | default | deepseek-v4-flash |
+| 39 | `api.mcapple.top` | ¥0.12 | $0.12 / $0.36 | 1 | workbuddy | deepseek-v4-flash-0731 |
+| 40 | `apiqd.com` | ¥0.12 | $0.12 / $0.36 | 1 | deepseek | deepseek-v4-flash |
+| 41 | `feiniu-ai.cn` | ¥0.12 | $0.12 / $0.21 | 1 | default | deepseek-v4-flash |
+| 42 | `new.ainat.qzz.io` | ¥0.13 | $0.13 / $0.52 | 1 | 国模 | deepseek-v4-flash |
+| 43 | `feiniu-ai.xyz` | ¥0.133 | $0.133 / $0.266 | 1 | default | deepseek-v4-flash |
+| 44 | `ai.ppaet.top` | ¥0.14 | $0.14 / $0.28 | 1 | DeepSeek官方 (官转) | deepseek-v4-flash |
+| 45 | `gptapi.app` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
+| 46 | `otoken.pro` | ¥0.14 | $0.14 / $0.28 | 1 | default | DeepSeek-V4-Flash-0731 |
+| 47 | `tokenflux.cloud` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
+| 48 | `tokensupply.ai` | ¥0.14 | $0.14 / $0.28 | 1 | default | deepseek-v4-flash |
+| 49 | `tuokeapi.com` | ¥0.14 | $0.14 / $0.56 | 1 | deep seek | deepseek-v4-flash |
+| 50 | `e.fishxcode.com` | ¥0.1429 | $0.142857 / $0.285714 | 1 | default | deepseek-v4-flash-0731 |
 
-> 另有 620 站未列出。
+> 另有 621 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

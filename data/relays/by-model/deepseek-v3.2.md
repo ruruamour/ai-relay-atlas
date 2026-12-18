@@ -1,6 +1,6 @@
 # deepseek-v3.2
 
-> 329 站提供 · 正常价 241 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥1.607**/1M 输入（166 站公开充值价） · 推算，未对账
+> 330 站提供 · 正常价 242 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥1.607**/1M 输入（167 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,48 +20,48 @@
 | 8 | `newapi.prorisehub.com` | ¥0.133 | $0.133 / $0.222 | 1 | 海外国产编程模 | deepseek-v3.2 |
 | 9 | `api.aliyunfuwu.top` | ¥0.14 | $0.14 / $0.2 | 1 | relay | DeepSeek-V3.2 |
 | 10 | `tokengo.ai` | ¥0.15 | $0.15 / $0.22 | 1 | default | deepseek-v3.2 |
-| 11 | `feiniu-ai.cn` | ¥0.18 | $0.18 / $0.35 | 1 | default | deepseek-v3.2 |
-| 12 | `apijing.com` | ¥0.2145 | $0.2145 / $0.32175 | 1 | default | deepseek/deepseek-v3.2 |
-| 13 | `faojzoo.cn` | ¥0.24 | $0.48 / $0.72 | 0.5 | dpv3.2专属 | deepseek-v3.2 |
-| 14 | `api.tokenreply.com` | ¥0.26 | $0.26 / $0.38 | 1 | default | deepseek-v3.2 |
-| 15 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $0.38 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-v3.2 |
-| 16 | `feiniu-ai.xyz` | ¥0.266 | $0.266 / $0.444 | 1 | default | deepseek-v3.2 |
-| 17 | `e.fishxcode.com` | ¥0.27 | $0.27 / $0.42 | 1 | default | siliconflow/deepseek-v3.2 |
-| 18 | `gptapi.app` | ¥0.27 | $0.27 / $0.41 | 1 | default | deepseek-v3.2 |
-| 19 | `jiugx.com` | ¥0.2849 | $0.2849 / $0.88 | 1 | vip | deepseek/deepseek-v3.2 |
-| 20 | `www.mrouter.com` | ¥0.286 | $0.286 / $0.429 | 1 | sp1 | Deepseek-v3.2 |
-| 21 | `api.996444.cn` | ¥0.29 | $0.29 / $0.84 | 1 | default | deepseek-v3.2 |
-| 22 | `newapi.qwqtao.com` | ¥0.29 | $0.29 / $0.84 | 1 | SiliconFlow | Pro/deepseek-ai/DeepSeek-V3.2 |
-| 23 | `tokensupply.ai` | ¥0.29 | $0.29 / $0.43 | 1 | default | deepseek-v3.2 |
-| 24 | `api.yisama.asia` | ¥0.294 | $0.294 / $0.42 | 1 | 各种国模 | deepseek-v3.2 |
-| 25 | `open.xiaojingai.com` | ¥0.432 | $0.432 / $0.648 | 1 | DeepSeek_Cheap | deepseek-v3.2 |
-| 26 | `api.chatfire.cn` | ¥0.5 | $0.5 / $0.75 | 1 | OpenSource | deepseek-v3-2-251201 |
-| 27 | `api.hubagi.ai` | ¥0.5 | $0.5 / $0.75 | 1 | 特供 | deepseek-v3.2 |
-| 28 | `airouter.dev` | ¥0.5411 | $0.081 / $0.126 | 6.68 | default | deepseek/deepseek-v3.2 |
-| 29 | `otoken.pro` | ¥0.58 | $0.58 / $1.68 | 1 | default | deepseek-v3.2 |
-| 30 | `api.openai-labs.com` | ¥0.6 | $0.6 / $2.4 | 1 | gcBusiness | deepseek-v3.2-think |
-| 31 | `new.yunai.link` | ¥0.6 | $0.6 / $0.9 | 1 | azure03-0 (AZ) | deepseek-v3.2 |
-| 32 | `ai.mowen.vip` | ¥0.6016 | $0.09 / $0.175 | 6.68494 | default | DeepSeek-V3.2 |
-| 33 | `sub.666api.ai` | ¥0.6259 | $0.08574 / $0.12858 | 7.3 | dp3.2 | deepseek-v3.2 |
-| 34 | `2api.me` | ¥0.657 | $0.09 / $0.13 | 7.3 | default | deepseek/deepseek-v3.2 |
-| 35 | `apimodel.aihubkit.com` | ¥0.6602 | $0.09044 / $0.15096 | 7.3 | 国模 | deepseek-v3.2 |
-| 36 | `aiapi.cc` | ¥0.7 | $0.7 / $1.05 | 1 | deepseek-v4 | deepseek-v3.2 |
-| 37 | `api.kbq.de5.net` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
-| 38 | `chrisapivip.com` | ¥0.7 | $0.7 / $1.05 | 1 | HS火山引擎 | deepseek-v3.2 |
-| 39 | `hk.xn--0xv303ar5c.com` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
-| 40 | `xn--vduyey89e.com` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
-| 41 | `laysoai.com` | ¥0.7537 | $0.75374 / $1.13061 | 1 | DeepSeek-2 | deepseek-v3.2 |
-| 42 | `kelaiapi.cc` | ¥0.8 | $0.8 / $1.2 | 1 | vip_ch | deepseek-v3.2 |
-| 43 | `zen-ai.top` | ¥0.8 | $0.8 / $1.2 | 1 | 开源 | deepseek-v3.2 |
-| 44 | `venustoria.com` | ¥0.9 | $0.9 / $1.35 | 1 | cn-cloud | deepseek-v3.2 |
-| 45 | `mgrouter.com` | ¥0.9044 | $0.133 / $0.222 | 6.8 | DeepSeek-v3.2-原厂稳定版-5折 | deepseek-v3.2 |
-| 46 | `deeptranx.apiqik.com` | ¥0.923 | $0.923 / $1.385 | 1 | default | deepseek-v3.2-251201 |
-| 47 | `api.zhengmi.org` | ¥0.9454 | $0.1295 / $0.21 | 7.3 | 国模分组 | deepseek-v3.2 |
-| 48 | `api.qiqiai.top` | ¥1 | $0.5 / $0.75 | 2 | 国产模型系列 | deepseek-v3-2-251201 |
-| 49 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.2 |
-| 50 | `api.zyai.online` | ¥1 | $1 / $1.5 | 1 | mini | deepseek-v3.2 |
+| 11 | `ai.wfpromax.xyz` | ¥0.168 | $0.168 / $0.24 | 1 | Devin无限 token 使用 | deepseek-v3.2 |
+| 12 | `feiniu-ai.cn` | ¥0.18 | $0.18 / $0.35 | 1 | default | deepseek-v3.2 |
+| 13 | `apijing.com` | ¥0.2145 | $0.2145 / $0.32175 | 1 | default | deepseek/deepseek-v3.2 |
+| 14 | `faojzoo.cn` | ¥0.24 | $0.48 / $0.72 | 0.5 | dpv3.2专属 | deepseek-v3.2 |
+| 15 | `api.tokenreply.com` | ¥0.26 | $0.26 / $0.38 | 1 | default | deepseek-v3.2 |
+| 16 | `xiaoqie.xyz` | ¥0.26 | $0.26 / $0.38 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-v3.2 |
+| 17 | `feiniu-ai.xyz` | ¥0.266 | $0.266 / $0.444 | 1 | default | deepseek-v3.2 |
+| 18 | `e.fishxcode.com` | ¥0.27 | $0.27 / $0.42 | 1 | default | siliconflow/deepseek-v3.2 |
+| 19 | `gptapi.app` | ¥0.27 | $0.27 / $0.41 | 1 | default | deepseek-v3.2 |
+| 20 | `jiugx.com` | ¥0.2849 | $0.2849 / $0.88 | 1 | vip | deepseek/deepseek-v3.2 |
+| 21 | `www.mrouter.com` | ¥0.286 | $0.286 / $0.429 | 1 | sp1 | Deepseek-v3.2 |
+| 22 | `api.996444.cn` | ¥0.29 | $0.29 / $0.84 | 1 | default | deepseek-v3.2 |
+| 23 | `newapi.qwqtao.com` | ¥0.29 | $0.29 / $0.84 | 1 | SiliconFlow | Pro/deepseek-ai/DeepSeek-V3.2 |
+| 24 | `tokensupply.ai` | ¥0.29 | $0.29 / $0.43 | 1 | default | deepseek-v3.2 |
+| 25 | `api.yisama.asia` | ¥0.294 | $0.294 / $0.42 | 1 | 各种国模 | deepseek-v3.2 |
+| 26 | `open.xiaojingai.com` | ¥0.432 | $0.432 / $0.648 | 1 | DeepSeek_Cheap | deepseek-v3.2 |
+| 27 | `api.chatfire.cn` | ¥0.5 | $0.5 / $0.75 | 1 | OpenSource | deepseek-v3-2-251201 |
+| 28 | `api.hubagi.ai` | ¥0.5 | $0.5 / $0.75 | 1 | 特供 | deepseek-v3.2 |
+| 29 | `airouter.dev` | ¥0.5411 | $0.081 / $0.126 | 6.68 | default | deepseek/deepseek-v3.2 |
+| 30 | `otoken.pro` | ¥0.58 | $0.58 / $1.68 | 1 | default | deepseek-v3.2 |
+| 31 | `api.openai-labs.com` | ¥0.6 | $0.6 / $2.4 | 1 | gcBusiness | deepseek-v3.2-think |
+| 32 | `new.yunai.link` | ¥0.6 | $0.6 / $0.9 | 1 | azure03-0 (AZ) | deepseek-v3.2 |
+| 33 | `ai.mowen.vip` | ¥0.6016 | $0.09 / $0.175 | 6.68494 | default | DeepSeek-V3.2 |
+| 34 | `sub.666api.ai` | ¥0.6259 | $0.08574 / $0.12858 | 7.3 | dp3.2 | deepseek-v3.2 |
+| 35 | `2api.me` | ¥0.657 | $0.09 / $0.13 | 7.3 | default | deepseek/deepseek-v3.2 |
+| 36 | `apimodel.aihubkit.com` | ¥0.6602 | $0.09044 / $0.15096 | 7.3 | 国模 | deepseek-v3.2 |
+| 37 | `aiapi.cc` | ¥0.7 | $0.7 / $1.05 | 1 | deepseek-v4 | deepseek-v3.2 |
+| 38 | `api.kbq.de5.net` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
+| 39 | `chrisapivip.com` | ¥0.7 | $0.7 / $1.05 | 1 | HS火山引擎 | deepseek-v3.2 |
+| 40 | `hk.xn--0xv303ar5c.com` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
+| 41 | `xn--vduyey89e.com` | ¥0.7 | $0.7 / $1.05 | 1 | default | deepseek-v3.2 |
+| 42 | `laysoai.com` | ¥0.7537 | $0.75374 / $1.13061 | 1 | DeepSeek-2 | deepseek-v3.2 |
+| 43 | `kelaiapi.cc` | ¥0.8 | $0.8 / $1.2 | 1 | vip_ch | deepseek-v3.2 |
+| 44 | `zen-ai.top` | ¥0.8 | $0.8 / $1.2 | 1 | 开源 | deepseek-v3.2 |
+| 45 | `venustoria.com` | ¥0.9 | $0.9 / $1.35 | 1 | cn-cloud | deepseek-v3.2 |
+| 46 | `mgrouter.com` | ¥0.9044 | $0.133 / $0.222 | 6.8 | DeepSeek-v3.2-原厂稳定版-5折 | deepseek-v3.2 |
+| 47 | `deeptranx.apiqik.com` | ¥0.923 | $0.923 / $1.385 | 1 | default | deepseek-v3.2-251201 |
+| 48 | `api.zhengmi.org` | ¥0.9454 | $0.1295 / $0.21 | 7.3 | 国模分组 | deepseek-v3.2 |
+| 49 | `api.qiqiai.top` | ¥1 | $0.5 / $0.75 | 2 | 国产模型系列 | deepseek-v3-2-251201 |
+| 50 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.2 |
 
-> 另有 116 站未列出。
+> 另有 117 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

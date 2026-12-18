@@ -1,6 +1,6 @@
 # kimi-k3
 
-> 1399 站提供 · 正常价 1059 站 · 名义中位价 **$4.2**/1M 输入 · 实付中位价 **¥10.95**/1M 输入（775 站公开充值价） · 推算，未对账
+> 1401 站提供 · 正常价 1061 站 · 名义中位价 **$4.2**/1M 输入 · 实付中位价 **¥10.72**/1M 输入（776 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `sub.aigege.one` | ¥1.2 | $1.2 / $6 | 1 | 国产模型 | kimi-k3 |
 | 33 | `www.apiqd.com` | ¥1.2 | $1.2 / $6 | 1 | kimi | kimi-k3 |
 | 34 | `ymeng.cc` | ¥1.2 | $1.2 / $6 | 1 | 国模遥遥领先 | kimi-k3 |
-| 35 | `gpt.venlacy.com` | ¥1.32 | $1.32 / $6.6 | 1 | 国模 | kimi/kimi-k3 |
-| 36 | `ai.zhongygod.com` | ¥1.4 | $1.4 / $7 | 1 | Glm/Kimi | kimi-k3 |
-| 37 | `ai.zyyun.xyz` | ¥1.4 | $1.4 / $7 | 1 | Glm/Kimi | kimi-k3 |
-| 38 | `api.ginka.cloud` | ¥1.4 | $1.4 / $7 | 1 | A002 | kimi-k3 |
-| 39 | `api.aliyunfuwu.top` | ¥1.5 | $1.5 / $7.5 | 1 | relay | kimi-k3 |
-| 40 | `www.zhuanyuncang.top` | ¥1.526 | $0.225 / $1.125 | 6.78 | Kimi | kimi-k3 |
-| 41 | `token123.cfd` | ¥1.564 | $0.214285 / $2.14285 | 7.3 | 国模分组 | kimi-k3 |
-| 42 | `api-models.com` | ¥1.6 | $1.6 / $8 | 1 | Promo | kimi-k3 |
-| 43 | `grok101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 44 | `llm-all.pro` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 45 | `model101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 46 | `moyuu.cc` | ¥1.6 | $1.6 / $8 | 1 | go_2 | kimi-k3 |
-| 47 | `o-ai.me` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 48 | `token101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 49 | `u-ai.me` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
-| 50 | `www.omniroute.cc` | ¥1.6 | $1.6 / $8 | 1 | 国模【全家桶】 | kimi-k3 |
+| 35 | `ai.wfpromax.xyz` | ¥1.248 | $1.24757 / $6.23784 | 1 | 顶配国模 | kimi-k3 |
+| 36 | `gpt.venlacy.com` | ¥1.32 | $1.32 / $6.6 | 1 | 国模 | kimi/kimi-k3 |
+| 37 | `ai.zhongygod.com` | ¥1.4 | $1.4 / $7 | 1 | Glm/Kimi | kimi-k3 |
+| 38 | `ai.zyyun.xyz` | ¥1.4 | $1.4 / $7 | 1 | Glm/Kimi | kimi-k3 |
+| 39 | `api.ginka.cloud` | ¥1.4 | $1.4 / $7 | 1 | A002 | kimi-k3 |
+| 40 | `api.aliyunfuwu.top` | ¥1.5 | $1.5 / $7.5 | 1 | relay | kimi-k3 |
+| 41 | `www.zhuanyuncang.top` | ¥1.526 | $0.225 / $1.125 | 6.78 | Kimi | kimi-k3 |
+| 42 | `token123.cfd` | ¥1.564 | $0.214285 / $2.14285 | 7.3 | 国模分组 | kimi-k3 |
+| 43 | `api-models.com` | ¥1.6 | $1.6 / $8 | 1 | Promo | kimi-k3 |
+| 44 | `grok101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
+| 45 | `llm-all.pro` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
+| 46 | `model101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
+| 47 | `moyuu.cc` | ¥1.6 | $1.6 / $8 | 1 | go_2 | kimi-k3 |
+| 48 | `o-ai.me` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
+| 49 | `token101.site` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
+| 50 | `u-ai.me` | ¥1.6 | $1.6 / $8 | 1 | 国产模型-折扣分组 | kimi-k3 |
 
-> 另有 725 站未列出。
+> 另有 726 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -89,35 +89,35 @@
 | 20 | `api.hud.im` | $0.5 / $1 | 【国模】非常稳定-高速 | 0.1 | kimi-k3 |
 | 21 | `www.appkaola.com` | $0.589614 / $2.94807 | 国模全模型90%以上缓存 | 0.2 | kimi-k3 |
 | 22 | `api.wopally.cn` | $0.6 / $3 | Kimi K3 专属｜0.03x | 0.03 | kimi-k3 |
-| 23 | `www.bb-api.com` | $0.6 / $3 | 【K/003】kimi-k3 | 0.03 | kimi-k3 |
-| 24 | `xiaoxin8.com` | $0.6 / $3 | Kimi | 0.2 | kimi-k3 |
-| 25 | `api.akko.space` | $0.6678 / $2.7727 | 国产 Kimi | 0.7 | kimi-k3 |
-| 26 | `api.relaylink.cloud` | $0.72 / $3.6 | claude kiro组 (逆向) | 0.12 | kimi-k3 |
-| 27 | `ican-gpt.com` | $0.737017 / $3.68509 | Kimi | 0.25 | kimi-k3 |
-| 28 | `corealgos.com` | $0.83916 / $4.1958 | kimi 计量分组（余额消费） | 0.3 | kimi-k3 |
-| 29 | `ai.mggoo.com` | $0.884421 / $4.4221 | Kimi | 0.3 | kimi-k3 |
-| 30 | `api2.nf66.cn` | $0.884421 / $4.4221 | 国产模型 | 0.3 | kimi-k3 |
-| 31 | `api4.baobaodns.com` | $0.884421 / $4.42211 | Kimi+Qwen+Deepseek | 0.3 | kimi-k3 |
-| 32 | `mgoole.com` | $0.884421 / $4.4221 | Kimi | 0.3 | kimi-k3 |
-| 33 | `supercodes.vip` | $0.884421 / $4.4221 | 微软 | 0.3 | kimi-k3 |
-| 34 | `api.inktandwkx.top` | $1 / $5 | 国模 | 0.05 | kimi-k3 |
-| 35 | `api.zayuapi.com` | $1 / $5 | Kimi-自营分组 | 0.05 | kimi-k3 |
-| 36 | `qwer069.com` | $1 / $5 | plus | 0.05 | kimi-k3 |
-| 37 | `api.lumenai.cc` | $1.03182 / $5.15912 | Kimi | 0.35 | kimi-k3 |
-| 38 | `supersubscribe689.com` | $1.14 / $5.757 | KIMI k3 | 0.057 | kimi-k3 |
-| 39 | `all-api.ccode.dev` | $1.2 / $6 | Kimi-Deploy-S | 0.4 | kimi-k3 |
-| 40 | `api.biuapi.com` | $1.2 / $6 | 国模 | 0.06 | kimi-k3 |
-| 41 | `api.relaycore.cn` | $1.2 / $6 | 国模-临时 | 0.06 | kimi-k3 |
-| 42 | `o10.top` | $1.2 / $6 | 国模 | 0.06 | kimi-k3 |
-| 43 | `z30.top` | $1.2 / $6 | Kimi | 0.06 | kimi-k3 |
-| 44 | `sub.geiliapi.com` | $1.25 / $6.25 | 国模 Flex | 0.25 | kimi-k3 |
-| 45 | `sub2api.xybbz.xyz` | $1.3 / $6.5 | ds-4.1 | 0.065 | kimi-k3 |
-| 46 | `api.168box.xyz` | $1.32663 / $6.63316 | china | 0.45 | kimi-k3 |
-| 47 | `apis.cccjin.cn` | $1.35 / $6.75 | kimi | 1 | kimi-k3 |
-| 48 | `loveapi.top` | $1.47403 / $7.37017 | 国模0.5x | 0.5 | kimi-k3 |
-| 49 | `subapi.ishuhang.top` | $1.47403 / $7.37017 | k3 | 0.5 | kimi-k3 |
-| 50 | `api.dreamaitoken.cloud` | $1.5 / $6.5 | kimi k3 | 1 | kimi-k3 |
+| 23 | `tokcoding.cc` | $0.6 / $3 | Kimi | 0.2 | kimi-k3 |
+| 24 | `www.bb-api.com` | $0.6 / $3 | 【K/003】kimi-k3 | 0.03 | kimi-k3 |
+| 25 | `xiaoxin8.com` | $0.6 / $3 | Kimi | 0.2 | kimi-k3 |
+| 26 | `api.akko.space` | $0.6678 / $2.7727 | 国产 Kimi | 0.7 | kimi-k3 |
+| 27 | `api.relaylink.cloud` | $0.72 / $3.6 | claude kiro组 (逆向) | 0.12 | kimi-k3 |
+| 28 | `ican-gpt.com` | $0.737017 / $3.68509 | Kimi | 0.25 | kimi-k3 |
+| 29 | `corealgos.com` | $0.83916 / $4.1958 | kimi 计量分组（余额消费） | 0.3 | kimi-k3 |
+| 30 | `ai.mggoo.com` | $0.884421 / $4.4221 | Kimi | 0.3 | kimi-k3 |
+| 31 | `api2.nf66.cn` | $0.884421 / $4.4221 | 国产模型 | 0.3 | kimi-k3 |
+| 32 | `api4.baobaodns.com` | $0.884421 / $4.42211 | Kimi+Qwen+Deepseek | 0.3 | kimi-k3 |
+| 33 | `mgoole.com` | $0.884421 / $4.4221 | Kimi | 0.3 | kimi-k3 |
+| 34 | `supercodes.vip` | $0.884421 / $4.4221 | 微软 | 0.3 | kimi-k3 |
+| 35 | `api.inktandwkx.top` | $1 / $5 | 国模 | 0.05 | kimi-k3 |
+| 36 | `api.zayuapi.com` | $1 / $5 | Kimi-自营分组 | 0.05 | kimi-k3 |
+| 37 | `qwer069.com` | $1 / $5 | plus | 0.05 | kimi-k3 |
+| 38 | `api.lumenai.cc` | $1.03182 / $5.15912 | Kimi | 0.35 | kimi-k3 |
+| 39 | `supersubscribe689.com` | $1.14 / $5.757 | KIMI k3 | 0.057 | kimi-k3 |
+| 40 | `all-api.ccode.dev` | $1.2 / $6 | Kimi-Deploy-S | 0.4 | kimi-k3 |
+| 41 | `api.biuapi.com` | $1.2 / $6 | 国模 | 0.06 | kimi-k3 |
+| 42 | `api.relaycore.cn` | $1.2 / $6 | 国模-临时 | 0.06 | kimi-k3 |
+| 43 | `o10.top` | $1.2 / $6 | 国模 | 0.06 | kimi-k3 |
+| 44 | `z30.top` | $1.2 / $6 | Kimi | 0.06 | kimi-k3 |
+| 45 | `sub.geiliapi.com` | $1.25 / $6.25 | 国模 Flex | 0.25 | kimi-k3 |
+| 46 | `sub2api.xybbz.xyz` | $1.3 / $6.5 | ds-4.1 | 0.065 | kimi-k3 |
+| 47 | `api.168box.xyz` | $1.32663 / $6.63316 | china | 0.45 | kimi-k3 |
+| 48 | `apis.cccjin.cn` | $1.35 / $6.75 | kimi | 1 | kimi-k3 |
+| 49 | `loveapi.top` | $1.47403 / $7.37017 | 国模0.5x | 0.5 | kimi-k3 |
+| 50 | `subapi.ishuhang.top` | $1.47403 / $7.37017 | k3 | 0.5 | kimi-k3 |
 
-> 另有 234 站未列出。
+> 另有 235 站未列出。
 
 > 340 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

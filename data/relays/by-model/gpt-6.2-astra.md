@@ -1,6 +1,6 @@
 # gpt-6.2-astra
 
-> 1121 站提供 · 正常价 491 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3.054**/1M 输入（342 站公开充值价） · 推算，未对账
+> 1123 站提供 · 正常价 492 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3**/1M 输入（343 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `aierxin.cc` | ¥0.72 | $0.72 / $3.6 | 1 | codex-pro | gpt-6.2-astra |
 | 33 | `api.zcloudapi.com` | ¥0.8 | $0.109589 / $0.547945 | 7.3 | rg_f6a8d1047e754b449b0aaaae349cd0a6 | gpt-6.2-astra |
 | 34 | `ai.lgdfort.com` | ¥0.8 | $0.8 / $1.6 | 1 | ChatGPT-Lite | gpt-6.2-astra |
-| 35 | `api.memeapi.top` | ¥0.8 | $0.8 / $4 | 1 | gpt-不降智 | gpt-6.2-astra |
-| 36 | `api.wanapis.com` | ¥0.8 | $0.8 / $8 | 1 | gpt专用 | gpt-6.2-astra |
-| 37 | `api.zhehentiaohe.cn` | ¥0.8 | $0.8 / $4 | 1 | advanced-0.1 | gpt-6.2-astra |
-| 38 | `beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
-| 39 | `codeworksta.com` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 40 | `codex101.cf-cdn.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 41 | `cortexlane.cloud` | ¥0.8 | $0.8 / $4 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.2-astra |
-| 42 | `jiujiuapi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
-| 43 | `model101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 44 | `moeapi.cloud` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
-| 45 | `new-cdn.dg8.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 46 | `token101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
-| 47 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
-| 48 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.2-astra |
-| 49 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
-| 50 | `7k7kapi.xyz` | ¥0.96 | $0.96 / $4.8 | 1 | gpt-sale | gpt-6.2-astra |
+| 35 | `ai.wfpromax.xyz` | ¥0.8 | $0.8 / $4 | 1 | GPT-Plus-实惠 | gpt-6.2-astra |
+| 36 | `api.memeapi.top` | ¥0.8 | $0.8 / $4 | 1 | gpt-不降智 | gpt-6.2-astra |
+| 37 | `api.wanapis.com` | ¥0.8 | $0.8 / $8 | 1 | gpt专用 | gpt-6.2-astra |
+| 38 | `api.zhehentiaohe.cn` | ¥0.8 | $0.8 / $4 | 1 | advanced-0.1 | gpt-6.2-astra |
+| 39 | `beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
+| 40 | `codeworksta.com` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 41 | `codex101.cf-cdn.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 42 | `cortexlane.cloud` | ¥0.8 | $0.8 / $4 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.2-astra |
+| 43 | `jiujiuapi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
+| 44 | `model101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 45 | `moeapi.cloud` | ¥0.8 | $0.8 / $4 | 1 | Codex专用分组-自营Plus号池 | gpt-6.2-astra |
+| 46 | `new-cdn.dg8.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 47 | `token101.site` | ¥0.8 | $0.8 / $32 | 1 | gpt-低价分组 | gpt-6.2-astra |
+| 48 | `ucenter.beehears.com` | ¥0.8 | $0.8 / $4 | 1 | 🆙 GPT - Codex | gpt-6.2-astra |
+| 49 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.2-astra |
+| 50 | `mirgo.top` | ¥0.9 | $0.9 / $5.4 | 1 | Codex-pro | gpt-6.2-astra |
 
-> 另有 292 站未列出。
+> 另有 293 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 99 站未列出。
 
-> 630 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 631 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

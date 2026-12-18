@@ -403,7 +403,7 @@ ai.wcapis.com,,WC AI,New-API,0.2.17,1,veridrop,,61,openai/claude/gemini/grok/dee
 ai.websee.top,,何意味,Sub2API,0.2.23,,veridrop,,59,openai/claude/gemini/deepseek/glm/kimi,0,B026,200,6715,2026-11-19,,,,
 ai.wegoo.site,aigo.wegoo.site,Wegoo.site,New-API,v1.0.0-rc.25+2d8e50bf.support,1,veridrop,,82,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/other,3,,200,4036,2026-11-19,,,,
 ai.wenmodel.com,,WenModel,New-API,v1.0.0-rc.36,7.3,directory,,47,deepseek/qwen/glm/kimi/doubao/minimax/other,0,,200,5358,2026-11-19,,,,
-ai.wfpromax.xyz,,星火AI 智能网关,Sub2API,0.2.21,,veridrop,,0,,0,,200,206,2026-11-19,,,,
+ai.wfpromax.xyz,8xh.pro,星火AI 智能网关,Sub2API,0.2.29,1,veridrop,,73,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/hunyuan,1,,200,160,2026-12-18,,API中转站；8xh.pro（PR #27）与既有站 ai.wfpromax.xyz 首页 canonical（https://8xh.pro/）、Sub2API /api/v1/settings/public（0.2.29，site_name=星火AI 智能网关，api_base_url=https://8xh.pro，同 logo）及 /api/v1/model-plaza（15 组 73 模型，usd_to_cny_rate=1）完全一致；已将 8xh.pro 归入 reviewed-aliases.csv，并为主站采集 73 条报价,0,Y
 ai.whistlelads.com,,whistlelads,New-API,v1.0.0-rc.24,1,veridrop,,9,openai,0,,200,3371,2026-11-19,,,,
 ai.wisech.com,,云枢AI——国产大模型提供商,New-API,v1.0.0-rc.45,1,directory,,37,deepseek/qwen/glm/kimi/doubao/minimax/other,0,,200,101,2026-12-01,,,,
 ai.wuguhub.com,api.wuguhub.com,五谷金仓,New-API,v0.0.0,7.3,scan,,29,openai/claude/glm/kimi,1,,200,1236,2026-11-19,,,,
@@ -4215,6 +4215,7 @@ tob.zhouye.xyz,,,New-API,,7.3,veridrop,,35,openai/claude/gemini,0,,200,1173,2026
 togoapi.com,,TogoAPI,Sub2API,0.2.23,,veridrop,,0,,1,,200,1606,2026-11-19,,,,
 tok.sonetto.top,,New Sonetto,New-API,v1.0.0-rc.49+custom.20261117.1,1,veridrop,,219,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/other,5,,200,1539,2026-11-19,,,,
 tokai.cc,,TOK-AI,Sub2API,0.2.23,,veridrop,,41,openai/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,0,,200,1769,2026-11-19,,,,
+tokcoding.cc,,TokCoding,Sub2API,0.2.29,,directory,,63,openai/claude/gemini/kimi,0,,200,2078,2026-12-18,,API中转站；官网、https://pages.tokcoding.cc/docs/、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.29，api_base_url=https://tokcoding.cc）及 /api/v1/model-plaza（10 组 63 模型）确认规范主域为 tokcoding.cc，已采集报价,0,Y
 tokeasy.ai,,TokEasy,New-API,{'log': '1.【新增】创建订阅套餐时，支持设置全局发放数量上限。\n2.,1,veridrop,,26,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax,1,,200,2617,2026-11-19,,,,
 token-go.click,,TokenGo充值看🔔,New-API/One-API,v1.0.0-rc.49-tokengo.36,7.3,veridrop,,0,,3,,200,1236,2026-11-19,,,,
 token-x.com,,Token-X,New-API,v1.0.0-rc.51-xz.1,1,directory,,14,openai,0,,200,196,2026-12-01,,,,

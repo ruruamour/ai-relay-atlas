@@ -1,6 +1,6 @@
 # gpt-4o-realtime-preview
 
-> 192 站提供 · 正常价 147 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥10**/1M 输入（111 站公开充值价） · 推算，未对账
+> 193 站提供 · 正常价 147 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥10**/1M 输入（111 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -104,4 +104,4 @@
 | 35 | `vip.zen-ai.top` | $15 / $60 | default | 3 | gpt-4o-realtime-preview |
 | 36 | `sub.hongyun.chat` | $37.5 / $150 | gpt | 7.5 | gpt-4o-realtime-preview |
 
-> 45 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 46 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
