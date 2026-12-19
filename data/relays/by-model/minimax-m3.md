@@ -35,8 +35,8 @@
 | 23 | `api.aliyunfuwu.top` | ¥0.2 | $0.2 / $0.8 | 1 | relay | minimax-m3 |
 | 24 | `ai.kdysite.cloud` | ¥0.21 | $0.21 / $0.42 | 1 | 国产经济区 | minimax-m3 |
 | 25 | `api.cingsi.xyz` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | minimax-m3 |
-| 26 | `nexaxis.ai` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | MiniMax-M3 |
-| 27 | `us-api.x5m5x.com` | ¥0.21 | $0.21 / $0.84 | 1 | 国模自营（2号主力池） | minimax-m3 |
+| 26 | `new.x5m5x.com` | ¥0.21 | $0.21 / $0.84 | 1 | 国模自营（1号主力池） | minimax-m3 |
+| 27 | `nexaxis.ai` | ¥0.21 | $0.21 / $0.84 | 1 | 国模 | MiniMax-M3 |
 | 28 | `www.kamiapi.top` | ¥0.21 | $0.21 / $0.84 | 1 | 国模分组 | minimax-m3 |
 | 29 | `agentapi.xyz` | ¥0.219 | $0.03 / $0.12 | 7.3 | default | minimax-m3 |
 | 30 | `api.zeekai-cn.cc` | ¥0.219 | $0.03 / $0.12 | 7.3 | cn_models 国模聚合按量 | MiniMax-M3 |

@@ -1,2 +1,3 @@
 # 人工拆分名单：这里的域名永远作为独立站点，不会被合并成别人的别名。
 # 发现误合并时，把被误合并的域名加一行（# 后可写原因），然后运行 bash tools/build.sh
+new.x5m5x.com # 与 Sub2API 主站 api.x6m6x.com（原 api.x5m5x.com）为独立的旧 New-API 部署

@@ -24,7 +24,7 @@
 | 12 | `1.cnmz.de` | ¥0.1 | $0.1 | 1 | 图片视频分组 | grok-imagine-image-lite |
 | 13 | `getezo.com` | ¥0.1 | $0.1 | 1 | 图片视频分组 | grok-imagine-image-lite |
 | 14 | `wzw.pp.ua` | ¥0.1 | $0.1 | 1 | default | grok-imagine-image-lite |
-| 15 | `a6api.com` | ¥0.1346 | $0.02 | 6.73 | default | grok-imagine-image-lite |
+| 15 | `⚠️a6api.cc` | ¥0.1354 | $0.02 | 6.77 | default | grok-imagine-image-lite |
 | 16 | `8s.hk` | ¥0.2 | $0.2 | 1 | 全模型自动 | grok-imagine-image-lite |
 | 17 | `botcf.com` | ¥0.2 | $0.2 | 1 | 🎨grok-image-botcf01 | grok-imagine-image-lite |
 | 18 | `xn--15q04w3tg4kio0a.com` | ¥0.2 | $0.2 | 1 | 🎨grok-image-botcf01 | grok-imagine-image-lite |

@@ -1,6 +1,6 @@
 # claude-opus-5
 
-> 2084 站提供 · 正常价 1553 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.733**/1M 输入（1162 站公开充值价） · 推算，未对账
+> 2085 站提供 · 正常价 1554 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.733**/1M 输入（1162 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -115,9 +115,9 @@
 | 46 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-5 |
 | 47 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-5 |
 | 48 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-5 |
-| 49 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
-| 50 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-5 |
+| 49 | `router.yy2img.ai` | $0.5 / $2.5 | 【文本模型】Claude · 按量 | 0.1 | claude-opus-5 |
+| 50 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-5 |
 
-> 另有 341 站未列出。
+> 另有 342 站未列出。
 
 > 531 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

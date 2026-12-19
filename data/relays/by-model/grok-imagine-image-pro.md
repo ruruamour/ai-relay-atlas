@@ -1,6 +1,6 @@
 # grok-imagine-image-pro
 
-> 43 站提供 · 正常价 21 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.3972**/次（18 站公开充值价） · 推算，未对账
+> 43 站提供 · 正常价 21 站 · 名义中位价 **$0.12**/次 · 实付中位价 **¥0.3982**/次（18 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -18,7 +18,7 @@
 | 6 | `apibasis.com` | ¥0.12 | $0.12 | 1 | Grok Heavy | grok-imagine-image-pro |
 | 7 | `8s.hk` | ¥0.2 | $0.2 | 1 | 全模型自动 | grok-imagine-image-pro |
 | 8 | `api.suchuang.vip` | ¥0.3 | $0.3 | 1 | default | grok-imagine-image-pro |
-| 9 | `a6api.com` | ¥0.3365 | $0.05 | 6.73 | default | grok-imagine-image-pro |
+| 9 | `⚠️a6api.cc` | ¥0.3385 | $0.05 | 6.77 | default | grok-imagine-image-pro |
 | 10 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | grok-imagine-image-pro |
 | 11 | `getgoapi.com` | ¥0.576 | $0.08 | 7.2 | default | grok-imagine-image-pro |
 | 12 | `cn.gptapi.asia` | ¥0.616 | $0.616 | 1 | enterprise (官转) | grok-imagine-image-pro |

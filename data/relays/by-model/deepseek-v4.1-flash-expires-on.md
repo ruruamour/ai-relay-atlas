@@ -27,7 +27,7 @@
 | 15 | `superxihe.com` | ¥1.643 | $0.225 / $0.6 | 7.3 | deepseek | deepseek-v4.1-flash-expires-on-0910 |
 | 16 | `aispot.swj0227.icu` | ¥1.752 | $0.24 / $0.96 | 7.3 | deepseek-HK | deepseek-v4.1-flash-expires-on-0910 |
 | 17 | `api.wapq.cn` | ¥3.65 | $0.5 / $0.5 | 7.3 | default | deepseek-v4.1-flash-expires-on-0910 |
-| 18 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | deepseek-v4.1-flash-expires-on-0910 |
+| 18 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | deepseek-v4.1-flash-expires-on-0910 |
 | 19 | `ai.gigimed.cn` | ¥8.833 | $1.21 / $1.21 | 7.3 | 6-ds | deepseek-v4.1-flash-expires-on-0910 |
 | 20 | `api.opwan.ai` | ¥29.2 | $4 / $12 | 7.3 | deepseek | deepseek-v4.1-flash-expires-on-0910 |
 | 21 | `otoken.pro` | ¥30 | $30 / $120 | 1 | default | deepseek-v4.1-flash-expires-on-0910 |

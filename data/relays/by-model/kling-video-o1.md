@@ -13,7 +13,7 @@
 | 1 | `clawrouter.com` | ¥0.54 | $0.0739726 | 7.3 | multipurpose | kling-video-o1 |
 | 2 | `www.hohoapi.com` | ¥0.54 | $0.18 | 3 | video | kling-video-o1 |
 | 3 | `synthapi.asia` | ¥0.5641 | $0.07728 | 7.3 | 视频模型聚合 | kling-video-o1 |
-| 4 | `a6api.com` | ¥0.5653 | $0.084 | 6.73 | default | kling-video-o1 |
+| 4 | `⚠️a6api.cc` | ¥0.5687 | $0.084 | 6.77 | default | kling-video-o1 |
 | 5 | `pay.magic666.top` | ¥0.6 | $0.6 | 1 | default | kling-video-o1 |
 | 6 | `api.orcarouter.ai` | ¥0.6132 | $0.084 | 7.3 | vip | kling/kling-video-o1 |
 | 7 | `test.yibuapi.com` | ¥0.72 | $0.48 | 1.5 | default | kling-video-o1 |

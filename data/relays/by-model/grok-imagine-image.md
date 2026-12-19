@@ -1,6 +1,6 @@
 # grok-imagine-image
 
-> 483 站提供 · 正常价 382 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.09441**/次（275 站公开充值价） · 推算，未对账
+> 484 站提供 · 正常价 383 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.09441**/次（275 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -99,25 +99,25 @@
 | 30 | `api.bestai.chat` | $0.06 | Grok | 0.6 | grok-imagine-image |
 | 31 | `create.99ai.club` | $0.06 | 图像与视频 | 1 | grok-imagine-image |
 | 32 | `emooo.cc` | $0.06 | 【图片模型】Grok Imagine | 1 | grok-imagine-image |
-| 33 | `vip.zen-ai.top` | $0.066 | grok-build | 3 | grok-imagine-image |
-| 34 | `api.ylai.xyz` | $0.08 | 图片模型 | 1 | grok-imagine-image |
-| 35 | `www.kk-vibe.top` | $0.08 | 无限画布 -- grok生图 | 1 | grok-imagine-image |
-| 36 | `api.hualong.online` | $0.081 | Grok-heavy分组 | 0.18 | grok-imagine-image |
-| 37 | `api.20020723.xyz` | $0.09 | Grok分组 | 0.15 | grok-imagine-image |
-| 38 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image |
-| 39 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image |
-| 40 | `aichronos.xyz` | $0.2 | grok | 0.2 | grok-imagine-image |
-| 41 | `api.baosiai.com` | $0.2 | grok | 10 | grok-imagine-image |
-| 42 | `baosiapi.com` | $0.2 | grok | 10 | grok-imagine-image |
-| 43 | `aiapihub.cloud` | $0.208 | default | 1 | grok-imagine-image |
-| 44 | `aiyiwei.vip` | $0.208 | default | 1 | grok-imagine-image |
-| 45 | `anyaigc.com` | $0.208 | default | 1 | grok-imagine-image |
-| 46 | `api-hub.vip` | $0.208 | default | 1 | grok-imagine-image |
-| 47 | `api.aibh.site` | $0.208 | default | 1 | grok-imagine-image |
-| 48 | `api.aicso.top` | $0.208 | default | 1 | grok-imagine-image |
-| 49 | `api.antmoo.com` | $0.208 | default | 1 | grok-imagine-image |
-| 50 | `api.apiplus.org` | $0.208 | default | 1 | grok-imagine-image |
+| 33 | `router.yy2img.ai` | $0.06 | 【Grok 生图】Grok Imagine · OpenAI 接口 | 1 | grok-imagine-image |
+| 34 | `vip.zen-ai.top` | $0.066 | grok-build | 3 | grok-imagine-image |
+| 35 | `api.ylai.xyz` | $0.08 | 图片模型 | 1 | grok-imagine-image |
+| 36 | `www.kk-vibe.top` | $0.08 | 无限画布 -- grok生图 | 1 | grok-imagine-image |
+| 37 | `api.hualong.online` | $0.081 | Grok-heavy分组 | 0.18 | grok-imagine-image |
+| 38 | `api.20020723.xyz` | $0.09 | Grok分组 | 0.15 | grok-imagine-image |
+| 39 | `api.coderplan.ai` | $0.09 | imagevideo | 1 | grok-imagine-image |
+| 40 | `abinapi.com` | $0.1625 | Grok纯血 | 0.13 | grok-imagine-image |
+| 41 | `aichronos.xyz` | $0.2 | grok | 0.2 | grok-imagine-image |
+| 42 | `api.baosiai.com` | $0.2 | grok | 10 | grok-imagine-image |
+| 43 | `baosiapi.com` | $0.2 | grok | 10 | grok-imagine-image |
+| 44 | `aiapihub.cloud` | $0.208 | default | 1 | grok-imagine-image |
+| 45 | `aiyiwei.vip` | $0.208 | default | 1 | grok-imagine-image |
+| 46 | `anyaigc.com` | $0.208 | default | 1 | grok-imagine-image |
+| 47 | `api-hub.vip` | $0.208 | default | 1 | grok-imagine-image |
+| 48 | `api.aibh.site` | $0.208 | default | 1 | grok-imagine-image |
+| 49 | `api.aicso.top` | $0.208 | default | 1 | grok-imagine-image |
+| 50 | `api.antmoo.com` | $0.208 | default | 1 | grok-imagine-image |
 
-> 另有 57 站未列出。
+> 另有 58 站未列出。
 
 > 101 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

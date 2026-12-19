@@ -1,6 +1,6 @@
 # minimax-m3.1-flash
 
-> 441 站提供 · 正常价 245 站 · 名义中位价 **$0.145145**/1M 输入 · 实付中位价 **¥0.459**/1M 输入（190 站公开充值价） · 推算，未对账
+> 442 站提供 · 正常价 246 站 · 名义中位价 **$0.14727**/1M 输入 · 实付中位价 **¥0.459**/1M 输入（190 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -114,10 +114,10 @@
 | 45 | `fast1.bbroot.com` | $0.3 / $1.2 | MiniMax | 0.3 | minimax-m3.1-flash |
 | 46 | `new.zwaca.ggff.net` | $0.3 / $1.2 | deeseek | 0.3 | minimax-m3.1-flash |
 | 47 | `pureai.ink` | $0.4 / $1.6 | A-国产模型-量-国家超算平台 | 0.4 | minimax-m3.1-flash |
-| 48 | `chaselux.com` | $0.66 / $2.64 | MiniMax 官K丨0.66x | 0.66 | MiniMax-M3.1-Flash |
-| 49 | `ai.xem8k5.top` | $0.7 / $2.8 | 国模 | 0.7 | minimax-m3.1-flash |
-| 50 | `api.chuangxiangai.asia` | $0.7 / $2.8 | 国模 0.07x-0.13x | 0.7 | minimax-m3.1-flash |
+| 48 | `router.yy2img.ai` | $0.5 / $2 | 【文本模型】国模 | 1 | MiniMax-M3.1-Flash |
+| 49 | `chaselux.com` | $0.66 / $2.64 | MiniMax 官K丨0.66x | 0.66 | MiniMax-M3.1-Flash |
+| 50 | `ai.xem8k5.top` | $0.7 / $2.8 | 国模 | 0.7 | minimax-m3.1-flash |
 
-> 另有 5 站未列出。
+> 另有 6 站未列出。
 
 > 196 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

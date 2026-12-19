@@ -1,6 +1,6 @@
 # claude-opus-4-6
 
-> 2100 站提供 · 正常价 1705 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥5**/1M 输入（1284 站公开充值价） · 推算，未对账
+> 2101 站提供 · 正常价 1706 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥5**/1M 输入（1284 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -113,11 +113,11 @@
 | 44 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-6 |
 | 45 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-6 |
 | 46 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-6 |
-| 47 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-6 |
-| 48 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-6 |
-| 49 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-4-6 |
-| 50 | `www.largechestnut.com` | $0.5 / $2.5 | claude-kiro (逆向) | 0.1 | claude-opus-4-6 |
+| 47 | `router.yy2img.ai` | $0.5 / $2.5 | 【文本模型】Claude · 按量 | 0.1 | claude-opus-4-6 |
+| 48 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-6 |
+| 49 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-6 |
+| 50 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-4-6 |
 
-> 另有 371 站未列出。
+> 另有 372 站未列出。
 
 > 395 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

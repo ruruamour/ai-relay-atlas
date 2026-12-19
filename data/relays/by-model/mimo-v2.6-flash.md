@@ -17,7 +17,7 @@
 | 5 | `ai.wfpromax.xyz` | ¥0.07485 | $0.0748542 / $0.149708 | 1 | 顶配国模 | mimo-v2.6-flash |
 | 6 | `www.xpivot.top` | ¥0.08 | $0.08 / $0.16 | 1 | 其他国模 | mimo-v2.6-flash |
 | 7 | `menghuan.si` | ¥0.1 | $0.1 / $0.2 | 1 | 国模大杂烩 | mimo-v2.6-flash |
-| 8 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.2 | 1 | 国模自营（2号主力池） | mimo-v2.6-flash |
+| 8 | `new.x5m5x.com` | ¥0.1 | $0.1 / $0.2 | 1 | 国模自营（1号主力池） | mimo-v2.6-flash |
 | 9 | `cn.gptapi.asia` | ¥0.112 | $0.112 / $0.224 | 1 | default | mimo-v2.6-flash |
 | 10 | `yutoapi.com` | ¥0.112 | $0.112 / $0.224 | 1 | default | mimo-v2.6-flash |
 | 11 | `code4ai.top` | ¥0.1226 | $0.0168 / $0.0336 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | mimo-v2.6-flash |

@@ -127,7 +127,7 @@ domain,api_host,name,system,version,topup_cny_per_usd,discovered_via,veridrop_sc
 a1.upit.top,,兆瓦,Sub2API,0.2.21,,scan,,0,,0,,200,3627,2026-11-19,,,,
 a2agent.me,,A2Agent,Sub2API,,,directory,,0,,0,,200,5275,2026-12-01,,HowToken；首页及模型页列出 GLM、Kimi、DeepSeek、Qwen 与 MiniMax 共 23 个模型，兼容 OpenAI 与 Anthropic；本次未采集报价,,
 a2neai.com,,A2NE VIP,Sub2API,0.1.170,,veridrop,,0,,1,,,,2026-11-19,,,,
-a6api.com,api-direct.a6api.com,A6api-Token聚合站,New-API,r957-22463bde8,6.73,veridrop,96,167,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,4,,200,553,2026-11-19,,,,
+a6api.cc,,A6api-Token聚合站,New-API,r1022-ecc1d08c4,6.77,veridrop,96,199,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,8,,200,1193,2026-12-19,"聚合站,掺水",API聚合交易市场；主域已由 a6api.com（现为脚本跳转页）迁至 a6api.cc（server_address=https://a6api.cc，api_info 提供 a6api666.top、cf.a6api.net、media.a6api.net 线路），已采集公开报价；聚合交易市场，30% 抽水、匿名卷死、选择性执法（实测）；劣币驱逐良币市场，掺水造假严重；聚合池内大量低价渠道存在跨模型/跨档冒充、隐藏提示词注入、token 虚标与降智现象（实测）,0,Y
 aaa.bi,,MiMi,Sub2API,0.2.15,,veridrop,,0,,1,,200,6149,2026-11-19,,,,
 aaa.dzzi.ai,,,New-API,v1.0.0-rc.25,7.3,scan,,23,openai/claude/gemini/deepseek/qwen/glm/kimi,0,,200,1459,2026-11-19,,,,
 aaa.xhhai.top,,灰太狼,Sub2API,0.2.13,,scan,,0,,0,,200,3317,2026-11-19,,,,
@@ -578,6 +578,7 @@ aitoken.forum,,感恩公益站,New-API,,7.3,veridrop,,9,openai/grok/deepseek,1,,
 aitoken.one,,aitoken,Sub2API,0.2.23,,veridrop,,0,,0,,200,2318,2026-11-19,,,,
 aitokenyes.com,image.aitokenyes.com,1024Token,New-API,http-catalog-20260918,7.3,veridrop,,32,openai/claude/grok,1,,200,3853,2026-11-19,,,,
 aitokey.top,,key智API,Sub2API,0.2.1,,veridrop,,29,openai/claude/grok/deepseek/glm/kimi,0,,200,1226,2026-11-19,,,,
+aittbb.com,,淘淘AI,New-API,v1.0.0-rc.52-119-g5b38b3216,,scan,,0,,1,,200,438,2026-12-19,聚合站,API聚合交易市场；官网（www.aittbb.com 亦返回 200）、/v1/models（401 Invalid token）、/api/market/groups（200）与公开 New-API /api/status（v1.0.0-rc.52-119-g5b38b3216，server_address=https://aittbb.com，quota_display_type=CUSTOM）确认规范主域为 aittbb.com；公开 /api/pricing 140 模型中 127 项为占位 model_ratio=37.5，本次未采集报价；聚合交易市场，平台抽水比例 30%（实测）,0,Y
 aiwahaha.lol,,Wahaha,Sub2API,0.2.23,,veridrop,,0,,1,,200,832,2026-11-19,,,,
 aiwanwu.cc,,AI 万物,Sub2API,0.2.21-custom-apikey,,veridrop,,0,,3,,200,3187,2026-11-19,,,,
 aiwble.com,,,New-API,v1.0.0-rc.47-custom,7.3,veridrop,95,26,gemini,2,,200,2092,2026-11-19,,,,
@@ -765,6 +766,7 @@ api.aihilfs.com,,AI HILFS API,New-API/One-API,v1.0.0-rc.24,7.3,veridrop,,0,,0,,2
 api.aihub8.top,,AIHub8,New-API,,1,veridrop,,80,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/hunyuan/other,0,,200,1019,2026-11-19,,,,
 api.aiigo.cloud,,ST-API,Sub2API,0.2.23,,veridrop,,0,,1,,200,8094,2026-11-19,,,,
 api.aijuhe.co,,爱聚合 API,New-API/One-API,rc46-channel14-private-header-20261118,,veridrop,,0,,1,,200,850,2026-11-19,,,,
+api.aijws.com,,我的贾维斯,Sub2API,0.2.30,,veridrop,,0,,0,,403,316,2026-12-19,,API中转站；公开 Sub2API /api/v1/settings/public（200，0.2.30，site_name=我的贾维斯，TLS 校验通过）与 /v1/models（401 API_KEY_REQUIRED）确认服务主域为 api.aijws.com（根域 aijws.com TLS 握手异常）；首页与 /api/v1/model-plaza 返回 403（Cloudflare 质询）且未开启公开模型广场，本次未采集报价,1,Y
 api.aikeybest.cn,,算力新能,New-API/One-API,responses-chain-20261117,,veridrop,,0,,2,,200,1023,2026-11-19,,,,
 api.aikttty.cc,,,New-API/One-API,nightly-20261001-d930977,7.3,veridrop,,0,,0,,200,1095,2026-11-19,,,,
 api.aimasterkey.net,aimasterkey.net,AI Master Key,New-API,v0.0.0,1,veridrop,,25,openai/claude/grok,4,,404,1078,2026-11-19,,,,
@@ -888,6 +890,7 @@ api.boluomiapi.cc,boluomiapi.cc,菠萝蜜,Sub2API,0.2.21-boluomi.02,,veridrop,,5
 api.bomiaoant.cc,,波喵 API,New-API,v1.0.0-rc.40,7.3,veridrop,,37,openai/claude/gemini/deepseek/glm,0,,200,5258,2026-11-19,,,,
 api.bpjfyw.top,,小川Codex(编码助手),New-API/One-API,v1.0.0-rc.51,1,veridrop,,0,,0,,200,1611,2026-11-19,,,,
 api.brobro.vip,,brobro,New-API,v1.0.0-rc.48,1,veridrop,,24,openai/claude,0,,200,1246,2026-11-19,,,,
+api.bujiabanai.cc,,,Sub2API,0.2.26-gemini-units.1,,scan,,0,,1,,200,1472,2026-12-19,,API中转站；官网、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（0.2.26-gemini-units.1，api_base_url=https://api.bujiabanai.cc，custom_endpoints 提供直连线路 direct.bujiabanai.cc）确认规范主域为 api.bujiabanai.cc（根域 bujiabanai.cc 为渠道监控页）；/api/v1/model-plaza 未开启（404），本次未采集报价,0,Y
 api.butcodex.com,,Butcodex,New-API/One-API,1.7.10-rc47,1,veridrop,,0,,1,,200,6978,2026-11-19,,,,
 api.buzzgw.com,buzzgw.com,Buzz · AI,New-API,v0.0.0,1,veridrop,,52,openai/claude/gemini/deepseek/kimi/doubao/other,1,B011,200,847,2026-11-19,,,,
 api.bybing.cc,,北极星,New-API/One-API,v1.0.0-rc.4,1,directory,,0,,0,,200,1090,2026-11-19,,,,
@@ -1653,6 +1656,7 @@ api.www-cx-api.cn.mt,,CX.API,Sub2API,0.2.18-cx-official-image-resume.1,,veridrop
 api.wxiai.com,cn-api.wxiai.com,微溪 商业API,New-API,v1.1.0024,1,veridrop,,17,grok/deepseek,1,,403,10267,2026-11-19,,,,
 api.wynb.top,,我要 API,New-API,v1.0.0-rc.51,1,veridrop,96,3,gemini,0,,200,1294,2026-11-19,,,,
 api.wyzlab.ai,,WYZAI API,New-API/One-API,v9.5.5,1,scan,,0,,0,,200,6607,2026-11-19,,,,
+api.x6m6x.com,,SwiftAPI,Sub2API,0.2.28,,veridrop,79,0,,7,,200,838,2026-12-19,,API中转站；官网、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（0.2.28，site_name=SwiftAPI，api_base_url=https://api.x6m6x.com）确认规范主域已迁至 api.x6m6x.com（us-api/api/cf-api/hk-api/vip.x5m5x.com 同指向该 Sub2API 实例，独立于旧 New-API 部署 new.x5m5x.com）；/api/v1/model-plaza 未开启（404），本次未采集报价,0,Y
 api.xag-api.com,,XAG,Sub2API,0.2.16,,directory,,37,openai/claude/gemini/grok/deepseek/glm/kimi,0,,200,3845,2026-11-19,,,,
 api.xai.kg,,XAI.KG,New-API/One-API,,,veridrop,,0,,0,,200,1088,2026-11-19,,,,
 api.xbai.top,us-api.xbai.top,AI HUB API,New-API,main-20261117-5aa2470,1,veridrop,,59,openai/claude/gemini/grok/deepseek/qwen/glm/doubao,1,B040,200,8444,2026-11-19,,,,
@@ -1743,6 +1747,7 @@ api.yyyxxx.cc,,Yingxue AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,1360,2026-11-19,,,
 api.z004.uno,,zhenxiangpp,New-API/One-API,v1.0.0-rc.51-agent-perf.1,1,veridrop,,0,,0,,200,5924,2026-11-19,,,,
 api.zaowuyun.com,,造物云 API,New-API,zaoapi-20261112-tencent-asr.1,7,veridrop,,4,grok/mimo,0,,200,882,2026-11-19,,,,
 api.zayuapi.com,www.zayuapi.com,杂鱼API中转,Sub2API,0.2.224,,veridrop,,117,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax,1,,403,1528,2026-11-19,,,,
+api.zcapi.xyz,,zc-api,New-API/One-API,v1.0.0-rc.52,,scan,,0,,1,,200,583,2026-12-19,,API中转站；官网（zcapi.xyz 亦同站返回 200，TLS 校验通过）、/v1/models（401 Invalid token）与公开 New-API /api/status（v1.0.0-rc.52，system_name=zc-api，server_address=https://api.zcapi.xyz）确认规范主域为 api.zcapi.xyz；/api/pricing 返回 401 需登录访问，本次未采集报价,0,Y
 api.zcloudapi.com,api-cn.zcloudapi.com,ZCloudAPI,New-API,sha-1d55f075be64,7.3,veridrop,,109,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,,200,5449,2026-11-19,,,,
 api.zdzui.xyz,zdzui.xyz,大嘴API,New-API,v0.0.0,1,veridrop,,93,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,,200,5384,2026-11-19,,,,
 api.zectai.com,,Zect AI,New-API,v1.0.0-rc.51,1,veridrop,,1,deepseek,0,,200,6860,2026-11-19,,,,
@@ -3390,6 +3395,7 @@ new.tianluo.ccwu.cc,,全村的API（正式版）,New-API,v1.0.0-rc.51,1,veridrop
 new.vbcoding.cc,,VBCoding,New-API,,1,scan,,48,openai/claude/gemini/grok,0,,200,8674,2026-11-19,,,,
 new.vcnovb.cn,,VC-neww,New-API,,7.3,scan,,173,qwen/doubao/minimax/hunyuan/media/other,0,,200,328,2026-11-19,,,,
 new.weilai.chat,,未来时刻-A place where AI meets the future.,New-API,custom-ceac1676d,1,scan,,25,openai/gemini/deepseek/glm/kimi/minimax/hunyuan/other,0,,200,1866,2026-11-19,,,,
+new.x5m5x.com,,,New-API,v1.0.0-rc.41,1,scan,,46,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,0,,200,647,2026-12-19,,独立于 Sub2API 主站 api.x6m6x.com 的旧 New-API 部署（server_address=https://new.x5m5x.com），已采集公开报价,0,Y
 new.xhuoai.com,,星火API,New-API,20261119-154554,,scan,,378,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/llama/media/other,0,B001,200,5913,2026-11-19,,,,
 new.xinjianya.top,,星见雅 API,New-API,,1,veridrop,,109,openai/gemini/grok/deepseek/glm/kimi/minimax/llama/other,0,,200,3771,2026-11-19,,,,
 new.xjai.cc,api.xjai.cc,,New-API,v1.0.0-rc.43,7.3,veridrop,,157,openai/grok/deepseek/kimi/llama,1,,200,7532,2026-11-19,,,,
@@ -3809,6 +3815,7 @@ router.hctopup.com,,HCAI Router,New-API,v1.0.0-hcai(rc41f5)+security.20261022,1,
 router.icu,hk.router.icu,Router ICU,New-API,v1.0.0-rc.26,7.3,scan,,11,openai,4,,200,2707,2026-11-19,,,,
 router.nerver.cc,,nerver,New-API,main-7bb0804ad,1,veridrop,,45,openai/claude/grok,0,,200,2008,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 router.xiu.ai,,XiuRouter,New-API,v1.0.0-rc.49-xiu.7f109c538,6.75,github-list,,44,openai/claude/gemini/deepseek/qwen/glm/kimi,2,,200,5880,2026-11-19,,,,
+router.yy2img.ai,,YY2IMG,Sub2API,0.2.19-soniox-billing-mj,,scan,,178,openai/claude/gemini/grok/deepseek/qwen/glm/doubao/minimax/media/other,0,,200,704,2026-12-19,,API中转站；官网（根域 yy2img.ai 返回 502）、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（0.2.19-soniox-billing-mj，site_name=YY2IMG）及 /api/v1/model-plaza（22 组 178 个有价模型）确认规范主域为 router.yy2img.ai，已采集报价,0,Y
 router.zan.top,,ZAN MaaS,New-API,726470839,7.3,scan,,44,deepseek/qwen/glm/kimi/minimax/media/other,0,,200,4652,2026-11-19,,,,
 router.zillion.network,,Inferrune AI Router,New-API/One-API,v1.0.0-rc.24,7.3,veridrop,,0,,0,,200,3808,2026-11-19,,,,
 router01.ananops.com,,TRNGT 智能路由,New-API,,7.3,scan,,24,openai/claude/deepseek,0,,200,1696,2026-11-19,,,,
@@ -4371,7 +4378,6 @@ unorouter.net,,企业级AI中转站,New-API,,7.3,scan,,15,deepseek/glm/kimi/doub
 uo.mentoe.com,www.mentoe.com,UoCode,New-API,dev,1,veridrop,,60,openai/claude/gemini/grok/deepseek,0,B017,200,3739,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 uouo.fun,,UOUO API,New-API,20261113-154302,,scan,,378,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/llama/media/other,0,B001,200,978,2026-11-19,,,,
 upstream.chunxueai.com,,春雪 - 镜片防雾湿巾,New-API/One-API,v1.0.0-rc.48,7.3,veridrop,,0,,0,,401,707,2026-11-19,,,,
-us-api.x5m5x.com,new.x5m5x.com,SwiftAPI,New-API,v1.0.0-rc.41,1,veridrop,79,44,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,8,,200,8444,2026-11-19,,,,
 us.041714.xyz,,FlowGate,Sub2API,0.2.17-monitor-balance-399dd1d7,,veridrop,,0,,1,,200,2308,2026-11-19,,,,
 us.4router.net,,4Router-Enterprise,New-API,v0.13.2,7.3,scan,,35,openai/claude/gemini,0,,200,1143,2026-11-19,,,,
 us.987xyz.com,,987xyz,New-API,v1.0.0-rc.20-8-g246d62aa5-3sharp-custom-,7.3,scan,,14,openai,1,,200,1426,2026-11-19,,,,

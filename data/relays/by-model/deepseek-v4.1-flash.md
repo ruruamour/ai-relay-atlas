@@ -47,8 +47,8 @@
 | 35 | `router.hctopup.com` | ¥0.097 | $0.097 / $0.388 | 1 | Default | deepseek-v4.1-flash |
 | 36 | `api.arithcore.com` | ¥0.099 | $0.099 / $0.396 | 1 | deepseek专属 | deepseek-v4.1-flash |
 | 37 | `api.cingsi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 国模 | cn:deepseek-v4.1-flash |
-| 38 | `nikoapi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 海外国模-openai协议 | deepseek-v4.1-flash |
-| 39 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4.1-flash |
+| 38 | `new.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（1号主力池） | deepseek-v4.1-flash |
+| 39 | `nikoapi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 海外国模-openai协议 | deepseek-v4.1-flash |
 | 40 | `hk.moleapi.com` | ¥0.102 | $0.015 / $0.06 | 6.8 | temp | deepseek-v4.1-flash |
 | 41 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4.1-flash |
 | 42 | `nezhai.vip` | ¥0.104 | $0.104 / $1.04 | 1 | 【Deespeek】 | deepseek-v4.1-flash |

@@ -33,7 +33,7 @@
 | 21 | `api.zyai.online` | ¥6 | $6 / $18 | 1 | AaLI | qwen4-max |
 | 22 | `jiujiuapi.com` | ¥6.5 | $6.5 / $19.5 | 1 | Qwen | qwen4-max |
 | 23 | `www.plusapi.cn` | ¥6.516 | $0.975 / $2.925 | 6.68274 | Self-Deployed-2 | qwen4-max |
-| 24 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | qwen4-max |
+| 24 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | qwen4-max |
 | 25 | `hk.hbapis.com` | ¥7 | $1.02941 / $3.08823 | 6.8 | Ali-Top | qwen4-max |
 | 26 | `xinglianapi.com` | ¥7 | $7 / $21 | 1 | qwen | qwen4-max |
 | 27 | `openlux.zhongzhuan.chat` | ¥7.523 | $1.125 / $3.375 | 6.68752 | Alibaba-2 | qwen4-max |

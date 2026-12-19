@@ -1,6 +1,6 @@
 # nai-diffusion-5-curated
 
-> 25 站提供 · 正常价 13 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.0925**/次（12 站公开充值价） · 推算，未对账
+> 26 站提供 · 正常价 14 站 · 名义中位价 **$0.0925**/次 · 实付中位价 **¥0.0925**/次（12 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -27,6 +27,7 @@
 
 | # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `www.wamwuai.com` | $5 | default | 1 | nai-diffusion-5-curated |
+| 1 | `router.yy2img.ai` | $0.06 | 【NovelAI 生图】NovelAI 4.5 / 5 · 动漫 · 按张 | 1 | nai-diffusion-5-curated |
+| 2 | `www.wamwuai.com` | $5 | default | 1 | nai-diffusion-5-curated |
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

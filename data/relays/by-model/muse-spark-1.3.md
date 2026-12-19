@@ -27,7 +27,7 @@
 | 15 | `dreamrouter.ai` | ¥5.25 | $0.75 / $2.55 | 7 | muse | muse-spark-1.3 |
 | 16 | `us.pomoai.xyz` | ¥5.475 | $0.75 / $2.55 | 7.3 | muse | muse-spark-1.3 |
 | 17 | `api.hoxkai.top` | ¥6.25 | $6.25 / $21.25 | 1 | meta | muse-spark-1.3 |
-| 18 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | muse-spark-1.3 |
+| 18 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | muse-spark-1.3 |
 | 19 | `modelsell.com` | ¥6.8 | $1 / $3.4 | 6.8 | Meta | muse-spark-1.3 |
 | 20 | `ai.mowen.vip` | ¥8.356 | $1.25 / $4.25 | 6.68494 | default | muse-spark-1.3 |
 | 21 | `cn.gptapi.asia` | ¥8.75 | $8.75 / $29.75 | 1 | enterprise (官转) | muse-spark-1.3 |

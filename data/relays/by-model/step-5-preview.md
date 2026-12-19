@@ -42,7 +42,7 @@
 | 30 | `wzw.pp.ua` | ¥4 | $4 / $12 | 1 | claude code | step-5-preview |
 | 31 | `www.xyusec.com` | ¥5 | $10 / $20 | 0.5 | default | step-5-preview |
 | 32 | `ai.mowen.vip` | ¥6.685 | $1 / $2.7 | 6.68494 | default | step-5-preview |
-| 33 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | step-5-preview |
+| 33 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | step-5-preview |
 | 34 | `ai.amaxsmp.com` | ¥7 | $7 / $20 | 1 | 原厂直供 | step-5-preview |
 | 35 | `api.apipro.ai` | ¥7 | $1 / $2.85714 | 7 | step | step-5-preview |
 | 36 | `api.kkdmx.com` | ¥7.2 | $7.2 / $19.9 | 1 | default | step-5-preview |

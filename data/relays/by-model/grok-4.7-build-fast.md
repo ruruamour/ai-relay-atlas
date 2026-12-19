@@ -48,7 +48,7 @@
 | 36 | `hk-api.shqbb.com` | ¥4 | $4 / $12 | 1 | grok | grok-4.7-build-fast |
 | 37 | `wzw.pp.ua` | ¥4 | $4 / $12 | 1 | claude code | grok-4.7-build-fast |
 | 38 | `zzone.cc.cd` | ¥4.059 | $0.556 / $1.668 | 7.3 | Grok heavy | grok-4.7-build-fast |
-| 39 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | grok-4.7-build-fast |
+| 39 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | grok-4.7-build-fast |
 | 40 | `ai.iyuyu.top` | ¥7.3 | $1 / $1 | 7.3 | grok | grok-4.7-build-fast |
 | 41 | `0ait.com` | ¥13.14 | $1.8 / $5.4 | 7.3 | Grok-2 | grok-4.7-build-fast |
 | 42 | `api.voltai.one` | ¥14.6 | $2 / $6 | 7.3 | grp-data | grok-4.7-build-fast |

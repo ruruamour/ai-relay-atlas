@@ -1,6 +1,6 @@
 # gemini-3.1-flash-lite-preview
 
-> 512 站提供 · 正常价 417 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（358 站公开充值价） · 推算，未对账
+> 513 站提供 · 正常价 418 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（358 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -97,27 +97,27 @@
 | 28 | `www.ohmycodex.cn` | $0.1075 / $0.645 | Gemini - Ultra | 0.43 | gemini-3.1-flash-lite-preview |
 | 29 | `llmp.cc` | $0.125 / $0.75 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.1-flash-lite-preview |
 | 30 | `api.aabao.ai` | $0.15 / $0.9 | Gemini直连-2 (官转) | 0.6 | gemini-3.1-flash-lite-preview |
-| 31 | `api.gpt666claude.top` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 32 | `api.rcouyi.com` | $0.25 / $1.5 | default | 1 | gemini-3.1-flash-lite-preview |
-| 33 | `api.token173.net` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 34 | `api.vectorengine.ai` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 35 | `api.yescale.io` | $0.25 / $1.5 | starter | 1 | gemini-3.1-flash-lite-preview |
-| 36 | `api.zhiyikeji.cn` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 37 | `api.zhongzhuan.vip` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 38 | `coultra.blueshirtmap.com` | $0.25 / $1.5 | - | - | gemini-3.1-flash-lite-preview |
-| 39 | `ent.mmkg.cloud` | $0.25 / $1.5 | Gemini | 1 | gemini-3.1-flash-lite-preview |
-| 40 | `inferaichat.com` | $0.25 / $1.5 | auto分组 | 1 | gemini-3.1-flash-lite-preview |
-| 41 | `juhe.34ku.com` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 42 | `lobe.zen-ai.top` | $0.25 / $1.5 | default | 1 | gemini-3.1-flash-lite-preview |
-| 43 | `one.chatshare.one` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 44 | `ruishiglobal.com` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 45 | `yuli.host` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
-| 46 | `fugui.im` | $0.4 / $2.4 | 【VY】Gemini-官key-支持全4系列 | 1.6 | gemini-3.1-flash-lite-preview |
-| 47 | `kedaya.ai` | $0.5 / $3 | Gemini-vertex (GCP) | 2 | gemini-3.1-flash-lite-preview |
-| 48 | `tokenshengsheng.com` | $0.625 / $3.75 | Gemini模型Pro | 2.5 | gemini-3.1-flash-lite-preview |
-| 49 | `ai.12zx.net` | $0.75 / $4.5 | - | - | gemini-3.1-flash-lite-preview |
-| 50 | `fanapi.cbbmax.com` | $0.825 / $4.95 | C gemeni-antigravity（反重力） (逆向) | 3.3 | gemini-3.1-flash-lite-preview |
+| 31 | `router.yy2img.ai` | $0.15 / $0.9 | 【文本模型】Gemini · 按量 | 0.6 | gemini-3.1-flash-lite-preview |
+| 32 | `api.gpt666claude.top` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 33 | `api.rcouyi.com` | $0.25 / $1.5 | default | 1 | gemini-3.1-flash-lite-preview |
+| 34 | `api.token173.net` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 35 | `api.vectorengine.ai` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 36 | `api.yescale.io` | $0.25 / $1.5 | starter | 1 | gemini-3.1-flash-lite-preview |
+| 37 | `api.zhiyikeji.cn` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 38 | `api.zhongzhuan.vip` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 39 | `coultra.blueshirtmap.com` | $0.25 / $1.5 | - | - | gemini-3.1-flash-lite-preview |
+| 40 | `ent.mmkg.cloud` | $0.25 / $1.5 | Gemini | 1 | gemini-3.1-flash-lite-preview |
+| 41 | `inferaichat.com` | $0.25 / $1.5 | auto分组 | 1 | gemini-3.1-flash-lite-preview |
+| 42 | `juhe.34ku.com` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 43 | `lobe.zen-ai.top` | $0.25 / $1.5 | default | 1 | gemini-3.1-flash-lite-preview |
+| 44 | `one.chatshare.one` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 45 | `ruishiglobal.com` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 46 | `yuli.host` | $0.25 / $1.5 | gemini-cli (逆向) | 1 | gemini-3.1-flash-lite-preview |
+| 47 | `fugui.im` | $0.4 / $2.4 | 【VY】Gemini-官key-支持全4系列 | 1.6 | gemini-3.1-flash-lite-preview |
+| 48 | `kedaya.ai` | $0.5 / $3 | Gemini-vertex (GCP) | 2 | gemini-3.1-flash-lite-preview |
+| 49 | `tokenshengsheng.com` | $0.625 / $3.75 | Gemini模型Pro | 2.5 | gemini-3.1-flash-lite-preview |
+| 50 | `ai.12zx.net` | $0.75 / $4.5 | - | - | gemini-3.1-flash-lite-preview |
 
-> 另有 9 站未列出。
+> 另有 10 站未列出。
 
 > 95 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

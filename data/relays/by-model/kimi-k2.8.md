@@ -33,7 +33,7 @@
 | 21 | `api.rua.chat` | ¥3.25 | $3.25 / $13.5 | 1 | 国模 | [按量]kimi-k2.8 |
 | 22 | `metarouters.org` | ¥5.85 | $5.85 / $24.3 | 1 | Moonshot 官方 (官转) | kimi-k2.8 |
 | 23 | `api.lcapi.online` | ¥6 | $6 / $30 | 1 | neuro-evil | kimi-k2.8 |
-| 24 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | kimi-k2.8 |
+| 24 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | kimi-k2.8 |
 | 25 | `itkk.lol` | ¥7.56 | $1.125 / $1.125 | 6.72 | China-Ai-次卡 | t-kimi-k2.8 |
 | 26 | `api.llm-token.cn` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |
 | 27 | `gpt-agent.cc` | ¥87.6 | $12 / $60 | 7.3 | default | kimi-k2.8 |

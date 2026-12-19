@@ -1,6 +1,6 @@
 # muse-video
 
-> 125 站提供 · 正常价 92 站 · 名义中位价 **$0.0498515**/次 · 实付中位价 **¥0.2754**/次（89 站公开充值价） · 推算，未对账
+> 127 站提供 · 正常价 94 站 · 名义中位价 **$0.0498515**/次 · 实付中位价 **¥0.2754**/次（90 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,45 +23,45 @@
 | 11 | `api.relayrouter.ai` | ¥0.1967 | $0.02941 | 6.68752 | Special-Muse-Video-1 | muse-video |
 | 12 | `openlux.zhongzhuan.chat` | ¥0.1967 | $0.02941 | 6.68752 | Special-Muse-Video-1 | muse-video |
 | 13 | `api.new.bi` | ¥0.2 | $0.2 | 1 | default | muse-video |
-| 14 | `4zapi.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 15 | `aiopus.top` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 16 | `aipipe.site` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 17 | `api.anthropicricardo.club` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 18 | `api.modelyard.cc` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 19 | `api.tidewhisper-ai.xyz` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 20 | `apistudio.vip` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 21 | `dawnnode.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 22 | `tiantoken.cn` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 23 | `token.kkdmx.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 24 | `www.vectronode.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 25 | `www.xiaoruiera.top` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 26 | `ai.kalehui.cn` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 27 | `gzxbykj.com` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 28 | `vortexapi.cn` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 29 | `yunwu.org` | ¥0.2203 | $0.0329392 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 30 | `api.antmoo.cc` | ¥0.2262 | $0.0338215 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 31 | `v2.cloudmist.cloud` | ¥0.2262 | $0.0338215 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 32 | `apiclaw.cn` | ¥0.238 | $0.0355861 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 33 | `newapi.xueai.me` | ¥0.238 | $0.0355861 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 34 | `ciyuan.today` | ¥0.2458 | $0.0367625 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 35 | `makerend.com` | ¥0.2458 | $0.0367625 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 36 | `gptapi.top` | ¥0.2459 | $0.0367625 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 37 | `moliapi.com` | ¥0.2478 | $0.0370566 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 38 | `www.plusapi.cn` | ¥0.2555 | $0.038233 | 6.68274 | Special-Muse-Video-1 | muse-video |
-| 39 | `ai-api.cc` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 40 | `infai.cc` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 41 | `sucloud.vip` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 42 | `nodapi.com` | ¥0.2597 | $0.0388212 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 43 | `anyaigc.ai` | ¥0.2655 | $0.0397035 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 44 | `sheepaiplus.top` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 45 | `xiguapi.icu` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 46 | `fluxapi.top` | ¥0.2754 | $0.041174 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 47 | `api.88api.chat` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 48 | `lanbuff.app` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 49 | `new.aigc2d.com` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 50 | `open.clai.click` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 14 | `⚠️a6api.cc` | ¥0.2031 | $0.03 | 6.77 | default | muse-video |
+| 15 | `4zapi.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 16 | `aiopus.top` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 17 | `aipipe.site` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 18 | `api.anthropicricardo.club` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 19 | `api.modelyard.cc` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 20 | `api.tidewhisper-ai.xyz` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 21 | `apistudio.vip` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 22 | `dawnnode.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 23 | `tiantoken.cn` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 24 | `token.kkdmx.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 25 | `www.vectronode.com` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 26 | `www.xiaoruiera.top` | ¥0.2163 | $0.032351 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 27 | `ai.kalehui.cn` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 28 | `gzxbykj.com` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 29 | `vortexapi.cn` | ¥0.2164 | $0.032351 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 30 | `yunwu.org` | ¥0.2203 | $0.0329392 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 31 | `api.antmoo.cc` | ¥0.2262 | $0.0338215 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 32 | `v2.cloudmist.cloud` | ¥0.2262 | $0.0338215 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 33 | `apiclaw.cn` | ¥0.238 | $0.0355861 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 34 | `newapi.xueai.me` | ¥0.238 | $0.0355861 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 35 | `ciyuan.today` | ¥0.2458 | $0.0367625 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 36 | `makerend.com` | ¥0.2458 | $0.0367625 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 37 | `gptapi.top` | ¥0.2459 | $0.0367625 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 38 | `moliapi.com` | ¥0.2478 | $0.0370566 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 39 | `www.plusapi.cn` | ¥0.2555 | $0.038233 | 6.68274 | Special-Muse-Video-1 | muse-video |
+| 40 | `ai-api.cc` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 41 | `infai.cc` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 42 | `sucloud.vip` | ¥0.2557 | $0.038233 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 43 | `nodapi.com` | ¥0.2597 | $0.0388212 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 44 | `anyaigc.ai` | ¥0.2655 | $0.0397035 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 45 | `sheepaiplus.top` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 46 | `xiguapi.icu` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 47 | `fluxapi.top` | ¥0.2754 | $0.041174 | 6.68934 | Special-Muse-Video-1 | muse-video |
+| 48 | `api.88api.chat` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 49 | `lanbuff.app` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 50 | `new.aigc2d.com` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
 
-> 另有 39 站未列出。
+> 另有 40 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -69,6 +69,7 @@
 |---|---|---|---|---|---|
 | 1 | `foxbeeai.com` | $0.2 | Muse 视频 | 1 | muse-video |
 | 2 | `goforai.top` | $0.25 | Muse视频 | 1 | muse-video |
-| 3 | `tokenshengsheng.com` | $0.6 | Muse模型 | 1 | muse-video |
+| 3 | `router.yy2img.ai` | $0.4 | 【视频】多模型 · 按秒 / 按条计费 | 1 | muse-video |
+| 4 | `tokenshengsheng.com` | $0.6 | Muse模型 | 1 | muse-video |
 
 > 33 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

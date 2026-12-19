@@ -1,6 +1,6 @@
 # nai-diffusion-4-5-curated
 
-> 20 站提供 · 正常价 13 站 · 名义中位价 **$0.02**/次 · 实付中位价 **¥0.02**/次（13 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 14 站 · 名义中位价 **$0.02**/次 · 实付中位价 **¥0.02**/次（13 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,5 +23,11 @@
 | 11 | `api16z.com` | ¥0.05 | $0.05 | 1 | default | [0.05/次][出图nai1] nai-diffusion-4-5-curated |
 | 12 | `newapi.akiyo.fun` | ¥0.08 | $0.08 | 1 | 按次分组 | nai-diffusion-4-5-curated |
 | 13 | `max.openai365.top` | ¥73 | $10 | 7.3 | default | nai-diffusion-4-5-curated |
+
+## 名义价（未公开充值价，按 $ 排序）
+
+| # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
+|---|---|---|---|---|---|
+| 1 | `router.yy2img.ai` | $0.06 | 【NovelAI 生图】NovelAI 4.5 / 5 · 动漫 · 按张 | 1 | nai-diffusion-4-5-curated |
 
 > 7 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

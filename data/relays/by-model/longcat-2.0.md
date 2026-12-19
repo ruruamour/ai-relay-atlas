@@ -1,6 +1,6 @@
 # longcat-2.0
 
-> 47 站提供 · 正常价 24 站 · 名义中位价 **$0.93**/1M 输入 · 实付中位价 **¥2.19**/1M 输入（20 站公开充值价） · 推算，未对账
+> 46 站提供 · 正常价 23 站 · 名义中位价 **$0.86**/1M 输入 · 实付中位价 **¥2.19**/1M 输入（19 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,11 +25,10 @@
 | 13 | `api.paasai.cc` | ¥4 | $4 / $16 | 1 | 八折 国模 | longcat-2.0 |
 | 14 | `ai.mowen.vip` | ¥5.014 | $0.75 / $2.95 | 6.68494 | default | LongCat-2.0 |
 | 15 | `ai.lgdfort.com` | ¥6.5 | $6.5 / $26 | 1 | default | meituan-longcat/LongCat-2.0 |
-| 16 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | LongCat-2.0 |
-| 17 | `api.llm-token.cn` | ¥14.6 | $2 / $8 | 7.3 | default | LongCat-2.0 |
-| 18 | `gpt-agent.cc` | ¥14.6 | $2 / $8 | 7.3 | default | LongCat-2.0 |
-| 19 | `elysiver.h-e.top` | ¥15 | $3 / $12 | 5 | unattended-jungling | longcat-2.0(fingerprint≈k53) |
-| 20 | `api.wapq.cn` | ¥18.25 | $2.5 / $5 | 7.3 | default | longcat-2.0 |
+| 16 | `api.llm-token.cn` | ¥14.6 | $2 / $8 | 7.3 | default | LongCat-2.0 |
+| 17 | `gpt-agent.cc` | ¥14.6 | $2 / $8 | 7.3 | default | LongCat-2.0 |
+| 18 | `elysiver.h-e.top` | ¥15 | $3 / $12 | 5 | unattended-jungling | longcat-2.0(fingerprint≈k53) |
+| 19 | `api.wapq.cn` | ¥18.25 | $2.5 / $5 | 7.3 | default | longcat-2.0 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

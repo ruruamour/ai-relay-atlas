@@ -1,6 +1,6 @@
 # gemini-4-neon
 
-> 140 站提供 · 正常价 63 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.68**/1M 输入（45 站公开充值价） · 推算，未对账
+> 141 站提供 · 正常价 64 站 · 名义中位价 **$1.55**/1M 输入 · 实付中位价 **¥2.68**/1M 输入（45 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,7 +44,7 @@
 | 32 | `apiniuma.com` | ¥5.758 | $0.86166 / $4.3083 | 6.68274 | Discounted-Gemini-2 | gemini-4-neon |
 | 33 | `api.levogat.com` | ¥6.014 | $0.9 / $4.5 | 6.68274 | Anti-Gemini-2 | gemini-4-neon |
 | 34 | `mirgo.top` | ¥6.177 | $6.177 / $30.885 | 1 | Gemini稳定 | gemini-4-neon |
-| 35 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-4-neon |
+| 35 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gemini-4-neon |
 | 36 | `api.ccmin.ai` | ¥6.9 | $6.9 / $34.5 | 1 | GEMINI-VERTEX-1 (GCP) | gemini-4-neon |
 | 37 | `ai.wfpromax.xyz` | ¥9 | $9 / $45 | 1 | Devin无限 token 使用 | gemini-4-neon |
 | 38 | `superai.sbs` | ¥11.88 | $1.65 / $8.25 | 7.2 | gemini ultra coding | gemini-4-neon |
@@ -76,7 +76,8 @@
 | 14 | `tokcoding.cc` | $2.1 / $10.5 | Gemini-Ultra | 0.7 | gemini-4-neon |
 | 15 | `xhyapi.com` | $2.1 / $10.5 | gemini | 0.7 | gemini-4-neon |
 | 16 | `znbcode.com` | $2.1 / $10.5 | znb-gemini-ultra | 0.7 | gemini-4-neon |
-| 17 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
-| 18 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
+| 17 | `router.yy2img.ai` | $2.7 / $13.5 | 【文本模型】Gemini · 按量 | 0.6 | gemini-4-neon |
+| 18 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
+| 19 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
 
 > 77 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

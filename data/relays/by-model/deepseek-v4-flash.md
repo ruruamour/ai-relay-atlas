@@ -38,8 +38,8 @@
 | 26 | `api.xwsz.top` | ¥0.099 | $0.099 / $0.297 | 1 | deepseek[0066] | deepseek-v4-flash |
 | 27 | `api.cingsi.xyz` | ¥0.1 | $0.1 / $0.4 | 1 | 国模 | cn:deepseek-v4-flash |
 | 28 | `crowllm.com` | ¥0.1 | $0.1 / $0.99 | 1 | pro | DeepSeek-V4-Flash-0731 |
-| 29 | `shendun.vip` | ¥0.1 | $0.1 / $0.4 | 1 | deepseek-v4-flash | deepseek-v4-flash |
-| 30 | `us-api.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（2号主力池） | deepseek-v4-flash-0731 |
+| 29 | `new.x5m5x.com` | ¥0.1 | $0.1 / $0.4 | 1 | 国模自营（1号主力池） | deepseek-v4-flash-0731 |
+| 30 | `shendun.vip` | ¥0.1 | $0.1 / $0.4 | 1 | deepseek-v4-flash | deepseek-v4-flash |
 | 31 | `fluxa.camila.qzz.io` | ¥0.103 | $0.1 / $0.4 | 1.03 | 【按量】deepseek | deepseek-v4-flash |
 | 32 | `infistar.ai` | ¥0.105 | $0.105 / $0.21 | 1 | supply-6429252574db3a8d3f10c52f | deepseek-v4-flash |
 | 33 | `sailapi.com` | ¥0.105 | $0.105 / $0.21 | 1 | default | deepseek-v4-flash |

@@ -25,7 +25,7 @@
 | 13 | `apipaths.com` | ¥2.3 | $2.3 / $11.5 | 1 | gemini-官转 | gemini-3.5-flash-extra-low |
 | 14 | `otoken.pro` | ¥3 | $3 / $12 | 1 | default | gemini-3.5-flash-extra-low |
 | 15 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3.5-flash-extra-low |
-| 16 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3.5-flash-extra-low |
+| 16 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gemini-3.5-flash-extra-low |
 | 17 | `api.zhengmi.org` | ¥10.95 | $1.5 / $9 | 7.3 | Gemini-逆-openai | gemini-3.5-flash-extra-low |
 | 18 | `zz.xcwang.cn` | ¥10.95 | $1.5 / $0.5 | 7.3 | Antigravity (逆向) | gemini-3.5-flash-extra-low |
 | 19 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3.5-flash-extra-low |

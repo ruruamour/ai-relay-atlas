@@ -1,6 +1,6 @@
 # gpt-image-2.6
 
-> 429 站提供 · 正常价 236 站 · 名义中位价 **$0.07**/次 · 实付中位价 **¥0.08504**/次（174 站公开充值价） · 推算，未对账
+> 430 站提供 · 正常价 237 站 · 名义中位价 **$0.07**/次 · 实付中位价 **¥0.08504**/次（174 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -70,54 +70,54 @@
 | 1 | `api.asdfas.party` | $0.003 | 生图-0.05-0.08/张-不能聊天（grok、GPT、Agnes生图） | 0.05 | gpt-image-2.6 |
 | 2 | `kukuai.ai` | $0.00330882 | image3 | 1 | gpt-image-2.6 |
 | 3 | `api.999555999.com` | $0.005 | gpt-绘画 | 1 | gpt-image-2.6 |
-| 4 | `api.heartyuan.com` | $0.008 | GPT-Image | 0.1 | gpt-image-2.6 |
-| 5 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2.6 |
-| 6 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2.6 |
-| 7 | `riyuexy.cc` | $0.01 | image2反代1k，只能出1k+超分 价格0.01 | 1 | gpt-image-2.6 |
-| 8 | `www.starapi.cc` | $0.0102 | OpenAI NEXT | 0.12 | gpt-image-2.6 |
-| 9 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2.6 |
-| 10 | `api.apiz.vn` | $0.0144231 | Image | 0.062 | gpt-image-2.6 |
-| 11 | `api.apikl.ai` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.6 |
-| 12 | `apiai.fun` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.6 |
-| 13 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.6 |
-| 14 | `ovo1.vip` | $0.02 | GPT Image Pro | 1 | gpt-image-2.6 |
-| 15 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.6 |
-| 16 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.6 |
-| 17 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.6 |
-| 18 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.6 |
-| 19 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2.6 |
-| 20 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.6 |
-| 21 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.6 |
-| 22 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2.6 |
-| 23 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.6 |
-| 24 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.6 |
-| 25 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.6 |
-| 26 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.6 |
-| 27 | `ai.yusflow.com` | $0.05 | 生图专用分组 | 1 | gpt-image-2.6 |
-| 28 | `api.tyasai.com` | $0.05 | image 3分 | 1 | gpt-image-2.6 |
-| 29 | `⚠️www.hejuapi.com` | $0.05 | GPT-image-2 | 0.05 | gpt-image-2.6 |
-| 30 | `api.relaycore.cn` | $0.055 | 生图 | 0.055 | gpt-image-2.6 |
-| 31 | `chaselux.com` | $0.07 | 生图丨0.07x | 0.07 | gpt-image-2.6 |
-| 32 | `uuapi.io` | $0.08 | gpt快速生图 | 1 | gpt-image-2.6 |
-| 33 | `axis.yoga` | $0.0804 | 余额 | 0.4 | gpt-image-2.6 |
-| 34 | `api.llmgo.net` | $0.09 | image生图 | 1 | gpt-image-2.6 |
-| 35 | `twn.ylai.xyz` | $0.12 | 一般使用者 | 0.4 | gpt-image-2.6 |
-| 36 | `www.ohmycodex.cn` | $0.12 | OpenAI - 生图 | 1 | gpt-image-2.6 |
-| 37 | `ai.beimo.cc` | $0.125 | 【按量】Codex-Plus混合号池 | 0.125 | gpt-image-2.6 |
-| 38 | `www.yzcld.com` | $0.125 | 【按量】Codex-Plus混合号池 | 0.125 | gpt-image-2.6 |
-| 39 | `ai.xem8k5.top` | $0.15 | gpt-image | 0.15 | gpt-image-2.6 |
-| 40 | `aiapi.market` | $0.18 | image-2 | 10 | gpt-image-2.6 |
-| 41 | `clodex.xyz` | $0.18 | GPT | 1 | gpt-image-2.6 |
-| 42 | `ttapi123.xyz` | $0.19 | Image2生图专用分组 | 1 | gpt-image-2.6 |
-| 43 | `api.1route.dev` | $0.2 | GPT Image 🎨 | 1 | gpt-image-2.6 |
-| 44 | `api.okinto.com` | $0.2 | default | 1 | gpt-image-2.6 |
-| 45 | `tokenlab.pro` | $0.2574 | gpt促销分组 | 1.3 | gpt-image-2.6 |
-| 46 | `api.bblabu.ai` | $0.5 | 生图专用分组 | 1 | gpt-image-2.6 |
-| 47 | `meta-api.vip` | $0.5 | 生图和视频 | 0.05 | gpt-image-2.6 |
-| 48 | `api.zqch5.cn` | $0.6 | gpt-image-2生图（4k—6 分钱） | 0.6 | gpt-image-2.6 |
-| 49 | `api.nionio2026.xyz` | $1 | image | 1 | gpt-image-2.6 |
-| 50 | `tokenstation.top` | $1 | auto | 1 | gpt-image-2.6 |
+| 4 | `router.yy2img.ai` | $0.005 | 【GPT 生图】Image 2 / 2.5 / 2.6 · 网页反代 带签名 | 1 | gpt-image-2.6 |
+| 5 | `api.heartyuan.com` | $0.008 | GPT-Image | 0.1 | gpt-image-2.6 |
+| 6 | `mzeapi.top` | $0.01 | 【图】Gpt-Image | 1 | gpt-image-2.6 |
+| 7 | `nb.deepsb.com` | $0.01 | gpt-image超分生图-全尺寸 | 0.01 | gpt-image-2.6 |
+| 8 | `riyuexy.cc` | $0.01 | image2反代1k，只能出1k+超分 价格0.01 | 1 | gpt-image-2.6 |
+| 9 | `www.starapi.cc` | $0.0102 | OpenAI NEXT | 0.12 | gpt-image-2.6 |
+| 10 | `www.97api.com` | $0.012 | 廉价生图分组 | 1 | gpt-image-2.6 |
+| 11 | `api.apiz.vn` | $0.0144231 | Image | 0.062 | gpt-image-2.6 |
+| 12 | `api.apikl.ai` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.6 |
+| 13 | `apiai.fun` | $0.015 | gpt-image-2 \| 2.5 \| 2.6【生图】 | 1 | gpt-image-2.6 |
+| 14 | `api.hyhawang.com` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.6 |
+| 15 | `ovo1.vip` | $0.02 | GPT Image Pro | 1 | gpt-image-2.6 |
+| 16 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.6 |
+| 17 | `www.qianweikeji.fun` | $0.02 | gpt-image 低价 | 1 | gpt-image-2.6 |
+| 18 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.6 |
+| 19 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.6 |
+| 20 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2.6 |
+| 21 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.6 |
+| 22 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.6 |
+| 23 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2.6 |
+| 24 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.6 |
+| 25 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.6 |
+| 26 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.6 |
+| 27 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.6 |
+| 28 | `ai.yusflow.com` | $0.05 | 生图专用分组 | 1 | gpt-image-2.6 |
+| 29 | `api.tyasai.com` | $0.05 | image 3分 | 1 | gpt-image-2.6 |
+| 30 | `⚠️www.hejuapi.com` | $0.05 | GPT-image-2 | 0.05 | gpt-image-2.6 |
+| 31 | `api.relaycore.cn` | $0.055 | 生图 | 0.055 | gpt-image-2.6 |
+| 32 | `chaselux.com` | $0.07 | 生图丨0.07x | 0.07 | gpt-image-2.6 |
+| 33 | `uuapi.io` | $0.08 | gpt快速生图 | 1 | gpt-image-2.6 |
+| 34 | `axis.yoga` | $0.0804 | 余额 | 0.4 | gpt-image-2.6 |
+| 35 | `api.llmgo.net` | $0.09 | image生图 | 1 | gpt-image-2.6 |
+| 36 | `twn.ylai.xyz` | $0.12 | 一般使用者 | 0.4 | gpt-image-2.6 |
+| 37 | `www.ohmycodex.cn` | $0.12 | OpenAI - 生图 | 1 | gpt-image-2.6 |
+| 38 | `ai.beimo.cc` | $0.125 | 【按量】Codex-Plus混合号池 | 0.125 | gpt-image-2.6 |
+| 39 | `www.yzcld.com` | $0.125 | 【按量】Codex-Plus混合号池 | 0.125 | gpt-image-2.6 |
+| 40 | `ai.xem8k5.top` | $0.15 | gpt-image | 0.15 | gpt-image-2.6 |
+| 41 | `aiapi.market` | $0.18 | image-2 | 10 | gpt-image-2.6 |
+| 42 | `clodex.xyz` | $0.18 | GPT | 1 | gpt-image-2.6 |
+| 43 | `ttapi123.xyz` | $0.19 | Image2生图专用分组 | 1 | gpt-image-2.6 |
+| 44 | `api.1route.dev` | $0.2 | GPT Image 🎨 | 1 | gpt-image-2.6 |
+| 45 | `api.okinto.com` | $0.2 | default | 1 | gpt-image-2.6 |
+| 46 | `tokenlab.pro` | $0.2574 | gpt促销分组 | 1.3 | gpt-image-2.6 |
+| 47 | `api.bblabu.ai` | $0.5 | 生图专用分组 | 1 | gpt-image-2.6 |
+| 48 | `meta-api.vip` | $0.5 | 生图和视频 | 0.05 | gpt-image-2.6 |
+| 49 | `api.zqch5.cn` | $0.6 | gpt-image-2生图（4k—6 分钱） | 0.6 | gpt-image-2.6 |
+| 50 | `api.nionio2026.xyz` | $1 | image | 1 | gpt-image-2.6 |
 
-> 另有 12 站未列出。
+> 另有 13 站未列出。
 
 > 193 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

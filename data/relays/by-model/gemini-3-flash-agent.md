@@ -25,7 +25,7 @@
 | 13 | `jizheyun.llmhub.ltd` | ¥0.9855 | $0.135 / $0.54 | 7.3 | default | gemini-3-flash-agent |
 | 14 | `otoken.pro` | ¥1 | $1 / $3 | 1 | default | gemini-3-flash-agent |
 | 15 | `quanter.cloud` | ¥5.175 | $0.75 / $3.75 | 6.9 | Gemini 反重力 | gemini-3-flash-agent |
-| 16 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | gemini-3-flash-agent |
+| 16 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gemini-3-flash-agent |
 | 17 | `aizhongzhuan.com` | ¥10.95 | $1.5 / $9 | 7.3 | 反重力Gemini | gemini-3-flash-agent |
 | 18 | `api.apihoter.com` | ¥14.6 | $2 / $2 | 7.3 | default | gemini-3-flash-agent |
 | 19 | `supertoken.pro` | ¥14.6 | $2 / $8 | 7.3 | Gemini | gemini-3-flash-agent |

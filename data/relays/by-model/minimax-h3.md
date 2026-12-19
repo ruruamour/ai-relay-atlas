@@ -1,6 +1,6 @@
 # minimax-h3
 
-> 330 站提供 · 正常价 191 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.2**/次（175 站公开充值价） · 推算，未对账
+> 331 站提供 · 正常价 192 站 · 名义中位价 **$0.102578**/次 · 实付中位价 **¥0.2**/次（175 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -72,16 +72,17 @@
 | 3 | `worldcodes.online` | $0.07 | 视频专用 | 1 | MiniMax-H3 |
 | 4 | `sub.vcnovb.cn` | $0.08 | H3分组 | 1 | MiniMax-H3 |
 | 5 | `hapiopen.cc` | $0.16 | MiniMax H3 | 1 | MiniMax-H3 |
-| 6 | `ai.yusflow.com` | $0.48 | seedance | 1 | minimax-h3 |
-| 7 | `hetune.top` | $0.48 | 视频统一分组 | 1 | minimax-h3 |
-| 8 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/minimax-h3 |
-| 9 | `api.api2cn.com` | $0.5 | SeeDance视频分组 | 1 | minimax_h3 |
-| 10 | `levelup.mom` | $0.6 | MiniMax（可视频） | 1 | MiniMax-H3 |
-| 11 | `yc1469.com` | $0.67 | 国模视频生成 | 1 | MiniMax-H3 |
-| 12 | `api.heartyuan.com` | $0.96 | VIP 视频 | 1 | ds-768p-minimax-h3 |
-| 13 | `api.tcvps.cn` | $1.3 | 【视频综合区】-全球视频模型分组-渠道版【支持seed/grok/h3/】 | 1 | minimax-h3 |
-| 14 | `kittyapi.xyz` | $1.35 | 视频模型专用【内涵100+款】 | 1 | 003系列/minimax H3(9图/5-15秒/768P) |
-| 15 | `ai.939593.xyz` | $3 | 视频 | 1 | MiniMax-H3 |
-| 16 | `api.chuangxiangai.asia` | $34.1176 | 视频 | 1 | mm4-minimax-h3 |
+| 6 | `router.yy2img.ai` | $0.216 | 【视频】多模型 · 按秒 / 按条计费 | 1 | minimax_h3 |
+| 7 | `ai.yusflow.com` | $0.48 | seedance | 1 | minimax-h3 |
+| 8 | `hetune.top` | $0.48 | 视频统一分组 | 1 | minimax-h3 |
+| 9 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/minimax-h3 |
+| 10 | `api.api2cn.com` | $0.5 | SeeDance视频分组 | 1 | minimax_h3 |
+| 11 | `levelup.mom` | $0.6 | MiniMax（可视频） | 1 | MiniMax-H3 |
+| 12 | `yc1469.com` | $0.67 | 国模视频生成 | 1 | MiniMax-H3 |
+| 13 | `api.heartyuan.com` | $0.96 | VIP 视频 | 1 | ds-768p-minimax-h3 |
+| 14 | `api.tcvps.cn` | $1.3 | 【视频综合区】-全球视频模型分组-渠道版【支持seed/grok/h3/】 | 1 | minimax-h3 |
+| 15 | `kittyapi.xyz` | $1.35 | 视频模型专用【内涵100+款】 | 1 | 003系列/minimax H3(9图/5-15秒/768P) |
+| 16 | `ai.939593.xyz` | $3 | 视频 | 1 | MiniMax-H3 |
+| 17 | `api.chuangxiangai.asia` | $34.1176 | 视频 | 1 | mm4-minimax-h3 |
 
 > 139 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

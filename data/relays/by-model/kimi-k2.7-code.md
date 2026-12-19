@@ -50,8 +50,8 @@
 | 38 | `xiaoqie.xyz` | ¥0.6 | $0.6 / $3.5 | 1 | OpenRouter官方线路 (官转) | moonshotai/kimi-k2.7-code |
 | 39 | `cpa057.meta-api.vip` | ¥0.65 | $0.65 / $2.7 | 1 | 5.1-国模跑量 | kimi-k2.7-code |
 | 40 | `menghuan.si` | ¥0.65 | $0.65 / $2.7 | 1 | 国模大杂烩 | kimi-k2.7-code |
-| 41 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
-| 42 | `us-api.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（2号主力池） | kimi-k2.7-code |
+| 41 | `new.x5m5x.com` | ¥0.65 | $0.65 / $2.7 | 1 | 国模自营（1号主力池） | kimi-k2.7-code |
+| 42 | `synapse-ai.uk` | ¥0.65 | $0.65 / $2.7 | 1 | 国产模型企业分组 (官转) | kimi-k2.7-code |
 | 43 | `xixi.bjhuiqu.net` | ¥0.65 | $0.65 / $2.7 | 1 | site_34~506a15bbe535926d | kimi-k2.7-code |
 | 44 | `rockapi.ai` | ¥0.665 | $0.665 / $2.8 | 1 | 0.7x | kimi-k2.7-code |
 | 45 | `agentapi.xyz` | ¥0.6935 | $0.095 / $0.4 | 7.3 | default | kimi-k2.7-code |

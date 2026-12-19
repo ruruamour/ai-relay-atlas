@@ -1,6 +1,6 @@
 # deepseek-v4.1-flash-uncensored
 
-> 20 站提供 · 正常价 13 站 · 名义中位价 **$0.6039**/1M 输入 · 实付中位价 **¥1.862**/1M 输入（12 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 14 站 · 名义中位价 **$0.65195**/1M 输入 · 实付中位价 **¥2**/1M 输入（13 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,8 +20,9 @@
 | 8 | `flyrouter.ai` | ¥2.513 | $0.375 / $1.5 | 6.7 | default | deepseek-v4.1-flash-uncensored |
 | 9 | `apicdn.xyc.ai` | ¥4.167 | $0.6039 / $2.4156 | 6.9 | unlimited | deepseek-v4.1-flash-uncensored |
 | 10 | `apicdn.xycai.us` | ¥4.167 | $0.6039 / $2.4156 | 6.9 | unlimited | deepseek-v4.1-flash-uncensored |
-| 11 | `pcore.ai` | ¥12.1 | $1.8 / $7.2 | 6.72 | 牛来deepseek | deepseek-v4.1-flash-uncensored |
-| 12 | `to-relay.com` | ¥21.02 | $2.88 / $11.592 | 7.3 | 自研封装无审查各种模型 | deepseek-v4.1-flash-uncensored |
+| 11 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | deepseek-v4.1-flash-uncensored |
+| 12 | `pcore.ai` | ¥12.1 | $1.8 / $7.2 | 6.72 | 牛来deepseek | deepseek-v4.1-flash-uncensored |
+| 13 | `to-relay.com` | ¥21.02 | $2.88 / $11.592 | 7.3 | 自研封装无审查各种模型 | deepseek-v4.1-flash-uncensored |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

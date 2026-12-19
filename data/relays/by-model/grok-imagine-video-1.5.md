@@ -1,6 +1,6 @@
 # grok-imagine-video-1.5
 
-> 281 站提供 · 正常价 148 站 · 名义中位价 **$0.145**/次 · 实付中位价 **¥0.286**/次（106 站公开充值价） · 推算，未对账
+> 282 站提供 · 正常价 149 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.286**/次（106 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -96,18 +96,19 @@
 | 27 | `aichronos.xyz` | $0.11 | grok | 0.2 | grok-imagine-video-1.5 |
 | 28 | `api.cnvip.com.cn` | $0.12 | 视频生成渠道 | 1 | grok-imagine-video-1.5 |
 | 29 | `api.zayuapi.com` | $0.12 | Media-视频生成① | 1 | grok-imagine-video-1.5 |
-| 30 | `api.aabao.ai` | $0.18 | Grok直连 (官转) | 3 | grok-imagine-video-1.5 |
-| 31 | `clodex.xyz` | $0.18 | default | 1 | grok-imagine-video-1.5 |
-| 32 | `hetune.top` | $0.26 | 视频统一分组 | 1 | grok-imagine-video-1.5 |
-| 33 | `relaybases.com` | $0.45 | media | 1 | grok-imagine-video-1.5 |
-| 34 | `abinapi.com` | $0.7228 | Grok纯血 | 0.13 | grok-imagine-video-1.5 |
-| 35 | `api.inktandwkx.top` | $0.84 | Grok生图+视频 | 1.2 | grok-imagine-video-1.5 |
-| 36 | `api.opens.chat` | $1 | 视频-综合 | 1 | grok-imagine-video-1.5 |
-| 37 | `api.chuangxiangai.asia` | $1.88235 | 视频 | 1 | gv6-grok-imagine-video-1.5 |
-| 38 | `code.aicodeme.cn` | $2 | 图片音频视频分组 | 1 | grok-imagine-video-1.5 |
-| 39 | `api.bblabu.ai` | $3 | 视频模型分组 | 1 | gv6-grok-imagine-video-1.5 |
-| 40 | `api.inprior.com` | $3 | video | 1 | 51:grok-imagine-video-1.5 |
-| 41 | `ai.xem8k5.top` | $3.125 | grok-video | 12.5 | grok-imagine-video-1.5 |
-| 42 | `ai.soulecho.cc` | $62.6609 | xAI Grok | 8 | grok-imagine-video-1.5 |
+| 30 | `router.yy2img.ai` | $0.13 | 【视频】多模型 · 按秒 / 按条计费 | 1 | grok-imagine-video-1.5 |
+| 31 | `api.aabao.ai` | $0.18 | Grok直连 (官转) | 3 | grok-imagine-video-1.5 |
+| 32 | `clodex.xyz` | $0.18 | default | 1 | grok-imagine-video-1.5 |
+| 33 | `hetune.top` | $0.26 | 视频统一分组 | 1 | grok-imagine-video-1.5 |
+| 34 | `relaybases.com` | $0.45 | media | 1 | grok-imagine-video-1.5 |
+| 35 | `abinapi.com` | $0.7228 | Grok纯血 | 0.13 | grok-imagine-video-1.5 |
+| 36 | `api.inktandwkx.top` | $0.84 | Grok生图+视频 | 1.2 | grok-imagine-video-1.5 |
+| 37 | `api.opens.chat` | $1 | 视频-综合 | 1 | grok-imagine-video-1.5 |
+| 38 | `api.chuangxiangai.asia` | $1.88235 | 视频 | 1 | gv6-grok-imagine-video-1.5 |
+| 39 | `code.aicodeme.cn` | $2 | 图片音频视频分组 | 1 | grok-imagine-video-1.5 |
+| 40 | `api.bblabu.ai` | $3 | 视频模型分组 | 1 | gv6-grok-imagine-video-1.5 |
+| 41 | `api.inprior.com` | $3 | video | 1 | 51:grok-imagine-video-1.5 |
+| 42 | `ai.xem8k5.top` | $3.125 | grok-video | 12.5 | grok-imagine-video-1.5 |
+| 43 | `ai.soulecho.cc` | $62.6609 | xAI Grok | 8 | grok-imagine-video-1.5 |
 
 > 133 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

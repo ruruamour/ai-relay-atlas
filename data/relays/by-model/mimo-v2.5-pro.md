@@ -29,7 +29,7 @@
 | 17 | `sub.sablequay.cc` | ¥0.3 | $0.3 / $0.6 | 1 | default | mimo-v2.5-pro |
 | 18 | `www.kamiapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 国模分组 | mimo-v2.5-pro |
 | 19 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $0.3 | 1 | site_34~506a15bbe535926d | mimo-v2.5-pro |
-| 20 | `us-api.x5m5x.com` | ¥0.31 | $0.31 / $0.61 | 1 | 国模自营（2号主力池） | mimo-v2.5-pro |
+| 20 | `new.x5m5x.com` | ¥0.31 | $0.31 / $0.61 | 1 | 国模自营（1号主力池） | mimo-v2.5-pro |
 | 21 | `moliapi.cloud` | ¥0.348 | $0.348 / $0.696 | 1 | 国产model-mimo-v2.5-pro | mimo-v2.5-pro |
 | 22 | `apipaths.com` | ¥0.372 | $0.372 / $0.732 | 1 | 国产模型 | mimo-v2.5-pro |
 | 23 | `code4ai.top` | ¥0.3811 | $0.0522 / $0.1044 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | mimo-v2.5-pro |

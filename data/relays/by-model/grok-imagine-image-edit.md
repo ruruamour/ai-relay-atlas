@@ -1,6 +1,6 @@
 # grok-imagine-image-edit
 
-> 39 站提供 · 正常价 20 站 · 名义中位价 **$0.0642465**/次 · 实付中位价 **¥0.1**/次（16 站公开充值价） · 推算，未对账
+> 38 站提供 · 正常价 19 站 · 名义中位价 **$0.068493**/次 · 实付中位价 **¥0.1**/次（15 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,9 +23,8 @@
 | 11 | `api.topapis.cn` | ¥0.128 | $0.128 | 1 | svip | grok-imagine-image-edit |
 | 12 | `8s.hk` | ¥0.2 | $0.2 | 1 | 全模型自动 | grok-imagine-image-edit |
 | 13 | `wzw.pp.ua` | ¥0.2 | $0.2 | 1 | default | grok-imagine-image-edit |
-| 14 | `a6api.com` | ¥0.2019 | $0.03 | 6.73 | default | grok-imagine-image-edit |
-| 15 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | grok-imagine-image-edit |
-| 16 | `inferhub.net` | ¥2.45 | $0.35 | 7 | GPT-Image2(普通级) | grok-imagine-image-edit |
+| 14 | `ai.mowen.vip` | ¥0.4579 | $0.068493 | 6.68494 | default | grok-imagine-image-edit |
+| 15 | `inferhub.net` | ¥2.45 | $0.35 | 7 | GPT-Image2(普通级) | grok-imagine-image-edit |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

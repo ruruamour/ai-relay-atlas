@@ -1,6 +1,6 @@
 # qwen3.8-max-preview
 
-> 22 站提供 · 正常价 14 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥4.2**/1M 输入（9 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 13 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥4.1**/1M 输入（8 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,10 +15,9 @@
 | 3 | `2api.morecode.top` | ¥4 | $4 / $20 | 1 | default | qwen3.8-max-preview |
 | 4 | `api.morecode.top` | ¥4 | $4 / $16 | 1 | default | qwen3.8-max-preview |
 | 5 | `chrisapivip.com` | ¥4.2 | $4.2 / $12.6 | 1 | HS火山引擎 | qwen3.8-max-preview |
-| 6 | `a6api.com` | ¥6.73 | $1 / $1 | 6.73 | default | qwen3.8-max-preview |
-| 7 | `gpt-api.cc` | ¥12 | $12 / $36 | 1 | default | qwen3.8-max-preview |
-| 8 | `otoken.pro` | ¥30 | $30 / $120 | 1 | default | qwen3.8-max-preview |
-| 9 | `ai.nodeloc.com` | ¥87.6 | $12 / $36 | 7.3 | default | qwen3.8-max-preview |
+| 6 | `gpt-api.cc` | ¥12 | $12 / $36 | 1 | default | qwen3.8-max-preview |
+| 7 | `otoken.pro` | ¥30 | $30 / $120 | 1 | default | qwen3.8-max-preview |
+| 8 | `ai.nodeloc.com` | ¥87.6 | $12 / $36 | 7.3 | default | qwen3.8-max-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
