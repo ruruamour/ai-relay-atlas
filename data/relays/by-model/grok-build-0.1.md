@@ -1,6 +1,6 @@
 # grok-build-0.1
 
-> 423 站提供 · 正常价 322 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7376**/1M 输入（179 站公开充值价） · 推算，未对账
+> 424 站提供 · 正常价 323 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.7376**/1M 输入（179 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -116,8 +116,8 @@
 | 47 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-build-0.1 |
 | 48 | `xindu.xyz` | $0.2 / $0.4 | Grok heavy 纯血 | 0.2 | grok-build-0.1 |
 | 49 | `api.milesai.pro` | $0.21 / $0.42 | SuperGrok | 0.21 | grok-build-0.1 |
-| 50 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-build-0.1 |
+| 50 | `xmarch.xyz` | $0.22 / $0.44 | GROK heavy | 0.22 | grok-build-0.1 |
 
-> 另有 93 站未列出。
+> 另有 94 站未列出。
 
 > 101 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

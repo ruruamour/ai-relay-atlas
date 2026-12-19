@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-19 每日候选（PR #29）逐站核验](2026-12-19/README.md) — 核验 PR #29 新增的 3 个每日候选域名（`lanoapi.xyz`、`www.bullmodel.com`、`xmarch.xyz`）：新增 3 站（`lanoapi.xyz` 采入 73 条报价、`xmarch.xyz` 采入 156 条报价、`www.bullmodel.com` 因 `/api/pricing` 返回 403 记 `n_models=0`）；主表 +3，报价 +229 条。
 - [2026-12-18 每日候选（PR #27）逐站核验](2026-12-18/README.md) — 核验 PR #27 新增的 2 个每日候选域名（`8xh.pro`、`tokcoding.cc`）：归并 1 别名（`8xh.pro → ai.wfpromax.xyz`，刷新 73 条报价）、新增 1 站（`tokcoding.cc`，采入 63 条报价）；主表 +1，别名 +1，报价 +136 条。
 - [2026-12-17 每日候选（PR #26）逐站核验](2026-12-17/README.md) — 核验 PR #26 新增的 1 个每日候选域名（`www.apaiai.com`）：新增 1 站（艾派API），采入 63 条公开报价；主表 +1，报价 +63 条。
 - [2026-12-16 每日候选（PR #25）与社区 Issue #24 逐站核验](2026-12-16/README.md) — 核验 PR #25 每日候选（14 新域 + `pingcode.ai` 复核）与 Issue #24（`api.linktoagi.com` 报价刷新）：新增 12 站（6 站含 472 条公开报价，6 站 `n_models=0`）、归并 1 别名（`pingcode.ai → picode.ai`）、暂缓 2 域、排除单厂商 1 域，刷新 `api.linktoagi.com`（58 → 47 行，含 `gpt-6.3-astra`）；主表 +12，别名 +1，报价净增 +461 条。

@@ -1,6 +1,6 @@
 # gemini-3-flash-preview
 
-> 892 站提供 · 正常价 690 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.75**/1M 输入（551 站公开充值价） · 推算，未对账
+> 894 站提供 · 正常价 692 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.75**/1M 输入（551 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -109,15 +109,15 @@
 | 40 | `sub.aspirinz.cc` | $0.2 / $1.2 | gemini | 0.4 | gemini-3-flash-preview |
 | 41 | `api.maixun.icu` | $0.215 / $1.29 | Gemini.Ultra | 0.43 | gemini-3-flash-preview |
 | 42 | `www.ohmycodex.cn` | $0.215 / $1.29 | Gemini - Ultra | 0.43 | gemini-3-flash-preview |
-| 43 | `llmp.cc` | $0.25 / $1.5 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3-flash-preview |
-| 44 | `onehop.ai` | $0.25 / $1.5 | - | 0.5 | Gemini 3 Flash Preview |
-| 45 | `www.lingqiaotech.com` | $0.25 / $1.5 | [google] Gemini-L 【高并发分组】 | 0.5 | gemini-3-flash-preview |
-| 46 | `api.hy88.my` | $0.3 / $1.8 | gemini_pro | 0.6 | gemini-3-flash-preview |
-| 47 | `cfjwlpro.com` | $0.4 / $2.4 | gemini | 0.8 | gemini-3-flash-preview |
-| 48 | `aiapihub.cloud` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
-| 49 | `aiyiwei.vip` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
-| 50 | `anyaigc.com` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
+| 43 | `lanoapi.xyz` | $0.25 / $1.5 | Gemini | 0.5 | gemini-3-flash-preview |
+| 44 | `llmp.cc` | $0.25 / $1.5 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3-flash-preview |
+| 45 | `onehop.ai` | $0.25 / $1.5 | - | 0.5 | Gemini 3 Flash Preview |
+| 46 | `www.lingqiaotech.com` | $0.25 / $1.5 | [google] Gemini-L 【高并发分组】 | 0.5 | gemini-3-flash-preview |
+| 47 | `api.hy88.my` | $0.3 / $1.8 | gemini_pro | 0.6 | gemini-3-flash-preview |
+| 48 | `cfjwlpro.com` | $0.4 / $2.4 | gemini | 0.8 | gemini-3-flash-preview |
+| 49 | `aiapihub.cloud` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
+| 50 | `aiyiwei.vip` | $0.5 / $3 | gemini-cli (逆向) | 1 | gemini-3-flash-preview |
 
-> 另有 89 站未列出。
+> 另有 91 站未列出。
 
 > 202 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

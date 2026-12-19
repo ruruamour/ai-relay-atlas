@@ -1,6 +1,6 @@
 # glm-5v-turbo
 
-> 89 站提供 · 正常价 45 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥5.322**/1M 输入（30 站公开充值价） · 推算，未对账
+> 91 站提供 · 正常价 46 站 · 名义中位价 **$0.932**/1M 输入 · 实付中位价 **¥5.322**/1M 输入（30 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,11 +54,12 @@
 | 7 | `api.www-cx-api.cn.mt` | $0.49 / $1.82 | 国模 0.07 | 0.07 | glm-5v-turbo |
 | 8 | `aixhub.shop` | $0.5 / $2.2 | deepseek | 0.1 | glm-5v-turbo |
 | 9 | `sub.pikaqiu.shop` | $0.5 / $2.2 | 国模大杂烩 | 0.1 | glm-5v-turbo |
-| 10 | `api.xiaojue.cloud` | $0.75 / $3.3 | 国模 | 0.15 | glm-5v-turbo |
-| 11 | `tokai.cc` | $1 / $4.4 | 国模 | 0.2 | glm-5v-turbo |
-| 12 | `new.zwaca.ggff.net` | $1.5 / $6.6 | deeseek | 0.3 | glm-5v-turbo |
-| 13 | `nodeai.cc` | $3.5 / $11.2 | GLM | 0.5 | glm-5v-turbo |
-| 14 | `pureai.ink` | $4 / $11.2 | A-国产模型-量-国家超算平台 | 0.4 | glm-5v-turbo |
-| 15 | `api.xiebc.cc` | $4.8 / $16.8 | 国模【全家桶】 | 0.6 | glm-5v-turbo |
+| 10 | `xmarch.xyz` | $0.54 / $1.8 | GLM 官Key | 0.45 | glm-5v-turbo |
+| 11 | `api.xiaojue.cloud` | $0.75 / $3.3 | 国模 | 0.15 | glm-5v-turbo |
+| 12 | `tokai.cc` | $1 / $4.4 | 国模 | 0.2 | glm-5v-turbo |
+| 13 | `new.zwaca.ggff.net` | $1.5 / $6.6 | deeseek | 0.3 | glm-5v-turbo |
+| 14 | `nodeai.cc` | $3.5 / $11.2 | GLM | 0.5 | glm-5v-turbo |
+| 15 | `pureai.ink` | $4 / $11.2 | A-国产模型-量-国家超算平台 | 0.4 | glm-5v-turbo |
+| 16 | `api.xiebc.cc` | $4.8 / $16.8 | 国模【全家桶】 | 0.6 | glm-5v-turbo |
 
-> 44 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 45 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

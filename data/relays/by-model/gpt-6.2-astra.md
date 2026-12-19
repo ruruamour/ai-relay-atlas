@@ -1,6 +1,6 @@
 # gpt-6.2-astra
 
-> 1123 站提供 · 正常价 492 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3**/1M 输入（343 站公开充值价） · 推算，未对账
+> 1125 站提供 · 正常价 493 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥3**/1M 输入（343 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -77,47 +77,47 @@
 | 8 | `api-hub.asia` | $0.32 / $1.6 | 004不降智 | 0.04 | gpt-6.2-astra |
 | 9 | `88token.net` | $0.36 / $1.8 | B006 GPT Plus（不能用就换别的组） | 0.045 | gpt-6.2-astra |
 | 10 | `api.999555999.com` | $0.36 / $1.8 | tibo舅舅渠道不降智 | 0.045 | gpt-6.2-astra |
-| 11 | `kukuai.ai` | $0.39706 / $1.9853 | 线路8 | 1 | gpt-6.2-astra |
-| 12 | `api.hyhawang.com` | $0.4 / $2 | gpt低倍率 | 0.05 | gpt-6.2-astra |
-| 13 | `sub.sixoner.com` | $0.4 / $2 | GPT005 | 0.05 | gpt-6.2-astra |
-| 14 | `toknex.ai` | $0.4 / $2 | codex | 0.05 | gpt-6.2-astra |
-| 15 | `www.kk-vibe.top` | $0.4 / $2 | 005----GPT 口水车 | 0.05 | gpt-6.2-astra |
-| 16 | `www.qianweikeji.fun` | $0.4 / $2 | gpt低倍率 | 0.05 | gpt-6.2-astra |
-| 17 | `yzstudio.vip` | $0.4 / $2 | GPT Pro 95%概率不降智超优惠分组 | 0.05 | gpt-6.2-astra |
-| 18 | `ai.dyc.im` | $0.48 / $2.4 | ChatGPT Plus | 0.06 | gpt-6.2-astra |
-| 19 | `ai.entrylk.cn` | $0.48 / $2.4 | codex-超优惠 | 0.06 | gpt-6.2-astra |
-| 20 | `ai.websee.top` | $0.48 / $2.4 | ChatGPT Plus | 0.06 | gpt-6.2-astra |
-| 21 | `api.hualong.online` | $0.48 / $2.4 | GPT万亿补贴分组 | 0.06 | gpt-6.2-astra |
-| 22 | `api.wopally.cn` | $0.48 / $2.4 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6.2-astra |
-| 23 | `aus.aivra.lat` | $0.48 / $2.4 | Aivra X OpenAI Pro 25x | 0.06 | gpt-6.2-astra |
-| 24 | `sub.yunhuai.sbs` | $0.48 / $2.4 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6.2-astra |
-| 25 | `ttapi123.xyz` | $0.48 / $2.4 | Codex-降智组 | 0.06 | gpt-6.2-astra |
-| 26 | `kedaya.ai` | $0.5 / $2.5 | GPT 0.05不降智 | 0.05 | gpt-6.2-astra |
-| 27 | `api.168box.xyz` | $0.52 / $2.6 | gpt | 0.065 | gpt-6.2-astra |
-| 28 | `api.tyasai.com` | $0.52 / $2.6 | GPT 稳定 | 0.065 | gpt-6.2-astra |
-| 29 | `ai.bayunzi.shop` | $0.56 / $2.8 | ChatGPT-Plus | 0.07 | gpt-6.2-astra |
-| 30 | `www.shitapi.cn` | $0.56 / $2.8 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6.2-astra |
-| 31 | `api.apiz.vn` | $0.596154 / $2.98077 | GPT | 0.062 | gpt-6.2-astra |
-| 32 | `sheepapi.top` | $0.6 / $3 | gpt-混池 | 0.075 | gpt-6.2-astra |
-| 33 | `api.xiaojue.cloud` | $0.64 / $0.64 | 新gpt全模型不降智 | 0.08 | gpt-6.2-astra |
-| 34 | `nb.deepsb.com` | $0.64 / $3.2 | GPT-打野Pro | 0.08 | gpt-6.2-astra |
-| 35 | `api.boluomiapi.cc` | $0.72 / $3.6 | A02-不降智焚决 | 0.09 | gpt-6.2-astra |
-| 36 | `loveapi.top` | $0.72 / $3.6 | Codex-Plus 稳定组 0.09x | 0.09 | gpt-6.2-astra |
-| 37 | `onliqiu.com` | $0.72 / $3.6 | GPT-S 使劲蹬 | 0.09 | gpt-6.2-astra |
-| 38 | `oranexa.top` | $0.72 / $3.6 | GPT不降智009 | 0.09 | gpt-6.2-astra |
-| 39 | `poolai.chat` | $0.72 / $3.6 | GPT - 全模型不降智 - 特渠 - 退款流 | 0.09 | gpt-6.2-astra |
-| 40 | `api.qiuming-ai.com` | $0.76 / $3.8 | GPT Plus | 0.095 | gpt-6.2-astra |
-| 41 | `api.qiuming-web.com` | $0.76 / $3.8 | GPT Plus | 0.095 | gpt-6.2-astra |
-| 42 | `api.aisj.ai` | $0.8 / $4 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-astra |
-| 43 | `api.lingqiaotech.com` | $0.8 / $4 | [openai] codex逆向渠道【yh】 | 0.1 | gpt-6.2-astra |
-| 44 | `api340.com` | $0.8 / $4 | plus team pro混池 | 0.1 | gpt-6.2-astra |
-| 45 | `app.yylx.io` | $0.8 / $4 | GPT Codex - 标准 | 0.1 | gpt-6.2-astra |
-| 46 | `huanyuf.top` | $0.8 / $4.8 | 「神秘官转Chatgpt」6.2sol/6.2a | 0.32 | gpt-6.2-astra |
-| 47 | `jd14l2.auto-code.net` | $0.8 / $4 | 自营plus | 0.1 | gpt-6.2-astra |
-| 48 | `tk666ai.com` | $0.8 / $4 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-astra |
-| 49 | `www.ainx.chat` | $0.8 / $4 | gpt | 0.1 | gpt-6.2-astra |
-| 50 | `xhyapi.com` | $0.8 / $4 | gpt-降智池 | 0.1 | gpt-6.2-astra |
+| 11 | `xmarch.xyz` | $0.3744 / $1.872 | ChatGPT 官Key | 0.26 | gpt-6.2-astra |
+| 12 | `kukuai.ai` | $0.39706 / $1.9853 | 线路8 | 1 | gpt-6.2-astra |
+| 13 | `api.hyhawang.com` | $0.4 / $2 | gpt低倍率 | 0.05 | gpt-6.2-astra |
+| 14 | `sub.sixoner.com` | $0.4 / $2 | GPT005 | 0.05 | gpt-6.2-astra |
+| 15 | `toknex.ai` | $0.4 / $2 | codex | 0.05 | gpt-6.2-astra |
+| 16 | `www.kk-vibe.top` | $0.4 / $2 | 005----GPT 口水车 | 0.05 | gpt-6.2-astra |
+| 17 | `www.qianweikeji.fun` | $0.4 / $2 | gpt低倍率 | 0.05 | gpt-6.2-astra |
+| 18 | `yzstudio.vip` | $0.4 / $2 | GPT Pro 95%概率不降智超优惠分组 | 0.05 | gpt-6.2-astra |
+| 19 | `ai.dyc.im` | $0.48 / $2.4 | ChatGPT Plus | 0.06 | gpt-6.2-astra |
+| 20 | `ai.entrylk.cn` | $0.48 / $2.4 | codex-超优惠 | 0.06 | gpt-6.2-astra |
+| 21 | `ai.websee.top` | $0.48 / $2.4 | ChatGPT Plus | 0.06 | gpt-6.2-astra |
+| 22 | `api.hualong.online` | $0.48 / $2.4 | GPT万亿补贴分组 | 0.06 | gpt-6.2-astra |
+| 23 | `api.wopally.cn` | $0.48 / $2.4 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6.2-astra |
+| 24 | `aus.aivra.lat` | $0.48 / $2.4 | Aivra X OpenAI Pro 25x | 0.06 | gpt-6.2-astra |
+| 25 | `sub.yunhuai.sbs` | $0.48 / $2.4 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6.2-astra |
+| 26 | `ttapi123.xyz` | $0.48 / $2.4 | Codex-降智组 | 0.06 | gpt-6.2-astra |
+| 27 | `kedaya.ai` | $0.5 / $2.5 | GPT 0.05不降智 | 0.05 | gpt-6.2-astra |
+| 28 | `api.168box.xyz` | $0.52 / $2.6 | gpt | 0.065 | gpt-6.2-astra |
+| 29 | `api.tyasai.com` | $0.52 / $2.6 | GPT 稳定 | 0.065 | gpt-6.2-astra |
+| 30 | `ai.bayunzi.shop` | $0.56 / $2.8 | ChatGPT-Plus | 0.07 | gpt-6.2-astra |
+| 31 | `www.shitapi.cn` | $0.56 / $2.8 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6.2-astra |
+| 32 | `api.apiz.vn` | $0.596154 / $2.98077 | GPT | 0.062 | gpt-6.2-astra |
+| 33 | `sheepapi.top` | $0.6 / $3 | gpt-混池 | 0.075 | gpt-6.2-astra |
+| 34 | `api.xiaojue.cloud` | $0.64 / $0.64 | 新gpt全模型不降智 | 0.08 | gpt-6.2-astra |
+| 35 | `nb.deepsb.com` | $0.64 / $3.2 | GPT-打野Pro | 0.08 | gpt-6.2-astra |
+| 36 | `api.boluomiapi.cc` | $0.72 / $3.6 | A02-不降智焚决 | 0.09 | gpt-6.2-astra |
+| 37 | `loveapi.top` | $0.72 / $3.6 | Codex-Plus 稳定组 0.09x | 0.09 | gpt-6.2-astra |
+| 38 | `onliqiu.com` | $0.72 / $3.6 | GPT-S 使劲蹬 | 0.09 | gpt-6.2-astra |
+| 39 | `oranexa.top` | $0.72 / $3.6 | GPT不降智009 | 0.09 | gpt-6.2-astra |
+| 40 | `poolai.chat` | $0.72 / $3.6 | GPT - 全模型不降智 - 特渠 - 退款流 | 0.09 | gpt-6.2-astra |
+| 41 | `api.qiuming-ai.com` | $0.76 / $3.8 | GPT Plus | 0.095 | gpt-6.2-astra |
+| 42 | `api.qiuming-web.com` | $0.76 / $3.8 | GPT Plus | 0.095 | gpt-6.2-astra |
+| 43 | `api.aisj.ai` | $0.8 / $4 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-astra |
+| 44 | `api.lingqiaotech.com` | $0.8 / $4 | [openai] codex逆向渠道【yh】 | 0.1 | gpt-6.2-astra |
+| 45 | `api340.com` | $0.8 / $4 | plus team pro混池 | 0.1 | gpt-6.2-astra |
+| 46 | `app.yylx.io` | $0.8 / $4 | GPT Codex - 标准 | 0.1 | gpt-6.2-astra |
+| 47 | `huanyuf.top` | $0.8 / $4.8 | 「神秘官转Chatgpt」6.2sol/6.2a | 0.32 | gpt-6.2-astra |
+| 48 | `jd14l2.auto-code.net` | $0.8 / $4 | 自营plus | 0.1 | gpt-6.2-astra |
+| 49 | `tk666ai.com` | $0.8 / $4 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.2-astra |
+| 50 | `www.ainx.chat` | $0.8 / $4 | gpt | 0.1 | gpt-6.2-astra |
 
-> 另有 99 站未列出。
+> 另有 100 站未列出。
 
-> 631 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 632 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

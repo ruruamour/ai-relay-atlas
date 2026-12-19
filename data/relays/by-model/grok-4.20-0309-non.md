@@ -1,6 +1,6 @@
 # grok-4.20-0309-non
 
-> 265 站提供 · 正常价 182 站 · 名义中位价 **$0.6875**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（114 站公开充值价） · 推算，未对账
+> 266 站提供 · 正常价 183 站 · 名义中位价 **$0.6875**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（114 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -104,20 +104,20 @@
 | 35 | `sub.pikaqiu.shop` | $0.25 / $0.5 | grok订阅 | 0.2 | grok-4.20-0309-non-reasoning |
 | 36 | `sub2api.luchikey.com` | $0.25 / $0.5 | SuperGrok Heavy | 0.2 | grok-4.20-0309-non-reasoning |
 | 37 | `api.milesai.pro` | $0.2625 / $0.525 | SuperGrok | 0.21 | grok-4.20-0309-non-reasoning |
-| 38 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-0309-non-reasoning |
-| 39 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-0309-non-reasoning |
-| 40 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-0309-non-reasoning |
-| 41 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-non-reasoning |
-| 42 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-non-reasoning |
-| 43 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-0309-non-reasoning |
-| 44 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
-| 45 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
-| 46 | `fugui.im` | $0.375 / $0.75 | 【魔神】Grok-反重力满血版 | 0.3 | grok-4.20-0309-non-reasoning |
-| 47 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
-| 48 | `api.inktandwkx.top` | $0.4 / $1.2 | Grok Ultra | 0.2 | grok-4.20-0309-non-reasoning |
-| 49 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-0309-non-reasoning |
-| 50 | `api.maixun.icu` | $0.485 / $0.97 | Grok-heavy听话 | 0.388 | grok-4.20-0309-non-reasoning |
+| 38 | `xmarch.xyz` | $0.275 / $0.55 | GROK heavy | 0.22 | grok-4.20-0309-non-reasoning |
+| 39 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-0309-non-reasoning |
+| 40 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-0309-non-reasoning |
+| 41 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-0309-non-reasoning |
+| 42 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-non-reasoning |
+| 43 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-non-reasoning |
+| 44 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-0309-non-reasoning |
+| 45 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
+| 46 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
+| 47 | `fugui.im` | $0.375 / $0.75 | 【魔神】Grok-反重力满血版 | 0.3 | grok-4.20-0309-non-reasoning |
+| 48 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-non-reasoning |
+| 49 | `api.inktandwkx.top` | $0.4 / $1.2 | Grok Ultra | 0.2 | grok-4.20-0309-non-reasoning |
+| 50 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-0309-non-reasoning |
 
-> 另有 18 站未列出。
+> 另有 19 站未列出。
 
 > 83 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

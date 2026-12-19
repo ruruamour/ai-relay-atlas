@@ -1,6 +1,6 @@
 # glm-4.5-air
 
-> 212 站提供 · 正常价 123 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（119 站公开充值价） · 推算，未对账
+> 213 站提供 · 正常价 124 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（119 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -67,9 +67,10 @@
 
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `cc2.cx` | $0.14 / $0.77 | GLM5.3官方 (官转) | 0.7 | glm-4.5-air |
-| 2 | `holydreamshome.com` | $0.2 / $1.1 | glm-4.5-air | 1 | glm-4.5-air |
-| 3 | `api.zhiyikeji.cn` | $0.8 / $6 | default | 1 | glm-4.5-air |
-| 4 | `happyapi.org` | $1 / $4 | default | 1 | zai-org/glm-4.5-air |
+| 1 | `xmarch.xyz` | $0.09 / $0.495 | GLM 官Key | 0.45 | glm-4.5-air |
+| 2 | `cc2.cx` | $0.14 / $0.77 | GLM5.3官方 (官转) | 0.7 | glm-4.5-air |
+| 3 | `holydreamshome.com` | $0.2 / $1.1 | glm-4.5-air | 1 | glm-4.5-air |
+| 4 | `api.zhiyikeji.cn` | $0.8 / $6 | default | 1 | glm-4.5-air |
+| 5 | `happyapi.org` | $1 / $4 | default | 1 | zai-org/glm-4.5-air |
 
 > 89 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

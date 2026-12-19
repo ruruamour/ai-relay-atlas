@@ -1,6 +1,6 @@
 # claude-3-7-sonnet
 
-> 235 站提供 · 正常价 201 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（137 站公开充值价） · 推算，未对账
+> 236 站提供 · 正常价 202 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（137 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -86,38 +86,38 @@
 | 17 | `newapi.relayport17.asia` | $0.9 / $4.5 | claude | 0.3 | claude-3-7-sonnet-20250219 |
 | 18 | `api.bingoapi.top` | $1.2 / $6 | AWS-claude | 0.4 | claude-3-7-sonnet-20250219 |
 | 19 | `sub2api.luchikey.com` | $1.35 / $6.75 | CC-kiro-AWS-高智商 (逆向) | 0.45 | claude-3-7-sonnet-20250219 |
-| 20 | `ai.furry.edu.gr` | $1.8 / $9 | K反代 | 0.6 | claude-3-7-sonnet-20250219 |
-| 21 | `ciyuan.fast` | $2.1 / $10.5 | Claude-kiro (逆向) | 0.7 | claude-3-7-sonnet-20250219 |
-| 22 | `sub.yunhuai.sbs` | $2.16 / $10.8 | Claude-Max【微注入】禁蒸/禁破 | 0.72 | claude-3-7-sonnet-20250219 |
-| 23 | `zxj1api.com` | $2.4 / $12 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-3-7-sonnet-20250219 |
-| 24 | `aixhub.shop` | $2.46 / $12.3 | claude max | 0.82 | claude-3-7-sonnet-20250219 |
-| 25 | `api.www-cx-api.cn.mt` | $2.55 / $12.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-3-7-sonnet-20250219 |
-| 26 | `ai.mzlone.top` | $2.82 / $14.1 | Claude Max | 0.94 | claude-3-7-sonnet-20250219 |
-| 27 | `ai.mggoo.com` | $3 / $15 | cc-max-号池-稳定组 | 1 | claude-3-7-sonnet-20250219 |
-| 28 | `api.clawhud.com` | $3 / $15 | Anthropic | 1 | claude-3-7-sonnet-20250219 |
-| 29 | `api.gpt666claude.top` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 30 | `api.token173.net` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 31 | `api.vectorengine.ai` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 32 | `api.zhiyikeji.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 33 | `api.zhongzhuan.vip` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 34 | `ent.mmkg.cloud` | $3 / $15 | Claude Max | 1 | claude-3-7-sonnet-20250219 |
-| 35 | `gpt.juhecode.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 36 | `happyapi.org` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 37 | `juhe.34ku.com` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 38 | `juhecode.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 39 | `llmp.cc` | $3 / $15 | MAX】Claude-Max 企业版 1.2倍 (官转) | 1 | claude-3-7-sonnet-20250219 |
-| 40 | `mgoole.com` | $3 / $15 | cc-max-号池-稳定组 | 1 | claude-3-7-sonnet-20250219 |
-| 41 | `one.chatshare.one` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 42 | `riyuexy.cc` | $3 / $15 | cc max | 1 | claude-3-7-sonnet-20250219 |
-| 43 | `ruishiglobal.com` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 44 | `yuli.host` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
-| 45 | `ikuncode.top` | $3.3 / $16.5 | cc-max | 1.1 | claude-3-7-sonnet-20250219 |
-| 46 | `wanfaai.com` | $3.3 / $16.5 | CC-MAX 0注入 | 1.1 | claude-3-7-sonnet-20250219 |
-| 47 | `api.01yapi.com` | $3.6 / $18 | Claude Max 20X | 1.2 | claude-3-7-sonnet-20250219 |
-| 48 | `api.hyhawang.com` | $3.6 / $18 | Claude-CC Max | 1.2 | claude-3-7-sonnet-20250219 |
-| 49 | `dmit.yyrouter.cc` | $3.6 / $18 | Claude Max满血订阅(仅限官方客户端) (官转) | 1.2 | claude-3-7-sonnet-20250219 |
-| 50 | `www.qianweikeji.fun` | $3.6 / $18 | Claude-CC Max | 1.2 | claude-3-7-sonnet-20250219 |
+| 20 | `xmarch.xyz` | $1.5 / $7.5 | KIRO 企业版 (逆向) | 0.5 | claude-3-7-sonnet-20250219 |
+| 21 | `ai.furry.edu.gr` | $1.8 / $9 | K反代 | 0.6 | claude-3-7-sonnet-20250219 |
+| 22 | `ciyuan.fast` | $2.1 / $10.5 | Claude-kiro (逆向) | 0.7 | claude-3-7-sonnet-20250219 |
+| 23 | `sub.yunhuai.sbs` | $2.16 / $10.8 | Claude-Max【微注入】禁蒸/禁破 | 0.72 | claude-3-7-sonnet-20250219 |
+| 24 | `zxj1api.com` | $2.4 / $12 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-3-7-sonnet-20250219 |
+| 25 | `aixhub.shop` | $2.46 / $12.3 | claude max | 0.82 | claude-3-7-sonnet-20250219 |
+| 26 | `api.www-cx-api.cn.mt` | $2.55 / $12.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-3-7-sonnet-20250219 |
+| 27 | `ai.mzlone.top` | $2.82 / $14.1 | Claude Max | 0.94 | claude-3-7-sonnet-20250219 |
+| 28 | `ai.mggoo.com` | $3 / $15 | cc-max-号池-稳定组 | 1 | claude-3-7-sonnet-20250219 |
+| 29 | `api.clawhud.com` | $3 / $15 | Anthropic | 1 | claude-3-7-sonnet-20250219 |
+| 30 | `api.gpt666claude.top` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 31 | `api.token173.net` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 32 | `api.vectorengine.ai` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 33 | `api.zhiyikeji.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 34 | `api.zhongzhuan.vip` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 35 | `ent.mmkg.cloud` | $3 / $15 | Claude Max | 1 | claude-3-7-sonnet-20250219 |
+| 36 | `gpt.juhecode.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 37 | `happyapi.org` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 38 | `juhe.34ku.com` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 39 | `juhecode.cn` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 40 | `llmp.cc` | $3 / $15 | MAX】Claude-Max 企业版 1.2倍 (官转) | 1 | claude-3-7-sonnet-20250219 |
+| 41 | `mgoole.com` | $3 / $15 | cc-max-号池-稳定组 | 1 | claude-3-7-sonnet-20250219 |
+| 42 | `one.chatshare.one` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 43 | `riyuexy.cc` | $3 / $15 | cc max | 1 | claude-3-7-sonnet-20250219 |
+| 44 | `ruishiglobal.com` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 45 | `yuli.host` | $3 / $15 | default | 1 | claude-3-7-sonnet-20250219 |
+| 46 | `ikuncode.top` | $3.3 / $16.5 | cc-max | 1.1 | claude-3-7-sonnet-20250219 |
+| 47 | `wanfaai.com` | $3.3 / $16.5 | CC-MAX 0注入 | 1.1 | claude-3-7-sonnet-20250219 |
+| 48 | `api.01yapi.com` | $3.6 / $18 | Claude Max 20X | 1.2 | claude-3-7-sonnet-20250219 |
+| 49 | `api.hyhawang.com` | $3.6 / $18 | Claude-CC Max | 1.2 | claude-3-7-sonnet-20250219 |
+| 50 | `dmit.yyrouter.cc` | $3.6 / $18 | Claude Max满血订阅(仅限官方客户端) (官转) | 1.2 | claude-3-7-sonnet-20250219 |
 
-> 另有 14 站未列出。
+> 另有 15 站未列出。
 
 > 34 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

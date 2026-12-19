@@ -1,6 +1,6 @@
 # grok-build
 
-> 75 站提供 · 正常价 55 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（29 站公开充值价） · 推算，未对账
+> 76 站提供 · 正常价 56 站 · 名义中位价 **$0.22**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（29 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,7 +68,8 @@
 | 22 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | grok-build |
 | 23 | `api.akko.space` | $0.4 / $1.2 | SuperGrok | 0.2 | grok-build |
 | 24 | `ovo1.vip` | $0.4 / $1.2 | Grok Heavy+ | 0.2 | grok-build-latest |
-| 25 | `nodeai.click` | $1 / $2 | grok | 1 | grok-build-latest |
-| 26 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-build |
+| 25 | `xmarch.xyz` | $0.44 / $1.32 | GROK heavy | 0.22 | grok-build-latest |
+| 26 | `nodeai.click` | $1 / $2 | grok | 1 | grok-build-latest |
+| 27 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-build |
 
 > 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

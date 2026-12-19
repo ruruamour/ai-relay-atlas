@@ -1,6 +1,6 @@
 # gemini-3.1-flash-image
 
-> 831 站提供 · 正常价 446 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1628**/次（343 站公开充值价） · 推算，未对账
+> 833 站提供 · 正常价 447 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1628**/次（343 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -93,31 +93,31 @@
 | 24 | `www.qianweikeji.fun` | $0.08 | 香蕉生图 | 1 | gemini-3.1-flash-image |
 | 25 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-3.1-flash-image |
 | 26 | `ai.beimo.cc` | $0.084 | 【按量】【支持生图】Gemini | 0.3 | gemini-3.1-flash-image |
-| 27 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3.1-flash-image |
-| 28 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana - 4k | 1 | gemini-3.1-flash-image |
-| 29 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-3.1-flash-image |
-| 30 | `emooo.cc` | $0.1056 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3.1-flash-image |
-| 31 | `codexauv.com` | $0.12 | Gemini-VT | 1 | gemini-3.1-flash-image |
-| 32 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-3.1-flash-image |
-| 33 | `mollycloud.cn` | $0.12 | gemini 生图组 | 1 | gemini-3.1-flash-image |
-| 34 | `www.yzcld.com` | $0.14 | 【按量】【支持生图】Gemini | 0.5 | gemini-3.1-flash-image |
-| 35 | `code.aicodeme.cn` | $0.15 | 生图分组-香蕉生图 | 1 | gemini-3.1-flash-image |
-| 36 | `jizhiapi.site` | $0.15 | gemini 全模型线路 | 0.25 | gemini-3.1-flash-image |
-| 37 | `nuoapi.net` | $0.15 | image | 1 | gemini-3.1-flash-image |
-| 38 | `relaybases.com` | $0.15 | media | 1 | gemini-3.1-flash-image |
-| 39 | `api.bestai.chat` | $0.18 | Gemini | 0.6 | gemini-3.1-flash-image |
-| 40 | `128api.cn` | $0.2 | pro付费全模型 | 2 | gemini-3.1-flash-image |
-| 41 | `code.doone.fun` | $0.2 | 生图分组 | 1 | gemini-3.1-flash-image |
-| 42 | `uuapi.io` | $0.2 | Nano Banana香蕉生图 | 1 | gemini-3.1-flash-image |
-| 43 | `kittyapi.xyz` | $0.350002 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-3.1-flash-image |
-| 44 | `aiapihub.cloud` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 45 | `aiyiwei.vip` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 46 | `anyaigc.com` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 47 | `api-hub.vip` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 48 | `api.aibh.site` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 49 | `api.aicso.top` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
-| 50 | `api.antmoo.com` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 27 | `xmarch.xyz` | $0.088 | 香蕉生图 | 1.1 | gemini-3.1-flash-image |
+| 28 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3.1-flash-image |
+| 29 | `ican-gpt.com` | $0.1 | 【生图】Nano Banana - 4k | 1 | gemini-3.1-flash-image |
+| 30 | `www.kk-vibe.top` | $0.1 | 无限画布 -- nano-banana 模型 | 1 | gemini-3.1-flash-image |
+| 31 | `emooo.cc` | $0.1056 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3.1-flash-image |
+| 32 | `codexauv.com` | $0.12 | Gemini-VT | 1 | gemini-3.1-flash-image |
+| 33 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-3.1-flash-image |
+| 34 | `mollycloud.cn` | $0.12 | gemini 生图组 | 1 | gemini-3.1-flash-image |
+| 35 | `www.yzcld.com` | $0.14 | 【按量】【支持生图】Gemini | 0.5 | gemini-3.1-flash-image |
+| 36 | `code.aicodeme.cn` | $0.15 | 生图分组-香蕉生图 | 1 | gemini-3.1-flash-image |
+| 37 | `jizhiapi.site` | $0.15 | gemini 全模型线路 | 0.25 | gemini-3.1-flash-image |
+| 38 | `nuoapi.net` | $0.15 | image | 1 | gemini-3.1-flash-image |
+| 39 | `relaybases.com` | $0.15 | media | 1 | gemini-3.1-flash-image |
+| 40 | `api.bestai.chat` | $0.18 | Gemini | 0.6 | gemini-3.1-flash-image |
+| 41 | `128api.cn` | $0.2 | pro付费全模型 | 2 | gemini-3.1-flash-image |
+| 42 | `code.doone.fun` | $0.2 | 生图分组 | 1 | gemini-3.1-flash-image |
+| 43 | `uuapi.io` | $0.2 | Nano Banana香蕉生图 | 1 | gemini-3.1-flash-image |
+| 44 | `kittyapi.xyz` | $0.350002 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-3.1-flash-image |
+| 45 | `aiapihub.cloud` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 46 | `aiyiwei.vip` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 47 | `anyaigc.com` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 48 | `api-hub.vip` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 49 | `api.aibh.site` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
+| 50 | `api.aicso.top` | $0.3972 | 优质gemini | 2.4 | gemini-3.1-flash-image |
 
-> 另有 53 站未列出。
+> 另有 54 站未列出。
 
-> 385 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 386 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

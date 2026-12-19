@@ -1,6 +1,6 @@
 # glm-4.6v
 
-> 63 站提供 · 正常价 46 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（31 站公开充值价） · 推算，未对账
+> 64 站提供 · 正常价 47 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（31 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,17 +49,18 @@
 | 1 | `aixhub.shop` | $0.1 / $0.3 | deepseek | 0.1 | glm-4.6v |
 | 2 | `sub.pikaqiu.shop` | $0.1 / $0.3 | 国模大杂烩 | 0.1 | glm-4.6v |
 | 3 | `api.168box.xyz` | $0.27 / $0.99 | china | 0.45 | glm-4.6v |
-| 4 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6v |
-| 5 | `ai.saigou.work` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6v |
-| 6 | `api.gpt666claude.top` | $1 / $3 | default | 1 | glm-4.6v |
-| 7 | `api.token173.net` | $1 / $3 | default | 1 | glm-4.6v |
-| 8 | `api.vectorengine.ai` | $1 / $3 | default | 1 | glm-4.6v |
-| 9 | `api.zhiyikeji.cn` | $1 / $3 | default | 1 | glm-4.6v |
-| 10 | `api.zhongzhuan.vip` | $1 / $3 | default | 1 | glm-4.6v |
-| 11 | `juhe.34ku.com` | $1 / $3 | default | 1 | glm-4.6v |
-| 12 | `one.chatshare.one` | $1 / $3 | default | 1 | glm-4.6v |
-| 13 | `ruishiglobal.com` | $1 / $3 | default | 1 | glm-4.6v |
-| 14 | `yuli.host` | $1 / $3 | default | 1 | glm-4.6v |
-| 15 | `liangjiewis.com` | $17.1094 / $51.3281 | self-hosted | 1 | zai-org/GLM-4.6V |
+| 4 | `xmarch.xyz` | $0.27 / $0.99 | GLM 官Key | 0.45 | glm-4.6v |
+| 5 | `ai.kunkun.chat` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6v |
+| 6 | `ai.saigou.work` | $0.4 / $2 | workbuddy | 0.2 | cn:glm-4.6v |
+| 7 | `api.gpt666claude.top` | $1 / $3 | default | 1 | glm-4.6v |
+| 8 | `api.token173.net` | $1 / $3 | default | 1 | glm-4.6v |
+| 9 | `api.vectorengine.ai` | $1 / $3 | default | 1 | glm-4.6v |
+| 10 | `api.zhiyikeji.cn` | $1 / $3 | default | 1 | glm-4.6v |
+| 11 | `api.zhongzhuan.vip` | $1 / $3 | default | 1 | glm-4.6v |
+| 12 | `juhe.34ku.com` | $1 / $3 | default | 1 | glm-4.6v |
+| 13 | `one.chatshare.one` | $1 / $3 | default | 1 | glm-4.6v |
+| 14 | `ruishiglobal.com` | $1 / $3 | default | 1 | glm-4.6v |
+| 15 | `yuli.host` | $1 / $3 | default | 1 | glm-4.6v |
+| 16 | `liangjiewis.com` | $17.1094 / $51.3281 | self-hosted | 1 | zai-org/GLM-4.6V |
 
 > 17 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gemini-2.5-pro
 
-> 667 站提供 · 正常价 506 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.587**/1M 输入（370 站公开充值价） · 推算，未对账
+> 668 站提供 · 正常价 507 站 · 名义中位价 **$1.25**/1M 输入 · 实付中位价 **¥2.587**/1M 输入（370 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -108,16 +108,16 @@
 | 39 | `sub.yancc.cloud` | $0.5 / $0.5 | Gemini | 0.4 | gemini-2.5-pro |
 | 40 | `www.ohmycodex.cn` | $0.5375 / $4.3 | Gemini - Ultra | 0.43 | gemini-2.5-pro |
 | 41 | `www.xmapi.cc` | $0.5625 / $4.5 | + Gemini--ultra gemini-4-argon | 0.45 | gemini-2.5-pro |
-| 42 | `onehop.ai` | $0.625 / $5 | - | 0.5 | Gemini 2.5 Pro |
-| 43 | `www.yzcld.com` | $0.625 / $5 | 【按量】【支持生图】Gemini | 0.5 | gemini-2.5-pro |
-| 44 | `api.bestai.chat` | $0.75 / $6 | Gemini | 0.6 | gemini-2.5-pro |
-| 45 | `api.hy88.my` | $0.75 / $6 | gemini_pro | 0.6 | gemini-2.5-pro |
-| 46 | `routemux.com` | $0.75 / $4.5 | - | - | Gemini 2.5 Pro |
-| 47 | `cfjwlpro.com` | $1 / $8 | gemini | 0.8 | gemini-2.5-pro |
-| 48 | `aiapihub.cloud` | $1.25 / $10 | gemini-cli (逆向) | 1 | gemini-2.5-pro |
-| 49 | `aiyiwei.vip` | $1.25 / $10 | gemini-cli (逆向) | 1 | gemini-2.5-pro |
-| 50 | `anyaigc.com` | $1.25 / $10 | gemini-cli (逆向) | 1 | gemini-2.5-pro |
+| 42 | `lanoapi.xyz` | $0.625 / $5 | Gemini | 0.5 | gemini-2.5-pro |
+| 43 | `onehop.ai` | $0.625 / $5 | - | 0.5 | Gemini 2.5 Pro |
+| 44 | `www.yzcld.com` | $0.625 / $5 | 【按量】【支持生图】Gemini | 0.5 | gemini-2.5-pro |
+| 45 | `api.bestai.chat` | $0.75 / $6 | Gemini | 0.6 | gemini-2.5-pro |
+| 46 | `api.hy88.my` | $0.75 / $6 | gemini_pro | 0.6 | gemini-2.5-pro |
+| 47 | `routemux.com` | $0.75 / $4.5 | - | - | Gemini 2.5 Pro |
+| 48 | `cfjwlpro.com` | $1 / $8 | gemini | 0.8 | gemini-2.5-pro |
+| 49 | `aiapihub.cloud` | $1.25 / $10 | gemini-cli (逆向) | 1 | gemini-2.5-pro |
+| 50 | `aiyiwei.vip` | $1.25 / $10 | gemini-cli (逆向) | 1 | gemini-2.5-pro |
 
-> 另有 86 站未列出。
+> 另有 87 站未列出。
 
 > 161 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

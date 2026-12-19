@@ -1,6 +1,6 @@
 # glm-5
 
-> 415 站提供 · 正常价 319 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4**/1M 输入（248 站公开充值价） · 推算，未对账
+> 416 站提供 · 正常价 320 站 · 名义中位价 **$1.5875**/1M 输入 · 实付中位价 **¥4**/1M 输入（248 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -72,52 +72,52 @@
 | 3 | `you.loveme.space` | $0.32 / $1.28 | 国产模型-workbuddy | 0.08 | glm-5 |
 | 4 | `aixhub.shop` | $0.4 / $1.8 | deepseek | 0.1 | glm-5 |
 | 5 | `cc2.cx` | $0.41273 / $1.85728 | GLM5.3官方 (官转) | 0.7 | glm-5 |
-| 6 | `api.clawhud.com` | $0.589614 / $2.65326 | GLM | 1 | glm-5 |
-| 7 | `pro.fan142.top` | $1 / $3.2 | coding api | 1 | zai-org/GLM-5 |
-| 8 | `tken.lol` | $1.007 / $3.339 | 官方全系稳定渠道 (官转) | 1.06 | z-ai/glm-5 |
-| 9 | `rapidapi.cc` | $1.575 / $5.7 | 国模二组（官key） | 0.15 | glm-5 |
-| 10 | `happyapi.org` | $1.6 / $6.4 | default | 1 | glm-5 |
-| 11 | `xmapi.me` | $2.3 / $10.35 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | glm-5 |
-| 12 | `api.lmuai.ai` | $2.68 / $12.06 | 智谱GLM | 0.67 | glm-5 |
-| 13 | `levelup.mom` | $3.8 / $17.1 | GLM 满血官转 | 0.95 | glm-5 |
-| 14 | `aiapihub.cloud` | $4 / $18 | default | 1 | glm-5 |
-| 15 | `aiyiwei.vip` | $4 / $18 | default | 1 | glm-5 |
-| 16 | `anyaigc.com` | $4 / $18 | default | 1 | glm-5 |
-| 17 | `api-hub.vip` | $4 / $18 | default | 1 | glm-5 |
-| 18 | `api.aibh.site` | $4 / $18 | default | 1 | glm-5 |
-| 19 | `api.aicso.top` | $4 / $18 | default | 1 | glm-5 |
-| 20 | `api.antmoo.com` | $4 / $18 | default | 1 | glm-5 |
-| 21 | `api.apiplus.org` | $4 / $18 | default | 1 | glm-5 |
-| 22 | `api.bitidea.cn` | $4 / $18 | default | 1 | glm-5 |
-| 23 | `api.clai.click` | $4 / $18 | default | 1 | glm-5 |
-| 24 | `api.cloudmist.cloud` | $4 / $18 | default | 1 | glm-5 |
-| 25 | `api.gpt666claude.top` | $4 / $18 | default | 1 | glm-5 |
-| 26 | `api.mumuverse.space` | $4 / $18 | default | 1 | glm-5 |
-| 27 | `api.qingyuntop.top` | $4 / $18 | default | 1 | glm-5 |
-| 28 | `api.token173.net` | $4 / $18 | default | 1 | glm-5 |
-| 29 | `api.vectorengine.ai` | $4 / $18 | default | 1 | glm-5 |
-| 30 | `api.winfull.cloud-ip.cc` | $4 / $18 | default | 1 | glm-5 |
-| 31 | `api.wlai.vip` | $4 / $18 | default | 1 | glm-5 |
-| 32 | `api.xueai.me` | $4 / $18 | default | 1 | glm-5 |
-| 33 | `api.zhiyikeji.cn` | $4 / $18 | default | 1 | glm-5 |
-| 34 | `api.zhongzhuan.chat` | $4 / $18 | default | 1 | glm-5 |
-| 35 | `api.zhongzhuan.vip` | $4 / $18 | default | 1 | glm-5 |
-| 36 | `api123.eu.cc` | $4 / $18 | default | 1 | glm-5 |
-| 37 | `apilink.shop` | $4 / $18 | default | 1 | glm-5 |
-| 38 | `apixin.cn` | $4 / $18 | default | 1 | glm-5 |
-| 39 | `juapi.cc` | $4 / $18 | default | 1 | glm-5 |
-| 40 | `juhe.34ku.com` | $4 / $18 | default | 1 | glm-5 |
-| 41 | `lemonapi.cn` | $4 / $18 | default | 1 | glm-5 |
-| 42 | `linxingran.top` | $4 / $18 | default | 1 | glm-5 |
-| 43 | `minitoken.top` | $4 / $18 | default | 1 | glm-5 |
-| 44 | `new.xhuoai.com` | $4 / $18 | default | 1 | glm-5 |
-| 45 | `next.aigc2d.com` | $4 / $18 | default | 1 | glm-5 |
-| 46 | `one.chatshare.one` | $4 / $18 | default | 1 | glm-5 |
-| 47 | `qianfufu.com` | $4 / $18 | default | 1 | glm-5 |
-| 48 | `ruishiglobal.com` | $4 / $18 | default | 1 | glm-5 |
-| 49 | `s.qweapi.com` | $4 / $18 | default | 1 | glm-5 |
-| 50 | `solidapi.cc` | $4 / $18 | default | 1 | glm-5 |
+| 6 | `xmarch.xyz` | $0.45 / $1.44 | GLM 官Key | 0.45 | glm-5 |
+| 7 | `api.clawhud.com` | $0.589614 / $2.65326 | GLM | 1 | glm-5 |
+| 8 | `pro.fan142.top` | $1 / $3.2 | coding api | 1 | zai-org/GLM-5 |
+| 9 | `tken.lol` | $1.007 / $3.339 | 官方全系稳定渠道 (官转) | 1.06 | z-ai/glm-5 |
+| 10 | `rapidapi.cc` | $1.575 / $5.7 | 国模二组（官key） | 0.15 | glm-5 |
+| 11 | `happyapi.org` | $1.6 / $6.4 | default | 1 | glm-5 |
+| 12 | `xmapi.me` | $2.3 / $10.35 | ChatGPT / Gemini / Grok 等 · 按量 | 1.15 | glm-5 |
+| 13 | `api.lmuai.ai` | $2.68 / $12.06 | 智谱GLM | 0.67 | glm-5 |
+| 14 | `levelup.mom` | $3.8 / $17.1 | GLM 满血官转 | 0.95 | glm-5 |
+| 15 | `aiapihub.cloud` | $4 / $18 | default | 1 | glm-5 |
+| 16 | `aiyiwei.vip` | $4 / $18 | default | 1 | glm-5 |
+| 17 | `anyaigc.com` | $4 / $18 | default | 1 | glm-5 |
+| 18 | `api-hub.vip` | $4 / $18 | default | 1 | glm-5 |
+| 19 | `api.aibh.site` | $4 / $18 | default | 1 | glm-5 |
+| 20 | `api.aicso.top` | $4 / $18 | default | 1 | glm-5 |
+| 21 | `api.antmoo.com` | $4 / $18 | default | 1 | glm-5 |
+| 22 | `api.apiplus.org` | $4 / $18 | default | 1 | glm-5 |
+| 23 | `api.bitidea.cn` | $4 / $18 | default | 1 | glm-5 |
+| 24 | `api.clai.click` | $4 / $18 | default | 1 | glm-5 |
+| 25 | `api.cloudmist.cloud` | $4 / $18 | default | 1 | glm-5 |
+| 26 | `api.gpt666claude.top` | $4 / $18 | default | 1 | glm-5 |
+| 27 | `api.mumuverse.space` | $4 / $18 | default | 1 | glm-5 |
+| 28 | `api.qingyuntop.top` | $4 / $18 | default | 1 | glm-5 |
+| 29 | `api.token173.net` | $4 / $18 | default | 1 | glm-5 |
+| 30 | `api.vectorengine.ai` | $4 / $18 | default | 1 | glm-5 |
+| 31 | `api.winfull.cloud-ip.cc` | $4 / $18 | default | 1 | glm-5 |
+| 32 | `api.wlai.vip` | $4 / $18 | default | 1 | glm-5 |
+| 33 | `api.xueai.me` | $4 / $18 | default | 1 | glm-5 |
+| 34 | `api.zhiyikeji.cn` | $4 / $18 | default | 1 | glm-5 |
+| 35 | `api.zhongzhuan.chat` | $4 / $18 | default | 1 | glm-5 |
+| 36 | `api.zhongzhuan.vip` | $4 / $18 | default | 1 | glm-5 |
+| 37 | `api123.eu.cc` | $4 / $18 | default | 1 | glm-5 |
+| 38 | `apilink.shop` | $4 / $18 | default | 1 | glm-5 |
+| 39 | `apixin.cn` | $4 / $18 | default | 1 | glm-5 |
+| 40 | `juapi.cc` | $4 / $18 | default | 1 | glm-5 |
+| 41 | `juhe.34ku.com` | $4 / $18 | default | 1 | glm-5 |
+| 42 | `lemonapi.cn` | $4 / $18 | default | 1 | glm-5 |
+| 43 | `linxingran.top` | $4 / $18 | default | 1 | glm-5 |
+| 44 | `minitoken.top` | $4 / $18 | default | 1 | glm-5 |
+| 45 | `new.xhuoai.com` | $4 / $18 | default | 1 | glm-5 |
+| 46 | `next.aigc2d.com` | $4 / $18 | default | 1 | glm-5 |
+| 47 | `one.chatshare.one` | $4 / $18 | default | 1 | glm-5 |
+| 48 | `qianfufu.com` | $4 / $18 | default | 1 | glm-5 |
+| 49 | `ruishiglobal.com` | $4 / $18 | default | 1 | glm-5 |
+| 50 | `s.qweapi.com` | $4 / $18 | default | 1 | glm-5 |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 96 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # glm-5-turbo
 
-> 87 站提供 · 正常价 59 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥4.315**/1M 输入（50 站公开充值价） · 推算，未对账
+> 88 站提供 · 正常价 60 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥4.315**/1M 输入（50 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -67,12 +67,13 @@
 |---|---|---|---|---|---|
 | 1 | `api.socode.cc` | $0.0737017 / $0.324288 | GLM | 0.1 | glm-5-turbo |
 | 2 | `z30.top` | $0.3 / $1.32 | GLM | 0.06 | glm-5-turbo |
-| 3 | `subapi.ishuhang.top` | $0.368509 / $1.62144 | glm | 0.5 | glm-5-turbo |
-| 4 | `you.loveme.space` | $0.4 / $1.6 | 国产模型-workbuddy | 0.08 | glm-5-turbo |
-| 5 | `aixhub.shop` | $0.5 / $2.2 | deepseek | 0.1 | glm-5-turbo |
-| 6 | `cc2.cx` | $0.515912 / $2.27001 | GLM5.3官方 (官转) | 0.7 | glm-5-turbo |
-| 7 | `api.clawhud.com` | $0.737017 / $3.24288 | GLM | 1 | glm-5-turbo |
-| 8 | `codexauv.com` | $2 / $8.8 | 智谱GLM-官key【严禁破甲】 | 0.4 | glm-5-turbo |
-| 9 | `levelup.mom` | $4.75 / $20.9 | GLM 满血官转 | 0.95 | glm-5-turbo |
+| 3 | `xmarch.xyz` | $0.331658 / $1.45929 | GLM 官Key | 0.45 | glm-5-turbo |
+| 4 | `subapi.ishuhang.top` | $0.368509 / $1.62144 | glm | 0.5 | glm-5-turbo |
+| 5 | `you.loveme.space` | $0.4 / $1.6 | 国产模型-workbuddy | 0.08 | glm-5-turbo |
+| 6 | `aixhub.shop` | $0.5 / $2.2 | deepseek | 0.1 | glm-5-turbo |
+| 7 | `cc2.cx` | $0.515912 / $2.27001 | GLM5.3官方 (官转) | 0.7 | glm-5-turbo |
+| 8 | `api.clawhud.com` | $0.737017 / $3.24288 | GLM | 1 | glm-5-turbo |
+| 9 | `codexauv.com` | $2 / $8.8 | 智谱GLM-官key【严禁破甲】 | 0.4 | glm-5-turbo |
+| 10 | `levelup.mom` | $4.75 / $20.9 | GLM 满血官转 | 0.95 | glm-5-turbo |
 
 > 28 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

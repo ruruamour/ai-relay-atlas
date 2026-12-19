@@ -1,6 +1,6 @@
 # grok-4.20-non
 
-> 50 站提供 · 正常价 35 站 · 名义中位价 **$0.1875**/1M 输入 · 实付中位价 **¥0.5475**/1M 输入（15 站公开充值价） · 推算，未对账
+> 51 站提供 · 正常价 36 站 · 名义中位价 **$0.2125**/1M 输入 · 实付中位价 **¥0.5475**/1M 输入（15 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,8 +47,9 @@
 | 15 | `api.tameac.com` | $0.25 / $0.5 | grok heavy | 0.2 | grok-4.20-non-reasoning |
 | 16 | `cfjwlpro.com` | $0.25 / $0.5 | grok | 0.2 | grok-4.20-non-reasoning |
 | 17 | `llmp.cc` | $0.25 / $0.5 | SuperGrok 0.2倍率 | 0.2 | grok-4.20-non-reasoning |
-| 18 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-non-reasoning |
-| 19 | `nodeai.click` | $1.25 / $2.5 | grok | 1 | grok-4.20-non-reasoning |
-| 20 | `big-model.smart-agi.com` | $2.5 / $5 | Gork Heavy 年费账号【稳定】 | 2 | grok-4.20-non-reasoning |
+| 18 | `xmarch.xyz` | $0.275 / $0.55 | GROK heavy | 0.22 | grok-4.20-non-reasoning |
+| 19 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-non-reasoning |
+| 20 | `nodeai.click` | $1.25 / $2.5 | grok | 1 | grok-4.20-non-reasoning |
+| 21 | `big-model.smart-agi.com` | $2.5 / $5 | Gork Heavy 年费账号【稳定】 | 2 | grok-4.20-non-reasoning |
 
 > 15 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

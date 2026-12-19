@@ -1,6 +1,6 @@
 # grok-4.20-multi-agent
 
-> 232 站提供 · 正常价 157 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥2.565**/1M 输入（90 站公开充值价） · 推算，未对账
+> 233 站提供 · 正常价 158 站 · 名义中位价 **$0.4925**/1M 输入 · 实付中位价 **¥2.565**/1M 输入（90 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -105,19 +105,19 @@
 | 36 | `sub2api.luchikey.com` | $0.25 / $0.5 | SuperGrok Heavy | 0.2 | grok-4.20-multi-agent-0309 |
 | 37 | `supersubscribe689.com` | $0.25 / $0.5 | Grok | 0.2 | grok-4.20-multi-agent-0309 |
 | 38 | `api.milesai.pro` | $0.2625 / $0.525 | SuperGrok | 0.21 | grok-4.20-multi-agent-0309 |
-| 39 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-multi-agent-0309 |
-| 40 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-multi-agent-0309 |
-| 41 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-multi-agent-0309 |
-| 42 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-multi-agent-0309 |
-| 43 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-multi-agent-0309 |
-| 44 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-multi-agent-0309 |
-| 45 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
-| 46 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
-| 47 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
-| 48 | `api.inktandwkx.top` | $0.4 / $1.2 | Grok Ultra | 0.2 | grok-4.20-multi-agent-high |
-| 49 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-multi-agent-0309 |
-| 50 | `api.maixun.icu` | $0.485 / $0.97 | Grok-heavy听话 | 0.388 | grok-4.20-multi-agent-0309 |
+| 39 | `xmarch.xyz` | $0.275 / $0.55 | GROK heavy | 0.22 | grok-4.20-multi-agent |
+| 40 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-multi-agent-0309 |
+| 41 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-multi-agent-0309 |
+| 42 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-multi-agent-0309 |
+| 43 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-multi-agent-0309 |
+| 44 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-multi-agent-0309 |
+| 45 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-multi-agent-0309 |
+| 46 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
+| 47 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
+| 48 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-multi-agent-0309 |
+| 49 | `api.inktandwkx.top` | $0.4 / $1.2 | Grok Ultra | 0.2 | grok-4.20-multi-agent-high |
+| 50 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-multi-agent-0309 |
 
-> 另有 17 站未列出。
+> 另有 18 站未列出。
 
 > 75 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gemini-3.1-flash-lite-image
 
-> 454 站提供 · 正常价 150 站 · 名义中位价 **$0.375**/1M 输入 · 实付中位价 **¥0.875**/1M 输入（133 站公开充值价） · 推算，未对账
+> 455 站提供 · 正常价 151 站 · 名义中位价 **$0.375**/1M 输入 · 实付中位价 **¥0.875**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -74,15 +74,16 @@
 | 5 | `api.rcouyi.com` | $0.25 / $1.5 | default | 1 | gemini-3.1-flash-lite-image |
 | 6 | `lobe.zen-ai.top` | $0.25 / $30 | default | 1 | gemini-3.1-flash-lite-image |
 | 7 | `pigcode.ai` | $0.25 / $1.5 | 图像视频 \| Image \| Video \| Voice | 1 | gemini-3.1-flash-lite-image |
-| 8 | `api.vveai.com` | $0.375 / $2.25 | gemini | 1.5 | gemini-3.1-flash-lite-image |
-| 9 | `kedaya.ai` | $0.5 / $3 | Gemini-vertex (GCP) | 2 | gemini-3.1-flash-lite-image |
-| 10 | `cdn.juaiapi.com` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
-| 11 | `www.juapi.net` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
-| 12 | `www.tokenrouter.tech` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
-| 13 | `holydreamshome.com` | $3.75 / $22.5 | gemini-3.1-flash-lite-image | 1 | gemini-3.1-flash-lite-image |
-| 14 | `vip.zen-ai.top` | $5 / $30 | 优质gemini2 | 20 | gemini-3.1-flash-lite-image |
-| 15 | `liangjiewis.com` | $6.25 / $694 | default | 1 | gemini-3.1-flash-lite-image |
-| 16 | `wish.sillydream.top` | $20 / $2400 | default | 1 | 「KS」gemini-3.1-flash-lite-image |
-| 17 | `openai.sharkmagic.top` | $168.75 / $20250 | tier_3 | 0.9 | [xj]u\|gemini-3.1-flash-lite-image-aistudio |
+| 8 | `xmarch.xyz` | $0.275 / $1.65 | 香蕉生图 | 1.1 | gemini-3.1-flash-lite-image |
+| 9 | `api.vveai.com` | $0.375 / $2.25 | gemini | 1.5 | gemini-3.1-flash-lite-image |
+| 10 | `kedaya.ai` | $0.5 / $3 | Gemini-vertex (GCP) | 2 | gemini-3.1-flash-lite-image |
+| 11 | `cdn.juaiapi.com` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
+| 12 | `www.juapi.net` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
+| 13 | `www.tokenrouter.tech` | $2.5 / $300 | nano-banana-2 | 10 | gemini-3.1-flash-lite-image |
+| 14 | `holydreamshome.com` | $3.75 / $22.5 | gemini-3.1-flash-lite-image | 1 | gemini-3.1-flash-lite-image |
+| 15 | `vip.zen-ai.top` | $5 / $30 | 优质gemini2 | 20 | gemini-3.1-flash-lite-image |
+| 16 | `liangjiewis.com` | $6.25 / $694 | default | 1 | gemini-3.1-flash-lite-image |
+| 17 | `wish.sillydream.top` | $20 / $2400 | default | 1 | 「KS」gemini-3.1-flash-lite-image |
+| 18 | `openai.sharkmagic.top` | $168.75 / $20250 | tier_3 | 0.9 | [xj]u\|gemini-3.1-flash-lite-image-aistudio |
 
 > 304 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

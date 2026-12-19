@@ -1,6 +1,6 @@
 # grok-imagine-video
 
-> 373 站提供 · 正常价 247 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.102**/次（178 站公开充值价） · 推算，未对账
+> 374 站提供 · 正常价 248 站 · 名义中位价 **$0.06**/次 · 实付中位价 **¥0.102**/次（178 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -77,47 +77,47 @@
 | 8 | `riyuexy.cc` | $0.025 | Grok Ultra 破甲 | 0.25 | grok-imagine-video |
 | 9 | `api.hyhawang.com` | $0.03 | grok Ultra | 0.2 | grok-imagine-video |
 | 10 | `www.qianweikeji.fun` | $0.03 | grok Ultra | 0.2 | grok-imagine-video |
-| 11 | `pureai.ink` | $0.04 | A-Grok-Heavy | 0.2 | grok-imagine-video |
-| 12 | `momoai.asia` | $0.0425 | SuperGrok余额分组 | 0.85 | grok-imagine-video |
-| 13 | `api.jiguang.me` | $0.05 | grok-image-video | 1 | grok-imagine-video |
-| 14 | `aiapihub.cloud` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 15 | `aiyiwei.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 16 | `anyaigc.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 17 | `api-hub.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 18 | `api.aabao.ai` | $0.06 | Grok直连 (官转) | 3 | grok-imagine-video |
-| 19 | `api.aibh.site` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 20 | `api.aicso.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 21 | `api.antmoo.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 22 | `api.apiplus.org` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 23 | `api.bitidea.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 24 | `api.clai.click` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 25 | `api.cloudmist.cloud` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 26 | `api.mumuverse.space` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 27 | `api.qingyuntop.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 28 | `api.winfull.cloud-ip.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 29 | `api.wlai.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 30 | `api.xueai.me` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 31 | `api.zhongzhuan.chat` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 32 | `api123.eu.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 33 | `apilink.shop` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 34 | `apixin.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 35 | `juapi.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 36 | `lemonapi.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 37 | `linxingran.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 38 | `minitoken.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 39 | `new.xhuoai.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 40 | `next.aigc2d.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 41 | `qianfufu.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 42 | `s.qweapi.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 43 | `solidapi.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 44 | `sparkapi.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 45 | `startapi.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 46 | `uouo.fun` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 47 | `vipapi.online` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 48 | `www.aifast.club` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 49 | `www.aigeek.life` | $0.06 | 优质grok | 6 | grok-imagine-video |
-| 50 | `www.shiyunapi.net` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 11 | `xmarch.xyz` | $0.033 | GROK heavy | 0.22 | grok-imagine-video |
+| 12 | `pureai.ink` | $0.04 | A-Grok-Heavy | 0.2 | grok-imagine-video |
+| 13 | `momoai.asia` | $0.0425 | SuperGrok余额分组 | 0.85 | grok-imagine-video |
+| 14 | `api.jiguang.me` | $0.05 | grok-image-video | 1 | grok-imagine-video |
+| 15 | `aiapihub.cloud` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 16 | `aiyiwei.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 17 | `anyaigc.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 18 | `api-hub.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 19 | `api.aabao.ai` | $0.06 | Grok直连 (官转) | 3 | grok-imagine-video |
+| 20 | `api.aibh.site` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 21 | `api.aicso.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 22 | `api.antmoo.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 23 | `api.apiplus.org` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 24 | `api.bitidea.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 25 | `api.clai.click` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 26 | `api.cloudmist.cloud` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 27 | `api.mumuverse.space` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 28 | `api.qingyuntop.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 29 | `api.winfull.cloud-ip.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 30 | `api.wlai.vip` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 31 | `api.xueai.me` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 32 | `api.zhongzhuan.chat` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 33 | `api123.eu.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 34 | `apilink.shop` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 35 | `apixin.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 36 | `juapi.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 37 | `lemonapi.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 38 | `linxingran.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 39 | `minitoken.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 40 | `new.xhuoai.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 41 | `next.aigc2d.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 42 | `qianfufu.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 43 | `s.qweapi.com` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 44 | `solidapi.cc` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 45 | `sparkapi.cn` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 46 | `startapi.top` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 47 | `uouo.fun` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 48 | `vipapi.online` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 49 | `www.aifast.club` | $0.06 | 优质grok | 6 | grok-imagine-video |
+| 50 | `www.aigeek.life` | $0.06 | 优质grok | 6 | grok-imagine-video |
 
-> 另有 19 站未列出。
+> 另有 20 站未列出。
 
 > 126 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

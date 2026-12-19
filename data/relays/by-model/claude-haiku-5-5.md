@@ -1,6 +1,6 @@
 # claude-haiku-5-5
 
-> 1327 站提供 · 正常价 625 站 · 名义中位价 **$0.095**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（423 站公开充值价） · 推算，未对账
+> 1329 站提供 · 正常价 627 站 · 名义中位价 **$0.095**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（423 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -107,17 +107,17 @@
 | 38 | `bbapi.ainivox.cn` | $0.018 / $0.09 | Claude-Kiro(高缓存外接用前自测) (逆向) | 0.18 | claude-haiku-5-5 |
 | 39 | `meilinn.xyz` | $0.018 / $0.09 | kiro 克劳德 (逆向) | 0.18 | claude-haiku-5-5 |
 | 40 | `www.xmapi.cc` | $0.018 / $0.09 | Kiro (逆向) | 0.18 | claude-haiku-5-5 |
-| 41 | `aichronos.xyz` | $0.02 / $0.1 | Cluade官转混合Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 42 | `api.hpeak.net` | $0.02 / $0.1 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-5-5 |
-| 43 | `api.rumeng-ai.com` | $0.02 / $0.1 | Claude | 0.2 | claude-haiku-5-5 |
-| 44 | `codexpert.top` | $0.02 / $0.1 | Claude-Kiro渠道 (逆向) | 0.2 | claude-haiku-5-5 |
-| 45 | `fast1.bbroot.com` | $0.02 / $0.1 | Claude-kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 46 | `kuafushe.cc` | $0.02 / $0.1 | Claude Kiro Plan (逆向) | 0.2 | claude-haiku-5-5 |
-| 47 | `ltgpt.xyz` | $0.02 / $0.1 | Claude Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 48 | `sub.kkdmx.com` | $0.02 / $0.1 | Claude-Kiro (逆向) | 0.2 | claude-haiku-5-5 |
-| 49 | `xindu.xyz` | $0.02 / $0.1 | Claude kiro破甲分组 (逆向) | 0.2 | claude-haiku-5-5 |
-| 50 | `gptcodex.top` | $0.024 / $0.12 | Claude-Kiro (逆向) | 0.24 | claude-haiku-5-5 |
+| 41 | `lanoapi.xyz` | $0.019 / $0.095 | CCMAX-AWS逆向 | 0.19 | claude-haiku-5-5 |
+| 42 | `aichronos.xyz` | $0.02 / $0.1 | Cluade官转混合Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 43 | `api.hpeak.net` | $0.02 / $0.1 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-haiku-5-5 |
+| 44 | `api.rumeng-ai.com` | $0.02 / $0.1 | Claude | 0.2 | claude-haiku-5-5 |
+| 45 | `codexpert.top` | $0.02 / $0.1 | Claude-Kiro渠道 (逆向) | 0.2 | claude-haiku-5-5 |
+| 46 | `fast1.bbroot.com` | $0.02 / $0.1 | Claude-kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 47 | `kuafushe.cc` | $0.02 / $0.1 | Claude Kiro Plan (逆向) | 0.2 | claude-haiku-5-5 |
+| 48 | `ltgpt.xyz` | $0.02 / $0.1 | Claude Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 49 | `sub.kkdmx.com` | $0.02 / $0.1 | Claude-Kiro (逆向) | 0.2 | claude-haiku-5-5 |
+| 50 | `xindu.xyz` | $0.02 / $0.1 | Claude kiro破甲分组 (逆向) | 0.2 | claude-haiku-5-5 |
 
-> 另有 152 站未列出。
+> 另有 154 站未列出。
 
 > 702 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

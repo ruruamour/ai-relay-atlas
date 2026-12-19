@@ -1,6 +1,6 @@
 # claude-fable-5-2
 
-> 1189 站提供 · 正常价 756 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（551 站公开充值价） · 推算，未对账
+> 1191 站提供 · 正常价 758 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（551 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -112,12 +112,12 @@
 | 43 | `www.xmapi.cc` | $1.44 / $7.2 | Kiro (逆向) | 0.18 | claude-fable-5-2 |
 | 44 | `cn.fluxtoken.ai` | $1.5 / $7.5 | 【Claude】Kiro · 惠享 (逆向) | 0.15 | claude-fable-5-2 |
 | 45 | `linfengx.xyz` | $1.5 / $7.5 | Claude kiro 高缓 接的上游（自测） (逆向) | 0.15 | claude-fable-5-2 |
-| 46 | `aichronos.xyz` | $1.6 / $8 | Cluade官转混合Kiro (逆向) | 0.2 | claude-fable-5-2 |
-| 47 | `api.aisj.ai` | $1.6 / $8 | Claude-Kiro（高缓存） (逆向) | 0.2 | claude-fable-5-2 |
-| 48 | `api.hpeak.net` | $1.6 / $8 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-fable-5-2 |
-| 49 | `api.rumeng-ai.com` | $1.6 / $8 | Claude | 0.2 | claude-fable-5-2 |
-| 50 | `codexpert.top` | $1.6 / $8 | Claude-Kiro渠道 (逆向) | 0.2 | claude-fable-5-2 |
+| 46 | `lanoapi.xyz` | $1.52 / $7.6 | CCMAX-AWS逆向 | 0.19 | claude-fable-5.2 |
+| 47 | `aichronos.xyz` | $1.6 / $8 | Cluade官转混合Kiro (逆向) | 0.2 | claude-fable-5-2 |
+| 48 | `api.aisj.ai` | $1.6 / $8 | Claude-Kiro（高缓存） (逆向) | 0.2 | claude-fable-5-2 |
+| 49 | `api.hpeak.net` | $1.6 / $8 | Claude-kiro稳定渠道 (逆向) | 0.2 | claude-fable-5-2 |
+| 50 | `api.rumeng-ai.com` | $1.6 / $8 | Claude | 0.2 | claude-fable-5-2 |
 
-> 另有 155 站未列出。
+> 另有 157 站未列出。
 
 > 433 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # claude-sonnet-4
 
-> 493 站提供 · 正常价 408 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.38**/1M 输入（279 站公开充值价） · 推算，未对账
+> 494 站提供 · 正常价 409 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥4.38**/1M 输入（279 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -107,17 +107,17 @@
 | 38 | `api2.nf66.cn` | $1.5 / $7.5 | Claude 1M | 0.5 | claude-sonnet-4-20250514 |
 | 39 | `poolai.chat` | $1.5 / $7.5 | claude kiro正价 (逆向) | 0.5 | claude-sonnet-4 |
 | 40 | `x.ailzd.com` | $1.5 / $7.5 | Claude Cursor (逆向) | 0.5 | claude-sonnet-4-20250514 |
-| 41 | `fugui.im` | $1.65 / $8.25 | 【沧海】Kiro-专业版-正价特供 (逆向) | 0.55 | claude-sonnet-4 |
-| 42 | `ai.furry.edu.gr` | $1.8 / $9 | K反代 | 0.6 | claude-sonnet-4-20250514 |
-| 43 | `ai.lazymo.qzz.io` | $2.1 / $10.5 | 【Claude Kiro】正价企业-少注入-93缓 (逆向) | 0.7 | claude-sonnet-4 |
-| 44 | `ciyuan.fast` | $2.1 / $10.5 | Claude-kiro (逆向) | 0.7 | claude-sonnet-4-20250514 |
-| 45 | `sub.yunhuai.sbs` | $2.16 / $10.8 | Claude-Max【微注入】禁蒸/禁破 | 0.72 | claude-sonnet-4-20250514 |
-| 46 | `zxj1api.com` | $2.4 / $12 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-sonnet-4-20250514 |
-| 47 | `aixhub.shop` | $2.46 / $12.3 | claude max | 0.82 | claude-sonnet-4-20250514 |
-| 48 | `api.www-cx-api.cn.mt` | $2.55 / $12.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-sonnet-4-20250514 |
-| 49 | `juhecode.cn` | $2.7 / $13.5 | default | 1 | claude-sonnet-4-20250514 |
-| 50 | `ai.mggoo.com` | $3 / $15 | cc-max-号池-稳定组 | 1 | claude-sonnet-4-20250514 |
+| 41 | `xmarch.xyz` | $1.5 / $7.5 | KIRO 企业版 (逆向) | 0.5 | claude-sonnet-4 |
+| 42 | `fugui.im` | $1.65 / $8.25 | 【沧海】Kiro-专业版-正价特供 (逆向) | 0.55 | claude-sonnet-4 |
+| 43 | `ai.furry.edu.gr` | $1.8 / $9 | K反代 | 0.6 | claude-sonnet-4-20250514 |
+| 44 | `ai.lazymo.qzz.io` | $2.1 / $10.5 | 【Claude Kiro】正价企业-少注入-93缓 (逆向) | 0.7 | claude-sonnet-4 |
+| 45 | `ciyuan.fast` | $2.1 / $10.5 | Claude-kiro (逆向) | 0.7 | claude-sonnet-4-20250514 |
+| 46 | `sub.yunhuai.sbs` | $2.16 / $10.8 | Claude-Max【微注入】禁蒸/禁破 | 0.72 | claude-sonnet-4-20250514 |
+| 47 | `zxj1api.com` | $2.4 / $12 | 【企业】CCMAX+Team满血-最强智商 (官转) | 0.8 | claude-sonnet-4-20250514 |
+| 48 | `aixhub.shop` | $2.46 / $12.3 | claude max | 0.82 | claude-sonnet-4-20250514 |
+| 49 | `api.www-cx-api.cn.mt` | $2.55 / $12.75 | Claude-Kiro 0.85 (逆向) | 0.85 | claude-sonnet-4-20250514 |
+| 50 | `juhecode.cn` | $2.7 / $13.5 | default | 1 | claude-sonnet-4-20250514 |
 
-> 另有 79 站未列出。
+> 另有 80 站未列出。
 
 > 85 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -3017,6 +3017,7 @@ la-api.vxvxvx.top,api.vxvxvx.top,Vx API,New-API,reference-image-fix-20260901,1,v
 lanbuff.app,,蓝博API,New-API,20261119-152033,6.68752,directory,,323,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,B035,200,6794,2026-11-19,,,,
 lancerouter.ai,,LanceRouter,New-API,,7.3,veridrop,,12,claude/kimi,1,,200,855,2026-11-19,,,,
 lancerouter.com,,LanceRouter,Sub2API,0.2.5,,scan,,0,,0,,200,3640,2026-11-19,,,,
+lanoapi.xyz,api.lanoapi.xyz,Lano API,Sub2API,0.2.30,,directory,,73,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,0,,200,724,2026-12-19,,API中转站；官网、/docs、/pricing、api.lanoapi.xyz/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.30，api_base_url=https://api.lanoapi.xyz）及 /api/v1/model-plaza（28 组 73 个有价模型）确认主域为 lanoapi.xyz、调用主机为 api.lanoapi.xyz，已采集报价,0,Y
 lansekafei.cn,,布丁云,New-API,v1.0.0-rc.45,7.3,scan,,18,openai/grok/deepseek/glm/other,0,,200,127,2026-11-19,,,,
 lanxiu.cc,,哈基米 API,New-API,,7.3,veridrop,98,24,openai/gemini/grok/deepseek/kimi,0,,200,1958,2026-11-19,,,,
 lanyiapi.com,,蓝移 API,New-API,v0.0.0,7.3,directory,,77,openai/claude/gemini/deepseek/glm/kimi/minimax,0,,200,1228,2026-11-19,,,,
@@ -4645,6 +4646,7 @@ www.bbbb.serv00.net,,,New-API,v0.0.0,7.3,urlscan,,53,gemini/grok/deepseek/qwen/g
 www.bf12m.top,,SCAgent,Sub2API,0.2.23-custom-scagent,,veridrop,,0,,1,,200,2000,2026-11-19,,,,
 www.bigmodel.ltd,www1.bigmodel.ltd,BigModel,New-API,692fcf273-krill-prompt-20261113-r1,7.3,veridrop,,15,openai/claude/deepseek/doubao,2,,200,3362,2026-11-19,,,,
 www.boxying.com,boxying.com,Boxying,New-API,alpha-20261110-d762fd4,1,veridrop,,26,openai/claude/grok,3,,200,4001,2026-11-19,,,,
+www.bullmodel.com,api.bullmodel.com,BullModel,New-API/One-API,v1.0.0-rc.52-hardened,,directory,,0,,0,,200,629,2026-12-19,,API中转站；官网（canonical=https://www.bullmodel.com/）、/docs/、api.bullmodel.com/v1/models（401）与公开 New-API /api/status（v1.0.0-rc.52-hardened，server_address=https://www.bullmodel.com）确认主域为 www.bullmodel.com、调用主机为 api.bullmodel.com；/api/pricing 返回 403，本次未采集报价,0,Y
 www.bumianapi.top,,不眠API,Sub2API,0.2.23,,veridrop,,0,,0,,200,4022,2026-11-19,,,,
 www.byecore.com,,ByeCore,New-API/One-API,v1.0.0-rc.51-2-gb388140ac,7.3,veridrop,,0,,2,,200,1067,2026-11-19,,,,
 www.bytecatcode.org,,bytecat,New-API/One-API,,1,veridrop,,0,,4,,200,4082,2026-11-19,,,,
@@ -5030,6 +5032,7 @@ xlapis.com,,XL API,New-API,v1.0.0-rc.10,1,veridrop,,23,openai/claude/gemini/grok
 xm.aceapi.cc,,熊猫 API,New-API/One-API,,7.3,veridrop,,0,,1,,200,2614,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 xmapi.me,,虾马AI,Sub2API,,,scan,,40,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/hunyuan,0,,200,6617,2026-11-19,,,,
 xmapi.site,,XMAI,Sub2API,0.2.18,,veridrop,,0,,1,,200,4193,2026-11-19,,,,
+xmarch.xyz,,xmarch.xyz,Sub2API,0.2.30-OL.1.1,,directory,,156,openai/claude/gemini/grok/deepseek/glm/kimi/other,0,,200,627,2026-12-19,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.30-OL.1.1，api_base_url=https://xmarch.xyz）及 /api/v1/model-plaza（20 组 156 个有价模型）确认规范主域为 xmarch.xyz，已采集报价,0,Y
 xmtoken.ai,www.xmtoken.ai,XM-Token,New-API,v0.1.25,7.3,scan,,19,deepseek/qwen/glm/kimi/doubao/minimax,1,,200,4260,2026-11-19,,,,
 xmtoken.top,,熊猫 TOKEN,New-API,v1.0.0-rc.41,1,veridrop,,46,openai/claude/gemini/deepseek/other,1,,200,5618,2026-11-19,,,,
 xn--15q04w3tg4kio0a.com,,Bot Compute Fabric,New-API,,1,directory,,619,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,B069,200,5129,2026-11-19,,,,

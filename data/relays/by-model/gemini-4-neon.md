@@ -1,6 +1,6 @@
 # gemini-4-neon
 
-> 138 站提供 · 正常价 61 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥2.68**/1M 输入（45 站公开充值价） · 推算，未对账
+> 140 站提供 · 正常价 63 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.68**/1M 输入（45 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -66,15 +66,17 @@
 | 4 | `redapi.vip` | $1.05 / $5.25 | 【稳定 hydrogen】Gemini 酒馆 035 | 0.35 | gemini-4-neon |
 | 5 | `www.apaiai.com` | $1.05 / $5.25 | 【G/035】Gemini酒馆 | 0.35 | gemini 4 neon |
 | 6 | `sub.yunhuai.sbs` | $1.2 / $6 | 【Gemin】禁蒸/禁破 | 0.4 | gemini-4-neon |
-| 7 | `api.tdcqcx.cn` | $1.6 / $8 | Gemini | 1 | gemini-4-neon |
-| 8 | `api.hy88.my` | $1.8 / $9 | gemini_pro | 0.6 | gemini-4-neon |
-| 9 | `huanvel.com` | $1.8 / $9 | Gemini 邀请价 | 0.6 | gemini-4-neon |
-| 10 | `niceai.dev` | $2.07 / $10.35 | Gemini Ultra | 0.69 | gemini-4-neon |
-| 11 | `chaselux.com` | $2.1 / $10.5 | Gemini-反重力丨0.7x | 0.7 | gemini-4-neon |
-| 12 | `tokcoding.cc` | $2.1 / $10.5 | Gemini-Ultra | 0.7 | gemini-4-neon |
-| 13 | `xhyapi.com` | $2.1 / $10.5 | gemini | 0.7 | gemini-4-neon |
-| 14 | `znbcode.com` | $2.1 / $10.5 | znb-gemini-ultra | 0.7 | gemini-4-neon |
-| 15 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
-| 16 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
+| 7 | `lanoapi.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
+| 8 | `xmarch.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
+| 9 | `api.tdcqcx.cn` | $1.6 / $8 | Gemini | 1 | gemini-4-neon |
+| 10 | `api.hy88.my` | $1.8 / $9 | gemini_pro | 0.6 | gemini-4-neon |
+| 11 | `huanvel.com` | $1.8 / $9 | Gemini 邀请价 | 0.6 | gemini-4-neon |
+| 12 | `niceai.dev` | $2.07 / $10.35 | Gemini Ultra | 0.69 | gemini-4-neon |
+| 13 | `chaselux.com` | $2.1 / $10.5 | Gemini-反重力丨0.7x | 0.7 | gemini-4-neon |
+| 14 | `tokcoding.cc` | $2.1 / $10.5 | Gemini-Ultra | 0.7 | gemini-4-neon |
+| 15 | `xhyapi.com` | $2.1 / $10.5 | gemini | 0.7 | gemini-4-neon |
+| 16 | `znbcode.com` | $2.1 / $10.5 | znb-gemini-ultra | 0.7 | gemini-4-neon |
+| 17 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
+| 18 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
 
 > 77 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

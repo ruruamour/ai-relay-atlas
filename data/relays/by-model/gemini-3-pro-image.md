@@ -1,6 +1,6 @@
 # gemini-3-pro-image
 
-> 633 站提供 · 正常价 350 站 · 名义中位价 **$0.19701**/次 · 实付中位价 **¥0.24**/次（261 站公开充值价） · 推算，未对账
+> 635 站提供 · 正常价 352 站 · 名义中位价 **$0.18801**/次 · 实付中位价 **¥0.24**/次（261 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -67,57 +67,57 @@
 
 | # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `apiai.fun` | $0.015 | Gemini【反重力】 | 0.25 | gemini-3-pro-image |
-| 2 | `api.apikl.ai` | $0.018 | Gemini【反重力】 | 0.3 | gemini-3-pro-image |
-| 3 | `app.yylx.io` | $0.02 | Gemini Nano Banana | 1 | gemini-3-pro-image |
-| 4 | `kukuai.ai` | $0.0251471 | 线路14 | 1 | gemini-3-pro-image |
-| 5 | `gptcodex.top` | $0.04422 | Gemini-反重力 | 0.33 | gemini-3-pro-image |
-| 6 | `sub2api.luchikey.com` | $0.0469 | Gemini-Pro(支持并且包括生图) | 0.35 | gemini-3-pro-image |
-| 7 | `yyds.chybenzun.top` | $0.055 | 【原生生图】Gemini Nanobana · 原生接口 | 1 | gemini-3-pro-image |
-| 8 | `levelup.mom` | $0.0625 | Gemini 满血号池 | 0.25 | gemini-3-pro-image |
-| 9 | `aistudio.heigh.vip` | $0.08 | default | 1 | gemini-3-pro-image |
-| 10 | `api.1route.dev` | $0.08 | Nano Banana 🍌 | 1 | gemini-3-pro-image |
-| 11 | `api.hyhawang.com` | $0.08 | 香蕉生图 | 1 | gemini-3-pro-image |
-| 12 | `api.zayuapi.com` | $0.08 | 图片生成-默认分组 | 1 | gemini-3-pro-image |
-| 13 | `www.qianweikeji.fun` | $0.08 | 香蕉生图 | 1 | gemini-3-pro-image |
-| 14 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-3-pro-image |
-| 15 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3-pro-image |
-| 16 | `change2pro.com` | $0.09 | Nano Banana-Leo组 | 1 | gemini-3-pro-image |
-| 17 | `api.aicatstudios.com` | $0.096 | gemini分组（无审核） | 0.4 | gemini-3-pro-image |
-| 18 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-3-pro-image |
-| 19 | `www.kk-vibe.top` | $0.12 | 无限画布 -- nano-banana 模型 | 1 | gemini-3-pro-image |
-| 20 | `emooo.cc` | $0.132 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3-pro-image |
-| 21 | `code.aicodeme.cn` | $0.15 | 生图分组-香蕉生图 | 1 | gemini-3-pro-image |
-| 22 | `ican-gpt.com` | $0.15 | 【生图】Nano Banana - 4k | 1 | gemini-3-pro-image |
-| 23 | `mollycloud.cn` | $0.15 | gemini 生图组 | 1 | gemini-3-pro-image |
-| 24 | `nuoapi.net` | $0.18 | image | 1 | gemini-3-pro-image |
-| 25 | `relaybases.com` | $0.2 | media | 1 | gemini-3-pro-image |
-| 26 | `99ai.club` | $0.26 | 图像与视频 | 1 | gemini-3-pro-image |
-| 27 | `kittyapi.xyz` | $0.26 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-3-pro-image |
-| 28 | `api.bestai.chat` | $0.288 | Gemini | 0.6 | gemini-3-pro-image |
-| 29 | `code.doone.fun` | $0.3 | 生图分组 | 1 | gemini-3-pro-image |
-| 30 | `happyapi.org` | $0.3 | vip | 1 | gemini-3-pro-image |
-| 31 | `uuapi.io` | $0.3 | Nano Banana香蕉生图 | 1 | gemini-3-pro-image |
-| 32 | `aixor.cc` | $0.6 | medium | 2 | gemini-3-pro-image |
-| 33 | `aiapihub.cloud` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 34 | `aiyiwei.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 35 | `anyaigc.com` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 36 | `api-hub.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 37 | `api.aibh.site` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 38 | `api.aicso.top` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 39 | `api.antmoo.com` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 40 | `api.apiplus.org` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 41 | `api.bitidea.cn` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 42 | `api.clai.click` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 43 | `api.cloudmist.cloud` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 44 | `api.mumuverse.space` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 45 | `api.qingyuntop.top` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 46 | `api.winfull.cloud-ip.cc` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 47 | `api.wlai.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 48 | `api.xueai.me` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 49 | `api.zhiyikeji.cn` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
-| 50 | `api.zhongzhuan.chat` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 1 | `kimera.cc` | $0.009 | gemini生图分组 | 0.09 | gemini-3-pro-image |
+| 2 | `apiai.fun` | $0.015 | Gemini【反重力】 | 0.25 | gemini-3-pro-image |
+| 3 | `api.apikl.ai` | $0.018 | Gemini【反重力】 | 0.3 | gemini-3-pro-image |
+| 4 | `app.yylx.io` | $0.02 | Gemini Nano Banana | 1 | gemini-3-pro-image |
+| 5 | `kukuai.ai` | $0.0251471 | 线路14 | 1 | gemini-3-pro-image |
+| 6 | `gptcodex.top` | $0.04422 | Gemini-反重力 | 0.33 | gemini-3-pro-image |
+| 7 | `sub2api.luchikey.com` | $0.0469 | Gemini-Pro(支持并且包括生图) | 0.35 | gemini-3-pro-image |
+| 8 | `yyds.chybenzun.top` | $0.055 | 【原生生图】Gemini Nanobana · 原生接口 | 1 | gemini-3-pro-image |
+| 9 | `levelup.mom` | $0.0625 | Gemini 满血号池 | 0.25 | gemini-3-pro-image |
+| 10 | `aistudio.heigh.vip` | $0.08 | default | 1 | gemini-3-pro-image |
+| 11 | `api.1route.dev` | $0.08 | Nano Banana 🍌 | 1 | gemini-3-pro-image |
+| 12 | `api.hyhawang.com` | $0.08 | 香蕉生图 | 1 | gemini-3-pro-image |
+| 13 | `api.zayuapi.com` | $0.08 | 图片生成-默认分组 | 1 | gemini-3-pro-image |
+| 14 | `www.qianweikeji.fun` | $0.08 | 香蕉生图 | 1 | gemini-3-pro-image |
+| 15 | `xinyue.mom` | $0.08 | 香蕉生图【Gemini】 | 1 | gemini-3-pro-image |
+| 16 | `api.lumenai.cc` | $0.09 | 香蕉生图 (Nano Banana 2.1) | 0.09 | gemini-3-pro-image |
+| 17 | `change2pro.com` | $0.09 | Nano Banana-Leo组 | 1 | gemini-3-pro-image |
+| 18 | `api.aicatstudios.com` | $0.096 | gemini分组（无审核） | 0.4 | gemini-3-pro-image |
+| 19 | `llm-coding.space` | $0.12 | image综合分组 | 1 | gemini-3-pro-image |
+| 20 | `www.kk-vibe.top` | $0.12 | 无限画布 -- nano-banana 模型 | 1 | gemini-3-pro-image |
+| 21 | `emooo.cc` | $0.132 | 【图片模型】Gemini 香蕉 · 稳定 | 1.1 | gemini-3-pro-image |
+| 22 | `code.aicodeme.cn` | $0.15 | 生图分组-香蕉生图 | 1 | gemini-3-pro-image |
+| 23 | `ican-gpt.com` | $0.15 | 【生图】Nano Banana - 4k | 1 | gemini-3-pro-image |
+| 24 | `mollycloud.cn` | $0.15 | gemini 生图组 | 1 | gemini-3-pro-image |
+| 25 | `xmarch.xyz` | $0.154 | 香蕉生图 | 1.1 | gemini-3-pro-image |
+| 26 | `nuoapi.net` | $0.18 | image | 1 | gemini-3-pro-image |
+| 27 | `relaybases.com` | $0.2 | media | 1 | gemini-3-pro-image |
+| 28 | `99ai.club` | $0.26 | 图像与视频 | 1 | gemini-3-pro-image |
+| 29 | `kittyapi.xyz` | $0.26 | 算力AI【图片模型】 | 1 | 香蕉出图优质-gemini-3-pro-image |
+| 30 | `api.bestai.chat` | $0.288 | Gemini | 0.6 | gemini-3-pro-image |
+| 31 | `code.doone.fun` | $0.3 | 生图分组 | 1 | gemini-3-pro-image |
+| 32 | `happyapi.org` | $0.3 | vip | 1 | gemini-3-pro-image |
+| 33 | `uuapi.io` | $0.3 | Nano Banana香蕉生图 | 1 | gemini-3-pro-image |
+| 34 | `aixor.cc` | $0.6 | medium | 2 | gemini-3-pro-image |
+| 35 | `aiapihub.cloud` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 36 | `aiyiwei.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 37 | `anyaigc.com` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 38 | `api-hub.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 39 | `api.aibh.site` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 40 | `api.aicso.top` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 41 | `api.antmoo.com` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 42 | `api.apiplus.org` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 43 | `api.bitidea.cn` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 44 | `api.clai.click` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 45 | `api.cloudmist.cloud` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 46 | `api.mumuverse.space` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 47 | `api.qingyuntop.top` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 48 | `api.winfull.cloud-ip.cc` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 49 | `api.wlai.vip` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
+| 50 | `api.xueai.me` | $0.792 | 优质gemini | 2.4 | gemini-3-pro-image |
 
-> 另有 39 站未列出。
+> 另有 41 站未列出。
 
 > 283 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

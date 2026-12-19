@@ -1,6 +1,6 @@
 # grok-4.20
 
-> 278 站提供 · 正常价 200 站 · 名义中位价 **$1.03125**/1M 输入 · 实付中位价 **¥2.75**/1M 输入（135 站公开充值价） · 推算，未对账
+> 279 站提供 · 正常价 201 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥2.75**/1M 输入（135 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -103,21 +103,21 @@
 | 34 | `sub.pikaqiu.shop` | $0.25 / $0.5 | grok订阅 | 0.2 | grok-4.20-0309-reasoning |
 | 35 | `sub2api.luchikey.com` | $0.25 / $0.5 | SuperGrok Heavy | 0.2 | grok-4.20-0309-reasoning |
 | 36 | `api.milesai.pro` | $0.2625 / $0.525 | SuperGrok | 0.21 | grok-4.20-0309-reasoning |
-| 37 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-0309-reasoning |
-| 38 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-0309-reasoning |
-| 39 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-0309-reasoning |
-| 40 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-reasoning |
-| 41 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-reasoning |
-| 42 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-0309-reasoning |
-| 43 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
-| 44 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
-| 45 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
-| 46 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-0309-reasoning |
-| 47 | `api.maixun.icu` | $0.485 / $0.97 | Grok-heavy听话 | 0.388 | grok-4.20-0309-reasoning |
-| 48 | `momoai.asia` | $1.0625 / $2.125 | SuperGrok余额分组 | 0.85 | grok-4.20-0309-reasoning |
-| 49 | `ai.nodeseek.in` | $1.25 / $2.5 | default | 1 | grok-4.20-0309-reasoning |
-| 50 | `api.clawhud.com` | $1.25 / $2.5 | Grok | 1 | grok-4.20-0309-reasoning |
+| 37 | `xmarch.xyz` | $0.275 / $0.55 | GROK heavy | 0.22 | grok-4.20-0309-reasoning |
+| 38 | `aixlau.me` | $0.3125 / $0.625 | Grok Heavy | 0.25 | grok-4.20-0309-reasoning |
+| 39 | `subapi.ishuhang.top` | $0.3125 / $0.625 | grok | 0.25 | grok-4.20-0309-reasoning |
+| 40 | `tkcreazy.top` | $0.3125 / $0.625 | grok heavy号池 | 0.25 | grok-4.20-0309-reasoning |
+| 41 | `2xa.cc.cd` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-reasoning |
+| 42 | `2xapi.com` | $0.325 / $0.65 | Grok | 0.26 | grok-4.20-0309-reasoning |
+| 43 | `www.ohmycodex.cn` | $0.3625 / $0.725 | Grok - Ultra | 0.29 | grok-4.20-0309-reasoning |
+| 44 | `ai.mggoo.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
+| 45 | `api.gohok.top` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
+| 46 | `mgoole.com` | $0.375 / $0.75 | grok | 0.3 | grok-4.20-0309-reasoning |
+| 47 | `kekeshop.top` | $0.4375 / $0.875 | Grok 高效池 | 0.35 | grok-4.20-0309-reasoning |
+| 48 | `api.maixun.icu` | $0.485 / $0.97 | Grok-heavy听话 | 0.388 | grok-4.20-0309-reasoning |
+| 49 | `momoai.asia` | $1.0625 / $2.125 | SuperGrok余额分组 | 0.85 | grok-4.20-0309-reasoning |
+| 50 | `ai.nodeseek.in` | $1.25 / $2.5 | default | 1 | grok-4.20-0309-reasoning |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 > 78 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

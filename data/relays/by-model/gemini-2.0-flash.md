@@ -1,6 +1,6 @@
 # gemini-2.0-flash
 
-> 100 站提供 · 正常价 85 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（73 站公开充值价） · 推算，未对账
+> 101 站提供 · 正常价 86 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.3**/1M 输入（73 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -69,15 +69,16 @@
 |---|---|---|---|---|---|
 | 1 | `modelport.link` | $0.03 / $0.12 | Gemini-标准 | 0.3 | gemini-2.0-flash |
 | 2 | `gptcodex.top` | $0.033 / $0.132 | Gemini-反重力 | 0.33 | gemini-2.0-flash |
-| 3 | `cfjwlpro.com` | $0.08 / $0.32 | gemini | 0.8 | gemini-2.0-flash |
-| 4 | `gemini.sillydream.top` | $0.1 / $0.4 | default | 1 | gemini-2.0-flash |
-| 5 | `api.rcouyi.com` | $0.15 / $0.6 | default | 1 | gemini-2.0-flash |
-| 6 | `ai.hctopup.com` | $0.2 / $0.8 | Gemini-Antigravity (逆向) | 2 | gemini-2.0-flash |
-| 7 | `chat-api4.087654.xyz` | $0.2 / $0.8 | default | 2 | gemini-2.0-flash |
-| 8 | `g.openai365.top` | $0.2172 / $0.8688 | default | 1 | gemini-2.0-flash |
-| 9 | `primerelay.online` | $0.22 / $0.88 | Gemini-PRO【0.22x】 | 2.2 | gemini-2.0-flash |
-| 10 | `codex666ai.com` | $0.25 / $1 | gmini | 2.5 | gemini-2.0-flash |
-| 11 | `coultra.blueshirtmap.com` | $0.3 / $2.5 | - | - | gemini-2.0-flash |
-| 12 | `happyapi.org` | $0.6 / $2.4 | default | 1 | gemini-2.0-flash |
+| 3 | `lanoapi.xyz` | $0.05 / $0.2 | Gemini | 0.5 | gemini-2.0-flash |
+| 4 | `cfjwlpro.com` | $0.08 / $0.32 | gemini | 0.8 | gemini-2.0-flash |
+| 5 | `gemini.sillydream.top` | $0.1 / $0.4 | default | 1 | gemini-2.0-flash |
+| 6 | `api.rcouyi.com` | $0.15 / $0.6 | default | 1 | gemini-2.0-flash |
+| 7 | `ai.hctopup.com` | $0.2 / $0.8 | Gemini-Antigravity (逆向) | 2 | gemini-2.0-flash |
+| 8 | `chat-api4.087654.xyz` | $0.2 / $0.8 | default | 2 | gemini-2.0-flash |
+| 9 | `g.openai365.top` | $0.2172 / $0.8688 | default | 1 | gemini-2.0-flash |
+| 10 | `primerelay.online` | $0.22 / $0.88 | Gemini-PRO【0.22x】 | 2.2 | gemini-2.0-flash |
+| 11 | `codex666ai.com` | $0.25 / $1 | gmini | 2.5 | gemini-2.0-flash |
+| 12 | `coultra.blueshirtmap.com` | $0.3 / $2.5 | - | - | gemini-2.0-flash |
+| 13 | `happyapi.org` | $0.6 / $2.4 | default | 1 | gemini-2.0-flash |
 
 > 15 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
