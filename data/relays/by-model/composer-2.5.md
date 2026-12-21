@@ -1,6 +1,6 @@
 # composer-2.5
 
-> 69 站提供 · 正常价 47 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.73**/1M 输入（17 站公开充值价） · 推算，未对账
+> 70 站提供 · 正常价 48 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.73**/1M 输入（17 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -59,8 +59,9 @@
 | 25 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | composer-2.5 |
 | 26 | `create.99ai.club` | $0.3 / $0.9 | Grok Heavy | 0.15 | grok/composer-2.5 |
 | 27 | `cuicuimianhua.top` | $0.6 / $1.2 | Claude Kiro (逆向) | 0.6 | composer-2.5 |
-| 28 | `nodeai.click` | $1 / $2 | grok | 1 | composer-2.5 |
-| 29 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | composer-2.5 |
-| 30 | `www.macode.cloud` | $2.4 / $2.4 | default | 1 | composer-2.5 |
+| 28 | `codecc.cc` | $1 / $2 | Grok-生图生视频专用 | 1 | composer-2.5 |
+| 29 | `nodeai.click` | $1 / $2 | grok | 1 | composer-2.5 |
+| 30 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | composer-2.5 |
+| 31 | `www.macode.cloud` | $2.4 / $2.4 | default | 1 | composer-2.5 |
 
 > 22 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

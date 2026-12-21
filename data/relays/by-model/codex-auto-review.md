@@ -1,6 +1,6 @@
 # codex-auto-review
 
-> 1197 站提供 · 正常价 685 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（531 站公开充值价） · 推算，未对账
+> 1199 站提供 · 正常价 686 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥0.9**/1M 输入（531 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -102,22 +102,22 @@
 | 33 | `vibeloop.cc` | $0.04 / $0.24 | ChatGPT-Pro 主力分组 | 0.2 | codex-auto-review |
 | 34 | `xindu.xyz` | $0.04 / $0.24 | GPT-pro（自动踢降智号，高智商） | 0.2 | Codex Auto Review |
 | 35 | `cuicuimianhua.top` | $0.042 / $0.252 | GPT-Pro | 0.21 | Codex Auto Review |
-| 36 | `spacetimeai.cc` | $0.048 / $0.288 | Codex Pro | 0.24 | codex-auto-review |
-| 37 | `aipixapi.art` | $0.05 / $0.3 | luna 可蒸馏 | 0.25 | codex-auto-review |
-| 38 | `ai.lazymo.qzz.io` | $0.06 / $0.36 | 【GPT 官key】渠道key-禁破限、违规，发现封停且不退款 | 0.3 | codex-auto-review |
-| 39 | `cfjwlpro.com` | $0.06 / $0.36 | openai | 0.3 | codex-auto-review |
-| 40 | `kekeshop.top` | $0.06 / $0.36 | GPT 不降智池 | 0.3 | codex-auto-review |
-| 41 | `lianjieai.top` | $0.06 / $0.36 | ChatGPT Plus（性价比） | 0.3 | codex-auto-review |
-| 42 | `worldcodes.online` | $0.06 / $0.36 | Codex 企业对接 (官转) | 0.3 | codex-auto-review |
-| 43 | `www.ccgpai.com` | $0.06 / $0.36 | Codex-自营 | 0.3 | codex-auto-review |
-| 44 | `hrouter.net` | $0.064 / $0.384 | GPT Pro | 0.32 | codex-auto-review |
-| 45 | `api.jiangxinmao.com` | $0.07 / $0.42 | 稳定 企业级 GPT Pro号池 智能调度----推理极强！ | 0.35 | codex-auto-review |
-| 46 | `www.lingqiaotech.com` | $0.07 / $0.42 | [Openai] Codex | 0.35 | codex-auto-review |
-| 47 | `api-hub.asia` | $0.08 / $0.48 | 004不降智 | 0.04 | codex-auto-review |
-| 48 | `api.hpeak.net` | $0.08 / $0.48 | GPT - Cyber | 0.4 | codex-auto-review |
-| 49 | `api.keytunnels.com` | $0.08 / $0.48 | 【企业级】GPTPro-004-鹈鹕糖果 (官转) | 0.4 | codex-auto-review |
-| 50 | `cc2.cx` | $0.08 / $0.48 | 优化极速通道 | 0.4 | codex-auto-review |
+| 36 | `codecc.cc` | $0.044 / $0.264 | GPT-PRO | 0.22 | codex-auto-review |
+| 37 | `spacetimeai.cc` | $0.048 / $0.288 | Codex Pro | 0.24 | codex-auto-review |
+| 38 | `aipixapi.art` | $0.05 / $0.3 | luna 可蒸馏 | 0.25 | codex-auto-review |
+| 39 | `ai.lazymo.qzz.io` | $0.06 / $0.36 | 【GPT 官key】渠道key-禁破限、违规，发现封停且不退款 | 0.3 | codex-auto-review |
+| 40 | `cfjwlpro.com` | $0.06 / $0.36 | openai | 0.3 | codex-auto-review |
+| 41 | `kekeshop.top` | $0.06 / $0.36 | GPT 不降智池 | 0.3 | codex-auto-review |
+| 42 | `lianjieai.top` | $0.06 / $0.36 | ChatGPT Plus（性价比） | 0.3 | codex-auto-review |
+| 43 | `worldcodes.online` | $0.06 / $0.36 | Codex 企业对接 (官转) | 0.3 | codex-auto-review |
+| 44 | `www.ccgpai.com` | $0.06 / $0.36 | Codex-自营 | 0.3 | codex-auto-review |
+| 45 | `hrouter.net` | $0.064 / $0.384 | GPT Pro | 0.32 | codex-auto-review |
+| 46 | `api.jiangxinmao.com` | $0.07 / $0.42 | 稳定 企业级 GPT Pro号池 智能调度----推理极强！ | 0.35 | codex-auto-review |
+| 47 | `www.lingqiaotech.com` | $0.07 / $0.42 | [Openai] Codex | 0.35 | codex-auto-review |
+| 48 | `api-hub.asia` | $0.08 / $0.48 | 004不降智 | 0.04 | codex-auto-review |
+| 49 | `api.hpeak.net` | $0.08 / $0.48 | GPT - Cyber | 0.4 | codex-auto-review |
+| 50 | `api.keytunnels.com` | $0.08 / $0.48 | 【企业级】GPTPro-004-鹈鹕糖果 (官转) | 0.4 | codex-auto-review |
 
-> 另有 104 站未列出。
+> 另有 105 站未列出。
 
-> 512 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 513 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -2276,6 +2276,7 @@ codeai.ysaikeji.cn,,codex (新)额度,New-API,v1.0.0-rc.24,0.36,veridrop,,7,open
 codeapix.top,images.codeapix.top,芒果API,New-API,,,veridrop,,9,openai,2,,200,4289,2026-11-19,,,,
 codebestie.org,,CodeBestie,Sub2API,0.2.23,,veridrop,,0,,3,,200,2724,2026-11-19,,,,
 codebloom.club,,codebloom,New-API,v1.0.0-rc.47,7.3,veridrop,,110,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,,200,5971,2026-11-19,,,,
+codecc.cc,,codeCC,Sub2API,0.2.30,,directory,,63,openai/claude/gemini/grok/deepseek/other,0,,200,1040,2026-12-21,,API中转站；官网、/docs/handbook.html、/docs/home/index.html、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.30，api_base_url=https://codecc.cc）及 /api/v1/model-plaza（13 组 63 个有价模型）确认规范主域为 codecc.cc，已采集报价,0,Y
 codechn.com,,云链,New-API,,1,veridrop,,95,openai/claude/gemini/deepseek,0,,200,2400,2026-11-19,,,,
 codegoai.com,,Code Go,New-API,v2-marketplace-test-privacy-20261109,,veridrop,,17,openai/deepseek/kimi/minimax/other,0,B075,200,1536,2026-11-19,,,,
 codekey.ai,,CodeKey,Sub2API,0.2.100,,veridrop,,0,,2,,200,1121,2026-11-19,,,,
@@ -2870,6 +2871,7 @@ image.zishucode.com,,zishu studio,New-API,v1.0.0-rc.40-zishu-admin.20261018.3,1,
 img.codexapis.com,,,New-API,v1.0.0-rc.49-alpenglow,7.3,scan,,1,openai,0,,200,6114,2026-11-19,,,,
 img.relaypool.cam,,星桥链 · StarBridge,Sub2API,0.2.21.2-imgstudio,,scan,,0,,0,,200,6939,2026-11-19,,,,
 img.yunfei.best,,不吃坤肉,New-API,v1.0.0-rc.46,1,scan,,71,openai/claude/gemini/grok/deepseek/media/other,0,,200,964,2026-11-19,,,,
+imixai.xyz,,MixAI,New-API,pi-threads-20261220,1,directory,,97,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/media,0,,200,290,2026-12-21,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 New-API /api/status（pi-threads-20261220，server_address=https://imixai.xyz，cny_per_credit=1）及 /api/pricing（18 组 97 个模型）确认规范主域为 imixai.xyz，已采集报价,0,Y
 impact-relay.com,api.impact-relay.com,Impact Relay,New-API,impact-relay,6.6997,directory,,49,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/hunyuan/other,0,,200,2258,2026-12-14,,API中转站；官网、/docs（声明 OpenAI/Anthropic/Gemini/xAI 接口主机为 https://api.impact-relay.com）、api.impact-relay.com（首页跳转主域，/v1/models 返回 200）与公开 /api/status（server_address=https://api.impact-relay.com，usd_exchange_rate=6.6997）确认主域为 impact-relay.com、调用主机为 api.impact-relay.com；公开 /api/pricing（49 模型，无 tiered_expr 与 37.5 占位），已采集报价,0,Y
 import.deepwl.net,kk2.deepwl.net,多元探索,New-API,v0.12.6,1,veridrop,,105,openai/claude/gemini/grok/doubao/media/other,2,,200,2328,2026-11-19,,,,
 infai.cc,api.infai.cc,无限API,New-API,20261119-152033,6.68752,github-list,,323,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,1,,200,5738,2026-11-19,,,,

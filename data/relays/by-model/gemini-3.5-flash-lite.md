@@ -1,6 +1,6 @@
 # gemini-3.5-flash-lite
 
-> 708 站提供 · 正常价 505 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（381 站公开充值价） · 推算，未对账
+> 710 站提供 · 正常价 507 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（382 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `ai.kdysite.cloud` | ¥0.114 | $0.114 / $0.95 | 1 | Gemini-2 | gemini-3.5-flash-lite |
 | 50 | `kfcv50.link` | ¥0.114 | $0.114 / $0.95076 | 1 | gemini_cli_0401_038 | gemini-3.5-flash-lite |
 
-> 另有 331 站未列出。
+> 另有 332 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -114,10 +114,10 @@
 | 45 | `uuapi.io` | $0.15 / $1.25 | Gemini-anti | 0.5 | gemini-3.5-flash-lite |
 | 46 | `api.aabao.ai` | $0.18 / $1.5 | Gemini直连-2 (官转) | 0.6 | gemini-3.5-flash-lite |
 | 47 | `api.hy88.my` | $0.18 / $1.5 | gemini_pro | 0.6 | gemini-3.5-flash-lite |
-| 48 | `omniakey.com` | $0.255 / $2.125 | - | - | Gemini 3.5 Flash-Lite |
-| 49 | `ai.lazymo.qzz.io` | $0.27 / $1.62 | Gemini-pro-反重力 | 0.18 | gemini-3.5-flash-lite |
-| 50 | `api.77port.com` | $0.27 / $2.25 | Gemini | 0.9 | gemini-3.5-flash-lite |
+| 48 | `codecc.cc` | $0.18 / $1.5 | Gemini | 0.6 | gemini-3.5-flash-lite |
+| 49 | `omniakey.com` | $0.255 / $2.125 | - | - | Gemini 3.5 Flash-Lite |
+| 50 | `ai.lazymo.qzz.io` | $0.27 / $1.62 | Gemini-pro-反重力 | 0.18 | gemini-3.5-flash-lite |
 
-> 另有 74 站未列出。
+> 另有 75 站未列出。
 
 > 203 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2026-12-21 每日候选（PR #32）核验](batches/2026-12-21/README.md) | [每日候选队列增量 2 域](daily-candidates.jsonl) | [2 条队列记录](batches/2026-12-21/directory-review.jsonl) | 站点主表 +2，报价 +160 条 |
 | [2026-12-20 每日候选（PR #30）与 Issue #31 核验](batches/2026-12-20/README.md) | [每日候选队列增量 1 条](daily-candidates.jsonl) + Issue #31 | [1 条 Issue 暂缓记录](batches/2026-12-20/directory-review-issues.jsonl) | 站点主表 +0（`niceai.dev` 已于 2026-12-16 收录；Issue #31 `hold`），候选索引 +1 |
 | [2026-12-19 每日候选（PR #29）与补充核验](batches/2026-12-19/README.md) | [每日候选队列增量 3 域](daily-candidates.jsonl) + 补充核验 8 域 | [3 条队列记录](batches/2026-12-19/directory-review.jsonl) · [8 条补充记录](batches/2026-12-19/directory-review-supplement.jsonl) | 站点主表 +9，别名 +6，报价 +441 条，候选索引 +7，标注 +3 |
 | [2026-12-18 每日候选（PR #27）核验](batches/2026-12-18/README.md) | [每日候选队列增量 2 域](daily-candidates.jsonl) | [2 条队列记录](batches/2026-12-18/directory-review.jsonl) | 站点主表 +1，别名 +1，报价 +136 条 |

@@ -1,6 +1,6 @@
 # gpt-6-sol
 
-> 2006 站提供 · 正常价 924 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（655 站公开充值价） · 推算，未对账
+> 2008 站提供 · 正常价 925 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（655 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -112,12 +112,12 @@
 | 43 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6-sol |
 | 44 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6-sol |
 | 45 | `ai.blue1.top` | $0.14 / $0.7 | Plus 优惠组（不能用就切） | 0.07 | gpt-6-sol |
-| 46 | `ovo1.vip` | $0.14 / $0.7 | Codex Plus | 0.07 | gpt-6-sol |
-| 47 | `www.shitapi.cn` | $0.14 / $0.7 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6-sol |
-| 48 | `fugui.im` | $0.15 / $0.75 | 【无名】ChatGPT-Pro-科研小组 | 0.075 | gpt-6-sol |
-| 49 | `api.www-cx-api.cn.mt` | $0.16 / $0.8 | GPT-plus 0.08 | 0.08 | gpt-6-sol |
-| 50 | `gptzzz.ai` | $0.16 / $0.8 | 混合号池pro兜底 | 0.08 | gpt-6-sol |
+| 46 | `codecc.cc` | $0.14 / $0.7 | GPT万亿补贴 | 0.07 | gpt-6-sol |
+| 47 | `ovo1.vip` | $0.14 / $0.7 | Codex Plus | 0.07 | gpt-6-sol |
+| 48 | `www.shitapi.cn` | $0.14 / $0.7 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6-sol |
+| 49 | `fugui.im` | $0.15 / $0.75 | 【无名】ChatGPT-Pro-科研小组 | 0.075 | gpt-6-sol |
+| 50 | `api.www-cx-api.cn.mt` | $0.16 / $0.8 | GPT-plus 0.08 | 0.08 | gpt-6-sol |
 
-> 另有 219 站未列出。
+> 另有 220 站未列出。
 
-> 1082 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 1083 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

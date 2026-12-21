@@ -1,6 +1,6 @@
 # gpt-image-2.5-sunburst-adobe
 
-> 23 站提供 · 正常价 17 站 · 名义中位价 **$0.16**/次 · 实付中位价 **¥0.17**/次（14 站公开充值价） · 推算，未对账
+> 24 站提供 · 正常价 17 站 · 名义中位价 **$0.16**/次 · 实付中位价 **¥0.17**/次（14 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,4 +33,4 @@
 | 2 | `llm-coding.space` | $0.15 | image综合分组 | 1 | gpt-image-2.5-sunburst-adobe |
 | 3 | `vip.zen-ai.top` | $1 | 逆向 | 10 | gpt-image-2.5-sunburst-adobe |
 
-> 6 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 7 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

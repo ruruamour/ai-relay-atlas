@@ -1,6 +1,6 @@
 # grok
 
-> 89 站提供 · 正常价 58 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（32 站公开充值价） · 推算，未对账
+> 90 站提供 · 正常价 59 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（32 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -66,12 +66,13 @@
 | 17 | `llmp.cc` | $0.4 / $1.2 | SuperGrok 0.2倍率 | 0.2 | grok |
 | 18 | `ovo1.vip` | $0.4 / $1.2 | Grok Heavy+ | 0.2 | grok-latest |
 | 19 | `xmarch.xyz` | $0.44 / $1.32 | GROK heavy | 0.22 | grok-latest |
-| 20 | `choohub.net` | $0.5 / $1.5 | Grok | 0.25 | grok-latest |
-| 21 | `api.gohok.top` | $0.6 / $1.8 | grok | 0.3 | grok |
-| 22 | `fugui.im` | $0.6 / $1.8 | 【魔神】Grok-反重力满血版 | 0.3 | grok-latest |
-| 23 | `holydreamshome.com` | $2 / $6 | Grok （4.7 / 4.6） | 1 | grok |
-| 24 | `nodeai.click` | $2 / $6 | grok | 1 | grok-latest |
-| 25 | `subkkai.com` | $2.334 / $7.002 | grok-heavy-0.35 | 1.167 | grok-latest |
-| 26 | `big-model.smart-agi.com` | $4 / $12 | Gork Heavy 年费账号【稳定】 | 2 | grok-latest |
+| 20 | `codecc.cc` | $0.48 / $1.44 | Grok | 0.24 | grok-latest |
+| 21 | `choohub.net` | $0.5 / $1.5 | Grok | 0.25 | grok-latest |
+| 22 | `api.gohok.top` | $0.6 / $1.8 | grok | 0.3 | grok |
+| 23 | `fugui.im` | $0.6 / $1.8 | 【魔神】Grok-反重力满血版 | 0.3 | grok-latest |
+| 24 | `holydreamshome.com` | $2 / $6 | Grok （4.7 / 4.6） | 1 | grok |
+| 25 | `nodeai.click` | $2 / $6 | grok | 1 | grok-latest |
+| 26 | `subkkai.com` | $2.334 / $7.002 | grok-heavy-0.35 | 1.167 | grok-latest |
+| 27 | `big-model.smart-agi.com` | $4 / $12 | Gork Heavy 年费账号【稳定】 | 2 | grok-latest |
 
 > 31 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

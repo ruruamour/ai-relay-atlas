@@ -1,6 +1,6 @@
 # gpt-image-2.5-sunburst
 
-> 1419 站提供 · 正常价 792 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（627 站公开充值价） · 推算，未对账
+> 1420 站提供 · 正常价 793 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（628 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -15,53 +15,53 @@
 | 3 | `zahirl.xyz` | ¥0.0056 | $0.0056 | 1 | image2 | gpt-image-2.5-sunburst |
 | 4 | `www.packyapi.com` | ¥0.00588 | $0.00588 | 1 | image | gpt-image-2.5-sunburst |
 | 5 | `momoapi.xin` | ¥0.007 | $0.007 | 1 | img | gpt-image-2.5-sunburst |
-| 6 | `api.liangrekui.com` | ¥0.009 | $0.009 | 1 | Z 生图-gpt-web逆向-超分 | gpt-image-2.5-sunburst |
-| 7 | `img.yunfei.best` | ¥0.009 | $0.009 | 1 | image2 1k | gpt-image-2.5-sunburst |
-| 8 | `555codex.xyz` | ¥0.01 | $0.01 | 1 | 生图 | gpt-image-2.5-sunburst |
-| 9 | `ai.490079.xyz` | ¥0.01 | $0.01 | 1 | codex | gpt-image-2.5-sunburst |
-| 10 | `ai.zhongygod.com` | ¥0.01 | $0.01 | 1 | GPT-Image-1K | gpt-image-2.5-sunburst |
-| 11 | `ai.zyyun.xyz` | ¥0.01 | $0.01 | 1 | GPT-Image-1K | gpt-image-2.5-sunburst |
-| 12 | `ainzy.net` | ¥0.01 | $0.01 | 1 | image | gpt-image-2.5-sunburst |
-| 13 | `api.klong.lat` | ¥0.01 | $0.01 | 1 | gpt-image | gpt-image-2.5-sunburst |
-| 14 | `api.novaeworld.top` | ¥0.01 | $0.01 | 1 | 1-图片视频 | gpt-image-2.5-sunburst |
-| 15 | `api.tokenfreeperday.com` | ¥0.01 | $0.01 | 1 | ALL | gpt-image-2.5-sunburst |
-| 16 | `direct-api.cangyuansuanli.cn` | ¥0.01 | $0.01 | 1 | IMAGE | gpt-image-2.5-sunburst |
-| 17 | `openkun.xyz` | ¥0.01 | $0.01 | 1 | Image生图 | gpt-image-2.5-sunburst |
-| 18 | `sparkcode.top` | ¥0.01 | $0.01 | 1 | 【稳定】GPT【满血模型】 | gpt-image-2.5-sunburst |
-| 19 | `video.liangrekui.com` | ¥0.01 | $0.01 | 1 | gpt-image-2 | gpt-image-2.5-sunburst |
-| 20 | `zhangyuapi.com` | ¥0.01 | $0.01 | 1 | default | gpt-image-2.5-sunburst |
-| 21 | `api.rinko.ai` | ¥0.012 | $0.012 | 1 | GPTIMAGE超低价1K | gpt-image-2.5-sunburst |
-| 22 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2.5-sunburst |
-| 23 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | iamge-1k-限定-不超分 | gpt-image-2.5-sunburst |
-| 24 | `new.97api.com` | ¥0.012 | $0.012 | 1 | defalut | gpt-image-2.5-sunburst |
-| 25 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5-sunburst |
-| 26 | `meinianda.top` | ¥0.0125 | $0.0125 | 1 | image2超分 | gpt-image-2.5-sunburst |
-| 27 | `www.kamiapi.top` | ¥0.013 | $0.013 | 1 | GPT Standard 标准号池 | gpt-image-2.5-sunburst |
-| 28 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2.5-sunburst-1k |
-| 29 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2.5-sunburst |
-| 30 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5-sunburst |
-| 31 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2.5-sunburst |
-| 32 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5-sunburst |
-| 33 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5-sunburst |
-| 34 | `api.thqllm.com` | ¥0.0182 | $0.0182 | 1 | 图片模型 | gpt-image-2.5-sunburst-1k |
-| 35 | `aceoai.com` | ¥0.019 | $0.019 | 1 | gpt-img专用 | gpt-image-2.5-sunburst |
-| 36 | `api.celestiai.dev` | ¥0.01908 | $0.018 | 1.06 | image画图 | gpt-image-2.5-sunburst |
-| 37 | `reverix.ai` | ¥0.0192 | $0.0192 | 1 | default | gpt-image-2.5-sunburst |
-| 38 | `ai.m-hao.com` | ¥0.02 | $0.02 | 1 | 生成图片 | gpt-image-2.5-sunburst |
-| 39 | `aizzz.shop` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
-| 40 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5-sunburst |
-| 41 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5-sunburst |
-| 42 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 0.无限画布专用 | gpt-image-2.5-sunburst |
-| 43 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5-sunburst |
-| 44 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
-| 45 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5-sunburst |
-| 46 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-sunburst |
-| 47 | `api.xctokens.com` | ¥0.02 | $0.02 | 1 | 低价生图【稳定快速】 | gpt-image-2.5-sunburst-1k |
-| 48 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
-| 49 | `api.zoowyoo.dpdns.org` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-sunburst |
-| 50 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | gpt生图 | gpt-image-2.5-sunburst |
+| 6 | `imixai.xyz` | ¥0.0072 | $0.0072 | 1 | image2 | gpt-image-2.5-sunburst |
+| 7 | `api.liangrekui.com` | ¥0.009 | $0.009 | 1 | Z 生图-gpt-web逆向-超分 | gpt-image-2.5-sunburst |
+| 8 | `img.yunfei.best` | ¥0.009 | $0.009 | 1 | image2 1k | gpt-image-2.5-sunburst |
+| 9 | `555codex.xyz` | ¥0.01 | $0.01 | 1 | 生图 | gpt-image-2.5-sunburst |
+| 10 | `ai.490079.xyz` | ¥0.01 | $0.01 | 1 | codex | gpt-image-2.5-sunburst |
+| 11 | `ai.zhongygod.com` | ¥0.01 | $0.01 | 1 | GPT-Image-1K | gpt-image-2.5-sunburst |
+| 12 | `ai.zyyun.xyz` | ¥0.01 | $0.01 | 1 | GPT-Image-1K | gpt-image-2.5-sunburst |
+| 13 | `ainzy.net` | ¥0.01 | $0.01 | 1 | image | gpt-image-2.5-sunburst |
+| 14 | `api.klong.lat` | ¥0.01 | $0.01 | 1 | gpt-image | gpt-image-2.5-sunburst |
+| 15 | `api.novaeworld.top` | ¥0.01 | $0.01 | 1 | 1-图片视频 | gpt-image-2.5-sunburst |
+| 16 | `api.tokenfreeperday.com` | ¥0.01 | $0.01 | 1 | ALL | gpt-image-2.5-sunburst |
+| 17 | `direct-api.cangyuansuanli.cn` | ¥0.01 | $0.01 | 1 | IMAGE | gpt-image-2.5-sunburst |
+| 18 | `openkun.xyz` | ¥0.01 | $0.01 | 1 | Image生图 | gpt-image-2.5-sunburst |
+| 19 | `sparkcode.top` | ¥0.01 | $0.01 | 1 | 【稳定】GPT【满血模型】 | gpt-image-2.5-sunburst |
+| 20 | `video.liangrekui.com` | ¥0.01 | $0.01 | 1 | gpt-image-2 | gpt-image-2.5-sunburst |
+| 21 | `zhangyuapi.com` | ¥0.01 | $0.01 | 1 | default | gpt-image-2.5-sunburst |
+| 22 | `api.rinko.ai` | ¥0.012 | $0.012 | 1 | GPTIMAGE超低价1K | gpt-image-2.5-sunburst |
+| 23 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2.5-sunburst |
+| 24 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | iamge-1k-限定-不超分 | gpt-image-2.5-sunburst |
+| 25 | `new.97api.com` | ¥0.012 | $0.012 | 1 | defalut | gpt-image-2.5-sunburst |
+| 26 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5-sunburst |
+| 27 | `meinianda.top` | ¥0.0125 | $0.0125 | 1 | image2超分 | gpt-image-2.5-sunburst |
+| 28 | `www.kamiapi.top` | ¥0.013 | $0.013 | 1 | GPT Standard 标准号池 | gpt-image-2.5-sunburst |
+| 29 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2.5-sunburst-1k |
+| 30 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2.5-sunburst |
+| 31 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5-sunburst |
+| 32 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2.5-sunburst |
+| 33 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5-sunburst |
+| 34 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5-sunburst |
+| 35 | `api.thqllm.com` | ¥0.0182 | $0.0182 | 1 | 图片模型 | gpt-image-2.5-sunburst-1k |
+| 36 | `aceoai.com` | ¥0.019 | $0.019 | 1 | gpt-img专用 | gpt-image-2.5-sunburst |
+| 37 | `api.celestiai.dev` | ¥0.01908 | $0.018 | 1.06 | image画图 | gpt-image-2.5-sunburst |
+| 38 | `reverix.ai` | ¥0.0192 | $0.0192 | 1 | default | gpt-image-2.5-sunburst |
+| 39 | `ai.m-hao.com` | ¥0.02 | $0.02 | 1 | 生成图片 | gpt-image-2.5-sunburst |
+| 40 | `aizzz.shop` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
+| 41 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5-sunburst |
+| 42 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5-sunburst |
+| 43 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 0.无限画布专用 | gpt-image-2.5-sunburst |
+| 44 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5-sunburst |
+| 45 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
+| 46 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5-sunburst |
+| 47 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-sunburst |
+| 48 | `api.xctokens.com` | ¥0.02 | $0.02 | 1 | 低价生图【稳定快速】 | gpt-image-2.5-sunburst-1k |
+| 49 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-sunburst |
+| 50 | `api.zoowyoo.dpdns.org` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-sunburst |
 
-> 另有 577 站未列出。
+> 另有 578 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

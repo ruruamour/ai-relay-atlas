@@ -1,6 +1,6 @@
 # gpt-image-2.6-flare
 
-> 902 站提供 · 正常价 242 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（191 站公开充值价） · 推算，未对账
+> 904 站提供 · 正常价 243 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.8**/1M 输入（191 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -102,22 +102,22 @@
 | 33 | `api.wuhen-ai.com` | $5 / $10 | 生图专线（仅支持生图gpt-image-系列模型）请在外部调用，生图中心不支持 | 1 | gpt-image-2.6-flare |
 | 34 | `api.zxcbug.com` | $5 / - | image生图 | 1 | gpt-image-2.6-flare |
 | 35 | `cc2.cx` | $5 / - | 文生图 | 1 | gpt-image-2.6-flare |
-| 36 | `codexpert.top` | $5 / - | GPT-生图专用 | 1 | gpt-image-2.6-flare |
-| 37 | `cuicuimianhua.top` | $5 / - | 生图 | 1 | gpt-image-2.6-flare |
-| 38 | `dmit.yyrouter.cc` | $5 / - | OpenAI-生图分组（必须使用生图端点） | 1 | gpt-image-2.6-flare |
-| 39 | `expapi.echoflowai.cc` | $5 / - | OpenAI-稳定推荐（低波动·优先保障） | 1 | gpt-image-2.6-flare |
-| 40 | `huanyuf.top` | $5 / - | [黑科技生图-gpt] | 1 | gpt-image-2.6-flare |
-| 41 | `nodeai.click` | $5 / - | image2-超算4k | 1 | gpt-image-2.6-flare |
-| 42 | `subkkai.com` | $5 / - | 生图专用 | 1 | gpt-image-2.6-flare |
-| 43 | `uuapi.io` | $5 / $0 | GPT生图 -Adobe渠道 | 1 | gpt-image-2.6-flare |
-| 44 | `www.xmapi.cc` | $5 / $0 | GPT-Image2 | 1 | gpt-image-2.6-flare |
-| 45 | `hanhegufei.online` | $10 / $0 | GPT生图 | 2 | gpt-image-2.6-flare |
-| 46 | `pigcode.ai` | $10 / $60 | 官渠 \| Azure GPT (AZ) | 2 | gpt-image-2.6-flare |
-| 47 | `ciyuan.fast` | $12.5 / - | GPT-生图专用 | 2.5 | gpt-image-2.6-flare |
-| 48 | `vip.zen-ai.top` | $15 / $90 | codex | 3 | gpt-image-2.6-flare |
-| 49 | `relaybases.com` | $16.6667 / $100 | image-cheap | 0.666667 | gpt-image-2.6-flare |
-| 50 | `wish.sillydream.top` | $1000 / $6000 | default (官转) | 1 | 「YS」gpt-image-2.6-flare-official |
+| 36 | `codecc.cc` | $5 / - | GPT生图 (官转) | 1 | gpt-image-2.6-flare-official |
+| 37 | `codexpert.top` | $5 / - | GPT-生图专用 | 1 | gpt-image-2.6-flare |
+| 38 | `cuicuimianhua.top` | $5 / - | 生图 | 1 | gpt-image-2.6-flare |
+| 39 | `dmit.yyrouter.cc` | $5 / - | OpenAI-生图分组（必须使用生图端点） | 1 | gpt-image-2.6-flare |
+| 40 | `expapi.echoflowai.cc` | $5 / - | OpenAI-稳定推荐（低波动·优先保障） | 1 | gpt-image-2.6-flare |
+| 41 | `huanyuf.top` | $5 / - | [黑科技生图-gpt] | 1 | gpt-image-2.6-flare |
+| 42 | `nodeai.click` | $5 / - | image2-超算4k | 1 | gpt-image-2.6-flare |
+| 43 | `subkkai.com` | $5 / - | 生图专用 | 1 | gpt-image-2.6-flare |
+| 44 | `uuapi.io` | $5 / $0 | GPT生图 -Adobe渠道 | 1 | gpt-image-2.6-flare |
+| 45 | `www.xmapi.cc` | $5 / $0 | GPT-Image2 | 1 | gpt-image-2.6-flare |
+| 46 | `hanhegufei.online` | $10 / $0 | GPT生图 | 2 | gpt-image-2.6-flare |
+| 47 | `pigcode.ai` | $10 / $60 | 官渠 \| Azure GPT (AZ) | 2 | gpt-image-2.6-flare |
+| 48 | `ciyuan.fast` | $12.5 / - | GPT-生图专用 | 2.5 | gpt-image-2.6-flare |
+| 49 | `vip.zen-ai.top` | $15 / $90 | codex | 3 | gpt-image-2.6-flare |
+| 50 | `relaybases.com` | $16.6667 / $100 | image-cheap | 0.666667 | gpt-image-2.6-flare |
 
-> 另有 1 站未列出。
+> 另有 2 站未列出。
 
-> 660 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 661 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

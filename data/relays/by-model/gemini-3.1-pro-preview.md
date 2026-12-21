@@ -1,6 +1,6 @@
 # gemini-3.1-pro-preview
 
-> 1080 站提供 · 正常价 770 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（597 站公开充值价） · 推算，未对账
+> 1082 站提供 · 正常价 772 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（598 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -61,7 +61,7 @@
 | 49 | `kitty.cloudpass.space` | ¥0.714 | $0.7 / $4.2 | 1.02 | Gemini | gemini-3.1-pro-preview-low |
 | 50 | `nexa.buycodekey.com` | ¥0.72 | $0.72 / $4.32 | 1 | gemini | gemini-3.1-pro-preview |
 
-> 另有 547 站未列出。
+> 另有 548 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -118,6 +118,6 @@
 | 49 | `api.aicatstudios.com` | $0.8 / $4.8 | gemini分组（无审核） | 0.4 | gemini-3.1-pro-preview |
 | 50 | `api.aliuapi.top` | $0.8 / $4.8 | NL - Gemini - 反代无缓 | 0.4 | gemini-3.1-pro-preview |
 
-> 另有 123 站未列出。
+> 另有 124 站未列出。
 
 > 310 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

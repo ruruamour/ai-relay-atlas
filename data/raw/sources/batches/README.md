@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-21 每日候选（PR #32）逐站核验](2026-12-21/README.md) — 合并并核验 PR #32 新增的 2 个每日候选域名（`codecc.cc`、`imixai.xyz`）：新增 2 站（`codecc.cc` 采入 63 条报价，`imixai.xyz` 采入 97 条报价）；主表 +2，报价 +160 条。另确认 Issue #31 暂无提交方新回复，维持 `hold`。
 - [2026-12-20 每日候选（PR #30）与社区 Issue #31 核验](2026-12-20/README.md) — 合并 PR #30（`niceai.dev` 重复线索，已在 `2026-12-16` 收录，待核验新域 0）；核验 Issue #31 发卡店铺线索 `wzyp.cn/shop/qyqy`，因前端页受阿里云 ESA `http_bot_simple` 拦截（403）且缺少受支持原始店铺来源与逐项商品明细，记 `hold` 待补充公开依据；主表 +0，报价 +0，候选索引 +1。
 - [2026-12-19 每日候选（PR #29）与补充核验](2026-12-19/README.md) — 核验 PR #29 每日候选 3 域（主表 +3，报价 +229），并补充核验 8 域（`a6api.cc` 迁址并标注 `聚合站`/`掺水`、`aittbb.com` 标注 `聚合站`、`api.x6m6x.com`/`new.x5m5x.com` 迁址拆分、新增 `api.bujiabanai.cc`/`api.aijws.com`/`api.zcapi.xyz`/`router.yy2img.ai`）；当日累计主表 +9，别名 +6，报价 +441 条，标注 +3。
 - [2026-12-18 每日候选（PR #27）逐站核验](2026-12-18/README.md) — 核验 PR #27 新增的 2 个每日候选域名（`8xh.pro`、`tokcoding.cc`）：归并 1 别名（`8xh.pro → ai.wfpromax.xyz`，刷新 73 条报价）、新增 1 站（`tokcoding.cc`，采入 63 条报价）；主表 +1，别名 +1，报价 +136 条。

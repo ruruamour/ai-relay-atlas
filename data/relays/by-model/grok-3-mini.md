@@ -1,6 +1,6 @@
 # grok-3-mini
 
-> 171 站提供 · 正常价 91 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥1.224**/1M 输入（71 站公开充值价） · 推算，未对账
+> 172 站提供 · 正常价 92 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥1.224**/1M 输入（71 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -79,13 +79,14 @@
 | 10 | `llmp.cc` | $0.06 / $0.1 | SuperGrok 0.2倍率 | 0.2 | grok-3-mini |
 | 11 | `sub.pikaqiu.shop` | $0.06 / $0.1 | grok订阅 | 0.2 | grok-3-mini |
 | 12 | `sub2api.luchikey.com` | $0.06 / $0.1 | SuperGrok Heavy | 0.2 | grok-3-mini |
-| 13 | `api.gohok.top` | $0.09 / $0.15 | grok | 0.3 | grok-3-mini |
-| 14 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-3-mini |
-| 15 | `ai.nodeseek.in` | $0.3 / $0.5 | default | 1 | grok-3-mini |
-| 16 | `api.yescale.io` | $0.3 / $0.501 | normal | 1 | grok-3-mini |
-| 17 | `api.zhiyikeji.cn` | $0.3 / $0.501 | default | 1 | grok-3-mini |
-| 18 | `vip.zen-ai.top` | $1.8 / $2.9988 | grok-build | 3 | grok-3-mini |
-| 19 | `api.baosiai.com` | $3 / $5 | default | 10 | grok-3-mini |
-| 20 | `baosiapi.com` | $3 / $5 | grok | 10 | grok-3-mini |
+| 13 | `codecc.cc` | $0.072 / $0.12 | Grok | 0.24 | grok-3-mini |
+| 14 | `api.gohok.top` | $0.09 / $0.15 | grok | 0.3 | grok-3-mini |
+| 15 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-3-mini |
+| 16 | `ai.nodeseek.in` | $0.3 / $0.5 | default | 1 | grok-3-mini |
+| 17 | `api.yescale.io` | $0.3 / $0.501 | normal | 1 | grok-3-mini |
+| 18 | `api.zhiyikeji.cn` | $0.3 / $0.501 | default | 1 | grok-3-mini |
+| 19 | `vip.zen-ai.top` | $1.8 / $2.9988 | grok-build | 3 | grok-3-mini |
+| 20 | `api.baosiai.com` | $3 / $5 | default | 10 | grok-3-mini |
+| 21 | `baosiapi.com` | $3 / $5 | grok | 10 | grok-3-mini |
 
 > 80 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

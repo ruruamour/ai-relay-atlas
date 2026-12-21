@@ -1,6 +1,6 @@
 # gpt-image-2.6-sunburst
 
-> 908 站提供 · 正常价 240 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.21**/1M 输入（190 站公开充值价） · 推算，未对账
+> 910 站提供 · 正常价 241 站 · 名义中位价 **$5**/1M 输入 · 实付中位价 **¥23.21**/1M 输入（190 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -100,22 +100,24 @@
 | 31 | `api.wuhen-ai.com` | $5 / $10 | 生图专线（仅支持生图gpt-image-系列模型）请在外部调用，生图中心不支持 | 1 | gpt-image-2.6-sunburst |
 | 32 | `api.zxcbug.com` | $5 / - | image生图 | 1 | gpt-image-2.6-sunburst |
 | 33 | `cc2.cx` | $5 / - | 文生图 | 1 | gpt-image-2.6-sunburst |
-| 34 | `codexpert.top` | $5 / - | GPT-生图专用 | 1 | gpt-image-2.6-sunburst |
-| 35 | `cuicuimianhua.top` | $5 / - | 生图 | 1 | gpt-image-2.6-sunburst |
-| 36 | `dmit.yyrouter.cc` | $5 / - | OpenAI-生图分组（必须使用生图端点） | 1 | gpt-image-2.6-sunburst |
-| 37 | `expapi.echoflowai.cc` | $5 / - | OpenAI-稳定推荐（低波动·优先保障） | 1 | gpt-image-2.6-sunburst |
-| 38 | `huanyuf.top` | $5 / - | [黑科技生图-gpt] | 1 | gpt-image-2.6-sunburst |
-| 39 | `nodeai.click` | $5 / - | image2-超算4k | 1 | gpt-image-2.6-sunburst |
-| 40 | `subkkai.com` | $5 / - | 生图专用 | 1 | gpt-image-2.6-sunburst |
-| 41 | `uuapi.io` | $5 / $0 | GPT生图 -Adobe渠道 | 1 | gpt-image-2.6-sunburst |
-| 42 | `www.xmapi.cc` | $5 / $0 | GPT-Image2 | 1 | gpt-image-2.6-sunburst |
-| 43 | `hanhegufei.online` | $10 / $0 | GPT生图 | 2 | gpt-image-2.6-sunburst |
-| 44 | `pigcode.ai` | $10 / $60 | 官渠 \| Azure GPT (AZ) | 2 | gpt-image-2.6-sunburst |
-| 45 | `ciyuan.fast` | $12.5 / - | GPT-生图专用 | 2.5 | gpt-image-2.6-sunburst |
-| 46 | `fanapi.cbbmax.com` | $13.5 / $27 | Z 生图-gpt-web逆向-超分 | 0.18 | gpt-image-2.6-sunburst |
-| 47 | `vip.zen-ai.top` | $15 / $90 | codex | 3 | gpt-image-2.6-sunburst |
-| 48 | `relaybases.com` | $16.6667 / $100 | image-cheap | 0.666667 | gpt-image-2.6-sunburst |
-| 49 | `wish.sillydream.top` | $1000 / $6000 | 绘图 (官转) | 1 | 「YS」gpt-image-2.6-sunburst-official |
-| 50 | `windhub.online` | $4000 / $24000 | Fenghe 桌面统一路由 (官转) | 1 | gpt-image-2.6-sunburst-official |
+| 34 | `codecc.cc` | $5 / - | GPT生图 (官转) | 1 | gpt-image-2.6-sunburst-official |
+| 35 | `codexpert.top` | $5 / - | GPT-生图专用 | 1 | gpt-image-2.6-sunburst |
+| 36 | `cuicuimianhua.top` | $5 / - | 生图 | 1 | gpt-image-2.6-sunburst |
+| 37 | `dmit.yyrouter.cc` | $5 / - | OpenAI-生图分组（必须使用生图端点） | 1 | gpt-image-2.6-sunburst |
+| 38 | `expapi.echoflowai.cc` | $5 / - | OpenAI-稳定推荐（低波动·优先保障） | 1 | gpt-image-2.6-sunburst |
+| 39 | `huanyuf.top` | $5 / - | [黑科技生图-gpt] | 1 | gpt-image-2.6-sunburst |
+| 40 | `nodeai.click` | $5 / - | image2-超算4k | 1 | gpt-image-2.6-sunburst |
+| 41 | `subkkai.com` | $5 / - | 生图专用 | 1 | gpt-image-2.6-sunburst |
+| 42 | `uuapi.io` | $5 / $0 | GPT生图 -Adobe渠道 | 1 | gpt-image-2.6-sunburst |
+| 43 | `www.xmapi.cc` | $5 / $0 | GPT-Image2 | 1 | gpt-image-2.6-sunburst |
+| 44 | `hanhegufei.online` | $10 / $0 | GPT生图 | 2 | gpt-image-2.6-sunburst |
+| 45 | `pigcode.ai` | $10 / $60 | 官渠 \| Azure GPT (AZ) | 2 | gpt-image-2.6-sunburst |
+| 46 | `ciyuan.fast` | $12.5 / - | GPT-生图专用 | 2.5 | gpt-image-2.6-sunburst |
+| 47 | `fanapi.cbbmax.com` | $13.5 / $27 | Z 生图-gpt-web逆向-超分 | 0.18 | gpt-image-2.6-sunburst |
+| 48 | `vip.zen-ai.top` | $15 / $90 | codex | 3 | gpt-image-2.6-sunburst |
+| 49 | `relaybases.com` | $16.6667 / $100 | image-cheap | 0.666667 | gpt-image-2.6-sunburst |
+| 50 | `wish.sillydream.top` | $1000 / $6000 | 绘图 (官转) | 1 | 「YS」gpt-image-2.6-sunburst-official |
 
-> 668 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 另有 1 站未列出。
+
+> 669 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

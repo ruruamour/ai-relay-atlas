@@ -1,6 +1,6 @@
 # gpt-6
 
-> 265 站提供 · 正常价 92 站 · 名义中位价 **$1.55**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（22 站公开充值价） · 推算，未对账
+> 266 站提供 · 正常价 93 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,9 +29,10 @@
 | 17 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
 | 18 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
 | 19 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
-| 20 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
-| 21 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
-| 22 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
+| 20 | `imixai.xyz` | ¥48 | $48 / $240 | 1 | GPT官key | gpt-6 |
+| 21 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
+| 22 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
+| 23 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
