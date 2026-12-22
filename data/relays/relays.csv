@@ -1216,7 +1216,7 @@ api.linkcloud.sh,,Linkcloud,Sub2API,0.7.2,,veridrop,,0,,1,,200,2938,2026-11-19,,
 api.linkcode.site,linkcode.site,LinkCode,Sub2API,0.2.23,,veridrop,,58,openai/claude/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,3,,200,2013,2026-11-19,,,,
 api.linkfree.cc,,LinkFree,Sub2API,0.2.23,,veridrop,,0,,1,,200,6912,2026-11-19,,,,
 api.linkstart.online,,Link Start,New-API/One-API,v1.0.0-rc.21,1,veridrop,,0,,0,,200,6748,2026-11-19,,,,
-api.linktoagi.com,,LinkAGI,New-API,v1.0.0-rc.21-registration-20261216,1,github-list,,47,openai/claude/gemini/grok/deepseek,0,,200,282,2026-12-16,,2026-12-16 复核 Issue #24：重新采集公开 /api/status（v1.0.0-rc.21-registration-20261216，quota_display_type=CNY，price=1）与 /api/pricing（47 模型，含 gpt-6.3-astra 等按 CNY 1:1 名义额度展示的模型；当前扫描器按首档固定倍率入表，37.5 占位项由去重流程标为 default）,0,Y
+api.linktoagi.com,,LinkAGI,New-API,v1.0.0-rc.21-qq-signup-20261221,1,github-list,,46,openai/claude/gemini/grok/deepseek/other,0,,200,984,2026-12-22,,2026-12-22 复核 Issue #33：重新采集公开 /api/status（v1.0.0-rc.21-qq-signup-20261221，quota_display_type=CNY，price=1）与 /api/pricing（46 有效模型，Codex | Sale号池 0.08→0.10、Codex | Plus号池 0.15→0.16 等；当前扫描器按首档固定倍率入表，37.5 占位项由去重流程标为 default）,0,Y
 api.littlecold.cn,esa.littlecold.cn,LittleApi,New-API,v1.0.0-rc.50,1,veridrop,,31,openai/claude/deepseek/qwen/glm/kimi/doubao/other,2,,403,821,2026-11-19,,,,
 api.liudh.fun,,XiaoLiu API,New-API/One-API,,1.0068,veridrop,,0,,1,,200,5362,2026-11-19,,,,
 api.liusq.icu,,liusq API,Sub2API,v0.2.23-custom-20261118-r72,,veridrop,,0,,0,,200,4620,2026-11-19,,,,
@@ -2871,6 +2871,7 @@ image.zishucode.com,,zishu studio,New-API,v1.0.0-rc.40-zishu-admin.20261018.3,1,
 img.codexapis.com,,,New-API,v1.0.0-rc.49-alpenglow,7.3,scan,,1,openai,0,,200,6114,2026-11-19,,,,
 img.relaypool.cam,,星桥链 · StarBridge,Sub2API,0.2.21.2-imgstudio,,scan,,0,,0,,200,6939,2026-11-19,,,,
 img.yunfei.best,,不吃坤肉,New-API,v1.0.0-rc.46,1,scan,,71,openai/claude/gemini/grok/deepseek/media/other,0,,200,964,2026-11-19,,,,
+imiss.site,,iMiss,New-API/One-API,imiss-20261216-client-gone-billing,1,directory,,0,,0,,200,332,2026-12-22,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 New-API /api/status（imiss-20261216-client-gone-billing，server_address=https://imiss.site，price=1）确认主域为 imiss.site；公开 /api/pricing 含 106 模型（88 项采用 billing_expr 且 model_ratio 占位 37.5），为避免写入失真报价，本次未采集报价,0,Y
 imixai.xyz,,MixAI,New-API,pi-threads-20261220,1,directory,,97,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/media,0,,200,290,2026-12-21,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 New-API /api/status（pi-threads-20261220，server_address=https://imixai.xyz，cny_per_credit=1）及 /api/pricing（18 组 97 个模型）确认规范主域为 imixai.xyz，已采集报价,0,Y
 impact-relay.com,api.impact-relay.com,Impact Relay,New-API,impact-relay,6.6997,directory,,49,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/hunyuan/other,0,,200,2258,2026-12-14,,API中转站；官网、/docs（声明 OpenAI/Anthropic/Gemini/xAI 接口主机为 https://api.impact-relay.com）、api.impact-relay.com（首页跳转主域，/v1/models 返回 200）与公开 /api/status（server_address=https://api.impact-relay.com，usd_exchange_rate=6.6997）确认主域为 impact-relay.com、调用主机为 api.impact-relay.com；公开 /api/pricing（49 模型，无 tiered_expr 与 37.5 占位），已采集报价,0,Y
 import.deepwl.net,kk2.deepwl.net,多元探索,New-API,v0.12.6,1,veridrop,,105,openai/claude/gemini/grok/doubao/media/other,2,,200,2328,2026-11-19,,,,
@@ -3313,6 +3314,7 @@ mynexusapi.online,,Nexus API,New-API,v1.0.0-rc.44,1,veridrop,,19,openai/claude/g
 myopenai.cc,,MyOpenAI,New-API/One-API,v1.0.0-rc.49,1,directory,,0,,0,,200,1023,2026-11-19,,,,
 mysandbox.vip,,mysandbox.vip,Sub2API,0.2.22,,veridrop,,0,,1,,200,1668,2026-11-19,,,,
 mysubapi.com,www.mysubapi.com,Mysub API,New-API,v1.0.0-rc.10,1,veridrop,,13,openai/grok,1,,502,7862,2026-11-19,,,,
+mytk.lol,,MyToken API,New-API/One-API,,1,directory,,0,,0,,200,342,2026-12-22,,API中转站；官网、/docs/、/pricing、/v1/models（401）与公开 New-API /api/status（server_address=https://mytk.lol，custom_currency_symbol=¥，price=1）确认主域为 mytk.lol；公开 /api/pricing 含 80 模型（全量 model_ratio 占位 37.5 / 按次 model_price=0，实际单价位于 billing_display），为避免写入失真报价，本次未采集报价,0,Y
 mytok.vip,,Mytok,New-API,-n v1.0.4.1,7.3,veridrop,,60,openai/claude/gemini/deepseek/qwen/glm/kimi/doubao/other,1,,200,1268,2026-11-19,,,,
 mzeapi.top,direct.mzeapi.top,Mze - API,Sub2API,mimo-usage-20261112,,veridrop,,70,openai/claude/gemini/mimo/deepseek/qwen/glm/kimi/doubao/minimax,2,,200,1771,2026-11-19,,,,
 mzhcloud.com,conn.mzhcloud.com,LinsuAI,New-API,0.2.17,1,veridrop,,96,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan,3,B087,200,7817,2026-11-19,,,,

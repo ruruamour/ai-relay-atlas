@@ -10,8 +10,8 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `api.linktoagi.com` | ¥0.64 | $0.64 / $3.2 | 1 | Codex \| Sale号池 | gpt-6.3-astra |
-| 2 | `ai.wfpromax.xyz` | ¥0.8 | $0.8 / $4 | 1 | GPT-Plus-实惠 | gpt-6.3-astra |
+| 1 | `ai.wfpromax.xyz` | ¥0.8 | $0.8 / $4 | 1 | GPT-Plus-实惠 | gpt-6.3-astra |
+| 2 | `api.linktoagi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex \| Sale号池 | gpt-6.3-astra |
 | 3 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.3-astra |
 | 4 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
 | 5 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |

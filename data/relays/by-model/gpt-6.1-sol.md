@@ -48,18 +48,18 @@
 | 36 | `ai.sofurry.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | GPT 独立池+混合池 | gpt-6.1-sol |
 | 37 | `api-models.com` | ¥0.16 | $0.16 / $0.8 | 1 | Promo | gpt-6.1-sol |
 | 38 | `api.jail173.cc.cd` | ¥0.16 | $0.16 / $0.8 | 1 | 00 GPT(随时拉闸) | gpt-6.1-sol |
-| 39 | `api.linktoagi.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex \| Sale号池 | gpt-6.1-sol |
-| 40 | `api.lukyface.com` | ¥0.16 | $0.16 / $0.8 | 1 | plus-team混池 | gpt-6.1-sol |
-| 41 | `api.rtoc.cc` | ¥0.16 | $0.16 / $0.8 | 1 | 00 GPT(随时拉闸) | gpt-6.1-sol |
-| 42 | `api.shuaiapi.com` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.1-sol |
-| 43 | `api.tokenbits.net` | ¥0.16 | $0.16 / $0.8 | 1 | codex-plus | gpt-6.1-sol |
-| 44 | `cdn.hlool.top` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.1-sol |
-| 45 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.1-sol |
-| 46 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6.1-sol |
-| 47 | `direct-api.cangyuansuanli.cn` | ¥0.16 | $0.16 / $0.8 | 1 | LLM-GPT-plus | gpt-6.1-sol |
-| 48 | `gravityrouter.com` | ¥0.16 | $0.16 / $0.8 | 1 | GPT-优惠分组-01 | gpt-6.1-sol |
-| 49 | `llm-api.aigw2.cn` | ¥0.16 | $0.16 / $0.8 | 1 | GPT Plus | gpt-6.1-sol |
-| 50 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6.1-sol |
+| 39 | `api.lukyface.com` | ¥0.16 | $0.16 / $0.8 | 1 | plus-team混池 | gpt-6.1-sol |
+| 40 | `api.rtoc.cc` | ¥0.16 | $0.16 / $0.8 | 1 | 00 GPT(随时拉闸) | gpt-6.1-sol |
+| 41 | `api.shuaiapi.com` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.1-sol |
+| 42 | `api.tokenbits.net` | ¥0.16 | $0.16 / $0.8 | 1 | codex-plus | gpt-6.1-sol |
+| 43 | `cdn.hlool.top` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.1-sol |
+| 44 | `cortexlane.cloud` | ¥0.16 | $0.16 / $0.8 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.1-sol |
+| 45 | `deepkey.top` | ¥0.16 | $0.16 / $0.8 | 1 | codex-team | gpt-6.1-sol |
+| 46 | `direct-api.cangyuansuanli.cn` | ¥0.16 | $0.16 / $0.8 | 1 | LLM-GPT-plus | gpt-6.1-sol |
+| 47 | `gravityrouter.com` | ¥0.16 | $0.16 / $0.8 | 1 | GPT-优惠分组-01 | gpt-6.1-sol |
+| 48 | `llm-api.aigw2.cn` | ¥0.16 | $0.16 / $0.8 | 1 | GPT Plus | gpt-6.1-sol |
+| 49 | `newapi.prorisehub.com` | ¥0.16 | $0.16 / $0.8 | 1 | Codex-Plus-Pro 混池 | gpt-6.1-sol |
+| 50 | `oai.sb` | ¥0.16 | $0.16 / $0.8 | 1 | 【GPT】plus/team炸弹车混合分组 | gpt-6.1-sol |
 
 > 另有 583 站未列出。
 

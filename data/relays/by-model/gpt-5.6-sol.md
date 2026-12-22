@@ -51,15 +51,15 @@
 | 39 | `api.suanniao.shop` | ¥0.275 | $0.275 / $1.65 | 1 | Codex Plus 号池 | gpt-5.6-sol |
 | 40 | `faojzoo.cn` | ¥0.275 | $0.55 / $3.3 | 0.5 | GPT Pro退款流不降智 | gpt-5.6-sol |
 | 41 | `555codex.xyz` | ¥0.3 | $0.3 / $1.8 | 1 | default | gpt-5.6-sol |
-| 42 | `api.linktoagi.com` | ¥0.3 | $0.3 / $2.4 | 1 | Codex \| Sale号池 | gpt-5.6-sol |
-| 43 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
-| 44 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
-| 45 | `menghuan.si` | ¥0.3 | $0.3 / $1.8 | 1 | Codex 不降智 1 | gpt-5.6-sol |
-| 46 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
-| 47 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
-| 48 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
-| 49 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
-| 50 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
+| 42 | `api.relyx.cc` | ¥0.3 | $0.3 / $2.4 | 1 | Codex 混池 | gpt-5.6-sol |
+| 43 | `kapibala.asia` | ¥0.3 | $1 / $5 | 0.3 | GPT-混池 | gpt-5.6-sol |
+| 44 | `menghuan.si` | ¥0.3 | $0.3 / $1.8 | 1 | Codex 不降智 1 | gpt-5.6-sol |
+| 45 | `mirgo.top` | ¥0.3 | $0.3 / $1.8 | 1 | Codex-科研 | gpt-5.6-sol |
+| 46 | `orange-ai.online` | ¥0.3 | $0.3 / $1.8 | 1 | 🍊-GPT-Sale (0.06-0.1) | gpt-5.6-sol |
+| 47 | `vaelo.8t.chat` | ¥0.3 | $0.3 / $1.8 | 1 | openai-plus | gpt-5.6-sol |
+| 48 | `www.3amtoken.com` | ¥0.3 | $0.3 / $2.4 | 1 | GPT畅享 | gpt-5.6-sol |
+| 49 | `xixi.bjhuiqu.net` | ¥0.3 | $0.3 / $1.8 | 1 | site_34~091f9845573ce707 | gpt-5.6-sol |
+| 50 | `xixiapi.com` | ¥0.3 | $0.3 / $2.4 | 1 | gpt-plus号池 | gpt-5.6-sol |
 
 > 另有 1050 站未列出。
 

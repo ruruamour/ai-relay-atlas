@@ -55,11 +55,11 @@
 | 43 | `api.aisz.mom` | ¥0.132 | $0.132 / $0.792 | 1 | gpt-1 | gpt-5.6-terra |
 | 44 | `via.8t.chat` | ¥0.144 | $0.144 / $0.864 | 1 | openai-plus | gpt-5.6-terra |
 | 45 | `555codex.xyz` | ¥0.15 | $0.15 / $0.9 | 1 | default | gpt-5.6-terra |
-| 46 | `api.linktoagi.com` | ¥0.15 | $0.15 / $1.2 | 1 | Codex \| Sale号池 | gpt-5.6-terra |
-| 47 | `bearlab.ai` | ¥0.15 | $0.15 / $0.9 | 1 | 【Codex】混池分组 | gpt-5.6-terra |
-| 48 | `kapibala.asia` | ¥0.15 | $0.5 / $3 | 0.3 | GPT-混池 | gpt-5.6-terra |
-| 49 | `xlapis.com` | ¥0.15 | $0.15 / $1.2 | 1 | gpt-补偿 | gpt-5.6-terra |
-| 50 | `ai.sofurry.cloud` | ¥0.16 | $0.16 / $0.96 | 1 | GPT 独立池+混合池 | gpt-5.6-terra |
+| 46 | `bearlab.ai` | ¥0.15 | $0.15 / $0.9 | 1 | 【Codex】混池分组 | gpt-5.6-terra |
+| 47 | `kapibala.asia` | ¥0.15 | $0.5 / $3 | 0.3 | GPT-混池 | gpt-5.6-terra |
+| 48 | `xlapis.com` | ¥0.15 | $0.15 / $1.2 | 1 | gpt-补偿 | gpt-5.6-terra |
+| 49 | `ai.sofurry.cloud` | ¥0.16 | $0.16 / $0.96 | 1 | GPT 独立池+混合池 | gpt-5.6-terra |
+| 50 | `api-models.com` | ¥0.16 | $0.16 / $0.96 | 1 | Promo | gpt-5.6-terra |
 
 > 另有 992 站未列出。
 

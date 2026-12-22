@@ -4,7 +4,7 @@
 
 > ⚠️ 这是公开信息目录，不是推荐榜或购买入口。站点状态、模型目录和价格会变化；价格为推算值，未对账。
 
-当前主表有 **5242** 个去重中转站（首页 HTTP 200：4653），4341 个别名/镜像，275492 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
+当前主表有 **5244** 个去重中转站（首页 HTTP 200：4655），4341 个别名/镜像，275491 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
 
 <a id="top-100-sites"></a>
 ## 综合名单 · 前 100 站
@@ -138,7 +138,7 @@
 | 混元 | 68 | 511 | [hy4-preview](../data/relays/by-model/hy4-preview.md) · [hy3](../data/relays/by-model/hy3.md) · [hy4](../data/relays/by-model/hy4.md) |
 | Llama | 123 | 250 | [llama-3.2-90b-vision-instruct](../data/relays/by-model/llama-3.2-90b-vision-instruct.md) · [llama-3.2-11b-vision-instruct](../data/relays/by-model/llama-3.2-11b-vision-instruct.md) · [llama-3.2-3b-instruct](../data/relays/by-model/llama-3.2-3b-instruct.md) |
 | 图像/视频/音频 | 1144 | 498 | [z-image-turbo](../data/relays/by-model/z-image-turbo.md) · [happyhorse-1.1-t2v](../data/relays/by-model/happyhorse-1.1-t2v.md) · [happyhorse-1.1-r2v](../data/relays/by-model/happyhorse-1.1-r2v.md) |
-| 其他 | 5315 | 1222 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
+| 其他 | 5315 | 1223 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
 
 全部 948 个榜单的入口是 [data/relays/by-model/index.md](../data/relays/by-model/index.md)。榜单中的中位价只用于比较，不代表结算价。
 

@@ -66386,53 +66386,52 @@ api.linkcode.site,mimo-v2.6-pro,mimo-v2.6-pro,token,0.24,0.48,,国模百亿补�
 api.linkcode.site,minimax-m3,minimax-m3,token,0.168,0.672,,国模百亿补贴-高缓存,0.08,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 api.linkcode.site,qwen3.7-max,qwen3.7-max,token,0.96,2.88,,国模百亿补贴-高缓存,0.08,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 api.linkcode.site,qwen3.8-max,qwen3.8-max,token,0.96,2.88,,国模百亿补贴-高缓存,0.08,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
-api.linktoagi.com,claude-fable-5,claude-fable-5,token,16,80,,ClaudeCode-Max,1.6,5,newapi:/api/pricing,,2026-12-16,1.6,,2,18
-api.linktoagi.com,claude-fable-5-1,claude-fable-5-1,token,16,80,,ClaudeCode-Max,1.6,5,newapi:/api/pricing,,2026-12-16,0.4,,2,18
-api.linktoagi.com,claude-fable-5-2,claude-fable-5-2,token,12.8,64,,ClaudeCode-Max,1.6,4,newapi:/api/pricing,,2026-12-16,0.32,,2,14.4
-api.linktoagi.com,claude-haiku-4-5,claude-haiku-4-5,token,1.6,8,,ClaudeCode-Max,1.6,0.5,newapi:/api/pricing,,2026-12-16,0.16,,2,1.8
-api.linktoagi.com,claude-haiku-5-5,claude-haiku-5-5,token,0.04,0.2,,Claude-Awsq,0.4,0.05,newapi:/api/pricing,,2026-12-16,0.004,,3,0.18
-api.linktoagi.com,claude-opus-4-5,claude-opus-4-5,token,8,40,,ClaudeCode-Max,1.6,2.5,newapi:/api/pricing,,2026-12-16,0.8,,2,9
-api.linktoagi.com,claude-opus-4-6,claude-opus-4-6,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-16,0.15,逆向,3,9
-api.linktoagi.com,claude-opus-4-7,claude-opus-4-7,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-16,0.15,逆向,3,9
-api.linktoagi.com,claude-opus-4-8,claude-opus-4-8,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-16,0.15,逆向,3,9
-api.linktoagi.com,claude-opus-5,claude-opus-5,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-16,0.15,逆向,3,9
-api.linktoagi.com,claude-opus-5-5,claude-opus-5-5,token,1.2,6,,ClaudeCode-Kiro逆向,0.3,2,newapi:/api/pricing,,2026-12-16,0.06,逆向,4,7.2
-api.linktoagi.com,claude-sonnet-4-5,claude-sonnet-4-5,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-16,0.09,逆向,1,
-api.linktoagi.com,claude-sonnet-4-6,claude-sonnet-4-6,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-16,0.09,逆向,3,5.4
-api.linktoagi.com,claude-sonnet-5,claude-sonnet-5,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-16,0.09,逆向,3,5.4
-api.linktoagi.com,claude-sonnet-5-5,claude-sonnet-5-5,token,0.6,3,,ClaudeCode-Kiro逆向,0.3,1,newapi:/api/pricing,,2026-12-16,0.06,逆向,4,3.6
-api.linktoagi.com,codex-auto-review,codex-auto-review,token,0.4,2.4,,Codex | Sale号池,0.08,2.5,newapi:/api/pricing,,2026-12-16,0.04,号池,3,1.75
-api.linktoagi.com,deepseek-flash,deepseek-flash,token,30,30,,DeepSeek,0.4,37.5,newapi:/api/pricing,default,2026-12-16,,,1,
-api.linktoagi.com,deepseek-v4-flash-0731,deepseek-v4-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-16,0.008,,1,
-api.linktoagi.com,deepseek-v4-pro-0813,deepseek-v4-pro,token,1.8,5.4,,DeepSeek,0.4,2.25,newapi:/api/pricing,,2026-12-16,0.06,,1,
-api.linktoagi.com,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-16,0.008,,1,
-api.linktoagi.com,deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-16,0.008,,1,
-api.linktoagi.com,gemini-3-flash,gemini-3-flash,token,0.4,2.4,,Gemini,0.8,0.25,newapi:/api/pricing,,2026-12-16,0.04,,1,
-api.linktoagi.com,gemini-3-flash-preview,gemini-3-flash-preview,token,0.4,2.4,,Gemini,0.8,0.25,newapi:/api/pricing,,2026-12-16,0.02,,1,
-api.linktoagi.com,gemini-3.1-flash-lite,gemini-3.1-flash-lite,token,0.2,1.2,,Gemini,0.8,0.125,newapi:/api/pricing,,2026-12-16,0.02,,1,
-api.linktoagi.com,gemini-3.1-pro,gemini-3.1-pro,token,2.464,14.784,,Gemini,0.8,1.54,newapi:/api/pricing,,2026-12-16,0.2464,,1,
-api.linktoagi.com,gemini-3.1-pro-preview,gemini-3.1-pro-preview,token,1.6,9.6,,Gemini,0.8,1,newapi:/api/pricing,,2026-12-16,0.16,,1,
-api.linktoagi.com,gemini-3.6-flash,gemini-3.6-flash,token,1.2,6,,Gemini,0.8,0.75,newapi:/api/pricing,,2026-12-16,0.12,,1,
-api.linktoagi.com,gemini-4-argon,gemini-4-argon,token,60,240,,Gemini,0.8,37.5,newapi:/api/pricing,default,2026-12-16,3,,1,
-api.linktoagi.com,gemini-4-hydrogen,gemini-4-hydrogen,token,60,240,,Gemini,0.8,37.5,newapi:/api/pricing,default,2026-12-16,,,1,
-api.linktoagi.com,gemini-4-neon,gemini-4-neon,token,60,240,,Gemini,0.8,37.5,newapi:/api/pricing,default,2026-12-16,,,1,
-api.linktoagi.com,gpt-5.6,gpt-5.6,token,1,5,,Codex | Pro号池,0.25,2,newapi:/api/pricing,,2026-12-16,0.1,号池,1,
-api.linktoagi.com,gpt-5.6-sol,gpt-5.6-sol,token,0.3,2.4,,Codex | Sale号池,0.08,1.875,newapi:/api/pricing,,2026-12-16,0.03,号池,4,1.3125
-api.linktoagi.com,gpt-5.6-terra,gpt-5.6-terra,token,0.15,1.2,,Codex | Sale号池,0.08,0.9375,newapi:/api/pricing,,2026-12-16,0.015,号池,4,0.65625
-api.linktoagi.com,gpt-6-astra,gpt-6-astra,token,6,12,,Codex | Sale号池,0.08,37.5,newapi:/api/pricing,,2026-12-16,0.6,号池,4,26.25
-api.linktoagi.com,gpt-6-sol,gpt-6-sol,token,0.16,0.8,,Codex | Sale号池,0.08,1,newapi:/api/pricing,,2026-12-16,0.016,号池,4,0.7
-api.linktoagi.com,gpt-6.1-sol,gpt-6.1-sol,token,0.16,0.8,,Codex | Sale号池,0.08,1,newapi:/api/pricing,,2026-12-16,0.008,号池,4,0.7
-api.linktoagi.com,gpt-6.2-astra,gpt-6.2-astra,token,0.64,3.2,,Codex | Sale号池,0.08,4,newapi:/api/pricing,,2026-12-16,0.032,号池,4,2.8
-api.linktoagi.com,gpt-6.2-sol,gpt-6.2-sol,token,0.64,3.2,,Codex | Sale号池,0.08,4,newapi:/api/pricing,,2026-12-16,0.032,号池,4,2.8
-api.linktoagi.com,gpt-6.3-astra,gpt-6.3-astra,token,0.64,3.2,,Codex | Sale号池,0.08,4,newapi:/api/pricing,,2026-12-16,0.032,号池,4,2.8
-api.linktoagi.com,gpt-image-2,gpt-image-2,call,,,0.08,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-16,,,1,
-api.linktoagi.com,gpt-image-2.5-flare,gpt-image-2.5-flare,call,,,0.04,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-16,,,1,
-api.linktoagi.com,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,call,,,0.04,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-16,,,1,
-api.linktoagi.com,gpt-image-2.6-flare,gpt-image-2.6-flare,call,,,0.06,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-16,,,1,
-api.linktoagi.com,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,call,,,0.06,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-16,,,1,
-api.linktoagi.com,grok-4.5,grok-4.5,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-16,0.06,,1,
-api.linktoagi.com,grok-4.6,grok-4.6,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-16,0.1,,1,
-api.linktoagi.com,grok-4.7,grok-4.7,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-16,0.1,,1,
+api.linktoagi.com,claude-fable-5,claude-fable-5,token,16,80,,ClaudeCode-Max,1.6,5,newapi:/api/pricing,,2026-12-22,1.6,,2,18
+api.linktoagi.com,claude-fable-5-1,claude-fable-5-1,token,16,80,,ClaudeCode-Max,1.6,5,newapi:/api/pricing,,2026-12-22,0.4,,2,18
+api.linktoagi.com,claude-fable-5-2,claude-fable-5-2,token,12.8,64,,ClaudeCode-Max,1.6,4,newapi:/api/pricing,,2026-12-22,0.32,,2,14.4
+api.linktoagi.com,claude-haiku-4-5,claude-haiku-4-5,token,1.6,8,,ClaudeCode-Max,1.6,0.5,newapi:/api/pricing,,2026-12-22,0.16,,2,1.8
+api.linktoagi.com,claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.3,1.5,,ClaudeCode-Kiro逆向,0.3,0.5,newapi:/api/pricing,,2026-12-22,0.03,逆向,2,1.8
+api.linktoagi.com,claude-haiku-4.5,claude-haiku-4-5,token,0.3,1.5,,ClaudeCode-Kiro逆向,0.3,0.5,newapi:/api/pricing,,2026-12-22,0.03,逆向,1,
+api.linktoagi.com,claude-haiku-5-5,claude-haiku-5-5,token,0.04,0.2,,Claude-Awsq,0.4,0.05,newapi:/api/pricing,,2026-12-22,0.004,,3,0.18
+api.linktoagi.com,claude-opus-4-5,claude-opus-4-5,token,8,40,,ClaudeCode-Max,1.6,2.5,newapi:/api/pricing,,2026-12-22,0.8,,2,9
+api.linktoagi.com,claude-opus-4-5-20251101,claude-opus-4-5,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-22,0.15,逆向,2,9
+api.linktoagi.com,claude-opus-4-6,claude-opus-4-6,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-22,0.15,逆向,3,9
+api.linktoagi.com,claude-opus-4-7,claude-opus-4-7,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-22,0.15,逆向,3,9
+api.linktoagi.com,claude-opus-4-8,claude-opus-4-8,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-22,0.15,逆向,3,9
+api.linktoagi.com,claude-opus-5,claude-opus-5,token,1.5,7.5,,ClaudeCode-Kiro逆向,0.3,2.5,newapi:/api/pricing,,2026-12-22,0.15,逆向,3,9
+api.linktoagi.com,claude-opus-5-5,claude-opus-5-5,token,1.2,6,,ClaudeCode-Kiro逆向,0.3,2,newapi:/api/pricing,,2026-12-22,0.06,逆向,4,7.2
+api.linktoagi.com,claude-sonnet-4-5,claude-sonnet-4-5,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-22,0.09,逆向,1,
+api.linktoagi.com,claude-sonnet-4.5,claude-sonnet-4-5,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-22,0.09,逆向,1,
+api.linktoagi.com,claude-sonnet-4-6,claude-sonnet-4-6,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-22,0.09,逆向,3,5.4
+api.linktoagi.com,claude-sonnet-5,claude-sonnet-5,token,0.9,4.5,,ClaudeCode-Kiro逆向,0.3,1.5,newapi:/api/pricing,,2026-12-22,0.09,逆向,3,5.4
+api.linktoagi.com,claude-sonnet-5-5,claude-sonnet-5-5,token,0.6,3,,ClaudeCode-Kiro逆向,0.3,1,newapi:/api/pricing,,2026-12-22,0.06,逆向,4,3.6
+api.linktoagi.com,codex-auto-review,codex-auto-review,token,1.25,7.5,,Codex | Pro号池,0.25,2.5,newapi:/api/pricing,,2026-12-22,0.125,号池,2,1.75
+api.linktoagi.com,composer-2.5,composer-2.5,token,15,15,,Grok,0.2,37.5,newapi:/api/pricing,default,2026-12-22,,,1,
+api.linktoagi.com,deepseek-flash,deepseek-flash,token,30,30,,DeepSeek,0.4,37.5,newapi:/api/pricing,default,2026-12-22,,,1,
+api.linktoagi.com,deepseek-v4-flash-0731,deepseek-v4-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-22,0.008,,1,
+api.linktoagi.com,deepseek-v4-pro-0813,deepseek-v4-pro,token,1.8,5.4,,DeepSeek,0.4,2.25,newapi:/api/pricing,,2026-12-22,0.06,,1,
+api.linktoagi.com,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-22,0.008,,1,
+api.linktoagi.com,deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,0.4,1.6,,DeepSeek,0.4,0.5,newapi:/api/pricing,,2026-12-22,0.008,,1,
+api.linktoagi.com,gemini-3.8-flash,gemini-3.8-flash,token,0.6,3,,Gemini,0.8,0.375,newapi:/api/pricing,,2026-12-22,0.06,,1,
+api.linktoagi.com,gemini-4-hydrogen,gemini-4-hydrogen,token,60,240,,Gemini,0.8,37.5,newapi:/api/pricing,default,2026-12-22,,,1,
+api.linktoagi.com,gemini-4-neon,gemini-4-neon,token,60,240,,Gemini,0.8,37.5,newapi:/api/pricing,default,2026-12-22,,,1,
+api.linktoagi.com,gpt-5.6,gpt-5.6,token,1,5,,Codex | Pro号池,0.25,2,newapi:/api/pricing,,2026-12-22,0.1,号池,1,
+api.linktoagi.com,gpt-5.6-sol,gpt-5.6-sol,token,0.375,3,,Codex | Sale号池,0.1,1.875,newapi:/api/pricing,,2026-12-22,0.0375,号池,4,1.3125
+api.linktoagi.com,gpt-5.6-terra,gpt-5.6-terra,token,0.1875,1.5,,Codex | Sale号池,0.1,0.9375,newapi:/api/pricing,,2026-12-22,0.01875,号池,3,0.46875
+api.linktoagi.com,gpt-6-astra,gpt-6-astra,token,7.5,15,,Codex | Sale号池,0.1,37.5,newapi:/api/pricing,default,2026-12-22,0.75,号池,4,26.25
+api.linktoagi.com,gpt-6-sol,gpt-6-sol,token,0.2,1,,Codex | Sale号池,0.1,1,newapi:/api/pricing,,2026-12-22,0.02,号池,4,0.7
+api.linktoagi.com,gpt-6.1-sol,gpt-6.1-sol,token,0.2,1,,Codex | Sale号池,0.1,1,newapi:/api/pricing,,2026-12-22,0.01,号池,4,0.7
+api.linktoagi.com,gpt-6.2-astra,gpt-6.2-astra,token,0.8,4,,Codex | Sale号池,0.1,4,newapi:/api/pricing,,2026-12-22,0.04,号池,4,2.8
+api.linktoagi.com,gpt-6.2-sol,gpt-6.2-sol,token,0.8,4,,Codex | Sale号池,0.1,4,newapi:/api/pricing,,2026-12-22,0.04,号池,4,2.8
+api.linktoagi.com,gpt-6.3-astra,gpt-6.3-astra,token,0.8,4,,Codex | Sale号池,0.1,4,newapi:/api/pricing,,2026-12-22,0.04,号池,4,2.8
+api.linktoagi.com,gpt-image-2,gpt-image-2,call,,,0.08,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-22,,,1,
+api.linktoagi.com,gpt-image-2.5-flare,gpt-image-2.5-flare,call,,,0.04,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-22,,,1,
+api.linktoagi.com,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,call,,,0.04,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-22,,,1,
+api.linktoagi.com,gpt-image-2.6-flare,gpt-image-2.6-flare,call,,,0.06,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-22,,,1,
+api.linktoagi.com,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,call,,,0.06,Codex ｜Image,1,0,newapi:/api/pricing,,2026-12-22,,,1,
+api.linktoagi.com,grok-4.5,grok-4.5,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-22,0.06,,1,
+api.linktoagi.com,grok-4.6,grok-4.6,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-22,0.1,,1,
+api.linktoagi.com,grok-4.7,grok-4.7,token,0.4,1.2,,Grok,0.2,1,newapi:/api/pricing,,2026-12-22,0.1,,1,
 api.littlecold.cn,claude-fake-5,claude-fake-5,token,0,0,,default,1,0,newapi:/api/pricing,zero,2026-11-19,,,,
 api.littlecold.cn,claude-haiku-4-5,claude-haiku-4-5,token,11.25,56.25,,Claude特价,0.15,37.5,newapi:/api/pricing,promo+default,2026-11-19,,特价,,
 api.littlecold.cn,claude-haiku-4-5-20251001,claude-haiku-4-5,token,11.25,56.25,,Claude特价,0.15,37.5,newapi:/api/pricing,promo+default,2026-11-19,,特价,,

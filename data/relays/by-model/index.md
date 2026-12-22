@@ -11,7 +11,7 @@
 |---|---|---|---|
 | [gpt-5.6-sol](gpt-5.6-sol.md) | 2351 | $1.25 | ¥2.459 |
 | [gpt-5.6-terra](gpt-5.6-terra.md) | 2214 | $0.6 | ¥1 |
-| [gpt-6-astra](gpt-6-astra.md) | 2191 | $2.5 | ¥4.975 |
+| [gpt-6-astra](gpt-6-astra.md) | 2191 | $2.5 | ¥4.95 |
 | [gpt-6.1-sol](gpt-6.1-sol.md) | 2059 | $0.44 | ¥1 |
 | [gpt-6-sol](gpt-6-sol.md) | 2008 | $0.5 | ¥1 |
 | [gpt-image-2](gpt-image-2.md) | 1889 | $0.08/次 | ¥0.1/次 |
@@ -22,7 +22,7 @@
 | [gpt-6.1-terra](gpt-6.1-terra.md) | 1322 | $0.2 | ¥0.4463 |
 | [gpt-6-luna](gpt-6-luna.md) | 1270 | $0.08 | ¥0.28 |
 | [codex-auto-review](codex-auto-review.md) | 1199 | $0.625 | ¥0.9 |
-| [gpt-6.2-sol](gpt-6.2-sol.md) | 1134 | $0.39 | ¥0.777 |
+| [gpt-6.2-sol](gpt-6.2-sol.md) | 1134 | $0.39 | ¥0.7869 |
 | [gpt-6.2-astra](gpt-6.2-astra.md) | 1128 | $1.6 | ¥3 |
 | [gpt-5.4](gpt-5.4.md) | 1100 | $1.25 | ¥3.75 |
 | [gpt-image-2.6-sunburst](gpt-image-2.6-sunburst.md) | 910 | $5 | ¥23.21 |
@@ -187,7 +187,7 @@
 | [claude-sonnet-5-5](claude-sonnet-5-5.md) | 1745 | $1 | ¥2 |
 | [claude-fable-5-1](claude-fable-5-1.md) | 1742 | $8.2 | ¥13.56 |
 | [claude-haiku-5-5](claude-haiku-5-5.md) | 1331 | $0.095 | ¥0.2 |
-| [claude-opus-4-5](claude-opus-4-5.md) | 1319 | $4 | ¥5.901 |
+| [claude-opus-4-5](claude-opus-4-5.md) | 1319 | $4 | ¥5.85 |
 | [claude-sonnet-4-5](claude-sonnet-4-5.md) | 1312 | $2.4 | ¥3.209 |
 | [claude-fable-5-2](claude-fable-5-2.md) | 1194 | $8 | ¥12 |
 | [claude-opus-4-1](claude-opus-4-1.md) | 495 | $15 | ¥45 |
@@ -216,17 +216,17 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [gemini-3.8-flash](gemini-3.8-flash.md) | 1414 | $0.375 | ¥0.75 |
-| [gemini-4-argon](gemini-4-argon.md) | 1232 | $1.2 | ¥2 |
-| [gemini-3.1-pro-preview](gemini-3.1-pro-preview.md) | 1082 | $2 | ¥3.6 |
-| [gemini-3.6-flash](gemini-3.6-flash.md) | 1040 | $0.75 | ¥1.5 |
+| [gemini-3.8-flash](gemini-3.8-flash.md) | 1415 | $0.375 | ¥0.75 |
+| [gemini-4-argon](gemini-4-argon.md) | 1231 | $1.2 | ¥2 |
+| [gemini-3.1-pro-preview](gemini-3.1-pro-preview.md) | 1081 | $2 | ¥3.6 |
+| [gemini-3.6-flash](gemini-3.6-flash.md) | 1039 | $0.75 | ¥1.5 |
 | [gemini-3.5-flash](gemini-3.5-flash.md) | 1029 | $1.275 | ¥2.1 |
 | [gemini-3.7-flash](gemini-3.7-flash.md) | 969 | $0.525 | ¥1.271 |
-| [gemini-3-flash-preview](gemini-3-flash-preview.md) | 896 | $0.5 | ¥0.75 |
+| [gemini-3-flash-preview](gemini-3-flash-preview.md) | 895 | $0.5 | ¥0.75 |
 | [gemini-2.5-flash](gemini-2.5-flash.md) | 868 | $0.275 | ¥0.382 |
 | [gemini-4-carbon](gemini-4-carbon.md) | 856 | $1.05884 | ¥3.105 |
 | [gemini-3.1-flash-image](gemini-3.1-flash-image.md) | 834 | $0.1375/次 | ¥0.1628/次 |
-| [gemini-3.1-flash-lite](gemini-3.1-flash-lite.md) | 832 | $0.2 | ¥0.2582 |
+| [gemini-3.1-flash-lite](gemini-3.1-flash-lite.md) | 831 | $0.2 | ¥0.2582 |
 | [gemini-3.1-flash-image-preview](gemini-3.1-flash-image-preview.md) | 828 | $0.12/次 | ¥0.1642/次 |
 | [gemini-3-pro-image-preview](gemini-3-pro-image-preview.md) | 822 | $0.16/次 | ¥0.2502/次 |
 | [gemini-4-hydrogen](gemini-4-hydrogen.md) | 747 | $0.63 | ¥1.475 |
@@ -237,10 +237,10 @@
 | [gemini-3-pro-preview](gemini-3-pro-preview.md) | 578 | $2 | ¥3.895 |
 | [gemini-2.5-flash-image](gemini-2.5-flash-image.md) | 560 | $0.08/次 | ¥0.1983/次 |
 | [gemini-nano-banana-2.1](gemini-nano-banana-2.1.md) | 549 | $0.1/次 | ¥0.12/次 |
-| [gemini-3-flash](gemini-3-flash.md) | 542 | $0.2 | ¥0.35 |
+| [gemini-3-flash](gemini-3-flash.md) | 541 | $0.2 | ¥0.35 |
 | [gemini-3.1-flash-lite-preview](gemini-3.1-flash-lite-preview.md) | 513 | $0.25 | ¥0.5 |
 | [gemini-3.1-flash-lite-image](gemini-3.1-flash-lite-image.md) | 456 | $0.375 | ¥0.875 |
-| [gemini-3.1-pro](gemini-3.1-pro.md) | 425 | $1 | ¥2 |
+| [gemini-3.1-pro](gemini-3.1-pro.md) | 424 | $1 | ¥2 |
 | [gemini-embedding-001](gemini-embedding-001.md) | 262 | $0.15 | ¥0.5355 |
 | [nano-banana-pro](nano-banana-pro.md) | 262 | $0.15/次 | ¥0.2/次 |
 | [gemini-3.1-pro-preview-customtools](gemini-3.1-pro-preview-customtools.md) | 245 | $4.4 | ¥6 |
@@ -925,8 +925,8 @@
 | [eleven-flash-v2-5](eleven-flash-v2-5.md) | 71 | $32.04 | ¥208.7 |
 | [eleven-v3](eleven-v3.md) | 71 | $64.08 | ¥417.3 |
 | [eleven-v4](eleven-v4.md) | 71 | $64.08 | ¥417.3 |
+| [composer-2.5](composer-2.5.md) | 71 | $0.2 | ¥0.73 |
 | [mai-ds-r1](mai-ds-r1.md) | 70 | $3.942 | ¥1.708 |
-| [composer-2.5](composer-2.5.md) | 70 | $0.2 | ¥0.73 |
 | [eleven-flash-v2](eleven-flash-v2.md) | 67 | $33 | ¥208.7 |
 | [eleven-v3-conversational](eleven-v3-conversational.md) | 67 | $32.04 | ¥208.7 |
 | [eleven-v4-turbo](eleven-v4-turbo.md) | 67 | $32.04 | ¥208.7 |
