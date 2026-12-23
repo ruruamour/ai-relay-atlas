@@ -1,6 +1,6 @@
 # gpt-4o-mini-realtime-preview
 
-> 108 站提供 · 正常价 89 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥3.18**/1M 输入（66 站公开充值价） · 推算，未对账
+> 109 站提供 · 正常价 89 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥3.18**/1M 输入（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -91,4 +91,4 @@
 | 22 | `api.akko.space` | $1.5 / $6 | Codex Azure (AZ) | 2.5 | gpt-4o-mini-realtime-preview-2024-12-17 |
 | 23 | `sub.hongyun.chat` | $4.5 / $18 | gpt | 7.5 | gpt-4o-mini-realtime-preview |
 
-> 19 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

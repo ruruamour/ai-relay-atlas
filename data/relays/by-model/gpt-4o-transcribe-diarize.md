@@ -1,6 +1,6 @@
 # gpt-4o-transcribe-diarize
 
-> 89 站提供 · 正常价 48 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥8.75**/1M 输入（31 站公开充值价） · 推算，未对账
+> 90 站提供 · 正常价 48 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥8.75**/1M 输入（31 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -64,4 +64,4 @@
 | 16 | `vip.zen-ai.top` | $7.5 / $30 | default | 3 | gpt-4o-transcribe-diarize |
 | 17 | `sub.hongyun.chat` | $18.75 / $75 | gpt | 7.5 | gpt-4o-transcribe-diarize |
 
-> 41 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 42 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

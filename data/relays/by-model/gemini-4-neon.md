@@ -1,6 +1,6 @@
 # gemini-4-neon
 
-> 143 站提供 · 正常价 66 站 · 名义中位价 **$1.625**/1M 输入 · 实付中位价 **¥2.6**/1M 输入（46 站公开充值价） · 推算，未对账
+> 144 站提供 · 正常价 67 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥2.6**/1M 输入（46 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -67,19 +67,20 @@
 | 4 | `redapi.vip` | $1.05 / $5.25 | 【稳定 hydrogen】Gemini 酒馆 035 | 0.35 | gemini-4-neon |
 | 5 | `www.apaiai.com` | $1.05 / $5.25 | 【G/035】Gemini酒馆 | 0.35 | gemini 4 neon |
 | 6 | `sub.yunhuai.sbs` | $1.2 / $6 | 【Gemin】禁蒸/禁破 | 0.4 | gemini-4-neon |
-| 7 | `lanoapi.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
-| 8 | `xmarch.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
-| 9 | `api.tdcqcx.cn` | $1.6 / $8 | Gemini | 1 | gemini-4-neon |
-| 10 | `api.hy88.my` | $1.8 / $9 | gemini_pro | 0.6 | gemini-4-neon |
-| 11 | `codecc.cc` | $1.8 / $9 | Gemini | 0.6 | gemini-4-neon |
-| 12 | `huanvel.com` | $1.8 / $9 | Gemini 邀请价 | 0.6 | gemini-4-neon |
-| 13 | `niceai.dev` | $2.07 / $10.35 | Gemini Ultra | 0.69 | gemini-4-neon |
-| 14 | `chaselux.com` | $2.1 / $10.5 | Gemini-反重力丨0.7x | 0.7 | gemini-4-neon |
-| 15 | `tokcoding.cc` | $2.1 / $10.5 | Gemini-Ultra | 0.7 | gemini-4-neon |
-| 16 | `xhyapi.com` | $2.1 / $10.5 | gemini | 0.7 | gemini-4-neon |
-| 17 | `znbcode.com` | $2.1 / $10.5 | znb-gemini-ultra | 0.7 | gemini-4-neon |
-| 18 | `router.yy2img.ai` | $2.7 / $13.5 | 【文本模型】Gemini · 按量 | 0.6 | gemini-4-neon |
-| 19 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
-| 20 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
+| 7 | `vooqi.xyz` | $1.2 / $6 | Gemini ultra（稳定） | 0.4 | gemini-4-neon |
+| 8 | `lanoapi.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
+| 9 | `xmarch.xyz` | $1.5 / $7.5 | Gemini | 0.5 | gemini-4-neon |
+| 10 | `api.tdcqcx.cn` | $1.6 / $8 | Gemini | 1 | gemini-4-neon |
+| 11 | `api.hy88.my` | $1.8 / $9 | gemini_pro | 0.6 | gemini-4-neon |
+| 12 | `codecc.cc` | $1.8 / $9 | Gemini | 0.6 | gemini-4-neon |
+| 13 | `huanvel.com` | $1.8 / $9 | Gemini 邀请价 | 0.6 | gemini-4-neon |
+| 14 | `niceai.dev` | $2.07 / $10.35 | Gemini Ultra | 0.69 | gemini-4-neon |
+| 15 | `chaselux.com` | $2.1 / $10.5 | Gemini-反重力丨0.7x | 0.7 | gemini-4-neon |
+| 16 | `tokcoding.cc` | $2.1 / $10.5 | Gemini-Ultra | 0.7 | gemini-4-neon |
+| 17 | `xhyapi.com` | $2.1 / $10.5 | gemini | 0.7 | gemini-4-neon |
+| 18 | `znbcode.com` | $2.1 / $10.5 | znb-gemini-ultra | 0.7 | gemini-4-neon |
+| 19 | `router.yy2img.ai` | $2.7 / $13.5 | 【文本模型】Gemini · 按量 | 0.6 | gemini-4-neon |
+| 20 | `vibeloop.cc` | $2.85 / $14.25 | Gemini Ultra | 0.95 | gemini-4-neon |
+| 21 | `lobe.zen-ai.top` | $3 / $15 | default | 1 | gemini-4-neon |
 
 > 77 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

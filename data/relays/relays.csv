@@ -3682,6 +3682,7 @@ penguinapi.vip,,Penguin Api,New-API/One-API,v1.0.0-rc.49-clientgone-fix-all-jev2
 philia093.qzz.io,,Cyrene API,New-API,v1.0.0-rc.49,7.3,veridrop,,28,mimo/deepseek/glm/llama/other,0,,200,1443,2026-11-19,,,,
 pianyitoken.com,www.pianyitoken.com,PianyiToken,New-API,v1.0.0-rc.47,7.3,scan,,147,openai/claude/gemini/grok/mimo/deepseek/glm/minimax/llama/other,1,,200,7248,2026-11-19,,,,
 pianyitoken.gay,www.pianyitoken.gay,便宜 Token,New-API,v0.0.0-upstream-09109ec3,7.3,veridrop,,105,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/other,3,,410,6021,2026-11-19,,,,
+pickleportapi.com,,川行 PicklePort,Sub2API,0.2.25,,directory,,0,,0,,200,359,2026-12-23,,Issue #38 运营方静态资料提交；官网（pickleportapi.com 200，TLS 校验通过；www/api 子域 TLS 异常）、/pricing（200，公开 HTML 价目表列 21 款 Claude/GPT/Gemini 模型，按人民币元/百万 token 计价）、/help（200）、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.25，site_name=川行，model_plaza_enabled=false）确认服务与主域；无公开机器可读报价接口且提交方仅申请静态登记，本次未采集报价,0,Y
 picode.ai,api.picode.ai,PiCode AI,,,,directory,,0,,1,,200,546,2026-12-16,,API中转站；官网（canonical=https://picode.ai/；pingcode.ai 同站并指向该规范域）、/llms.txt、/docs、/pricing（列示 Claude/GPT/Gemini 多厂商模型）与 api.picode.ai/v1/models（401 鉴权）确认主域为 picode.ai、调用主机为 api.picode.ai；无标准公开报价 JSON 接口，本次未采集报价,0,Y
 pigapi.top,,PIG Api,Sub2API,0.2.19,,veridrop,,0,,0,,200,6797,2026-11-19,,,,
 pigcode.ai,,PIGCode,Sub2API,0.2.23,,veridrop,,57,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,0,,200,1238,2026-11-19,,,,
@@ -4490,12 +4491,13 @@ vokly.io,mail.vokly.io,Vokly,New-API,v0.0.0,7.3,veridrop,,13,claude,7,,200,6876,
 vokotoken.cc,,Vokotoken,Sub2API,0.2.19,,veridrop,,0,,2,,200,4632,2026-11-19,,,,
 volces.aabao.ai,,火山站（国内）,New-API,20260924-ca531ea,1.2,scan,,16,openai/doubao,0,,200,2400,2026-11-19,,,,
 voltapi.ai,,Volt,Sub2API,0.2.21,,veridrop,80,0,,1,,200,1163,2026-11-19,,,,
+vooqi.xyz,,伍六七API,Sub2API,0.2.32-vooqi-20261222,,directory,,63,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,0,,200,698,2026-12-23,,Issue #37 社区提交；官网（vooqi.xyz 与 www.vooqi.xyz 200，TLS 校验通过；api.vooqi.xyz TLS 异常）、/docs/、/docs/guide.md（明确 OpenAI /v1、Claude Messages 与 Gemini /v1beta 接入地址均为 https://vooqi.xyz，站内美元余额且未公布固定人民币汇率）、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（0.2.32-vooqi-20261222，site_name=伍六七API，model_plaza_require_auth=false）及 /api/v1/model-plaza（16 分组 63 个模型）确认规范主域与接口主机为 vooqi.xyz，已采入 63 条公开报价,0,Y
 vortexapi.cn,,芒果API,New-API,20261114-005143,6.68934,scan,,321,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,B005,200,2201,2026-11-19,,,,
 vortexapi.xyz,,VORTEX API,New-API/One-API,v2.0.0,1,veridrop,,0,,0,,200,1060,2026-11-19,,,,
 vovoapi.com,,VoVoAPI,Sub2API,0.1.133,,veridrop,,0,,2,,200,775,2026-11-19,,,,
 vovoapi.top,www.vovoapi.top,vovo API,New-API,v1.0.0-rc.44,1,scan,,26,openai/claude/kimi,1,,,,2026-11-19,,,,
 vovokey.com,,VovoKey,Sub2API,0.2.22,,veridrop,,0,,0,,200,2882,2026-11-19,,,,
-vphone.aifamily.vip,,FlashRouter,Sub2API,0.2.22,,scan,,0,,0,,200,2421,2026-11-19,,,,
+vphone.aifamily.vip,flashrouter.one,FlashRouter,Sub2API,0.2.32,,scan,,124,openai,1,,200,1530,2026-12-23,,API中转站；PR #36 每日候选 flashrouter.one 与既有站 vphone.aifamily.vip 的 /api/v1/settings/public（Sub2API 0.2.32，site_name=FlashRouter，api_base_url=https://flashrouter.one，同 logo 与 Turnstile site_key）及 /api/v1/model-plaza（Free 组 124 个 OpenAI/GPT 模型）完全一致；已将 flashrouter.one 归入 reviewed-aliases.csv，并为主站补充调用主机 flashrouter.one、版本 0.2.32 与 124 条公开报价,0,Y
 vpsairobot.com,,CloudRelay,Sub2API,0.2.23-epayfix158,,veridrop,,0,,2,,200,1187,2026-11-19,,,,
 vsllm.com,vsllm.cc,VSLLM,New-API,,7.3,veridrop,96,71,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/other,2,,200,799,2026-11-19,,,,
 vsoui.com,,维索 API,New-API,v1.0.0-rc.51,1,veridrop,,55,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/media,1,,200,2138,2026-11-19,,,,

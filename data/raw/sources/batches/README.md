@@ -1,5 +1,6 @@
 # 证据批次
 
+- [2026-12-23 每日候选（PR #36）与社区 Issue #35/#37/#38 核验](2026-12-23/README.md) — 合并并核验 PR #36 新增每日候选（`flashrouter.one` 归并入既有主站 `vphone.aifamily.vip` 并写入 `reviewed-aliases.csv`、刷新 124 条报价；`token.3dpclub.com` 重复出处不建站）及社区 Issue #38（`pickleportapi.com` 静态登记，`n_models=0`）、Issue #37（`vooqi.xyz` 采入 `/api/v1/model-plaza` 63 条报价）与 Issue #35（`wzyp.cn/shop/SB9T68JP` 已在库内且直读受 `esa` SPA 壳限制，记 `hold`）；主表 +2，别名 +1，报价 +187 条，候选索引 +2。另确认 Issue #31 暂无提交方新回复，维持 `hold`。
 - [2026-12-22 每日候选（PR #34）与社区 Issue #33 核验](2026-12-22/README.md) — 合并并核验 PR #34 新增的 2 个每日候选域名（`imiss.site`、`mytk.lol`）及社区 Issue #33（既有主站 `api.linktoagi.com` 报价刷新）：新增 2 站（均因占位 `model_ratio=37.5` / `billing_expr` 或自定义 `billing_display` 记 `n_models=0`），刷新 `api.linktoagi.com`（`47 → 46` 行，核对 `Codex | Sale号池 0.08→0.10` 与 `Codex | Plus号池 0.15→0.16`）；主表 +2，报价 -1 条。另确认 Issue #31 暂无提交方新回复，维持 `hold`。
 - [2026-12-21 每日候选（PR #32）逐站核验](2026-12-21/README.md) — 合并并核验 PR #32 新增的 2 个每日候选域名（`codecc.cc`、`imixai.xyz`）：新增 2 站（`codecc.cc` 采入 63 条报价，`imixai.xyz` 采入 97 条报价）；主表 +2，报价 +160 条。另确认 Issue #31 暂无提交方新回复，维持 `hold`。
 - [2026-12-20 每日候选（PR #30）与社区 Issue #31 核验](2026-12-20/README.md) — 合并 PR #30（`niceai.dev` 重复线索，已在 `2026-12-16` 收录，待核验新域 0）；核验 Issue #31 发卡店铺线索 `wzyp.cn/shop/qyqy`，因前端页受阿里云 ESA `http_bot_simple` 拦截（403）且缺少受支持原始店铺来源与逐项商品明细，记 `hold` 待补充公开依据；主表 +0，报价 +0，候选索引 +1。
