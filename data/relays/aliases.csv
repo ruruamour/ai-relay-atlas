@@ -98,6 +98,7 @@ www.790053500.com,790053500.com,same-host,scan
 www.7k7kapi.xyz,7k7kapi.xyz,same-host,scan
 www.7tk.cn,7tk.cn,same-host,scan
 ai.8888.name,8888.name,same-host,veridrop
+88api.net,88api.ai,mirror,directory
 api.88api.ai,88api.ai,same-host,scan
 sub.88api.ai,88api.ai,same-host,scan
 www.88token.net,88token.net,same-host,scan
@@ -807,6 +808,7 @@ cdn.feng.cx,api.feng.cx,same-host,scan
 cs.feng.cx,api.feng.cx,mirror,scan
 hk.feng.cx,api.feng.cx,same-host,scan
 yun.feng.xx.kg,api.feng.xx.kg,mirror,veridrop
+api.fy-meow.com,api.fengying.xin,merged,directory
 ffproxy.fftg.top,api.fftg.top,mirror,scan
 panel.fftg.top,api.fftg.top,mirror,scan
 floodgate.dev,api.floodgate.dev,same-host,scan

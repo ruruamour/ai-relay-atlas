@@ -1,6 +1,6 @@
 # gpt-6-astra
 
-> 2192 站提供 · 正常价 1184 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.95**/1M 输入（871 站公开充值价） · 推算，未对账
+> 2194 站提供 · 正常价 1185 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.935**/1M 输入（872 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `itoken.cc` | ¥0.625 | $0.625 / $3.125 | 1 | gpt-plus | gpt-6-astra |
 | 39 | `moyuu.cc` | ¥0.65 | $0.65 / $3.25 | 1 | codex_1111 | gpt-6-astra |
 | 40 | `www.kamiapi.top` | ¥0.65 | $0.65 / $0.65 | 1 | GPT Standard 标准号池 | gpt-6-astra |
-| 41 | `new.tianluo.ccwu.cc` | ¥0.7 | $0.7 / $3.5 | 1 | GPT-Plus小队 | gpt-6-astra |
-| 42 | `havai.im` | ¥0.72 | $0.72 / $3.6 | 1 | default | gpt-6-astra |
-| 43 | `nty-hk.zhouyang168.top` | ¥0.73 | $0.1 / $0.5 | 7.3 | Codex11 | gpt-6-astra |
-| 44 | `api.xwsz.top` | ¥0.75 | $0.75 / $3.75 | 1 | codex1 | gpt-6-astra |
-| 45 | `apibasis.com` | ¥0.75 | $0.75 / $3.75 | 1 | GPT 优惠 | gpt-6-astra |
-| 46 | `kapibala.asia` | ¥0.75 | $2.5 / $12.5 | 0.3 | GPT-混池 | gpt-6-astra |
-| 47 | `api3.kscsnkli.site` | ¥0.77 | $0.77 / $3.5 | 1 | GPT 1-4 | gpt-6-astra |
-| 48 | `8stoken.com` | ¥0.8 | $0.8 / $4 | 1 | Codex-Team | gpt-6-astra |
-| 49 | `ai.sofurry.cloud` | ¥0.8 | $0.8 / $4 | 1 | GPT 独立池+混合池 | gpt-6-astra |
-| 50 | `aimoniker.top` | ¥0.8 | $0.8 / $4 | 1 | codex-cheap | gpt-6-astra |
+| 41 | `api.fengying.xin` | ¥0.6709 | $0.1 / $0.5 | 6.7087 | GPT | gpt-6-astra |
+| 42 | `new.tianluo.ccwu.cc` | ¥0.7 | $0.7 / $3.5 | 1 | GPT-Plus小队 | gpt-6-astra |
+| 43 | `havai.im` | ¥0.72 | $0.72 / $3.6 | 1 | default | gpt-6-astra |
+| 44 | `nty-hk.zhouyang168.top` | ¥0.73 | $0.1 / $0.5 | 7.3 | Codex11 | gpt-6-astra |
+| 45 | `api.xwsz.top` | ¥0.75 | $0.75 / $3.75 | 1 | codex1 | gpt-6-astra |
+| 46 | `apibasis.com` | ¥0.75 | $0.75 / $3.75 | 1 | GPT 优惠 | gpt-6-astra |
+| 47 | `kapibala.asia` | ¥0.75 | $2.5 / $12.5 | 0.3 | GPT-混池 | gpt-6-astra |
+| 48 | `api3.kscsnkli.site` | ¥0.77 | $0.77 / $3.5 | 1 | GPT 1-4 | gpt-6-astra |
+| 49 | `8stoken.com` | ¥0.8 | $0.8 / $4 | 1 | Codex-Team | gpt-6-astra |
+| 50 | `ai.sofurry.cloud` | ¥0.8 | $0.8 / $4 | 1 | GPT 独立池+混合池 | gpt-6-astra |
 
-> 另有 821 站未列出。
+> 另有 822 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 263 站未列出。
 
-> 1008 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 1009 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

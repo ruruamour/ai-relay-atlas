@@ -1,6 +1,6 @@
 # gpt-6-luna
 
-> 1270 站提供 · 正常价 618 站 · 名义中位价 **$0.08**/1M 输入 · 实付中位价 **¥0.28**/1M 输入（411 站公开充值价） · 推算，未对账
+> 1272 站提供 · 正常价 620 站 · 名义中位价 **$0.0775**/1M 输入 · 实付中位价 **¥0.2711**/1M 输入（413 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `www.yysc.top` | ¥0.02 | $0.02 / $0.1 | 1 | codex_vip | gpt-6-luna |
 | 39 | `api.unorouter.com` | ¥0.021 | $0.021 / $0.105 | 1 | CX-Sale-duck-gpt-6-luna | gpt-6-luna |
 | 40 | `cgapi.top` | ¥0.022 | $0.022 / $0.33 | 1 | GPT plus轻量入门 | gpt-6-luna |
-| 41 | `code.oai1.online` | ¥0.023 | $0.023 / $0.115 | 1 | Codex | gpt-6-luna |
-| 42 | `laysoai.com` | ¥0.023 | $0.023 / $0.115 | 1 | Codex-Gpt | gpt-6-luna |
-| 43 | `aws.baby` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
-| 44 | `biezou.com` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
-| 45 | `api.zyai.online` | ¥0.025 | $0.025 / $0.125 | 1 | CodeX | gpt-6-luna |
-| 46 | `autorouter.top` | ¥0.025 | $0.025 / $0.125 | 1 | gpt-pro | gpt-6-luna |
-| 47 | `business.newcli.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex | gpt-6-luna |
-| 48 | `www.jishuya.net` | ¥0.025 | $0.025 / $0.125 | 1 | Codex-Plus | gpt-6-luna |
-| 49 | `www.wyy22.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex-pro | gpt-6-luna |
-| 50 | `api.ikhdev.xyz` | ¥0.02803 | $0.00384 / $0.0144 | 7.3 | default | gpt-6-luna |
+| 41 | `kejicode.com` | ¥0.022 | $0.022 / $0.11 | 1 | gpt-高质量不降智-pro1 | gpt-6-luna |
+| 42 | `code.oai1.online` | ¥0.023 | $0.023 / $0.115 | 1 | Codex | gpt-6-luna |
+| 43 | `laysoai.com` | ¥0.023 | $0.023 / $0.115 | 1 | Codex-Gpt | gpt-6-luna |
+| 44 | `aws.baby` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
+| 45 | `biezou.com` | ¥0.0234 | $0.0234 / $0.117 | 1 | GPT Pro 不降智 | gpt-6-luna |
+| 46 | `api.zyai.online` | ¥0.025 | $0.025 / $0.125 | 1 | CodeX | gpt-6-luna |
+| 47 | `autorouter.top` | ¥0.025 | $0.025 / $0.125 | 1 | gpt-pro | gpt-6-luna |
+| 48 | `business.newcli.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex | gpt-6-luna |
+| 49 | `www.jishuya.net` | ¥0.025 | $0.025 / $0.125 | 1 | Codex-Plus | gpt-6-luna |
+| 50 | `www.wyy22.com` | ¥0.025 | $0.025 / $0.125 | 1 | codex-pro | gpt-6-luna |
 
-> 另有 361 站未列出。
+> 另有 363 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # deepseek-v4-flash-vision-exp
 
-> 293 站提供 · 正常价 182 站 · 名义中位价 **$0.429**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（110 站公开充值价） · 推算，未对账
+> 294 站提供 · 正常价 183 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（111 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -59,9 +59,9 @@
 | 47 | `api.suchuang.vip` | ¥0.9 | $0.9 / $2.7 | 1 | 0.6国产 | deepseek-v4-flash-vision-exp |
 | 48 | `airouter.org` | ¥0.952 | $0.952 / $1.904 | 1 | svip | deepseek-v4-flash-vision-exp |
 | 49 | `api.zcloudapi.com` | ¥1 | $0.136986 / $0.547945 | 7.3 | 国产模型 | deepseek-v4-flash-vision-exp |
-| 50 | `ai.mowen.vip` | ¥1.002 | $0.149903 / $0.599611 | 6.68494 | default | DeepSeek-V4-Flash-Vision-Exp |
+| 50 | `kejicode.com` | ¥1 | $1 / $4 | 1 | DeepSeek 1214 满血 | deepseek-v4-flash-vision-exp |
 
-> 另有 60 站未列出。
+> 另有 61 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

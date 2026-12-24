@@ -1,6 +1,6 @@
 # deepseek-r1-distill-llama-8b
 
-> 21 站提供 · 正常价 8 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（7 站公开充值价） · 推算，未对账
+> 22 站提供 · 正常价 9 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（8 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,12 +11,13 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `api.aliyunfuwu.top` | ¥0.07 | $0.07 / $0.14 | 1 | relay | DeepSeek-R1-Distill-Llama-8B |
-| 2 | `api.xhuoai.com` | ¥0.54 | $0.36 / $1.44 | 1.5 | deepseek | deepseek-r1-distill-llama-8b |
-| 3 | `api.eido.top` | ¥0.6 | $0.6 / $2.4 | 1 | default | deepseek-r1-distill-llama-8b |
-| 4 | `dn.v1api.cc` | ¥0.6 | $0.6 / $2.4 | 1 | default | deepseek-r1-distill-llama-8b |
-| 5 | `gpt777.top` | ¥0.64 | $0.64 / $2.56 | 1 | opensource | deepseek-r1-distill-llama-8b |
-| 6 | `yun.v1api.cc` | ¥0.9 | $0.6 / $2.4 | 1.5 | default | deepseek-r1-distill-llama-8b |
-| 7 | `api.xistree.hk` | ¥4.38 | $0.6 / $2.4 | 7.3 | default | deepseek-r1-distill-llama-8b |
+| 2 | `kejicode.com` | ¥0.15 | $0.15 / $0.6 | 1 | DeepSeek 1214 满血 | deepseek-r1-distill-llama-8b |
+| 3 | `api.xhuoai.com` | ¥0.54 | $0.36 / $1.44 | 1.5 | deepseek | deepseek-r1-distill-llama-8b |
+| 4 | `api.eido.top` | ¥0.6 | $0.6 / $2.4 | 1 | default | deepseek-r1-distill-llama-8b |
+| 5 | `dn.v1api.cc` | ¥0.6 | $0.6 / $2.4 | 1 | default | deepseek-r1-distill-llama-8b |
+| 6 | `gpt777.top` | ¥0.64 | $0.64 / $2.56 | 1 | opensource | deepseek-r1-distill-llama-8b |
+| 7 | `yun.v1api.cc` | ¥0.9 | $0.6 / $2.4 | 1.5 | default | deepseek-r1-distill-llama-8b |
+| 8 | `api.xistree.hk` | ¥4.38 | $0.6 / $2.4 | 7.3 | default | deepseek-r1-distill-llama-8b |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

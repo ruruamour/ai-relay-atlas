@@ -1,6 +1,6 @@
 # qwen3.8-flash
 
-> 584 站提供 · 正常价 420 站 · 名义中位价 **$0.2277**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（346 站公开充值价） · 推算，未对账
+> 585 站提供 · 正常价 421 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.6**/1M 输入（347 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,38 +30,38 @@
 | 18 | `ai.kdysite.cloud` | ¥0.11 | $0.11 / $0.32 | 1 | 国产经济区 | qwen3.8-flash |
 | 19 | `ocean-way.top` | ¥0.1126 | $0.1126 / $0.380025 | 1 | 国模全家桶 | qwen3.8-flash |
 | 20 | `infistar.ai` | ¥0.1191 | $0.119057 / $0.401816 | 1 | supply-656cc5f502be925fbdbf2d45 | qwen3.8-flash |
-| 21 | `1.cnmz.de` | ¥0.12 | $0.12 / $0.405 | 1 | 国模精品极致速度分组 | qwen3.8-flash |
-| 22 | `api.shayugpt.top` | ¥0.12 | $0.12 / $0.405 | 1 | 便宜国模 | qwen3.8-flash |
-| 23 | `direct.mianyouyou.xyz` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型补贴分组 | qwen3.8-flash |
-| 24 | `dragon3api.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国模 | qwen3.8-flash |
-| 25 | `getezo.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国模精品极致速度分组 | qwen3.8-flash |
-| 26 | `mzhcloud.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型 | qwen3.8-flash |
-| 27 | `newapi.ailyyzdk.xyz` | ¥0.12 | $0.12 / $0.405 | 1 | 国模0.15 | qwen3.8-flash |
-| 28 | `www.xpivot.top` | ¥0.12 | $0.12 / $0.405 | 1 | 国模二梯队 | qwen3.8-flash |
-| 29 | `www.yysc.top` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型 | qwen3.8-flash |
-| 30 | `code4ai.top` | ¥0.1314 | $0.018 / $0.0564 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | qwen3.8-flash |
-| 31 | `aiapi.mjiutang.top` | ¥0.137 | $0.136986 / $0.547945 | 1 | default | qwen3.8-flash |
-| 32 | `allrouter.ai` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
-| 33 | `api.banyane.top` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
-| 34 | `api.dawclaudecode.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
-| 35 | `api.nyxos.shop` | ¥0.15 | $0.15 / $0.47 | 1 | AUTO-V2 | qwen3.8-flash |
-| 36 | `crowllm.com` | ¥0.15 | $0.15 / $0.47 | 1 | pro | qwen3.8-flash |
-| 37 | `dawcode.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
-| 38 | `dawvip.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
-| 39 | `easyrouter.io` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
-| 40 | `relay.fast` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
-| 41 | `router.cheap` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
-| 42 | `routerra.ai` | ¥0.15 | $0.15 / $0.469995 | 1 | default | qwen3.8-flash |
-| 43 | `status.xcode.best` | ¥0.15 | $0.15 / $0.47 | 1 | qwen | qwen3.8-flash |
-| 44 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.8-flash |
-| 45 | `3seeker.site` | ¥0.16 | $0.16 / $0.54 | 1 | 国模优选-官价折扣 | qwen3.8-flash |
-| 46 | `api.ccode.vip` | ¥0.16 | $0.16 / $0.54 | 1 | 国模平价 | qwen3.8-flash |
-| 47 | `api.renice.cc` | ¥0.16 | $0.16 / $0.54 | 1 | openllm | qwen3.8-flash |
-| 48 | `api.slomerex.xyz` | ¥0.16 | $0.16 / $0.54 | 1 | Qwen | qwen3.8-flash |
-| 49 | `api9.bjhuiqu.net` | ¥0.16 | $0.16 / $0.54 | 1 | 国模特供 | qwen3.8-flash |
-| 50 | `e-flowcode.cc` | ¥0.16 | $0.16 / $0.54 | 1 | 1_vip_china | qwen3.8-flash |
+| 21 | `api.fengying.xin` | ¥0.1195 | $0.0178125 / $0.0601095 | 6.7087 | 国产精选 | qwen3.8-flash |
+| 22 | `1.cnmz.de` | ¥0.12 | $0.12 / $0.405 | 1 | 国模精品极致速度分组 | qwen3.8-flash |
+| 23 | `api.shayugpt.top` | ¥0.12 | $0.12 / $0.405 | 1 | 便宜国模 | qwen3.8-flash |
+| 24 | `direct.mianyouyou.xyz` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型补贴分组 | qwen3.8-flash |
+| 25 | `dragon3api.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国模 | qwen3.8-flash |
+| 26 | `getezo.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国模精品极致速度分组 | qwen3.8-flash |
+| 27 | `mzhcloud.com` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型 | qwen3.8-flash |
+| 28 | `newapi.ailyyzdk.xyz` | ¥0.12 | $0.12 / $0.405 | 1 | 国模0.15 | qwen3.8-flash |
+| 29 | `www.xpivot.top` | ¥0.12 | $0.12 / $0.405 | 1 | 国模二梯队 | qwen3.8-flash |
+| 30 | `www.yysc.top` | ¥0.12 | $0.12 / $0.405 | 1 | 国产模型 | qwen3.8-flash |
+| 31 | `code4ai.top` | ¥0.1314 | $0.018 / $0.0564 | 7.3 | 01a18ae9-d55a-70ab-b13b-85e4d511ddb8 | qwen3.8-flash |
+| 32 | `aiapi.mjiutang.top` | ¥0.137 | $0.136986 / $0.547945 | 1 | default | qwen3.8-flash |
+| 33 | `allrouter.ai` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
+| 34 | `api.banyane.top` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
+| 35 | `api.dawclaudecode.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
+| 36 | `api.nyxos.shop` | ¥0.15 | $0.15 / $0.47 | 1 | AUTO-V2 | qwen3.8-flash |
+| 37 | `crowllm.com` | ¥0.15 | $0.15 / $0.47 | 1 | pro | qwen3.8-flash |
+| 38 | `dawcode.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
+| 39 | `dawvip.com` | ¥0.15 | $0.15 / $0.47 | 1 | 国模-千问 | qwen3.8-flash |
+| 40 | `easyrouter.io` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
+| 41 | `relay.fast` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
+| 42 | `router.cheap` | ¥0.15 | $0.15 / $0.47 | 1 | default | qwen3.8-flash |
+| 43 | `routerra.ai` | ¥0.15 | $0.15 / $0.469995 | 1 | default | qwen3.8-flash |
+| 44 | `status.xcode.best` | ¥0.15 | $0.15 / $0.47 | 1 | qwen | qwen3.8-flash |
+| 45 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.47 | 1 | OpenRouter官方线路 (官转) | qwen/qwen3.8-flash |
+| 46 | `3seeker.site` | ¥0.16 | $0.16 / $0.54 | 1 | 国模优选-官价折扣 | qwen3.8-flash |
+| 47 | `api.ccode.vip` | ¥0.16 | $0.16 / $0.54 | 1 | 国模平价 | qwen3.8-flash |
+| 48 | `api.renice.cc` | ¥0.16 | $0.16 / $0.54 | 1 | openllm | qwen3.8-flash |
+| 49 | `api.slomerex.xyz` | ¥0.16 | $0.16 / $0.54 | 1 | Qwen | qwen3.8-flash |
+| 50 | `api9.bjhuiqu.net` | ¥0.16 | $0.16 / $0.54 | 1 | 国模特供 | qwen3.8-flash |
 
-> 另有 296 站未列出。
+> 另有 297 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

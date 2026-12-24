@@ -102,7 +102,7 @@ domain,api_host,name,system,version,topup_cny_per_usd,discovered_via,veridrop_sc
 8888.name,,8888 Api,Sub2API,v0.2.23,,veridrop,,91,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan,1,,200,2009,2026-11-19,,,,
 888api.top,,,New-API,,,scan,,66,openai/gemini/grok/deepseek,0,,200,7262,2026-11-19,,,,
 88996api.cloud,,一叶知秋API,New-API/One-API,5.14.18,,veridrop,,0,,0,,200,1124,2026-11-19,,,,
-88api.ai,,88API-Token聚合平台,New-API,v1.0.0-rc.46-88api.2,1,veridrop,95,109,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,,200,2265,2026-11-19,,,,
+88api.ai,,88API-Token聚合平台,New-API,v1.0.0-rc.46-88api.2,1,veridrop,95,109,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,3,,200,1024,2026-12-24,,API中转站；PR #39 每日候选 88api.net 与主域 88api.ai 官网、/zh/docs/、/api/status（server_address=https://88api.ai，同 start_time 与 api_info 线路 api.88api.net/us.88api.net/api.88api.ai）及 /api/pricing（114 模型）完全一致，已将 88api.net 归入 reviewed-aliases.csv；因实时 /api/pricing 全部为 tiered_expr 且占位 model_ratio=37.5，保留既有 109 条报价行,0,Y
 88api.xyz,,88API,Sub2API,0.2.17,,scan,,23,openai/claude/grok,0,,200,6256,2026-11-19,,,,
 88token.net,,Auric 睿云桥,Sub2API,2.22.0-Auric3.25,,veridrop,,32,openai/claude/deepseek,1,,200,1240,2026-11-19,,,,
 89.gptapi.men,,haojiyouxi内部服务站,Sub2API,0.2.2-89-rc15,,veridrop,,0,,0,,410,7616,2026-11-19,,,,
@@ -1025,6 +1025,7 @@ api.feng.cx,cs.feng.cx,Feng API,New-API,1161e5f4-20261028b,1,veridrop,,61,openai
 api.feng.xx.kg,,Yun API,Sub2API,0.2.13,,veridrop,,0,,1,,200,7480,2026-11-19,,,,
 api.fengapi.top,,YUN.API,Sub2API,0.2.13,,veridrop,,0,,0,,200,5888,2026-11-19,,,,
 api.fengsili.online,,,New-API,v1.0.0-rc.51,7.3,scan,,183,openai/claude/gemini/deepseek/qwen/glm/kimi/minimax/hunyuan/llama/media/other,0,,200,4366,2026-11-19,,,,
+api.fengying.xin,,枫莹 API,New-API,v1.0.0-rc.53+fy.dd3515640,6.7087,directory,,60,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax,1,,200,1140,2026-12-24,,API中转站；官网、/api/about（基础地址 https://api.fengying.xin/v1，按 1 美元兑 6.7087 元折算）、/v1/models（401）与公开 New-API /api/status（system_name=fy-llmapi，api_info 含加速入口 api.fy-meow.com 已归入别名）及 /api/pricing（16 组 60 模型，无 37.5 占位，59/60 与标准/谷时表达式一致）确认规范主域为 api.fengying.xin，已采入 60 条报价,0,Y
 api.fenno.ai,,Fenno,Sub2API,20261118-0926,,veridrop,,0,,0,,200,5542,2026-11-19,,,,
 api.fftg.top,,FF-Proxy,Sub2API,0.2.21,,veridrop,,0,,2,,200,8167,2026-11-19,,,,
 api.flameapi.cn,,Flame Api,Sub2API,0.2.21,,veridrop,,0,,0,,200,1205,2026-11-19,,,,
@@ -2966,6 +2967,7 @@ kapibala.asia,,卡皮巴拉API,New-API,dev,0.3,directory,,71,openai/claude/gemin
 kbrs.cc,,K.B.R.S,Sub2API,0.2.23,,scan,,0,,1,,200,4611,2026-11-19,,,,
 kedaya.ai,sub.kedaya.xyz,Kedaya AI 中转站,Sub2API,2.3.76,,veridrop,,101,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,2,,200,4346,2026-11-19,,,,
 keiko.lol,,KeikoAI,Sub2API,0.2.19-keiko-account10075-fast,,veridrop,,0,,0,,200,1192,2026-11-19,,,,
+kejicode.com,api.kejicode.com,KejiCode,Sub2API,3.2.5,1,directory,,123,openai/claude/gemini/deepseek/glm/kimi/other,0,,200,1891,2026-12-24,,API中转站；官网、/docs、/pricing、/v1/models（401）与公开 Sub2API /api/v1/settings/public（3.2.5，api_base_url=https://api.kejicode.com）及 /api/v1/model-plaza（20 组 123 个有效标价模型，description 明确按 1 人民币/1 美元折算）确认规范主域为 kejicode.com、调用主机为 api.kejicode.com，按 topup_cny_per_usd=1 采入 123 条报价,0,Y
 kekeshop.top,,可可AI,Sub2API,0.2.21,,veridrop,,67,openai/claude/gemini/grok,1,,200,2418,2026-11-19,,,,
 kelaiapi.cc,,Kelai API,New-API,0.9.9-kelaiapi-hardcoded-5.6-v13-respons,1,veridrop,,169,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/media/other,3,,200,2487,2026-11-19,,,,
 keuapi.com,direct.keuapi.com,客优,New-API,v1.0.0-rc.11-comeu-rc23.1,1,veridrop,,38,openai/claude/deepseek/qwen/glm/kimi,2,B084,200,4012,2026-11-19,,,,

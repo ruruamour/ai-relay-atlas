@@ -1,6 +1,6 @@
 # gpt-5.3-codex-spark
 
-> 448 站提供 · 正常价 296 站 · 名义中位价 **$0.875**/1M 输入 · 实付中位价 **¥1.4**/1M 输入（155 站公开充值价） · 推算，未对账
+> 449 站提供 · 正常价 297 站 · 名义中位价 **$0.875**/1M 输入 · 实付中位价 **¥1.356**/1M 输入（156 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `tokenflux.cloud` | ¥0.35 | $0.35 / $2.8 | 1 | [稳定]Codex号池 | gpt-5.3-codex-spark |
 | 36 | `api.tccxy.top` | ¥0.385 | $0.385 / $3.08 | 1 | Pro | gpt-5.3-codex-spark |
 | 37 | `b.kr777.top` | ¥0.385 | $0.385 / $3.08 | 1 | gpt-pro | gpt-5.3-codex-spark |
-| 38 | `api.zyai.online` | ¥0.4375 | $0.4375 / $3.5 | 1 | CodeX | gpt-5.3-codex-spark |
-| 39 | `apilinkapp.top` | ¥0.4375 | $0.4375 / $3.5 | 1 | gpt 2-a | gpt-5.3-codex-spark |
-| 40 | `doro.lol` | ¥0.4375 | $0.4375 / $3.5 | 1 | openai gpt codex | gpt-5.3-codex-spark |
-| 41 | `moapi.novaeworld.top` | ¥0.4375 | $0.4375 / $3.5 | 1 | default | gpt-5.3-codex-spark |
-| 42 | `api2.augmen.net` | ¥0.49 | $0.49 / $3.92 | 1 | codex pro | gpt-5.3-codex-spark |
-| 43 | `jojocode.com` | ¥0.49 | $0.49 / $3.92 | 1 | CodexPro | gpt-5.3-codex-spark |
-| 44 | `aizzz.vip` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5.3-codex-spark |
-| 45 | `kuaipao.ai` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5.3-codex-spark |
-| 46 | `api.aiaiai001.com` | ¥0.525 | $0.525 / $4.2 | 1 | GPT-Pro-正价 (官转) | gpt-5.3-codex-spark |
-| 47 | `api.routeeasy.ai` | ¥0.525 | $0.525 / $4.2 | 1 | codex_030 | gpt-5.3-codex-spark |
-| 48 | `api.xi-ai.cn` | ¥0.525 | $0.525 / $4.2 | 1 | gpt_codex_1 | gpt-5.3-codex-spark |
-| 49 | `easymax.ai` | ¥0.525 | $0.525 / $4.2 | 1 | default | gpt-5.3-codex-spark |
-| 50 | `hk-api.shqbb.com` | ¥0.525 | $0.525 / $4.2 | 1 | default | gpt-5.3-codex-spark |
+| 38 | `kejicode.com` | ¥0.385 | $0.385 / $3.08 | 1 | gpt-高质量不降智-pro1 | gpt-5.3-codex-spark |
+| 39 | `api.zyai.online` | ¥0.4375 | $0.4375 / $3.5 | 1 | CodeX | gpt-5.3-codex-spark |
+| 40 | `apilinkapp.top` | ¥0.4375 | $0.4375 / $3.5 | 1 | gpt 2-a | gpt-5.3-codex-spark |
+| 41 | `doro.lol` | ¥0.4375 | $0.4375 / $3.5 | 1 | openai gpt codex | gpt-5.3-codex-spark |
+| 42 | `moapi.novaeworld.top` | ¥0.4375 | $0.4375 / $3.5 | 1 | default | gpt-5.3-codex-spark |
+| 43 | `api2.augmen.net` | ¥0.49 | $0.49 / $3.92 | 1 | codex pro | gpt-5.3-codex-spark |
+| 44 | `jojocode.com` | ¥0.49 | $0.49 / $3.92 | 1 | CodexPro | gpt-5.3-codex-spark |
+| 45 | `aizzz.vip` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5.3-codex-spark |
+| 46 | `kuaipao.ai` | ¥0.5 | $1.25 / $10 | 0.4 | default | gpt-5.3-codex-spark |
+| 47 | `api.aiaiai001.com` | ¥0.525 | $0.525 / $4.2 | 1 | GPT-Pro-正价 (官转) | gpt-5.3-codex-spark |
+| 48 | `api.routeeasy.ai` | ¥0.525 | $0.525 / $4.2 | 1 | codex_030 | gpt-5.3-codex-spark |
+| 49 | `api.xi-ai.cn` | ¥0.525 | $0.525 / $4.2 | 1 | gpt_codex_1 | gpt-5.3-codex-spark |
+| 50 | `easymax.ai` | ¥0.525 | $0.525 / $4.2 | 1 | default | gpt-5.3-codex-spark |
 
-> 另有 105 站未列出。
+> 另有 106 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

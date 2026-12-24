@@ -1,6 +1,6 @@
 # claude-fable-5-2
 
-> 1195 站提供 · 正常价 762 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（552 站公开充值价） · 推算，未对账
+> 1197 站提供 · 正常价 764 站 · 名义中位价 **$8**/1M 输入 · 实付中位价 **¥12**/1M 输入（554 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `dragtokens.com` | ¥3.2 | $3.2 / $16 | 1 | Claude-Kiro (逆向) | claude-fable-5-2 |
 | 44 | `mv88.cn` | ¥3.2 | $3.2 / $16 | 1 | Claude特殊渠道 | claude-fable-5-2 |
 | 45 | `zhangsan.yun` | ¥3.2 | $3.2 / $16 | 1 | cursor (逆向) | claude-fable-5-2 |
-| 46 | `beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
-| 47 | `cortexlane.cloud` | ¥3.6 | $3.6 / $18 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-fable-5-2 |
-| 48 | `shangyou.zhuozaiya.top` | ¥3.6 | $3.6 / $18 | 1 | CC【华强北】 | claude-fable-5-2 |
-| 49 | `ucenter.beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
-| 50 | `555codex.xyz` | ¥3.84 | $3.84 / $19.2 | 1 | cc-max | claude-fable-5-2 |
+| 46 | `api.fengying.xin` | ¥3.435 | $0.512 / $2.56 | 6.7087 | Claude企业 (官转) | claude-fable-5-2 |
+| 47 | `beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
+| 48 | `cortexlane.cloud` | ¥3.6 | $3.6 / $18 | 1 | grp_c806e1f8-58da-4014-8287-f1c6cd16f30d | claude-fable-5-2 |
+| 49 | `shangyou.zhuozaiya.top` | ¥3.6 | $3.6 / $18 | 1 | CC【华强北】 | claude-fable-5-2 |
+| 50 | `ucenter.beehears.com` | ¥3.6 | $3.6 / $18 | 1 | 🆒 Claude - Cursor Max (逆向) | claude-fable-5-2 |
 
-> 另有 502 站未列出。
+> 另有 504 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

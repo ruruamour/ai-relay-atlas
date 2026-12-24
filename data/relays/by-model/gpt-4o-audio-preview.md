@@ -1,6 +1,6 @@
 # gpt-4o-audio-preview
 
-> 245 站提供 · 正常价 194 站 · 名义中位价 **$2.48**/1M 输入 · 实付中位价 **¥4.562**/1M 输入（113 站公开充值价） · 推算，未对账
+> 246 站提供 · 正常价 195 站 · 名义中位价 **$2.48**/1M 输入 · 实付中位价 **¥4.531**/1M 输入（114 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,51 +17,51 @@
 | 5 | `aizzz.vip` | ¥0.5 | $1.25 / $5 | 0.4 | default | gpt-4o-audio-preview |
 | 6 | `kuaipao.ai` | ¥0.5 | $1.25 / $5 | 0.4 | default | gpt-4o-audio-preview |
 | 7 | `yostoken.cc` | ¥0.5 | $0.5 / $2 | 1 | GPT Pro | gpt-4o-audio-preview |
-| 8 | `ai-one.vip` | ¥0.625 | $1.25 / $5 | 0.5 | default | gpt-4o-audio-preview |
-| 9 | `hubcodex.fun` | ¥0.625 | $0.625 / $2.5 | 1 | default | gpt-4o-audio-preview |
-| 10 | `apijing.com` | ¥0.75 | $0.75 / $3 | 1 | codexpro | gpt-4o-audio-preview |
-| 11 | `new.yunai.link` | ¥0.75 | $0.75 / $3 | 1 | azure03-0 (AZ) | gpt-4o-audio-preview-2025-06-03 |
-| 12 | `wyh.apijing.com` | ¥0.75 | $0.75 / $3 | 1 | codex充值渠道 | gpt-4o-audio-preview |
-| 13 | `api.hopeplay.online` | ¥0.875 | $0.875 / $3.5 | 1 | GPT正价Pro (官转) | gpt-4o-audio-preview |
-| 14 | `monking.ai` | ¥0.875 | $0.875 / $3.5 | 1 | codex-Pro | gpt-4o-audio-preview |
-| 15 | `b.kr777.top` | ¥1.1 | $1.1 / $1.375 | 1 | gpt-pro | gpt-4o-audio-preview |
-| 16 | `big.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-0.4 (AZ) | gpt-4o-audio-preview |
-| 17 | `go.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-3 (AZ) | gpt-4o-audio-preview |
-| 18 | `closeapi.shop` | ¥1.25 | $1.25 / $5 | 1 | Openai官方渠道 (官转) | gpt-4o-audio-preview |
-| 19 | `newapi.link` | ¥1.25 | $1.25 / $5 | 1 | default | gpt-4o-audio-preview |
-| 20 | `agentapi.xyz` | ¥1.825 | $0.25 / $1 | 7.3 | vip | gpt-4o-audio-preview |
-| 21 | `momoapi.shop` | ¥1.825 | $0.25 / $1 | 7.3 | default | gpt-4o-audio-preview |
-| 22 | `api.edu9.us` | ¥2 | $2 / $8 | 1 | GPT Codex pro2全家桶 | gpt-4o-audio-preview |
-| 23 | `kfcv50.link` | ¥2 | $2 / $8 | 1 | pure_az | gpt-4o-audio-preview |
-| 24 | `kaiycb.com` | ¥2.19 | $0.3 / $1.2 | 7.3 | gpt低价分组 | gpt-4o-audio-preview |
-| 25 | `cnapi.kksj.org` | ¥2.25 | $2.25 / $9 | 1 | default | gpt-4o-audio-preview |
-| 26 | `layso.ai` | ¥2.418 | $2.418 / $9.672 | 1 | Azure-Gpt-1 (AZ) | gpt-4o-audio-preview-2024-12-17 |
-| 27 | `keypool.space` | ¥2.48 | $2.48 / $9.92 | 1 | vip | gpt-4o-audio-preview-2024-12-17 |
-| 28 | `new.foxi-api.cn` | ¥2.48 | $2.48 / $9.92 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
-| 29 | `xinsuanai.com` | ¥2.48 | $2.48 / $9.92 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
-| 30 | `123api.co` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 31 | `api.eido.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 32 | `api.mggoo.com` | ¥2.5 | $2.5 / $10 | 1 | GPT-号池 | gpt-4o-audio-preview |
-| 33 | `api.openai-labs.com` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
-| 34 | `api.routeeasy.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 35 | `api.solov.cc` | ¥2.5 | $2.5 / $10 | 1 | GPT | gpt-4o-audio-preview |
-| 36 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-4o-audio-preview |
-| 37 | `apiclaw.ai` | ¥2.5 | $2.5 / $10 | 1 | Codex专用 | gpt-4o-audio-preview |
-| 38 | `beeapi.cc` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 39 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-4o-audio-preview |
-| 40 | `magic666.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 41 | `new.yihubang.top` | ¥2.5 | $2.5 / $10 | 1 | gpt plus | gpt-4o-audio-preview |
-| 42 | `proaiapi.tech` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
-| 43 | `starapi.net` | ¥2.5 | $2.5 / $10 | 1 | codex | gpt-4o-audio-preview |
-| 44 | `vvcode.dev` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 45 | `zen-ai.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
-| 46 | `jennyapi.site` | ¥2.737 | $0.375 / $1.5 | 7.3 | GPT-自建pro号池 | gpt-4o-audio-preview |
-| 47 | `api.34ku.com` | ¥3.25 | $3.25 / $4.0625 | 1 | default | gpt-4o-audio-preview |
-| 48 | `api.zyai.online` | ¥3.25 | $3.25 / $13 | 1 | mini | gpt-4o-audio-preview |
-| 49 | `api.bltcy.ai` | ¥3.75 | $3.75 / $15 | 1 | AZ-优质 | gpt-4o-audio-preview |
-| 50 | `api.ocoolai.com` | ¥3.75 | $3.75 / $15 | 1 | default | gpt-4o-audio-preview-2024-10-01 |
+| 8 | `kejicode.com` | ¥0.55 | $0.55 / $2.2 | 1 | gpt-高质量不降智-pro1 | gpt-4o-audio-preview |
+| 9 | `ai-one.vip` | ¥0.625 | $1.25 / $5 | 0.5 | default | gpt-4o-audio-preview |
+| 10 | `hubcodex.fun` | ¥0.625 | $0.625 / $2.5 | 1 | default | gpt-4o-audio-preview |
+| 11 | `apijing.com` | ¥0.75 | $0.75 / $3 | 1 | codexpro | gpt-4o-audio-preview |
+| 12 | `new.yunai.link` | ¥0.75 | $0.75 / $3 | 1 | azure03-0 (AZ) | gpt-4o-audio-preview-2025-06-03 |
+| 13 | `wyh.apijing.com` | ¥0.75 | $0.75 / $3 | 1 | codex充值渠道 | gpt-4o-audio-preview |
+| 14 | `api.hopeplay.online` | ¥0.875 | $0.875 / $3.5 | 1 | GPT正价Pro (官转) | gpt-4o-audio-preview |
+| 15 | `monking.ai` | ¥0.875 | $0.875 / $3.5 | 1 | codex-Pro | gpt-4o-audio-preview |
+| 16 | `b.kr777.top` | ¥1.1 | $1.1 / $1.375 | 1 | gpt-pro | gpt-4o-audio-preview |
+| 17 | `big.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-0.4 (AZ) | gpt-4o-audio-preview |
+| 18 | `go.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-3 (AZ) | gpt-4o-audio-preview |
+| 19 | `closeapi.shop` | ¥1.25 | $1.25 / $5 | 1 | Openai官方渠道 (官转) | gpt-4o-audio-preview |
+| 20 | `newapi.link` | ¥1.25 | $1.25 / $5 | 1 | default | gpt-4o-audio-preview |
+| 21 | `agentapi.xyz` | ¥1.825 | $0.25 / $1 | 7.3 | vip | gpt-4o-audio-preview |
+| 22 | `momoapi.shop` | ¥1.825 | $0.25 / $1 | 7.3 | default | gpt-4o-audio-preview |
+| 23 | `api.edu9.us` | ¥2 | $2 / $8 | 1 | GPT Codex pro2全家桶 | gpt-4o-audio-preview |
+| 24 | `kfcv50.link` | ¥2 | $2 / $8 | 1 | pure_az | gpt-4o-audio-preview |
+| 25 | `kaiycb.com` | ¥2.19 | $0.3 / $1.2 | 7.3 | gpt低价分组 | gpt-4o-audio-preview |
+| 26 | `cnapi.kksj.org` | ¥2.25 | $2.25 / $9 | 1 | default | gpt-4o-audio-preview |
+| 27 | `layso.ai` | ¥2.418 | $2.418 / $9.672 | 1 | Azure-Gpt-1 (AZ) | gpt-4o-audio-preview-2024-12-17 |
+| 28 | `keypool.space` | ¥2.48 | $2.48 / $9.92 | 1 | vip | gpt-4o-audio-preview-2024-12-17 |
+| 29 | `new.foxi-api.cn` | ¥2.48 | $2.48 / $9.92 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
+| 30 | `xinsuanai.com` | ¥2.48 | $2.48 / $9.92 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
+| 31 | `123api.co` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 32 | `api.eido.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 33 | `api.mggoo.com` | ¥2.5 | $2.5 / $10 | 1 | GPT-号池 | gpt-4o-audio-preview |
+| 34 | `api.openai-labs.com` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
+| 35 | `api.routeeasy.ai` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 36 | `api.solov.cc` | ¥2.5 | $2.5 / $10 | 1 | GPT | gpt-4o-audio-preview |
+| 37 | `api.yuboar.com` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-4o-audio-preview |
+| 38 | `apiclaw.ai` | ¥2.5 | $2.5 / $10 | 1 | Codex专用 | gpt-4o-audio-preview |
+| 39 | `beeapi.cc` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 40 | `gptimgaz.aiearth.dev` | ¥2.5 | $2.5 / $10 | 1 | AzureOpenAI (AZ) | gpt-4o-audio-preview |
+| 41 | `magic666.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 42 | `new.yihubang.top` | ¥2.5 | $2.5 / $10 | 1 | gpt plus | gpt-4o-audio-preview |
+| 43 | `proaiapi.tech` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview-2024-12-17 |
+| 44 | `starapi.net` | ¥2.5 | $2.5 / $10 | 1 | codex | gpt-4o-audio-preview |
+| 45 | `vvcode.dev` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 46 | `zen-ai.top` | ¥2.5 | $2.5 / $10 | 1 | default | gpt-4o-audio-preview |
+| 47 | `jennyapi.site` | ¥2.737 | $0.375 / $1.5 | 7.3 | GPT-自建pro号池 | gpt-4o-audio-preview |
+| 48 | `api.34ku.com` | ¥3.25 | $3.25 / $4.0625 | 1 | default | gpt-4o-audio-preview |
+| 49 | `api.zyai.online` | ¥3.25 | $3.25 / $13 | 1 | mini | gpt-4o-audio-preview |
+| 50 | `api.bltcy.ai` | ¥3.75 | $3.75 / $15 | 1 | AZ-优质 | gpt-4o-audio-preview |
 
-> 另有 63 站未列出。
+> 另有 64 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

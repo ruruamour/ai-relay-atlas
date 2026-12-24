@@ -1,6 +1,6 @@
 # deepseek
 
-> 69 站提供 · 正常价 12 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥14.6**/1M 输入（3 站公开充值价） · 推算，未对账
+> 70 站提供 · 正常价 13 站 · 名义中位价 **$0.12**/1M 输入 · 实付中位价 **¥7.375**/1M 输入（4 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,8 +11,9 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.gptapis.xyz` | ¥0.12 | $0.12 / $0.48 | 1 | deepseek官key | deepseek-search |
-| 2 | `newapi.jianxiaozhi.chat` | ¥14.6 | $2 / $3 | 7.3 | default | deepseek |
-| 3 | `test.sandboxai.top` | ¥14.6 | $2 / $4 | 7.3 | default | mock-full-gap-deepseek-none |
+| 2 | `kejicode.com` | ¥0.15 | $0.15 / $0.6 | 1 | DeepSeek 官转 | deepseek-search |
+| 3 | `newapi.jianxiaozhi.chat` | ¥14.6 | $2 / $3 | 7.3 | default | deepseek |
+| 4 | `test.sandboxai.top` | ¥14.6 | $2 / $4 | 7.3 | default | mock-full-gap-deepseek-none |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

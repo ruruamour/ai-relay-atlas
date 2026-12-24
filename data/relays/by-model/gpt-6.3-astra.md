@@ -1,6 +1,6 @@
 # gpt-6.3-astra
 
-> 21 站提供 · 正常价 11 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥1.74**/1M 输入（6 站公开充值价） · 推算，未对账
+> 23 站提供 · 正常价 12 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（7 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,12 +10,13 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `ai.wfpromax.xyz` | ¥0.8 | $0.8 / $4 | 1 | GPT-Plus-实惠 | gpt-6.3-astra |
-| 2 | `api.linktoagi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex \| Sale号池 | gpt-6.3-astra |
-| 3 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.3-astra |
-| 4 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
-| 5 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |
-| 6 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
+| 1 | `api.fengying.xin` | ¥0.5367 | $0.08 / $0.4 | 6.7087 | GPT | gpt-6.3-astra |
+| 2 | `ai.wfpromax.xyz` | ¥0.8 | $0.8 / $4 | 1 | GPT-Plus-实惠 | gpt-6.3-astra |
+| 3 | `api.linktoagi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex \| Sale号池 | gpt-6.3-astra |
+| 4 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.3-astra |
+| 5 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
+| 6 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |
+| 7 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -27,4 +28,4 @@
 | 4 | `zxj1api.com` | $1.2 / $6 | GPT不降智0.15 | 0.15 | gpt-6.3-astra |
 | 5 | `api.tdcqcx.cn` | $2.6 / $9 | 低价GPT | 1 | gpt-6.3-astra |
 
-> 10 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 11 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
