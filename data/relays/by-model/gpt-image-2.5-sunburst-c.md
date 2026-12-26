@@ -1,6 +1,6 @@
 # gpt-image-2.5-sunburst-c
 
-> 96 站提供 · 正常价 84 站 · 名义中位价 **$0.0191178**/次 · 实付中位价 **¥0.118**/次（82 站公开充值价） · 推算，未对账
+> 97 站提供 · 正常价 85 站 · 名义中位价 **$0.0188237**/次 · 实付中位价 **¥0.118**/次（83 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `sheepaiplus.top` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
 | 36 | `xiguapi.icu` | ¥0.1101 | $0.0164707 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
 | 37 | `fluxapi.top` | ¥0.1102 | $0.0164707 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 38 | `api.88api.chat` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 39 | `lanbuff.app` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 40 | `new.aigc2d.com` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 41 | `open.clai.click` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 42 | `oyy-ai.xyz` | ¥0.118 | $0.0176472 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 43 | `infai.cc` | ¥0.1243 | $0.0185884 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 44 | `api.videocaptioner.cn` | ¥0.1259 | $0.0188237 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 45 | `wodapis.com` | ¥0.1298 | $0.0194119 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 46 | `api.nixapi.com` | ¥0.133 | $0.0198825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 47 | `layso.ai` | ¥0.1456 | $0.1456 | 1 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 48 | `top.qingyuntop.top` | ¥0.15 | $0.15 | 1 | 按次计费 | gpt-image-2.5-sunburst-c |
-| 49 | `api.levogat.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
-| 50 | `apiniuma.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 38 | `aihuber.xyz` | ¥0.1126 | $0.0168237 | 6.69152 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 39 | `api.88api.chat` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 40 | `lanbuff.app` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 41 | `new.aigc2d.com` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 42 | `open.clai.click` | ¥0.118 | $0.0176472 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 43 | `oyy-ai.xyz` | ¥0.118 | $0.0176472 | 6.68934 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 44 | `infai.cc` | ¥0.1243 | $0.0185884 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 45 | `api.videocaptioner.cn` | ¥0.1259 | $0.0188237 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 46 | `wodapis.com` | ¥0.1298 | $0.0194119 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 47 | `api.nixapi.com` | ¥0.133 | $0.0198825 | 6.68752 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 48 | `layso.ai` | ¥0.1456 | $0.1456 | 1 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
+| 49 | `top.qingyuntop.top` | ¥0.15 | $0.15 | 1 | 按次计费 | gpt-image-2.5-sunburst-c |
+| 50 | `api.levogat.com` | ¥0.1572 | $0.0235296 | 6.68274 | Gpt-Image-1 | gpt-image-2.5-sunburst-c |
 
-> 另有 32 站未列出。
+> 另有 33 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

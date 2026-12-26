@@ -1,6 +1,6 @@
 # qwen3-rerank
 
-> 135 站提供 · 正常价 131 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.4841**/1M 输入（76 站公开充值价） · 推算，未对账
+> 136 站提供 · 正常价 132 站 · 名义中位价 **$0.275**/1M 输入 · 实付中位价 **¥0.4784**/1M 输入（77 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,20 +48,20 @@
 | 36 | `sheepaiplus.top` | ¥0.4681 | $0.07 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
 | 37 | `xiguapi.icu` | ¥0.4681 | $0.07 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
 | 38 | `fluxapi.top` | ¥0.4683 | $0.07 / $0 | 6.68934 | Alibaba-1 | qwen3-rerank |
-| 39 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3-rerank |
-| 40 | `keypool.space` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
-| 41 | `proaiapi.tech` | ¥0.5 | $0.5 / $0.5 | 1 | default | qwen3-rerank |
-| 42 | `xinsuanai.com` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
-| 43 | `api.apipro.ai` | ¥0.5 | $0.0714286 / $0.0714286 | 7 | bailian | qwen3-rerank |
-| 44 | `api.88api.chat` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
-| 45 | `infai.cc` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
-| 46 | `lanbuff.app` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
-| 47 | `new.aigc2d.com` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
-| 48 | `open.clai.click` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
-| 49 | `oyy-ai.xyz` | ¥0.5017 | $0.075 / $0 | 6.68934 | Alibaba-1 | qwen3-rerank |
-| 50 | `api.videocaptioner.cn` | ¥0.535 | $0.08 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 39 | `aihuber.xyz` | ¥0.4784 | $0.0715 / $0 | 6.69152 | Alibaba-1 | qwen3-rerank |
+| 40 | `infistar.ai` | ¥0.5 | $0.5 / $0.5 | 1 | qwen-official (官转) | qwen3-rerank |
+| 41 | `keypool.space` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
+| 42 | `proaiapi.tech` | ¥0.5 | $0.5 / $0.5 | 1 | default | qwen3-rerank |
+| 43 | `xinsuanai.com` | ¥0.5 | $0.5 / $0 | 1 | default | qwen3-rerank |
+| 44 | `api.apipro.ai` | ¥0.5 | $0.0714286 / $0.0714286 | 7 | bailian | qwen3-rerank |
+| 45 | `api.88api.chat` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 46 | `infai.cc` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 47 | `lanbuff.app` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 48 | `new.aigc2d.com` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 49 | `open.clai.click` | ¥0.5016 | $0.075 / $0 | 6.68752 | Alibaba-1 | qwen3-rerank |
+| 50 | `oyy-ai.xyz` | ¥0.5017 | $0.075 / $0 | 6.68934 | Alibaba-1 | qwen3-rerank |
 
-> 另有 26 站未列出。
+> 另有 27 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

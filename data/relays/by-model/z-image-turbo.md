@@ -1,6 +1,6 @@
 # z-image-turbo
 
-> 176 站提供 · 正常价 156 站 · 名义中位价 **$0.05**/次 · 实付中位价 **¥0.07523**/次（98 站公开充值价） · 推算，未对账
+> 177 站提供 · 正常价 157 站 · 名义中位价 **$0.05**/次 · 实付中位价 **¥0.07523**/次（99 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
 | 44 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Alibaba-1 | z-image-turbo |
 | 45 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Alibaba-1 | z-image-turbo |
-| 46 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 47 | `infai.cc` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 48 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 49 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
-| 50 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 46 | `aihuber.xyz` | ¥0.07177 | $0.010725 | 6.69152 | Alibaba-1 | z-image-turbo |
+| 47 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 48 | `infai.cc` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 49 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
+| 50 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Alibaba-1 | z-image-turbo |
 
-> 另有 48 站未列出。
+> 另有 49 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

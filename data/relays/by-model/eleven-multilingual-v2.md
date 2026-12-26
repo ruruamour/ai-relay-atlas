@@ -1,6 +1,6 @@
 # eleven-multilingual-v2
 
-> 72 站提供 · 正常价 66 站 · 名义中位价 **$64.08**/1M 输入 · 实付中位价 **¥417.3**/1M 输入（65 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 67 站 · 名义中位价 **$64.8**/1M 输入 · 实付中位价 **¥417.3**/1M 输入（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `sheepaiplus.top` | ¥449.4 | $67.2 / $67.2 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
 | 38 | `xiguapi.icu` | ¥449.4 | $67.2 / $67.2 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
 | 39 | `fluxapi.top` | ¥449.5 | $67.2 / $67.2 | 6.68934 | Eleven-1 | eleven_multilingual_v2 |
-| 40 | `api.88api.chat` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 41 | `lanbuff.app` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 42 | `new.aigc2d.com` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 43 | `open.clai.click` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 44 | `oyy-ai.xyz` | ¥481.6 | $72 / $72 | 6.68934 | Eleven-1 | eleven_multilingual_v2 |
-| 45 | `api.videocaptioner.cn` | ¥513.6 | $76.8 / $76.8 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 46 | `wodapis.com` | ¥529.7 | $79.2 / $79.2 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 47 | `import.deepwl.net` | ¥536 | $536 / $536 | 1 | elevenlabs-tts | eleven_multilingual_v2 |
-| 48 | `api.nixapi.com` | ¥542.5 | $81.12 / $81.12 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
-| 49 | `api.levogat.com` | ¥641.5 | $96 / $96 | 6.68274 | Eleven-1 | eleven_multilingual_v2 |
-| 50 | `apiniuma.com` | ¥641.5 | $96 / $96 | 6.68274 | Eleven-1 | eleven_multilingual_v2 |
+| 40 | `aihuber.xyz` | ¥459.3 | $68.64 / $68.64 | 6.69152 | Eleven-1 | eleven_multilingual_v2 |
+| 41 | `api.88api.chat` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 42 | `lanbuff.app` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 43 | `new.aigc2d.com` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 44 | `open.clai.click` | ¥481.5 | $72 / $72 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 45 | `oyy-ai.xyz` | ¥481.6 | $72 / $72 | 6.68934 | Eleven-1 | eleven_multilingual_v2 |
+| 46 | `api.videocaptioner.cn` | ¥513.6 | $76.8 / $76.8 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 47 | `wodapis.com` | ¥529.7 | $79.2 / $79.2 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 48 | `import.deepwl.net` | ¥536 | $536 / $536 | 1 | elevenlabs-tts | eleven_multilingual_v2 |
+| 49 | `api.nixapi.com` | ¥542.5 | $81.12 / $81.12 | 6.68752 | Eleven-1 | eleven_multilingual_v2 |
+| 50 | `api.levogat.com` | ¥641.5 | $96 / $96 | 6.68274 | Eleven-1 | eleven_multilingual_v2 |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

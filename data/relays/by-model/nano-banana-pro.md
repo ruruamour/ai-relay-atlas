@@ -1,6 +1,6 @@
 # nano-banana-pro
 
-> 262 站提供 · 正常价 191 站 · 名义中位价 **$0.15**/次 · 实付中位价 **¥0.2**/次（158 站公开充值价） · 推算，未对账
+> 263 站提供 · 正常价 192 站 · 名义中位价 **$0.15**/次 · 实付中位价 **¥0.2**/次（159 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `www.onetopai.com` | ¥0.1 | $0.1 | 1 | 生图-image2 | nano-banana-pro |
 | 34 | `www.thinkai.tv` | ¥0.1 | $0.1 | 1 | Nano Banana Pro | nano-banana-pro |
 | 35 | `lsapi.cloud` | ¥0.1008 | $0.1008 | 1 | 香蕉专用 | nano-banana-pro |
-| 36 | `sub.linkrun.org` | ¥0.117 | $0.117 | 1 | default | nano-banana-pro-1k |
-| 37 | `deepkey.top` | ¥0.12 | $0.12 | 1 | gemini-image | nano-banana-pro |
-| 38 | `hoapi.top` | ¥0.12 | $0.12 | 1 | 默认分组 | nano-banana-pro |
-| 39 | `llmhub.ltd` | ¥0.12 | $0.12 | 1 | banana | nano-banana-pro |
-| 40 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 | 1 | 香蕉4k生图 | nano-banana-pro |
-| 41 | `api.muxllm.com` | ¥0.13 | $0.13 | 1 | Gemini图片/视频模型 | nano-banana-pro |
-| 42 | `api1.link-ai.cc` | ¥0.13 | $0.13 | 1 | default | nano-banana-pro |
-| 43 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/nano-banana-pro |
-| 44 | `mirgo.top` | ¥0.13 | $0.13 | 1 | image生图 | nano-banana-pro-1k |
-| 45 | `tzcode.top` | ¥0.1313 | $0.13 | 1.01 | Image&Video | nano-banana-pro |
-| 46 | `goapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 47 | `gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 48 | `oneapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
-| 49 | `yzapi.dev` | ¥0.14 | $0.14 | 1 | P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】 | Nano-banana-Pro |
-| 50 | `ai-api.pro` | ¥0.15 | $0.15 | 1 | 生图分组 | nano-banana-pro |
+| 36 | `sub2api.wishtoapp.com` | ¥0.105 | $0.105 | 1 | 香蕉生图 | nano-banana-pro |
+| 37 | `sub.linkrun.org` | ¥0.117 | $0.117 | 1 | default | nano-banana-pro-1k |
+| 38 | `deepkey.top` | ¥0.12 | $0.12 | 1 | gemini-image | nano-banana-pro |
+| 39 | `hoapi.top` | ¥0.12 | $0.12 | 1 | 默认分组 | nano-banana-pro |
+| 40 | `llmhub.ltd` | ¥0.12 | $0.12 | 1 | banana | nano-banana-pro |
+| 41 | `model-probe.jbbtoken.cn` | ¥0.125 | $0.125 | 1 | 香蕉4k生图 | nano-banana-pro |
+| 42 | `api.muxllm.com` | ¥0.13 | $0.13 | 1 | Gemini图片/视频模型 | nano-banana-pro |
+| 43 | `api1.link-ai.cc` | ¥0.13 | $0.13 | 1 | default | nano-banana-pro |
+| 44 | `apijing.com` | ¥0.13 | $0.13 | 1 | gptimage稳定 | img特惠/nano-banana-pro |
+| 45 | `mirgo.top` | ¥0.13 | $0.13 | 1 | image生图 | nano-banana-pro-1k |
+| 46 | `tzcode.top` | ¥0.1313 | $0.13 | 1.01 | Image&Video | nano-banana-pro |
+| 47 | `goapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 48 | `gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 49 | `oneapi.gptnb.ai` | ¥0.134 | $0.134 | 1 | API | nano-banana-pro |
+| 50 | `yzapi.dev` | ¥0.14 | $0.14 | 1 | P000-生图集合【常规组】【18款模型】【含MJ】【按张计费】 | Nano-banana-Pro |
 
-> 另有 108 站未列出。
+> 另有 109 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

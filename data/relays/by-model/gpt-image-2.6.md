@@ -1,6 +1,6 @@
 # gpt-image-2.6
 
-> 433 站提供 · 正常价 237 站 · 名义中位价 **$0.07**/次 · 实付中位价 **¥0.08504**/次（174 站公开充值价） · 推算，未对账
+> 434 站提供 · 正常价 238 站 · 名义中位价 **$0.0675**/次 · 实付中位价 **¥0.08009**/次（175 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,48 +20,48 @@
 | 8 | `direct-api.cangyuansuanli.cn` | ¥0.01 | $0.01 | 1 | IMAGE | gpt-image-2.6 |
 | 9 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2.6 |
 | 10 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | iamge-1k-限定-不超分 | gpt-image-2.6 |
-| 11 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.6 |
-| 12 | `api.zyai.online` | ¥0.015 | $0.015 | 1 | CodeX | gpt-image-2.6 |
-| 13 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.6 |
-| 14 | `api.xi-ai.cn` | ¥0.016 | $0.016 | 1 | gpt_codex_0 | gpt-image-2.6 |
-| 15 | `api-sub.ip233.com` | ¥0.0195 | $0.0195 | 1 | default | gpt-image-2.6 |
-| 16 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.6 |
-| 17 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 0.无限画布专用 | gpt-image-2.6 |
-| 18 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.6 |
-| 19 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.6 |
-| 20 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.6 |
-| 21 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.6 |
-| 22 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.6 |
-| 23 | `apiddt.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.6 |
-| 24 | `az.zlapi.vip` | ¥0.02 | $0.02 | 1 | default | [0.02]逆/gpt-image-2.6 |
-| 25 | `bearlab.ai` | ¥0.02 | $0.02 | 1 | 【生图】image | gpt-image-2.6 |
-| 26 | `sudobug.top` | ¥0.02 | $0.02 | 1 | 生图专用Image-1k | gpt-image-2.6 |
-| 27 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.02 | $0.02 | 1 | image2 | gpt-image-2.6 |
-| 28 | `www.ddtnew.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.6 |
-| 29 | `synthapi.asia` | ¥0.02433 | $0.00333333 | 7.3 | 图像模型聚合2 | gpt-image-2.6-1k |
-| 30 | `qiuqiutoken.com` | ¥0.025 | $0.025 | 1 | 视觉生成专用-gpt_image-聚合 | gpt-image-2.6 |
-| 31 | `api.new.bi` | ¥0.029 | $0.029 | 1 | default | gpt-image-2.6-1k |
-| 32 | `ai.daoyivip.com` | ¥0.03 | $0.03 | 1 | 生图分组 | gpt-image-2.6 |
-| 33 | `ai.wegoo.site` | ¥0.03 | $0.03 | 1 | Image Lite | gpt-image-2.6 |
-| 34 | `api.zq4i.com` | ¥0.03 | $0.03 | 1 | gpt-image 生图-通通3 分钱 | gpt-image-2.6 |
-| 35 | `mzhcloud.com` | ¥0.03 | $0.03 | 1 | image | gpt-image-2.6 |
-| 36 | `new.vbcoding.cc` | ¥0.03 | $0.03 | 1 | Gpt-image2-超分 | gpt-image-2.6 |
-| 37 | `pipio.io` | ¥0.03 | $0.03 | 1 | gpt-image-2 | gpt-image-2.6 |
-| 38 | `www.lingxiapi.com` | ¥0.03 | $0.03 | 1 | GPT-生图 | gpt-image-2.6 |
-| 39 | `www.yysc.top` | ¥0.03 | $0.03 | 1 | image | gpt-image-2.6 |
-| 40 | `3hdmx.com` | ¥0.035 | $0.035 | 1 | GPT 生图专用 | gpt-image-2.6 |
-| 41 | `newapi.aiopus.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
-| 42 | `newapi.aisonnet.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
-| 43 | `tokencount.aigemini.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
-| 44 | `ai.soruxgpt.com` | ¥0.04 | $0.04 | 1 | default | gpt-image-2.6 |
-| 45 | `aiapibase.top` | ¥0.04 | $0.04 | 1 | [生图] image | gpt-image-2.6 |
-| 46 | `api.manbeihu.top` | ¥0.04 | $0.04 | 1 | image生图1k | gpt-image-2.6 |
-| 47 | `api.token-hacker.com` | ¥0.04 | $0.04 | 1 | 绘图专用 | gpt-image-2.6 |
-| 48 | `api.yelu.ai` | ¥0.04 | $0.04 | 1 | 生图 | gpt-image-2.6 |
-| 49 | `codex2api.net` | ¥0.04 | $0.04 | 1 | gpt生图 | gpt-image-2.6 |
-| 50 | `dragon3api.com` | ¥0.04 | $0.04 | 1 | image | gpt-image-2.6 |
+| 11 | `sub2api.wishtoapp.com` | ¥0.012 | $0.012 | 1 | image 1K(高质量超分 | gpt-image-2.6 |
+| 12 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.6 |
+| 13 | `api.zyai.online` | ¥0.015 | $0.015 | 1 | CodeX | gpt-image-2.6 |
+| 14 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.6 |
+| 15 | `api.xi-ai.cn` | ¥0.016 | $0.016 | 1 | gpt_codex_0 | gpt-image-2.6 |
+| 16 | `api-sub.ip233.com` | ¥0.0195 | $0.0195 | 1 | default | gpt-image-2.6 |
+| 17 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.6 |
+| 18 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 0.无限画布专用 | gpt-image-2.6 |
+| 19 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.6 |
+| 20 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.6 |
+| 21 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.6 |
+| 22 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.6 |
+| 23 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.6 |
+| 24 | `apiddt.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.6 |
+| 25 | `az.zlapi.vip` | ¥0.02 | $0.02 | 1 | default | [0.02]逆/gpt-image-2.6 |
+| 26 | `bearlab.ai` | ¥0.02 | $0.02 | 1 | 【生图】image | gpt-image-2.6 |
+| 27 | `sudobug.top` | ¥0.02 | $0.02 | 1 | 生图专用Image-1k | gpt-image-2.6 |
+| 28 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.02 | $0.02 | 1 | image2 | gpt-image-2.6 |
+| 29 | `www.ddtnew.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.6 |
+| 30 | `synthapi.asia` | ¥0.02433 | $0.00333333 | 7.3 | 图像模型聚合2 | gpt-image-2.6-1k |
+| 31 | `qiuqiutoken.com` | ¥0.025 | $0.025 | 1 | 视觉生成专用-gpt_image-聚合 | gpt-image-2.6 |
+| 32 | `api.new.bi` | ¥0.029 | $0.029 | 1 | default | gpt-image-2.6-1k |
+| 33 | `ai.daoyivip.com` | ¥0.03 | $0.03 | 1 | 生图分组 | gpt-image-2.6 |
+| 34 | `ai.wegoo.site` | ¥0.03 | $0.03 | 1 | Image Lite | gpt-image-2.6 |
+| 35 | `api.zq4i.com` | ¥0.03 | $0.03 | 1 | gpt-image 生图-通通3 分钱 | gpt-image-2.6 |
+| 36 | `mzhcloud.com` | ¥0.03 | $0.03 | 1 | image | gpt-image-2.6 |
+| 37 | `new.vbcoding.cc` | ¥0.03 | $0.03 | 1 | Gpt-image2-超分 | gpt-image-2.6 |
+| 38 | `pipio.io` | ¥0.03 | $0.03 | 1 | gpt-image-2 | gpt-image-2.6 |
+| 39 | `www.lingxiapi.com` | ¥0.03 | $0.03 | 1 | GPT-生图 | gpt-image-2.6 |
+| 40 | `www.yysc.top` | ¥0.03 | $0.03 | 1 | image | gpt-image-2.6 |
+| 41 | `3hdmx.com` | ¥0.035 | $0.035 | 1 | GPT 生图专用 | gpt-image-2.6 |
+| 42 | `newapi.aiopus.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
+| 43 | `newapi.aisonnet.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
+| 44 | `tokencount.aigemini.org` | ¥0.035 | $0.035 | 1 | default | gpt-image-2.6 |
+| 45 | `ai.soruxgpt.com` | ¥0.04 | $0.04 | 1 | default | gpt-image-2.6 |
+| 46 | `aiapibase.top` | ¥0.04 | $0.04 | 1 | [生图] image | gpt-image-2.6 |
+| 47 | `api.manbeihu.top` | ¥0.04 | $0.04 | 1 | image生图1k | gpt-image-2.6 |
+| 48 | `api.token-hacker.com` | ¥0.04 | $0.04 | 1 | 绘图专用 | gpt-image-2.6 |
+| 49 | `api.yelu.ai` | ¥0.04 | $0.04 | 1 | 生图 | gpt-image-2.6 |
+| 50 | `codex2api.net` | ¥0.04 | $0.04 | 1 | gpt生图 | gpt-image-2.6 |
 
-> 另有 124 站未列出。
+> 另有 125 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

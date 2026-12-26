@@ -1,6 +1,6 @@
 # composer-2.5
 
-> 71 站提供 · 正常价 48 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.73**/1M 输入（17 站公开充值价） · 推算，未对账
+> 72 站提供 · 正常价 49 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.6935**/1M 输入（18 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -14,19 +14,20 @@
 | 2 | `liliapi.siphot.com` | ¥0.09 | $0.09 / $0.45 | 1 | grok ultra | composer-2.5 |
 | 3 | `apibasis.com` | ¥0.12 | $0.12 / $0.12 | 1 | Grok Heavy | composer-2.5 |
 | 4 | `menghuan.si` | ¥0.15 | $0.15 / $0.3 | 1 | Grok Heavy | composer-2.5 |
-| 5 | `yinziapi.top` | ¥0.15 | $0.15 / $0.3 | 1 | grok稳定备用分组4 | composer-2.5 |
-| 6 | `claudeaihub.cloud` | ¥0.25 | $0.25 / $1.25 | 1 | Cursor (逆向) | composer-2.5 |
-| 7 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | composer-2.5 |
-| 8 | `ai.hebox.net` | ¥0.657 | $0.09 / $0.45 | 7.3 | grok（推荐） | composer-2.5 |
-| 9 | `yapi.click` | ¥0.73 | $0.1 / $0.5 | 7.3 | cursor (逆向) | composer-2.5 |
-| 10 | `image.cjyyswq.com` | ¥1.095 | $0.15 / $0.3 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | composer-2.5 |
-| 11 | `api.inxk.com` | ¥2.1 | $0.3 / $0.6 | 7 | 【Grok】【官方 API】（按量计费） (官转) | composer-2.5 |
-| 12 | `api.mixrai.com` | ¥3.65 | $0.5 / $2.5 | 7.3 | default | composer-2.5 |
-| 13 | `tokenclub.top` | ¥3.65 | $0.5 / $2.5 | 7.3 | default | composer-2.5 |
-| 14 | `www.mofas.one` | ¥5 | $0.5 / $2.5 | 10 | grok | composer-2.5 |
-| 15 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | composer-2.5 |
-| 16 | `tako.shiroha.tech` | ¥14.6 | $2 / $6 | 7.3 | pro-x2 | composer-2.5 |
-| 17 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | composer-2.5 |
+| 5 | `sub2api.wishtoapp.com` | ¥0.15 | $0.15 / $0.3 | 1 | grok Ultra | composer-2.5 |
+| 6 | `yinziapi.top` | ¥0.15 | $0.15 / $0.3 | 1 | grok稳定备用分组4 | composer-2.5 |
+| 7 | `claudeaihub.cloud` | ¥0.25 | $0.25 / $1.25 | 1 | Cursor (逆向) | composer-2.5 |
+| 8 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | composer-2.5 |
+| 9 | `ai.hebox.net` | ¥0.657 | $0.09 / $0.45 | 7.3 | grok（推荐） | composer-2.5 |
+| 10 | `yapi.click` | ¥0.73 | $0.1 / $0.5 | 7.3 | cursor (逆向) | composer-2.5 |
+| 11 | `image.cjyyswq.com` | ¥1.095 | $0.15 / $0.3 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | composer-2.5 |
+| 12 | `api.inxk.com` | ¥2.1 | $0.3 / $0.6 | 7 | 【Grok】【官方 API】（按量计费） (官转) | composer-2.5 |
+| 13 | `api.mixrai.com` | ¥3.65 | $0.5 / $2.5 | 7.3 | default | composer-2.5 |
+| 14 | `tokenclub.top` | ¥3.65 | $0.5 / $2.5 | 7.3 | default | composer-2.5 |
+| 15 | `www.mofas.one` | ¥5 | $0.5 / $2.5 | 10 | grok | composer-2.5 |
+| 16 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | composer-2.5 |
+| 17 | `tako.shiroha.tech` | ¥14.6 | $2 / $6 | 7.3 | pro-x2 | composer-2.5 |
+| 18 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | composer-2.5 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

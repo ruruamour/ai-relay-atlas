@@ -1,6 +1,6 @@
 # gpt-image-2
 
-> 1893 站提供 · 正常价 1158 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（946 站公开充值价） · 推算，未对账
+> 1895 站提供 · 正常价 1159 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（947 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2 |
 | 31 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | iamge-1k-限定-不超分 | gpt-image-2 |
 | 32 | `new.97api.com` | ¥0.012 | $0.012 | 1 | defalut | gpt-image-2 |
-| 33 | `api.llmgw.xyz` | ¥0.013 | $0.013 | 1 | 超分生图-image-2 | gpt-image-2 |
-| 34 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2-1k |
-| 35 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.014 | $0.014 | 1 | image2 | gpt-image-2 |
-| 36 | `1rr.top` | ¥0.015 | $0.015 | 1 | gpt生图片 | gpt-image-2 |
-| 37 | `ai.kdysite.cloud` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2 |
-| 38 | `api.avemujica.moe` | ¥0.015 | $0.015 | 1 | default | gpt-image-2 |
-| 39 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2-1k |
-| 40 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2 |
-| 41 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2 |
-| 42 | `api.xiaoyaoxx.cn` | ¥0.015 | $0.015 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2 |
-| 43 | `api.zzswitch.com` | ¥0.015 | $0.015 | 1 | gpt生图 | gpt-image-2 |
-| 44 | `newapi.13791888.xyz` | ¥0.015 | $0.015 | 1 | gpt-pro | gpt-image-2 |
-| 45 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2 |
-| 46 | `newapi.schyler.top` | ¥0.016 | $0.016 | 1 | CodexPro混池 | gpt-image-2 |
-| 47 | `topapi.link` | ¥0.0165 | $0.0165 | 1 | 生图专用 | gpt-image-2 |
-| 48 | `api.200t.cn` | ¥0.0168 | $0.0168 | 1 | gpt pro号池 | gpt-image-2 |
-| 49 | `shendun.vip` | ¥0.0168 | $0.0168 | 1 | 1k-企业级稳定 (官转) | gpt-image-2-4k |
-| 50 | `ai.cangyuansuanli.cn` | ¥0.017 | $0.017 | 1 | IMAGE | gpt-image-2 |
+| 33 | `sub2api.wishtoapp.com` | ¥0.012 | $0.012 | 1 | image 1K(高质量超分 | gpt-image-2 |
+| 34 | `api.llmgw.xyz` | ¥0.013 | $0.013 | 1 | 超分生图-image-2 | gpt-image-2 |
+| 35 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2-1k |
+| 36 | `tsohbcwjd6in7jpw.eihhu.com` | ¥0.014 | $0.014 | 1 | image2 | gpt-image-2 |
+| 37 | `1rr.top` | ¥0.015 | $0.015 | 1 | gpt生图片 | gpt-image-2 |
+| 38 | `ai.kdysite.cloud` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2 |
+| 39 | `api.avemujica.moe` | ¥0.015 | $0.015 | 1 | default | gpt-image-2 |
+| 40 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2-1k |
+| 41 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2 |
+| 42 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2 |
+| 43 | `api.xiaoyaoxx.cn` | ¥0.015 | $0.015 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2 |
+| 44 | `api.zzswitch.com` | ¥0.015 | $0.015 | 1 | gpt生图 | gpt-image-2 |
+| 45 | `newapi.13791888.xyz` | ¥0.015 | $0.015 | 1 | gpt-pro | gpt-image-2 |
+| 46 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2 |
+| 47 | `newapi.schyler.top` | ¥0.016 | $0.016 | 1 | CodexPro混池 | gpt-image-2 |
+| 48 | `topapi.link` | ¥0.0165 | $0.0165 | 1 | 生图专用 | gpt-image-2 |
+| 49 | `api.200t.cn` | ¥0.0168 | $0.0168 | 1 | gpt pro号池 | gpt-image-2 |
+| 50 | `shendun.vip` | ¥0.0168 | $0.0168 | 1 | 1k-企业级稳定 (官转) | gpt-image-2-4k |
 
-> 另有 896 站未列出。
+> 另有 897 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 162 站未列出。
 
-> 735 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 736 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

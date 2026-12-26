@@ -1,6 +1,6 @@
 # gemini-4-neon
 
-> 145 站提供 · 正常价 68 站 · 名义中位价 **$1.55**/1M 输入 · 实付中位价 **¥2.68**/1M 输入（47 站公开充值价） · 推算，未对账
+> 148 站提供 · 正常价 71 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.749**/1M 输入（50 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -27,36 +27,39 @@
 | 15 | `newapi.aiopus.org` | ¥1.5 | $1.5 / $7.5 | 1 | gemini低价 | gemini-4-neon |
 | 16 | `newapi.aisonnet.org` | ¥1.5 | $1.5 / $7.5 | 1 | gemini低价 | gemini-4-neon |
 | 17 | `zx1.deepwl.net` | ¥1.5 | $1.5 / $7.5 | 1 | gemini-official (官转) | gemini-4-neon |
-| 18 | `www.dogapi.cc` | ¥1.8 | $1.8 / $9 | 1 | default | gemini-4-neon |
-| 19 | `yanzhouapi.com` | ¥1.8 | $1.8 / $9 | 1 | gemini-ultra | gemini-4-neon |
-| 20 | `brocod.ing` | ¥1.848 | $0.253178 / $1.27584 | 7.3 | default | gemini-4-neon |
-| 21 | `bettertoken.ai` | ¥2.04 | $2.04 / $10.2 | 1 | Gemini | gemini-4-neon |
-| 22 | `www.gptapis.xyz` | ¥2.1 | $2.1 / $10.5 | 1 | Gemini Ultra分组 | gemini-4-neon |
-| 23 | `imixai.xyz` | ¥2.52 | $2.52 / $12.6 | 1 | Gemini主力 | gemini-4-neon |
-| 24 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gemini-4-neon |
-| 25 | `api.fengying.xin` | ¥2.818 | $0.42 / $2.1 | 6.7087 | Gemini | gemini-4-neon |
-| 26 | `tokencount.aigemini.org` | ¥2.94 | $2.94 / $14.7 | 1 | gemini-反重力ultra | gemini-4-neon |
-| 27 | `api.2slk.com` | ¥3 | $3 / $15 | 1 | 官转 | gemini-4-neon |
-| 28 | `api.zyai.online` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
-| 29 | `relay.fast` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
-| 30 | `router.cheap` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
-| 31 | `cgapi.top` | ¥3.3 | $3.3 / $16.5 | 1 | Gemini 反重力 | gemini-4-neon |
-| 32 | `www.plusapi.cn` | ¥3.743 | $0.560079 / $2.80039 | 6.68274 | Discounted-Gemini-2 | gemini-4-neon |
-| 33 | `api.bddevlab.online` | ¥5.475 | $0.75 / $3.75 | 7.3 | MAX20 | gemini-4-neon |
-| 34 | `apiniuma.com` | ¥5.758 | $0.86166 / $4.3083 | 6.68274 | Discounted-Gemini-2 | gemini-4-neon |
-| 35 | `api.levogat.com` | ¥6.014 | $0.9 / $4.5 | 6.68274 | Anti-Gemini-2 | gemini-4-neon |
-| 36 | `mirgo.top` | ¥6.177 | $6.177 / $30.885 | 1 | Gemini稳定 | gemini-4-neon |
-| 37 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gemini-4-neon |
-| 38 | `api.ccmin.ai` | ¥6.9 | $6.9 / $34.5 | 1 | GEMINI-VERTEX-1 (GCP) | gemini-4-neon |
-| 39 | `ai.wfpromax.xyz` | ¥9 | $9 / $45 | 1 | Devin无限 token 使用 | gemini-4-neon |
-| 40 | `superai.sbs` | ¥11.88 | $1.65 / $8.25 | 7.2 | gemini ultra coding | gemini-4-neon |
-| 41 | `flyrouter.ai` | ¥12.06 | $1.8 / $9 | 6.7 | default | gemini-4-neon |
-| 42 | `yapi.click` | ¥13.14 | $1.8 / $9 | 7.3 | default | gemini-4-neon |
-| 43 | `4sapi.com` | ¥15 | $15 / $75 | 1 | Gemini-官方 (官转) | gemini-4-neon |
-| 44 | `api.opengw.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini | gemini-4-neon |
-| 45 | `api.passionapi.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini 默认分组 | enp/gemini-4-neon |
-| 46 | `apimaster.ai` | ¥22.05 | $3.15 / $15.75 | 7 | default | gemini-4-neon |
-| 47 | `cheapaimodel.com` | ¥52.56 | $7.2 / $36 | 7.3 | Gemini-Vertex (GCP) | gemini-4-neon |
+| 18 | `sub2api.wishtoapp.com` | ¥1.554 | $1.554 / $7.77 | 1 | Gemini-Ultra【企业】 (官转) | gemini-4-neon-high |
+| 19 | `www.dogapi.cc` | ¥1.8 | $1.8 / $9 | 1 | default | gemini-4-neon |
+| 20 | `yanzhouapi.com` | ¥1.8 | $1.8 / $9 | 1 | gemini-ultra | gemini-4-neon |
+| 21 | `brocod.ing` | ¥1.848 | $0.253178 / $1.27584 | 7.3 | default | gemini-4-neon |
+| 22 | `bettertoken.ai` | ¥2.04 | $2.04 / $10.2 | 1 | Gemini | gemini-4-neon |
+| 23 | `www.gptapis.xyz` | ¥2.1 | $2.1 / $10.5 | 1 | Gemini Ultra分组 | gemini-4-neon |
+| 24 | `imixai.xyz` | ¥2.52 | $2.52 / $12.6 | 1 | Gemini主力 | gemini-4-neon |
+| 25 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gemini-4-neon |
+| 26 | `api.fengying.xin` | ¥2.818 | $0.42 / $2.1 | 6.7087 | Gemini | gemini-4-neon |
+| 27 | `tokencount.aigemini.org` | ¥2.94 | $2.94 / $14.7 | 1 | gemini-反重力ultra | gemini-4-neon |
+| 28 | `api.2slk.com` | ¥3 | $3 / $15 | 1 | 官转 | gemini-4-neon |
+| 29 | `api.zyai.online` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
+| 30 | `relay.fast` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
+| 31 | `router.cheap` | ¥3 | $3 / $15 | 1 | default | gemini-4-neon |
+| 32 | `cgapi.top` | ¥3.3 | $3.3 / $16.5 | 1 | Gemini 反重力 | gemini-4-neon |
+| 33 | `www.cscxigua.com` | ¥3.516 | $0.516996 / $2.58498 | 6.8 | low-balance | ol/gemini-4-neon |
+| 34 | `www.plusapi.cn` | ¥3.743 | $0.560079 / $2.80039 | 6.68274 | Discounted-Gemini-2 | gemini-4-neon |
+| 35 | `aihuber.xyz` | ¥4.123 | $0.616087 / $3.08043 | 6.69152 | Discounted-Gemini-2 | gemini-4-neon |
+| 36 | `api.bddevlab.online` | ¥5.475 | $0.75 / $3.75 | 7.3 | MAX20 | gemini-4-neon |
+| 37 | `apiniuma.com` | ¥5.758 | $0.86166 / $4.3083 | 6.68274 | Discounted-Gemini-2 | gemini-4-neon |
+| 38 | `api.levogat.com` | ¥6.014 | $0.9 / $4.5 | 6.68274 | Anti-Gemini-2 | gemini-4-neon |
+| 39 | `mirgo.top` | ¥6.177 | $6.177 / $30.885 | 1 | Gemini稳定 | gemini-4-neon |
+| 40 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gemini-4-neon |
+| 41 | `api.ccmin.ai` | ¥6.9 | $6.9 / $34.5 | 1 | GEMINI-VERTEX-1 (GCP) | gemini-4-neon |
+| 42 | `ai.wfpromax.xyz` | ¥9 | $9 / $45 | 1 | Devin无限 token 使用 | gemini-4-neon |
+| 43 | `superai.sbs` | ¥11.88 | $1.65 / $8.25 | 7.2 | gemini ultra coding | gemini-4-neon |
+| 44 | `flyrouter.ai` | ¥12.06 | $1.8 / $9 | 6.7 | default | gemini-4-neon |
+| 45 | `yapi.click` | ¥13.14 | $1.8 / $9 | 7.3 | default | gemini-4-neon |
+| 46 | `4sapi.com` | ¥15 | $15 / $75 | 1 | Gemini-官方 (官转) | gemini-4-neon |
+| 47 | `api.opengw.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini | gemini-4-neon |
+| 48 | `api.passionapi.com` | ¥21.9 | $3 / $15 | 7.3 | Gemini 默认分组 | enp/gemini-4-neon |
+| 49 | `apimaster.ai` | ¥22.05 | $3.15 / $15.75 | 7 | default | gemini-4-neon |
+| 50 | `cheapaimodel.com` | ¥52.56 | $7.2 / $36 | 7.3 | Gemini-Vertex (GCP) | gemini-4-neon |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

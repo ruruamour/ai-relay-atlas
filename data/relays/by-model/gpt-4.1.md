@@ -1,6 +1,6 @@
 # gpt-4.1
 
-> 484 站提供 · 正常价 377 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.65**/1M 输入（339 站公开充值价） · 推算，未对账
+> 486 站提供 · 正常价 379 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.65**/1M 输入（341 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `ai-one.vip` | ¥0.5 | $1 / $4 | 0.5 | default | gpt-4.1 |
 | 11 | `new.yunai.link` | ¥0.6 | $0.6 / $2.4 | 1 | azure03-0 (AZ) | gpt-4.1-2025-04-14 |
 | 12 | `monking.ai` | ¥0.7 | $0.7 / $1.4 | 1 | codex-Pro | gpt-4.1 |
-| 13 | `api.aihub8.top` | ¥0.72 | $0.72 / $2.88 | 1 | 【GPT】官key渠道 | gpt-4.1 |
-| 14 | `chrisapivip.com` | ¥0.8 | $0.8 / $3.2 | 1 | default | gpt-4.1 |
-| 15 | `open.xiaojingai.com` | ¥0.8 | $0.8 / $3.2 | 1 | Reverse (逆向) | gpt-4.1 |
-| 16 | `big.sbgpt.site` | ¥0.96 | $0.96 / $3.84 | 1 | az-0.4 (AZ) | gpt-4.1 |
-| 17 | `go.sbgpt.site` | ¥0.96 | $0.96 / $3.84 | 1 | 无审核az-0.4倍率 | gpt-4.1 |
-| 18 | `api.xgapi.top` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
-| 19 | `api.xingnian.vip` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
-| 20 | `api.zyai.online` | ¥1 | $1 / $4 | 1 | mini | gpt-4.1 |
-| 21 | `cn.liantongapi.com` | ¥1 | $1 / $4 | 1 | gpt | gpt-4.1 |
-| 22 | `kfcv50.link` | ¥1 | $1 / $4 | 1 | az_act05 | gpt-4.1 |
-| 23 | `linkapi.ai` | ¥1 | $1 / $4 | 1 | azureopenai (AZ) | gpt-4.1 |
-| 24 | `n.lconai.com` | ¥1 | $1 / $4 | 1 | A1 | gpt-4.1 |
-| 25 | `newapi.link` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
-| 26 | `api.easyart.cc` | ¥1.2 | $1.2 / $4.8 | 1 | default | gpt-4.1 |
-| 27 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | gpt-4.1-2025-04-14 |
-| 28 | `synthapi.asia` | ¥1.241 | $0.17 / $0.34 | 7.3 | Pro常规 | gpt-4.1 |
-| 29 | `api.openlux.ai` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 30 | `api.relayrouter.ai` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 31 | `openlux.zhongzhuan.chat` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 32 | `pro.gemai.cc` | ¥1.4 | $1.4 / $2.8 | 1 | Azure All (AZ) | gpt-4.1 |
-| 33 | `rockapi.ai` | ¥1.4 | $1.4 / $5.6 | 1 | 0.7x | gpt-4.1 |
-| 34 | `4zapi.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 35 | `aiopus.top` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 36 | `aipipe.site` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 37 | `api.anthropicricardo.club` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 38 | `api.modelyard.cc` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 39 | `api.tidewhisper-ai.xyz` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 40 | `apistudio.vip` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 41 | `dawnnode.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 42 | `tiantoken.cn` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 43 | `token.kkdmx.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 44 | `www.vectronode.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 45 | `www.xiaoruiera.top` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 46 | `ai.kalehui.cn` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 47 | `gzxbykj.com` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 48 | `vortexapi.cn` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 49 | `yunwu.org` | ¥1.498 | $0.224 / $0.896 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
-| 50 | `api.antmoo.cc` | ¥1.538 | $0.23 / $0.92 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 13 | `www.cscxigua.com` | ¥0.7181 | $0.1056 / $0.4224 | 6.8 | low-balance | ol/gpt-4.1-2025-04-14 |
+| 14 | `api.aihub8.top` | ¥0.72 | $0.72 / $2.88 | 1 | 【GPT】官key渠道 | gpt-4.1 |
+| 15 | `chrisapivip.com` | ¥0.8 | $0.8 / $3.2 | 1 | default | gpt-4.1 |
+| 16 | `open.xiaojingai.com` | ¥0.8 | $0.8 / $3.2 | 1 | Reverse (逆向) | gpt-4.1 |
+| 17 | `big.sbgpt.site` | ¥0.96 | $0.96 / $3.84 | 1 | az-0.4 (AZ) | gpt-4.1 |
+| 18 | `go.sbgpt.site` | ¥0.96 | $0.96 / $3.84 | 1 | 无审核az-0.4倍率 | gpt-4.1 |
+| 19 | `api.xgapi.top` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
+| 20 | `api.xingnian.vip` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
+| 21 | `api.zyai.online` | ¥1 | $1 / $4 | 1 | mini | gpt-4.1 |
+| 22 | `cn.liantongapi.com` | ¥1 | $1 / $4 | 1 | gpt | gpt-4.1 |
+| 23 | `kfcv50.link` | ¥1 | $1 / $4 | 1 | az_act05 | gpt-4.1 |
+| 24 | `linkapi.ai` | ¥1 | $1 / $4 | 1 | azureopenai (AZ) | gpt-4.1 |
+| 25 | `n.lconai.com` | ¥1 | $1 / $4 | 1 | A1 | gpt-4.1 |
+| 26 | `newapi.link` | ¥1 | $1 / $4 | 1 | default | gpt-4.1 |
+| 27 | `api.easyart.cc` | ¥1.2 | $1.2 / $4.8 | 1 | default | gpt-4.1 |
+| 28 | `api.camel-hub.com` | ¥1.2 | $1.5 / $6 | 0.8 | default | gpt-4.1-2025-04-14 |
+| 29 | `synthapi.asia` | ¥1.241 | $0.17 / $0.34 | 7.3 | Pro常规 | gpt-4.1 |
+| 30 | `api.openlux.ai` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 31 | `api.relayrouter.ai` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 32 | `openlux.zhongzhuan.chat` | ¥1.338 | $0.2 / $0.8 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 33 | `pro.gemai.cc` | ¥1.4 | $1.4 / $2.8 | 1 | Azure All (AZ) | gpt-4.1 |
+| 34 | `rockapi.ai` | ¥1.4 | $1.4 / $5.6 | 1 | 0.7x | gpt-4.1 |
+| 35 | `4zapi.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 36 | `aiopus.top` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 37 | `aipipe.site` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 38 | `api.anthropicricardo.club` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 39 | `api.modelyard.cc` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 40 | `api.tidewhisper-ai.xyz` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 41 | `apistudio.vip` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 42 | `dawnnode.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 43 | `tiantoken.cn` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 44 | `token.kkdmx.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 45 | `www.vectronode.com` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 46 | `www.xiaoruiera.top` | ¥1.471 | $0.22 / $0.88 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 47 | `ai.kalehui.cn` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 48 | `gzxbykj.com` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 49 | `vortexapi.cn` | ¥1.472 | $0.22 / $0.88 | 6.68934 | Azure-Gpt-2 (AZ) | gpt-4.1 |
+| 50 | `yunwu.org` | ¥1.498 | $0.224 / $0.896 | 6.68752 | Azure-Gpt-2 (AZ) | gpt-4.1 |
 
-> 另有 289 站未列出。
+> 另有 291 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

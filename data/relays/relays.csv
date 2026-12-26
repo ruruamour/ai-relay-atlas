@@ -514,6 +514,7 @@ aihub.dog,,AIHub,Sub2API,integration-pr144-3843f89a1-v3-twins-202,,veridrop,,0,,
 aihub.top,,AIHub,Sub2API,integration-pr144-3843f89a1-v3-twins-202,,veridrop,,0,,0,,403,676,2026-11-19,,,,
 aihub2api.cloud,,AIHub,Sub2API,0.2.22,,veridrop,,0,,1,,200,2185,2026-11-19,,,,
 aihub5.cn,,AI Hub,Sub2API,0.2.20,,veridrop,,0,,0,,200,1472,2026-11-19,,,,
+aihuber.xyz,,智枢AI,New-API,20261226-002257,6.69152,directory,,283,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,,200,1019,2026-12-26,,,0,Y
 aihubmix.com,,AIHubMix,New-API/One-API,,,veridrop,100,3,gemini,2,,200,5553,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 aiii.doyo.icu,,DOYOai,Sub2API,0.2.72,,veridrop,,0,,0,,200,261,2026-11-19,,,,
 aiincs.net,api.aiincs.net,AI Incs,New-API,,7.3,veridrop,,15,openai/claude,3,,200,1400,2026-11-19,,,,
@@ -4098,6 +4099,7 @@ sub2api.simplaj.top,,2API,Sub2API,0.2.23,,veridrop,,29,openai/claude/gemini/grok
 sub2api.toioto.org,,ToioTo AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,2676,2026-11-19,,,,
 sub2api.trumpai.love,,川建国Tokens,Sub2API,0.2.20,,veridrop,,0,,0,,200,7193,2026-11-19,,,,
 sub2api.tsuuko.dev,,Sub2API - Tsuuko,Sub2API,0.2.4,,veridrop,,0,,0,,200,2265,2026-11-19,,,,
+sub2api.wishtoapp.com,,码愿 WishToApp,Sub2API,0.2.32-rn67,1,directory,,289,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/other,0,,200,792,2026-12-26,,,0,Y
 sub2api.xybbz.xyz,api.xybbz.xyz,Xybbz,Sub2API,0.2.23,,veridrop,,113,openai/gemini/grok/mimo/deepseek/qwen/glm/kimi,1,,200,5396,2026-11-19,,,,
 sub2api.ys-ai.xyz,,,Sub2API,0.2.17,,veridrop,,0,,0,,200,6924,2026-11-19,,,,
 sub2api.yuchat.top,ai.yuchat.top,语聊API网关,New-API,v1.0.0-rc.41,7.3,veridrop,,6,deepseek/qwen/glm/other,1,,200,500,2026-11-19,,,,
@@ -4685,7 +4687,7 @@ www.codexhot.com,,热核算力,,,,directory,,0,,0,,200,,2026-11-23,,API中转站
 www.codextopapi.com,codextopapi.com,CodeX Top API 充值联系Q4108824,New-API,v1.0.0-rc.49,7.3,veridrop,,68,openai/claude/gemini/grok/other,1,,200,1325,2026-11-19,,,,
 www.coletoken.de,,Cole Token,Sub2API,0.2.23,,veridrop,,0,,1,,200,5482,2026-11-19,,,,
 www.computinger.com,computinger.com,Computinger,New-API,v1.0.0-rc.24-computinger-smart-router-ph,7.3,veridrop,,28,openai/claude/other,1,,200,7075,2026-11-19,,,,
-www.cscxigua.com,api.cscxigua.com,水果 AI 中转站,Sub2API,0.2.23,6.8,directory,,0,,0,,200,681,2026-12-12,,Issue #16 站方提交；官网（cscxigua.com 301 重定向至 www.cscxigua.com）、/guides/claude-code.html、/terms.html 与公开只读 /hub-api/catalog（4 协议分组 9 模型，billing_rule.cny_per_usd=6.8）及 api.cscxigua.com（/api/v1/settings/public Sub2API 0.2.23、/v1/models 401）确认主域为 www.cscxigua.com、接口主机为 api.cscxigua.com；非标准报价接口且 model-plaza 未启用，本次未采集报价,0,Y
+www.cscxigua.com,api.cscxigua.com,水果 AI 中转站,Sub2API,0.2.22,6.8,directory,,278,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/other,0,,200,1068,2026-12-26,,Issue #16 站方提交并经 2026-12-26 Issue #43 复核：官网（www.cscxigua.com）、/pricing、/hub-api/catalog（cny_per_usd=6.8）及接口主机 api.cscxigua.com（/api/v1/settings/public Sub2API 0.2.22、/v1/models 401）确认主域为 www.cscxigua.com、接口主机为 api.cscxigua.com；现已启用公开免登录 /api/v1/model-plaza，已通过 scan.py 采入 278 条公开报价,0,Y
 www.csfusions.com,,CS Fusion,Sub2API,0.1.133,,veridrop,,0,,1,,200,2084,2026-11-19,,,,
 www.cybersol.net,,Cybersol,New-API,v1.0.0-rc.51,2,veridrop,,311,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/other,0,,200,5325,2026-11-19,,,,
 www.daleai.shop,daleai.shop,Dale AI大模型,New-API,,1,veridrop,,110,openai/claude/gemini/kimi/other,1,,200,1382,2026-11-19,,,,

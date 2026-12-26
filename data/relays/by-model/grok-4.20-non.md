@@ -1,6 +1,6 @@
 # grok-4.20-non
 
-> 52 站提供 · 正常价 37 站 · 名义中位价 **$0.2375**/1M 输入 · 实付中位价 **¥0.5475**/1M 输入（15 站公开充值价） · 推算，未对账
+> 53 站提供 · 正常价 38 站 · 名义中位价 **$0.2125**/1M 输入 · 实付中位价 **¥0.5475**/1M 输入（16 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,18 +13,19 @@
 | 1 | `api.zhehentiaohe.cn` | ¥0.15 | $0.15 / $0.3 | 1 | grok | grok-4.20-non-reasoning |
 | 2 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok-4.20-non-reasoning |
 | 3 | `menghuan.si` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok Heavy | grok-4.20-non-reasoning |
-| 4 | `ai.hebox.net` | ¥0.2737 | $0.0375 / $0.075 | 7.3 | grok（推荐） | grok-4.20-non-reasoning |
-| 5 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-non-reasoning |
-| 6 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-non-reasoning |
-| 7 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-non-reasoning |
-| 8 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-non-reasoning |
-| 9 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.375 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-4.20-non-reasoning |
-| 10 | `api.unorouter.com` | ¥1.969 | $1.96875 / $3.9375 | 1 | grokkey-pol-grok-4.20-non-reasoning | grok-4.20-non-reasoning |
-| 11 | `new.yihubang.top` | ¥2 | $2 / $6 | 1 | gork | xai/grok-4.20-non-reasoning |
-| 12 | `ai-api.loft.games` | ¥6.77 | $1 / $2 | 6.77 | default | grok-4.20-non-reasoning |
-| 13 | `api.jiguang.online` | ¥9.125 | $1.25 / $2.5 | 7.3 | grok--cli (逆向) | grok-4.20-non-reasoning |
-| 14 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | grok-4.20-non-reasoning |
-| 15 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-4.20-non-reasoning |
+| 4 | `sub2api.wishtoapp.com` | ¥0.1875 | $0.1875 / $0.375 | 1 | grok Ultra | grok-4.20-non-reasoning |
+| 5 | `ai.hebox.net` | ¥0.2737 | $0.0375 / $0.075 | 7.3 | grok（推荐） | grok-4.20-non-reasoning |
+| 6 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-non-reasoning |
+| 7 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-non-reasoning |
+| 8 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-non-reasoning |
+| 9 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-4.20-non-reasoning |
+| 10 | `image.cjyyswq.com` | ¥1.369 | $0.1875 / $0.375 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-4.20-non-reasoning |
+| 11 | `api.unorouter.com` | ¥1.969 | $1.96875 / $3.9375 | 1 | grokkey-pol-grok-4.20-non-reasoning | grok-4.20-non-reasoning |
+| 12 | `new.yihubang.top` | ¥2 | $2 / $6 | 1 | gork | xai/grok-4.20-non-reasoning |
+| 13 | `ai-api.loft.games` | ¥6.77 | $1 / $2 | 6.77 | default | grok-4.20-non-reasoning |
+| 14 | `api.jiguang.online` | ¥9.125 | $1.25 / $2.5 | 7.3 | grok--cli (逆向) | grok-4.20-non-reasoning |
+| 15 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | grok-4.20-non-reasoning |
+| 16 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-4.20-non-reasoning |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

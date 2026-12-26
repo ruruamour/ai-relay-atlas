@@ -1,6 +1,6 @@
 # muse-video
 
-> 127 站提供 · 正常价 94 站 · 名义中位价 **$0.0498515**/次 · 实付中位价 **¥0.2754**/次（90 站公开充值价） · 推算，未对账
+> 128 站提供 · 正常价 95 站 · 名义中位价 **$0.0497029**/次 · 实付中位价 **¥0.2754**/次（91 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `sheepaiplus.top` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
 | 46 | `xiguapi.icu` | ¥0.2754 | $0.041174 | 6.68752 | Special-Muse-Video-1 | muse-video |
 | 47 | `fluxapi.top` | ¥0.2754 | $0.041174 | 6.68934 | Special-Muse-Video-1 | muse-video |
-| 48 | `api.88api.chat` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 49 | `lanbuff.app` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
-| 50 | `new.aigc2d.com` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 48 | `aihuber.xyz` | ¥0.2814 | $0.0420563 | 6.69152 | Special-Muse-Video-1 | muse-video |
+| 49 | `api.88api.chat` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
+| 50 | `lanbuff.app` | ¥0.295 | $0.044115 | 6.68752 | Special-Muse-Video-1 | muse-video |
 
-> 另有 40 站未列出。
+> 另有 41 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

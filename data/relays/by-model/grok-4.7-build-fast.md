@@ -1,6 +1,6 @@
 # grok-4.7-build-fast
 
-> 216 站提供 · 正常价 118 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.85**/1M 输入（48 站公开充值价） · 推算，未对账
+> 217 站提供 · 正常价 119 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（49 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,39 +25,40 @@
 | 13 | `beiluoxi.top` | ¥0.6 | $0.6 / $1.8 | 1 | 【Grok-Ultra 】（推荐） | grok-4.7-build-fast |
 | 14 | `dg.e6t.cn` | ¥0.6 | $0.6 / $1.8 | 1 | Grok-heavy | grok-4.7-build-fast |
 | 15 | `momoapi.xin` | ¥0.6 | $0.6 / $1.8 | 1 | grok_heavy | grok-4.7-build-fast |
-| 16 | `wolfai.top` | ¥0.6 | $0.3 / $0.9 | 2 | Mini | grok-4.7-build-fast |
-| 17 | `ai.qunq.de` | ¥0.64 | $0.64 / $1.92 | 1 | Grok-Heavy | grok-4.7-build-fast |
-| 18 | `huablog.org` | ¥0.66 | $0.66 / $1.98 | 1 | grok | grok-4.7-build-fast |
-| 19 | `aierxin.cc` | ¥0.72 | $0.72 / $2.16 | 1 | Grok | grok-4.7-build-fast |
-| 20 | `api.astroflowing.com` | ¥0.8 | $0.8 / $2.4 | 1 | Grok | grok-4.7-build-fast |
-| 21 | `api.jail173.cc.cd` | ¥0.8 | $0.8 / $2.4 | 1 | 11 Grok | grok-4.7-build-fast |
-| 22 | `api.rtoc.cc` | ¥0.8 | $0.8 / $2.4 | 1 | 11 Grok | grok-4.7-build-fast |
-| 23 | `dragon3api.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-4.7-build-fast |
-| 24 | `nomissapi.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-4.7-build-fast |
-| 25 | `www.onetopai.com` | ¥0.9 | $0.9 / $0.9 | 1 | Grok-Heavy | grok-4.7-build-fast |
-| 26 | `crowllm.com` | ¥1 | $1 / $1.99 | 1 | pro | grok-4.7-build-fast |
-| 27 | `deeprouter.top` | ¥1 | $1 / $3 | 1 | Codex | grok-4.7-build-fast |
-| 28 | `tsohbcwjd6in7jpw.eihhu.com` | ¥1.2 | $1.2 / $3.6 | 1 | grok | grok-4.7-build-fast |
-| 29 | `jiujiuapi.com` | ¥1.6 | $1.6 / $4.8 | 1 | Grok自营号池 | grok-4.7-build-fast |
-| 30 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-4.7-build-fast |
-| 31 | `cgapi.top` | ¥2.2 | $2.2 / $2.2 | 1 | Grok | grok-4.7-build-fast |
-| 32 | `www.manbouapi.com` | ¥2.4 | $2.4 / $7.2 | 1 | grok_heavy | grok-4.7-build-fast |
-| 33 | `console.mirrorcoding.xyz` | ¥2.555 | $0.35 / $0.35 | 7.3 | XAI | grok-4.7-build-fast |
-| 34 | `api.xkj666.top` | ¥4 | $4 / $12 | 1 | GorkHeavy | grok-4.7-build-fast |
-| 35 | `easymax.ai` | ¥4 | $4 / $12 | 1 | grok | grok-4.7-build-fast |
-| 36 | `hk-api.shqbb.com` | ¥4 | $4 / $12 | 1 | grok | grok-4.7-build-fast |
-| 37 | `wzw.pp.ua` | ¥4 | $4 / $12 | 1 | claude code | grok-4.7-build-fast |
-| 38 | `zzone.cc.cd` | ¥4.059 | $0.556 / $1.668 | 7.3 | Grok heavy | grok-4.7-build-fast |
-| 39 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | grok-4.7-build-fast |
-| 40 | `ai.iyuyu.top` | ¥7.3 | $1 / $1 | 7.3 | grok | grok-4.7-build-fast |
-| 41 | `0ait.com` | ¥13.14 | $1.8 / $5.4 | 7.3 | Grok-2 | grok-4.7-build-fast |
-| 42 | `api.voltai.one` | ¥14.6 | $2 / $6 | 7.3 | grp-data | grok-4.7-build-fast |
-| 43 | `ihonghu.com.cn` | ¥14.6 | $2 / $6 | 7.3 | gork | grok-4.7-build-fast |
-| 44 | `ai.mowen.vip` | ¥26.74 | $4 / $12 | 6.68494 | default | grok-4.7-build-fast |
-| 45 | `apicdn.xyc.ai` | ¥27.6 | $4 / $12 | 6.9 | grok-ent | grok-4.7-build-fast |
-| 46 | `apicdn.xycai.us` | ¥27.6 | $4 / $12 | 6.9 | grok-ent | grok-4.7-build-fast |
-| 47 | `2coding.com` | ¥29.2 | $4 / $12 | 7.3 | grok | grok-4.7-build-fast |
-| 48 | `ka.taluna.ai` | ¥29.2 | $4 / $12 | 7.3 | grok | grok-4.7-build-fast |
+| 16 | `sub2api.wishtoapp.com` | ¥0.6 | $0.6 / $1.8 | 1 | grok Ultra | grok-4.7-build-fast |
+| 17 | `wolfai.top` | ¥0.6 | $0.3 / $0.9 | 2 | Mini | grok-4.7-build-fast |
+| 18 | `ai.qunq.de` | ¥0.64 | $0.64 / $1.92 | 1 | Grok-Heavy | grok-4.7-build-fast |
+| 19 | `huablog.org` | ¥0.66 | $0.66 / $1.98 | 1 | grok | grok-4.7-build-fast |
+| 20 | `aierxin.cc` | ¥0.72 | $0.72 / $2.16 | 1 | Grok | grok-4.7-build-fast |
+| 21 | `api.astroflowing.com` | ¥0.8 | $0.8 / $2.4 | 1 | Grok | grok-4.7-build-fast |
+| 22 | `api.jail173.cc.cd` | ¥0.8 | $0.8 / $2.4 | 1 | 11 Grok | grok-4.7-build-fast |
+| 23 | `api.rtoc.cc` | ¥0.8 | $0.8 / $2.4 | 1 | 11 Grok | grok-4.7-build-fast |
+| 24 | `dragon3api.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-4.7-build-fast |
+| 25 | `nomissapi.com` | ¥0.8 | $0.8 / $2.4 | 1 | grok | grok-4.7-build-fast |
+| 26 | `www.onetopai.com` | ¥0.9 | $0.9 / $0.9 | 1 | Grok-Heavy | grok-4.7-build-fast |
+| 27 | `crowllm.com` | ¥1 | $1 / $1.99 | 1 | pro | grok-4.7-build-fast |
+| 28 | `deeprouter.top` | ¥1 | $1 / $3 | 1 | Codex | grok-4.7-build-fast |
+| 29 | `tsohbcwjd6in7jpw.eihhu.com` | ¥1.2 | $1.2 / $3.6 | 1 | grok | grok-4.7-build-fast |
+| 30 | `jiujiuapi.com` | ¥1.6 | $1.6 / $4.8 | 1 | Grok自营号池 | grok-4.7-build-fast |
+| 31 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-4.7-build-fast |
+| 32 | `cgapi.top` | ¥2.2 | $2.2 / $2.2 | 1 | Grok | grok-4.7-build-fast |
+| 33 | `www.manbouapi.com` | ¥2.4 | $2.4 / $7.2 | 1 | grok_heavy | grok-4.7-build-fast |
+| 34 | `console.mirrorcoding.xyz` | ¥2.555 | $0.35 / $0.35 | 7.3 | XAI | grok-4.7-build-fast |
+| 35 | `api.xkj666.top` | ¥4 | $4 / $12 | 1 | GorkHeavy | grok-4.7-build-fast |
+| 36 | `easymax.ai` | ¥4 | $4 / $12 | 1 | grok | grok-4.7-build-fast |
+| 37 | `hk-api.shqbb.com` | ¥4 | $4 / $12 | 1 | grok | grok-4.7-build-fast |
+| 38 | `wzw.pp.ua` | ¥4 | $4 / $12 | 1 | claude code | grok-4.7-build-fast |
+| 39 | `zzone.cc.cd` | ¥4.059 | $0.556 / $1.668 | 7.3 | Grok heavy | grok-4.7-build-fast |
+| 40 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | grok-4.7-build-fast |
+| 41 | `ai.iyuyu.top` | ¥7.3 | $1 / $1 | 7.3 | grok | grok-4.7-build-fast |
+| 42 | `0ait.com` | ¥13.14 | $1.8 / $5.4 | 7.3 | Grok-2 | grok-4.7-build-fast |
+| 43 | `api.voltai.one` | ¥14.6 | $2 / $6 | 7.3 | grp-data | grok-4.7-build-fast |
+| 44 | `ihonghu.com.cn` | ¥14.6 | $2 / $6 | 7.3 | gork | grok-4.7-build-fast |
+| 45 | `ai.mowen.vip` | ¥26.74 | $4 / $12 | 6.68494 | default | grok-4.7-build-fast |
+| 46 | `apicdn.xyc.ai` | ¥27.6 | $4 / $12 | 6.9 | grok-ent | grok-4.7-build-fast |
+| 47 | `apicdn.xycai.us` | ¥27.6 | $4 / $12 | 6.9 | grok-ent | grok-4.7-build-fast |
+| 48 | `2coding.com` | ¥29.2 | $4 / $12 | 7.3 | grok | grok-4.7-build-fast |
+| 49 | `ka.taluna.ai` | ¥29.2 | $4 / $12 | 7.3 | grok | grok-4.7-build-fast |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

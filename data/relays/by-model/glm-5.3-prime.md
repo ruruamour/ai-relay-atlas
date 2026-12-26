@@ -1,6 +1,6 @@
 # glm-5.3-prime
 
-> 69 站提供 · 正常价 42 站 · 名义中位价 **$2.39581**/1M 输入 · 实付中位价 **¥5.6**/1M 输入（23 站公开充值价） · 推算，未对账
+> 70 站提供 · 正常价 43 站 · 名义中位价 **$2.4**/1M 输入 · 实付中位价 **¥5.6**/1M 输入（24 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,20 +19,21 @@
 | 7 | `ent.yzcld.com` | ¥1.697 | $1.68 / $5.28 | 1.01 | GLM | glm-5.3-prime |
 | 8 | `fluxapi.vip` | ¥2.4 | $2.4 / $8.4 | 1 | 智谱GLM 0.15x | glm-5.3-prime |
 | 9 | `xiaoqie.xyz` | ¥2.8 | $2.8 / $8.8 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5.3-prime |
-| 10 | `api.shuaiapi.com` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
-| 11 | `cdn.hlool.top` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
-| 12 | `oai.sb` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
-| 13 | `8yes.cc` | ¥6.4 | $6.4 / $22.4 | 1 | GLM官key | glm-5.3-prime |
-| 14 | `new.tianluo.ccwu.cc` | ¥6.4 | $6.4 / $22.4 | 1 | 国产-官KEY | glm-5.3-prime |
-| 15 | `zl.yyapi.cloud` | ¥6.4 | $6.4 / $22.4 | 1 | 国模-官key | glm-5.3-prime |
-| 16 | `ai.mowen.vip` | ¥7.958 | $1.19046 / $4.16662 | 6.68494 | default | glm-5.3-prime |
-| 17 | `yuanqiaoyun.com` | ¥10.4 | $10.4 / $36.4 | 1 | GLM | glm-5.3-prime |
-| 18 | `api.laozhang.ai` | ¥16 | $2.28571 / $8 | 7 | default | glm-5.3-prime |
-| 19 | `aigateway.geekerone.top` | ¥16 | $16 / $56 | 1 | default | glm-5.3-prime |
-| 20 | `aigateway.geekhoner.com` | ¥16 | $16 / $56 | 1 | default | glm-5.3-prime |
-| 21 | `crazyrouter.com` | ¥16.74 | $2.39163 / $8.3707 | 7 | default | glm-5.3-prime |
-| 22 | `api.tacklekey.com` | ¥31.45 | $4.30769 / $13.5385 | 7.3 | default | z-ai/glm-5.3-prime |
-| 23 | `api.hlool.top` | ¥48 | $16 / $56 | 3 | default | glm-5.3-prime |
+| 10 | `sub2api.wishtoapp.com` | ¥5.52 | $5.52 / $19.32 | 1 | GLM【官Key】 | glm-5.3-prime |
+| 11 | `api.shuaiapi.com` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
+| 12 | `cdn.hlool.top` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
+| 13 | `oai.sb` | ¥5.6 | $5.6 / $19.6 | 1 | 【短期国模优惠渠道】【非自营】 | glm-5.3-prime |
+| 14 | `8yes.cc` | ¥6.4 | $6.4 / $22.4 | 1 | GLM官key | glm-5.3-prime |
+| 15 | `new.tianluo.ccwu.cc` | ¥6.4 | $6.4 / $22.4 | 1 | 国产-官KEY | glm-5.3-prime |
+| 16 | `zl.yyapi.cloud` | ¥6.4 | $6.4 / $22.4 | 1 | 国模-官key | glm-5.3-prime |
+| 17 | `ai.mowen.vip` | ¥7.958 | $1.19046 / $4.16662 | 6.68494 | default | glm-5.3-prime |
+| 18 | `yuanqiaoyun.com` | ¥10.4 | $10.4 / $36.4 | 1 | GLM | glm-5.3-prime |
+| 19 | `api.laozhang.ai` | ¥16 | $2.28571 / $8 | 7 | default | glm-5.3-prime |
+| 20 | `aigateway.geekerone.top` | ¥16 | $16 / $56 | 1 | default | glm-5.3-prime |
+| 21 | `aigateway.geekhoner.com` | ¥16 | $16 / $56 | 1 | default | glm-5.3-prime |
+| 22 | `crazyrouter.com` | ¥16.74 | $2.39163 / $8.3707 | 7 | default | glm-5.3-prime |
+| 23 | `api.tacklekey.com` | ¥31.45 | $4.30769 / $13.5385 | 7.3 | default | z-ai/glm-5.3-prime |
+| 24 | `api.hlool.top` | ¥48 | $16 / $56 | 3 | default | glm-5.3-prime |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

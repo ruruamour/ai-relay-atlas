@@ -1,6 +1,6 @@
 # qwen3.8-27b
 
-> 220 站提供 · 正常价 151 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥2.97**/1M 输入（138 站公开充值价） · 推算，未对账
+> 223 站提供 · 正常价 154 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥3**/1M 输入（141 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,36 +32,36 @@
 | 20 | `api.aisecur1ty.top` | ¥0.6 | $0.6 / $2.4 | 1 | qwen | qwen3.8-27b |
 | 21 | `api.slomerex.xyz` | ¥0.6 | $0.6 / $2.4 | 1 | Qwen | qwen3.8-27b |
 | 22 | `beefapi.com` | ¥0.9 | $0.9 / $3.6 | 1 | 国产模型 | qwen3.8-27b |
-| 23 | `api.shuaiapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
-| 24 | `cdn.hlool.top` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
-| 25 | `oai.sb` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
-| 26 | `gpt777.top` | ¥1.08 | $1.08 / $7.68 | 1 | opensource | qwen3.8-27b |
-| 27 | `api.pie-xian.com` | ¥1.095 | $0.15 / $0.7 | 7.3 | model | qwen3.8-27b |
-| 28 | `4router.net` | ¥1.2 | $1.2 / $4.8 | 1 | openLLM | qwen3.8-27b |
-| 29 | `kelaiapi.cc` | ¥1.2 | $1.2 / $4.8 | 1 | vip_ch | qwen3.8-27b |
-| 30 | `api.ifopen.ai` | ¥1.228 | $0.351 / $2.496 | 3.5 | 通用大模型 | qwen3.8-27b |
-| 31 | `api2.aigcbest.top` | ¥1.228 | $0.351 / $2.496 | 3.5 | 通用大模型 | qwen3.8-27b |
-| 32 | `ai.mowen.vip` | ¥1.498 | $0.224123 / $0.896492 | 6.68494 | default | Qwen3.8-27B |
-| 33 | `api.zyai.online` | ¥1.5 | $1.5 / $6 | 1 | mini | qwen/qwen3.8-27b |
-| 34 | `new2.ailjf.cc` | ¥1.5 | $1.5 / $6 | 1 | Qwen | qwen3.8-27b |
-| 35 | `aizzz.vip` | ¥2.16 | $5.4 / $21.6 | 0.4 | China | qwen3.8-27b |
-| 36 | `kuaipao.ai` | ¥2.16 | $5.4 / $21.6 | 0.4 | China | qwen3.8-27b |
-| 37 | `ai-model.chinaz.net` | ¥2.25 | $0.308219 / $1.23288 | 7.3 | default | qwen3.8-27b |
-| 38 | `modelport.shop` | ¥2.346 | $0.321429 / $1.2857 | 7.3 | default | qwen3.8-27b |
-| 39 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | CN | qwen3.8-27b |
-| 40 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
-| 41 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
-| 42 | `www.token8341.com` | ¥2.4 | $0.35805 / $1.4322 | 6.70298 | default | qwen3.8-27b |
-| 43 | `api.orcarouter.ai` | ¥2.409 | $0.33 / $2.4 | 7.3 | vip | qwen/qwen3.8-27b |
-| 44 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $5 | 0.5 | default | qwen/qwen3.8-27b |
-| 45 | `api.openlux.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 46 | `api.relayrouter.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 47 | `openlux.zhongzhuan.chat` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 48 | `ai-one.vip` | ¥2.7 | $5.4 / $21.6 | 0.5 | China | qwen3.8-27b |
-| 49 | `4zapi.com` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
-| 50 | `aiopus.top` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 23 | `sub2api.wishtoapp.com` | ¥1.035 | $1.035 / $4.14 | 1 | 国模聚合【百炼官转】 | qwen3.8-27b |
+| 24 | `api.shuaiapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
+| 25 | `cdn.hlool.top` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
+| 26 | `oai.sb` | ¥1.05 | $1.05 / $4.2 | 1 | 【短期国模优惠渠道】【非自营】 | qwen3.8-27b |
+| 27 | `gpt777.top` | ¥1.08 | $1.08 / $7.68 | 1 | opensource | qwen3.8-27b |
+| 28 | `api.pie-xian.com` | ¥1.095 | $0.15 / $0.7 | 7.3 | model | qwen3.8-27b |
+| 29 | `4router.net` | ¥1.2 | $1.2 / $4.8 | 1 | openLLM | qwen3.8-27b |
+| 30 | `kelaiapi.cc` | ¥1.2 | $1.2 / $4.8 | 1 | vip_ch | qwen3.8-27b |
+| 31 | `api.ifopen.ai` | ¥1.228 | $0.351 / $2.496 | 3.5 | 通用大模型 | qwen3.8-27b |
+| 32 | `api2.aigcbest.top` | ¥1.228 | $0.351 / $2.496 | 3.5 | 通用大模型 | qwen3.8-27b |
+| 33 | `ai.mowen.vip` | ¥1.498 | $0.224123 / $0.896492 | 6.68494 | default | Qwen3.8-27B |
+| 34 | `api.zyai.online` | ¥1.5 | $1.5 / $6 | 1 | mini | qwen/qwen3.8-27b |
+| 35 | `new2.ailjf.cc` | ¥1.5 | $1.5 / $6 | 1 | Qwen | qwen3.8-27b |
+| 36 | `aizzz.vip` | ¥2.16 | $5.4 / $21.6 | 0.4 | China | qwen3.8-27b |
+| 37 | `kuaipao.ai` | ¥2.16 | $5.4 / $21.6 | 0.4 | China | qwen3.8-27b |
+| 38 | `ai-model.chinaz.net` | ¥2.25 | $0.308219 / $1.23288 | 7.3 | default | qwen3.8-27b |
+| 39 | `modelport.shop` | ¥2.346 | $0.321429 / $1.2857 | 7.3 | default | qwen3.8-27b |
+| 40 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | CN | qwen3.8-27b |
+| 41 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
+| 42 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | qwen3.8-27b |
+| 43 | `www.token8341.com` | ¥2.4 | $0.35805 / $1.4322 | 6.70298 | default | qwen3.8-27b |
+| 44 | `api.orcarouter.ai` | ¥2.409 | $0.33 / $2.4 | 7.3 | vip | qwen/qwen3.8-27b |
+| 45 | `api.luoqianyi.qzz.io` | ¥2.5 | $5 / $5 | 0.5 | default | qwen/qwen3.8-27b |
+| 46 | `api.openlux.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 47 | `api.relayrouter.ai` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 48 | `openlux.zhongzhuan.chat` | ¥2.508 | $0.375 / $2.25 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
+| 49 | `ai-one.vip` | ¥2.7 | $5.4 / $21.6 | 0.5 | China | qwen3.8-27b |
+| 50 | `4zapi.com` | ¥2.759 | $0.4125 / $2.475 | 6.68752 | Self-Deployed-3 | qwen3.8-27b |
 
-> 另有 88 站未列出。
+> 另有 91 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

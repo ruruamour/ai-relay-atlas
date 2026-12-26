@@ -1,6 +1,6 @@
 # grok-composer
 
-> 42 站提供 · 正常价 32 站 · 名义中位价 **$0.4**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（19 站公开充值价） · 推算，未对账
+> 43 站提供 · 正常价 33 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,24 +11,25 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `apibasis.com` | ¥0.12 | $0.12 / $0.12 | 1 | Grok Heavy | grok-composer |
-| 2 | `yinziapi.top` | ¥0.15 | $0.15 / $0.3 | 1 | grok稳定备用分组4 | grok-composer |
-| 3 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-composer |
-| 4 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer |
-| 5 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer |
-| 6 | `codeworksta.com` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
-| 7 | `codex101.cf-cdn.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
-| 8 | `new-cdn.dg8.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
-| 9 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | grok-composer |
-| 10 | `suanlitaikong.com` | ¥1.5 | $1.5 / $7.5 | 1 | grok-额度计费 | grok-composer |
-| 11 | `grok101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
-| 12 | `llm-all.pro` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
-| 13 | `model101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-额度计费 | grok-composer |
-| 14 | `o-ai.me` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
-| 15 | `token101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
-| 16 | `u-ai.me` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
-| 17 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-composer |
-| 18 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-composer |
-| 19 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-composer |
+| 2 | `sub2api.wishtoapp.com` | ¥0.15 | $0.15 / $0.3 | 1 | grok Ultra | grok-composer |
+| 3 | `yinziapi.top` | ¥0.15 | $0.15 / $0.3 | 1 | grok稳定备用分组4 | grok-composer |
+| 4 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-composer |
+| 5 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer |
+| 6 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-composer |
+| 7 | `codeworksta.com` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
+| 8 | `codex101.cf-cdn.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
+| 9 | `new-cdn.dg8.site` | ¥0.9 | $0.9 / $4.5 | 1 | grok-官转 | grok-composer |
+| 10 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | grok-composer |
+| 11 | `suanlitaikong.com` | ¥1.5 | $1.5 / $7.5 | 1 | grok-额度计费 | grok-composer |
+| 12 | `grok101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
+| 13 | `llm-all.pro` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
+| 14 | `model101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-额度计费 | grok-composer |
+| 15 | `o-ai.me` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
+| 16 | `token101.site` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
+| 17 | `u-ai.me` | ¥1.65 | $1.65 / $8.25 | 1 | grok-官转 | grok-composer |
+| 18 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-composer |
+| 19 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-composer |
+| 20 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-composer |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

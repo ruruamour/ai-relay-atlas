@@ -1,6 +1,6 @@
 # grok-build
 
-> 76 站提供 · 正常价 56 站 · 名义中位价 **$0.22**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（29 站公开充值价） · 推算，未对账
+> 77 站提供 · 正常价 57 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（30 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,32 +13,33 @@
 | 1 | `apibasis.com` | ¥0.12 | $0.12 / $0.12 | 1 | Grok Heavy | grok-build |
 | 2 | `menghuan.si` | ¥0.15 | $0.15 / $0.3 | 1 | Grok Heavy | grok-build-latest |
 | 3 | `newapi.prorisehub.com` | ¥0.15 | $0.15 / $0.3 | 1 | Grok | grok-build |
-| 4 | `api.rua.chat` | ¥0.2 | $0.2 / $0.4 | 1 | Grok-按量 | grok-build-latest |
-| 5 | `codeworksta.com` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
-| 6 | `codex101.cf-cdn.site` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
-| 7 | `new-cdn.dg8.site` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
-| 8 | `yinziapi.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok稳定备用分组4 | grok-build-latest |
-| 9 | `ai.hebox.net` | ¥0.438 | $0.06 / $0.18 | 7.3 | grok（推荐） | grok-build-latest |
-| 10 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-build |
-| 11 | `suanlitaikong.com` | ¥0.5 | $0.5 / $1 | 1 | grok-额度计费 | grok-build-latest |
-| 12 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-build |
-| 13 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-build |
-| 14 | `grok101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
-| 15 | `llm-all.pro` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
-| 16 | `model101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-额度计费 | grok-build |
-| 17 | `o-ai.me` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
-| 18 | `token101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
-| 19 | `u-ai.me` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
-| 20 | `image.cjyyswq.com` | ¥1.095 | $0.15 / $0.3 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-build-latest |
-| 21 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | grok-build |
-| 22 | `ai.vale.xin` | ¥2.373 | $0.325 / $0.65 | 7.3 | vale-text | grok-build |
-| 23 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-build |
-| 24 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-build-latest |
-| 25 | `newapi.makelove.cloud` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
-| 26 | `nianhuaapi.com` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
-| 27 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-build |
-| 28 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-build |
-| 29 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-build |
+| 4 | `sub2api.wishtoapp.com` | ¥0.15 | $0.15 / $0.3 | 1 | grok Ultra | grok-build |
+| 5 | `api.rua.chat` | ¥0.2 | $0.2 / $0.4 | 1 | Grok-按量 | grok-build-latest |
+| 6 | `codeworksta.com` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
+| 7 | `codex101.cf-cdn.site` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
+| 8 | `new-cdn.dg8.site` | ¥0.3 | $0.3 / $0.6 | 1 | grok-官转 | grok-build |
+| 9 | `yinziapi.top` | ¥0.3 | $0.3 / $0.9 | 1 | grok稳定备用分组4 | grok-build-latest |
+| 10 | `ai.hebox.net` | ¥0.438 | $0.06 / $0.18 | 7.3 | grok（推荐） | grok-build-latest |
+| 11 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-build |
+| 12 | `suanlitaikong.com` | ¥0.5 | $0.5 / $1 | 1 | grok-额度计费 | grok-build-latest |
+| 13 | `ai.lt4net.org` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-build |
+| 14 | `ai.ltcraft.cn` | ¥0.5475 | $0.075 / $0.075 | 7.3 | default | grok-build |
+| 15 | `grok101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
+| 16 | `llm-all.pro` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
+| 17 | `model101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-额度计费 | grok-build |
+| 18 | `o-ai.me` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
+| 19 | `token101.site` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
+| 20 | `u-ai.me` | ¥0.55 | $0.55 / $1.1 | 1 | grok-官转 | grok-build |
+| 21 | `image.cjyyswq.com` | ¥1.095 | $0.15 / $0.3 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-build-latest |
+| 22 | `api.luoqianyi.qzz.io` | ¥1.5 | $3 / $3 | 0.5 | default | grok-build |
+| 23 | `ai.vale.xin` | ¥2.373 | $0.325 / $0.65 | 7.3 | vale-text | grok-build |
+| 24 | `ai.mowen.vip` | ¥6.685 | $1 / $3 | 6.68494 | default | grok-build |
+| 25 | `api.jiguang.online` | ¥7.3 | $1 / $2 | 7.3 | grok--cli (逆向) | grok-build-latest |
+| 26 | `newapi.makelove.cloud` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
+| 27 | `nianhuaapi.com` | ¥8 | $8 / $24 | 1 | Grok | grok-build |
+| 28 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-build |
+| 29 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok-build |
+| 30 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-build |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

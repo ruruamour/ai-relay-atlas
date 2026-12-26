@@ -1,6 +1,6 @@
 # doubao-seed-1-8
 
-> 174 站提供 · 正常价 150 站 · 名义中位价 **$0.48**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（97 站公开充值价） · 推算，未对账
+> 176 站提供 · 正常价 152 站 · 名义中位价 **$0.44**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（99 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `v2.cloudmist.cloud` | ¥0.6922 | $0.1035 / $1.035 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
 | 34 | `apiclaw.cn` | ¥0.7283 | $0.1089 / $1.089 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
 | 35 | `newapi.xueai.me` | ¥0.7283 | $0.1089 / $1.089 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 36 | `ciyuan.today` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 37 | `makerend.com` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 38 | `gptapi.top` | ¥0.7526 | $0.1125 / $1.125 | 6.68934 | Doubao-2 | doubao-seed-1-8-251228 |
-| 39 | `moliapi.com` | ¥0.7584 | $0.1134 / $1.134 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 40 | `www.plusapi.cn` | ¥0.7819 | $0.117 / $1.17 | 6.68274 | Doubao-2 | doubao-seed-1-8-251228 |
-| 41 | `ai-api.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 42 | `infai.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 43 | `sucloud.vip` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
-| 44 | `nodapi.com` | ¥0.7947 | $0.1188 / $1.188 | 6.68934 | Doubao-2 | doubao-seed-1-8-251228 |
-| 45 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-8-251215 |
-| 46 | `mb.dmxapi.cn` | ¥0.8 | $0.16 / $1.6 | 5 | default | doubao-seed-1-8-251215 |
-| 47 | `paw.v1chat.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
-| 48 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
-| 49 | `proaiapi.tech` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
-| 50 | `vg.v1api.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
+| 36 | `www.cscxigua.com` | ¥0.7344 | $0.108 / $1.08 | 6.8 | low-balance | ol/doubao-seed-1-8-251228 |
+| 37 | `ciyuan.today` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 38 | `makerend.com` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 39 | `gptapi.top` | ¥0.7526 | $0.1125 / $1.125 | 6.68934 | Doubao-2 | doubao-seed-1-8-251228 |
+| 40 | `moliapi.com` | ¥0.7584 | $0.1134 / $1.134 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 41 | `www.plusapi.cn` | ¥0.7819 | $0.117 / $1.17 | 6.68274 | Doubao-2 | doubao-seed-1-8-251228 |
+| 42 | `ai-api.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 43 | `infai.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 44 | `sucloud.vip` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-8-251228 |
+| 45 | `nodapi.com` | ¥0.7947 | $0.1188 / $1.188 | 6.68934 | Doubao-2 | doubao-seed-1-8-251228 |
+| 46 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-8-251215 |
+| 47 | `mb.dmxapi.cn` | ¥0.8 | $0.16 / $1.6 | 5 | default | doubao-seed-1-8-251215 |
+| 48 | `paw.v1chat.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
+| 49 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
+| 50 | `proaiapi.tech` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-8-251228 |
 
-> 另有 47 站未列出。
+> 另有 49 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

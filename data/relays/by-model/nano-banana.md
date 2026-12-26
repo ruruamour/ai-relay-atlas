@@ -1,6 +1,6 @@
 # nano-banana
 
-> 102 站提供 · 正常价 68 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.15**/次（61 站公开充值价） · 推算，未对账
+> 103 站提供 · 正常价 69 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.145**/次（62 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `cn.jbbt.cc` | ¥0.1 | $0.1 | 1 | 香蕉4k生图 | nano-banana |
 | 23 | `jbbtoken.cn` | ¥0.1 | $0.1 | 1 | 香蕉4k生图 | nano-banana |
 | 24 | `new.ainat.qzz.io` | ¥0.1 | $0.1 | 1 | gpt-image | nano-banana-1k |
-| 25 | `www.hohoapi.com` | ¥0.108 | $0.036 | 3 | image | nano_banana |
-| 26 | `api.eido.top` | ¥0.12 | $0.12 | 1 | default | nano-banana |
-| 27 | `apiai.shop` | ¥0.12 | $0.1 | 1.2 | default | nano-banana |
-| 28 | `api.apiyi.com` | ¥0.14 | $0.02 | 7 | default | nano-banana |
-| 29 | `api.right.codes` | ¥0.14 | $0.14 | 1 | image | nano-banana |
-| 30 | `api.rightapi.ai` | ¥0.14 | $0.14 | 1 | image | nano-banana |
-| 31 | `origin.novai.su` | ¥0.15 | $0.15 | 1 | Auto | nano-banana |
-| 32 | `api.bltcy.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
-| 33 | `apilio.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
-| 34 | `test-ssl.bltcy.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
-| 35 | `api.ilaien.com` | ¥0.1752 | $0.024 | 7.3 | default | nano_banana |
-| 36 | `getgoapi.com` | ¥0.1843 | $0.0256 | 7.2 | default | nano banana |
-| 37 | `ai.easysu.cn` | ¥0.19 | $0.19 | 1 | 生图专用 | nano-banana |
-| 38 | `api.tokenfty.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
-| 39 | `autorouter.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
-| 40 | `llm-routers.tokenfty.net` | ¥0.19 | $0.19 | 1 | 企业分组 (官转) | nano-banana |
-| 41 | `x-llm.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
-| 42 | `ai.comfly.org` | ¥0.192 | $0.16 | 1.2 | gemini优质 | nano-banana |
-| 43 | `qxy.jbbt.cc` | ¥0.2 | $0.2 | 1 | 香蕉4k生图 | nano-banana |
-| 44 | `ai.t8star.org` | ¥0.216 | $0.16 | 1.35 | gemini优质 | nano-banana |
-| 45 | `nomissapi.com` | ¥0.24 | $0.24 | 1 | gemini-生图 | nano-banana |
-| 46 | `tokenflux.ai` | ¥0.273 | $0.039 | 7 | default | image/google/nano-banana |
-| 47 | `cn.sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
-| 48 | `flynn.sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
-| 49 | `sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
-| 50 | `llm-hub.top` | ¥0.28 | $0.28 | 1 | default | nano-banana |
+| 25 | `sub2api.wishtoapp.com` | ¥0.105 | $0.105 | 1 | 香蕉生图 | nano-banana |
+| 26 | `www.hohoapi.com` | ¥0.108 | $0.036 | 3 | image | nano_banana |
+| 27 | `api.eido.top` | ¥0.12 | $0.12 | 1 | default | nano-banana |
+| 28 | `apiai.shop` | ¥0.12 | $0.1 | 1.2 | default | nano-banana |
+| 29 | `api.apiyi.com` | ¥0.14 | $0.02 | 7 | default | nano-banana |
+| 30 | `api.right.codes` | ¥0.14 | $0.14 | 1 | image | nano-banana |
+| 31 | `api.rightapi.ai` | ¥0.14 | $0.14 | 1 | image | nano-banana |
+| 32 | `origin.novai.su` | ¥0.15 | $0.15 | 1 | Auto | nano-banana |
+| 33 | `api.bltcy.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
+| 34 | `apilio.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
+| 35 | `test-ssl.bltcy.ai` | ¥0.16 | $0.16 | 1 | gemini优质 | nano-banana |
+| 36 | `api.ilaien.com` | ¥0.1752 | $0.024 | 7.3 | default | nano_banana |
+| 37 | `getgoapi.com` | ¥0.1843 | $0.0256 | 7.2 | default | nano banana |
+| 38 | `ai.easysu.cn` | ¥0.19 | $0.19 | 1 | 生图专用 | nano-banana |
+| 39 | `api.tokenfty.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
+| 40 | `autorouter.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
+| 41 | `llm-routers.tokenfty.net` | ¥0.19 | $0.19 | 1 | 企业分组 (官转) | nano-banana |
+| 42 | `x-llm.net` | ¥0.19 | $0.19 | 1 | Banana | nano-banana |
+| 43 | `ai.comfly.org` | ¥0.192 | $0.16 | 1.2 | gemini优质 | nano-banana |
+| 44 | `qxy.jbbt.cc` | ¥0.2 | $0.2 | 1 | 香蕉4k生图 | nano-banana |
+| 45 | `ai.t8star.org` | ¥0.216 | $0.16 | 1.35 | gemini优质 | nano-banana |
+| 46 | `nomissapi.com` | ¥0.24 | $0.24 | 1 | gemini-生图 | nano-banana |
+| 47 | `tokenflux.ai` | ¥0.273 | $0.039 | 7 | default | image/google/nano-banana |
+| 48 | `cn.sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
+| 49 | `flynn.sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
+| 50 | `sandbox.dogrouter.ai` | ¥0.2774 | $0.038 | 7.3 | default | nano-banana |
 
-> 另有 11 站未列出。
+> 另有 12 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

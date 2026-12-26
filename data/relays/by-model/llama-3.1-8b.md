@@ -1,6 +1,6 @@
 # llama-3.1-8b
 
-> 156 站提供 · 正常价 134 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.359**/1M 输入（81 站公开充值价） · 推算，未对账
+> 158 站提供 · 正常价 136 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.359**/1M 输入（83 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `v2.cloudmist.cloud` | ¥7.691 | $1.15 / $1.15 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
 | 38 | `apiclaw.cn` | ¥8.092 | $1.21 / $1.21 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
 | 39 | `newapi.xueai.me` | ¥8.092 | $1.21 / $1.21 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 40 | `ciyuan.today` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 41 | `makerend.com` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 42 | `gptapi.top` | ¥8.362 | $1.25 / $1.25 | 6.68934 | Self-Deployed-2 | llama-3.1-8b |
-| 43 | `moliapi.com` | ¥8.426 | $1.26 / $1.26 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 44 | `www.plusapi.cn` | ¥8.688 | $1.3 / $1.3 | 6.68274 | Self-Deployed-2 | llama-3.1-8b |
-| 45 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 46 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 47 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
-| 48 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3.1-8b |
-| 49 | `api.tacklekey.com` | ¥8.985 | $1.23077 / $2.46154 | 7.3 | default | aion-labs/aion-rp-llama-3.1-8b |
-| 50 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 40 | `www.cscxigua.com` | ¥8.16 | $1.2 / $1.2 | 6.8 | low-balance | ol/llama-3.1-8b |
+| 41 | `ciyuan.today` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 42 | `makerend.com` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 43 | `gptapi.top` | ¥8.362 | $1.25 / $1.25 | 6.68934 | Self-Deployed-2 | llama-3.1-8b |
+| 44 | `moliapi.com` | ¥8.426 | $1.26 / $1.26 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 45 | `www.plusapi.cn` | ¥8.688 | $1.3 / $1.3 | 6.68274 | Self-Deployed-2 | llama-3.1-8b |
+| 46 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 47 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 48 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3.1-8b |
+| 49 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3.1-8b |
+| 50 | `api.tacklekey.com` | ¥8.985 | $1.23077 / $2.46154 | 7.3 | default | aion-labs/aion-rp-llama-3.1-8b |
 
-> 另有 31 站未列出。
+> 另有 33 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

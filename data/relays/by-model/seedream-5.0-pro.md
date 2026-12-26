@@ -1,6 +1,6 @@
 # seedream-5.0-pro
 
-> 26 站提供 · 正常价 16 站 · 名义中位价 **$0.2035**/次 · 实付中位价 **¥0.207**/次（11 站公开充值价） · 推算，未对账
+> 27 站提供 · 正常价 17 站 · 名义中位价 **$0.207**/次 · 实付中位价 **¥0.2135**/次（12 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,10 +17,11 @@
 | 5 | `api.jui87.com` | ¥0.2 | $0.2 | 1 | 生图分组 | seedream-5.0-pro |
 | 6 | `www.treeapi.online` | ¥0.207 | $0.207 | 1 | 视频组 | seedream-5.0-pro-2k |
 | 7 | `vip.brioi.com` | ¥0.22 | $0.22 | 1 | gpt生图分组 | seedream-5.0-pro |
-| 8 | `ymeng.cc` | ¥0.5 | $0.5 | 1 | 图像-Agent | seedream-5.0-pro |
-| 9 | `api.shisuanai.com` | ¥0.6 | $0.6 | 1 | default | seedream-5.0-pro |
-| 10 | `api.tokenrouter.com` | ¥0.63 | $0.09 | 7 | vip | bytedance-seed/seedream-5.0-pro |
-| 11 | `api.nycatai.com` | ¥0.876 | $0.12 | 7.3 | image | seedream-5.0-pro |
+| 8 | `sub2api.wishtoapp.com` | ¥0.45 | $0.45 | 1 | AI 图像新模【多源】 | seedream-5.0-pro |
+| 9 | `ymeng.cc` | ¥0.5 | $0.5 | 1 | 图像-Agent | seedream-5.0-pro |
+| 10 | `api.shisuanai.com` | ¥0.6 | $0.6 | 1 | default | seedream-5.0-pro |
+| 11 | `api.tokenrouter.com` | ¥0.63 | $0.09 | 7 | vip | bytedance-seed/seedream-5.0-pro |
+| 12 | `api.nycatai.com` | ¥0.876 | $0.12 | 7.3 | image | seedream-5.0-pro |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

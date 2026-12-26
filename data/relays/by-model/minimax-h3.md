@@ -1,6 +1,6 @@
 # minimax-h3
 
-> 331 站提供 · 正常价 192 站 · 名义中位价 **$0.102578**/次 · 实付中位价 **¥0.2**/次（175 站公开充值价） · 推算，未对账
+> 332 站提供 · 正常价 193 站 · 名义中位价 **$0.1**/次 · 实付中位价 **¥0.19**/次（176 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
 | 39 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Hailuo-2 | MiniMax-H3 |
 | 40 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Hailuo-2 | MiniMax-H3 |
-| 41 | `allrouter.ai` | ¥0.074 | $0.074 | 1 | default | MiniMax-H3 |
-| 42 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 43 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 44 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 45 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
-| 46 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Hailuo-2 | MiniMax-H3 |
-| 47 | `api.aiyxgaw.com` | ¥0.08 | $0.0109589 | 7.3 | 批量 | minimax-h3 |
-| 48 | `api.memeapi.top` | ¥0.08 | $0.08 | 1 | MiniMax-H3 | MiniMax-H3 |
-| 49 | `api.shisuanai.com` | ¥0.08 | $0.08 | 1 | 视频 | minimax-h3 |
-| 50 | `api.xtokenmirror.com` | ¥0.08 | $0.08 | 1 | default | MiniMax-H3 |
+| 41 | `aihuber.xyz` | ¥0.07177 | $0.010725 | 6.69152 | Hailuo-2 | MiniMax-H3 |
+| 42 | `allrouter.ai` | ¥0.074 | $0.074 | 1 | default | MiniMax-H3 |
+| 43 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 44 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 45 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 46 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Hailuo-2 | MiniMax-H3 |
+| 47 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Hailuo-2 | MiniMax-H3 |
+| 48 | `api.aiyxgaw.com` | ¥0.08 | $0.0109589 | 7.3 | 批量 | minimax-h3 |
+| 49 | `api.memeapi.top` | ¥0.08 | $0.08 | 1 | MiniMax-H3 | MiniMax-H3 |
+| 50 | `api.shisuanai.com` | ¥0.08 | $0.08 | 1 | 视频 | minimax-h3 |
 
-> 另有 125 站未列出。
+> 另有 126 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

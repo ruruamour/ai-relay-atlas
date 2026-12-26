@@ -1,6 +1,6 @@
 # llama-3.2-90b-vision-instruct
 
-> 168 站提供 · 正常价 136 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥24.28**/1M 输入（83 站公开充值价） · 推算，未对账
+> 170 站提供 · 正常价 138 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥24.48**/1M 输入（85 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `v2.cloudmist.cloud` | ¥23.07 | $3.45 / $10.35 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
 | 41 | `apiclaw.cn` | ¥24.28 | $3.63 / $10.89 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
 | 42 | `newapi.xueai.me` | ¥24.28 | $3.63 / $10.89 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 43 | `ciyuan.today` | ¥25.08 | $3.75 / $11.25 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 44 | `makerend.com` | ¥25.08 | $3.75 / $11.25 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 45 | `gptapi.top` | ¥25.09 | $3.75 / $11.25 | 6.68934 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 46 | `moliapi.com` | ¥25.28 | $3.78 / $11.34 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 47 | `www.plusapi.cn` | ¥26.06 | $3.9 / $11.7 | 6.68274 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 48 | `ai-api.cc` | ¥26.08 | $3.9 / $11.7 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 49 | `infai.cc` | ¥26.08 | $3.9 / $11.7 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
-| 50 | `sucloud.vip` | ¥26.08 | $3.9 / $11.7 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 43 | `www.cscxigua.com` | ¥24.48 | $3.6 / $10.8 | 6.8 | low-balance | ol/llama-3.2-90b-vision-instruct |
+| 44 | `ciyuan.today` | ¥25.08 | $3.75 / $11.25 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 45 | `makerend.com` | ¥25.08 | $3.75 / $11.25 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 46 | `gptapi.top` | ¥25.09 | $3.75 / $11.25 | 6.68934 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 47 | `moliapi.com` | ¥25.28 | $3.78 / $11.34 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 48 | `www.plusapi.cn` | ¥26.06 | $3.9 / $11.7 | 6.68274 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 49 | `ai-api.cc` | ¥26.08 | $3.9 / $11.7 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
+| 50 | `infai.cc` | ¥26.08 | $3.9 / $11.7 | 6.68752 | Self-Deployed-2 | llama-3.2-90b-vision-instruct |
 
-> 另有 33 站未列出。
+> 另有 35 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

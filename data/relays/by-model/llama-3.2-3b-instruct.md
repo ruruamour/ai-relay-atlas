@@ -1,6 +1,6 @@
 # llama-3.2-3b-instruct
 
-> 162 站提供 · 正常价 139 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥3.845**/1M 输入（87 站公开充值价） · 推算，未对账
+> 164 站提供 · 正常价 141 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥4.046**/1M 输入（89 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `v2.cloudmist.cloud` | ¥3.845 | $0.575 / $0.2875 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
 | 45 | `apiclaw.cn` | ¥4.046 | $0.605 / $0.3025 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
 | 46 | `newapi.xueai.me` | ¥4.046 | $0.605 / $0.3025 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
-| 47 | `ciyuan.today` | ¥4.18 | $0.625 / $0.3125 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
-| 48 | `makerend.com` | ¥4.18 | $0.625 / $0.3125 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
-| 49 | `gptapi.top` | ¥4.181 | $0.625 / $0.3125 | 6.68934 | Self-Deployed-2 | llama-3.2-3b-instruct |
-| 50 | `moliapi.com` | ¥4.213 | $0.63 / $0.315 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
+| 47 | `www.cscxigua.com` | ¥4.08 | $0.6 / $0.3 | 6.8 | low-balance | ol/llama-3.2-3b-instruct |
+| 48 | `ciyuan.today` | ¥4.18 | $0.625 / $0.3125 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
+| 49 | `makerend.com` | ¥4.18 | $0.625 / $0.3125 | 6.68752 | Self-Deployed-2 | llama-3.2-3b-instruct |
+| 50 | `gptapi.top` | ¥4.181 | $0.625 / $0.3125 | 6.68934 | Self-Deployed-2 | llama-3.2-3b-instruct |
 
-> 另有 37 站未列出。
+> 另有 39 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

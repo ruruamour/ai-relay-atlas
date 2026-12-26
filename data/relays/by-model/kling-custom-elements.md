@@ -1,6 +1,6 @@
 # kling-custom-elements
 
-> 77 站提供 · 正常价 69 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.01104**/次（69 站公开充值价） · 推算，未对账
+> 78 站提供 · 正常价 70 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.01116**/次（70 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,18 +49,18 @@
 | 37 | `sheepaiplus.top` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-custom-elements |
 | 38 | `xiguapi.icu` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-custom-elements |
 | 39 | `fluxapi.top` | ¥0.01171 | $0.00175001 | 6.68934 | Kling-2 | kling-custom-elements |
-| 40 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
-| 41 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
-| 42 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
-| 43 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-custom-elements |
-| 44 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-custom-elements |
-| 45 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-custom-elements |
-| 46 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-custom-elements |
-| 47 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-custom-elements |
-| 48 | `apiniuma.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-custom-elements |
-| 49 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-custom-elements |
-| 50 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-custom-elements |
+| 40 | `aihuber.xyz` | ¥0.01196 | $0.00178751 | 6.69152 | Kling-2 | kling-custom-elements |
+| 41 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
+| 42 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
+| 43 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-custom-elements |
+| 44 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-custom-elements |
+| 45 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-custom-elements |
+| 46 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-custom-elements |
+| 47 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-custom-elements |
+| 48 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-custom-elements |
+| 49 | `apiniuma.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-custom-elements |
+| 50 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-custom-elements |
 
-> 另有 19 站未列出。
+> 另有 20 站未列出。
 
 > 8 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gpt-6.1-terra
 
-> 1324 站提供 · 正常价 544 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4463**/1M 输入（372 站公开充值价） · 推算，未对账
+> 1327 站提供 · 正常价 547 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4156**/1M 输入（375 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,55 +13,55 @@
 | 1 | `openkun.xyz` | ¥0.015 | $0.015 / $0.075 | 1 | Codex 混池 | gpt-6.1-terra |
 | 2 | `codex-relay.codes` | ¥0.032 | $0.032 / $0.16 | 1 | default | gpt-6.1-terra |
 | 3 | `azemm.cc` | ¥0.038 | $0.038 / $0.19 | 1 | GPT | gpt-6.1-terra |
-| 4 | `codeworksta.com` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 5 | `codex101.cf-cdn.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 6 | `grok101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 7 | `llm-all.pro` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 8 | `llmhub.ltd` | ¥0.05 | $0.05 / $0.25 | 1 | GPT-PLUS | gpt-6.1-terra |
-| 9 | `model101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 10 | `new-cdn.dg8.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 11 | `tk.8t.chat` | ¥0.05 | $0.05 / $0.25 | 1 | openai-plus | gpt-6.1-terra |
-| 12 | `token101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 13 | `u-ai.me` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
-| 14 | `faojzoo.cn` | ¥0.055 | $0.11 / $0.55 | 0.5 | GPT Pro退款流不降智 | gpt-6.1-terra |
-| 15 | `1rr.top` | ¥0.06 | $0.06 / $0.3 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-6.1-terra |
-| 16 | `555codex.xyz` | ¥0.06 | $0.06 / $0.3 | 1 | default | gpt-6.1-terra |
-| 17 | `api.tccxy.top` | ¥0.06 | $0.06 / $0.3 | 1 | Plus | gpt-6.1-terra |
-| 18 | `menghuan.si` | ¥0.06 | $0.06 / $0.3 | 1 | Codex 不降智 1 | gpt-6.1-terra |
-| 19 | `tuokeapi.com` | ¥0.06 | $0.06 / $0.3 | 1 | gpt稳定不降智90%缓存 | gpt-6.1-terra |
-| 20 | `vaelo.8t.chat` | ¥0.06 | $0.06 / $0.3 | 1 | openai-plus | gpt-6.1-terra |
-| 21 | `www.token.me.uk` | ¥0.06 | $0.06 / $0.3 | 1 | GPT-Pro-新用户专享 | gpt-6.1-terra |
-| 22 | `xl.8t.chat` | ¥0.06 | $0.06 / $0.3 | 1 | openai-plus | gpt-6.1-terra |
-| 23 | `yzapi.dev` | ¥0.06 | $0.06 / $0.3 | 1 | A004-GPT【品质组】【Pro20x退款流】【超高缓】【不降智】 | gpt-6.1-terra |
-| 24 | `moyuu.cc` | ¥0.065 | $0.065 / $0.325 | 1 | codex_1111 | gpt-6.1-terra |
-| 25 | `api.monkey-tools.cn` | ¥0.07 | $0.07 / $0.35 | 1 | GPT-Plus | gpt-6.1-terra |
-| 26 | `lsapi.cloud` | ¥0.07 | $0.07 / $0.35 | 1 | Plus | gpt-6.1-terra |
-| 27 | `via.8t.chat` | ¥0.072 | $0.072 / $0.36 | 1 | openai-plus | gpt-6.1-terra |
-| 28 | `8stoken.com` | ¥0.08 | $0.08 / $0.4 | 1 | Codex-Team | gpt-6.1-terra |
-| 29 | `api-models.com` | ¥0.08 | $0.08 / $0.4 | 1 | Promo | gpt-6.1-terra |
-| 30 | `cortexlane.cloud` | ¥0.08 | $0.08 / $0.4 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.1-terra |
-| 31 | `deepkey.top` | ¥0.08 | $0.08 / $0.4 | 1 | codex-team | gpt-6.1-terra |
-| 32 | `ooioo.work` | ¥0.08 | $0.08 / $0.4 | 1 | codex-plus | gpt-6.1-terra |
-| 33 | `www.youzi11.com` | ¥0.08 | $0.08 / $0.4 | 1 | ChatGPT-plus组 | gpt-6.1-terra |
-| 34 | `ai-api.pro` | ¥0.09 | $0.09 / $0.45 | 1 | gpt | gpt-6.1-terra |
-| 35 | `api.zcloudapi.com` | ¥0.1 | $0.0136986 / $0.0684932 | 7.3 | rg_f6a8d1047e754b449b0aaaae349cd0a6 | gpt-6.1-terra |
-| 36 | `ai.lgdfort.com` | ¥0.1 | $0.1 / $0.5 | 1 | ChatGPT-Lite | gpt-6.1-terra |
-| 37 | `ai.wfpromax.xyz` | ¥0.1 | $0.1 / $0.5 | 1 | GPT-Plus-实惠 | gpt-6.1-terra |
-| 38 | `api.thqllm.com` | ¥0.1 | $0.1 / $0.5 | 1 | 文本模型 | gpt-6.1-terra |
-| 39 | `api.yanai.it.com` | ¥0.1 | $0.1 / $0.5 | 1 | codex-plus | gpt-6.1-terra |
-| 40 | `api.zhehentiaohe.cn` | ¥0.1 | $0.1 / $0.5 | 1 | advanced-0.1 | gpt-6.1-terra |
-| 41 | `beehears.com` | ¥0.1 | $0.1 / $0.5 | 1 | 🆙 GPT - Codex | gpt-6.1-terra |
-| 42 | `fushengyunsuan.cn` | ¥0.1 | $0.1 / $0.5 | 1 | 临促分组 | gpt-6.1-terra |
-| 43 | `jiujiuapi.com` | ¥0.1 | $0.1 / $0.5 | 1 | Codex专用分组-自营Plus号池 | gpt-6.1-terra |
-| 44 | `lbwcxknb.ccwu.cc` | ¥0.1 | $0.1 / $0.5 | 1 | plus日抛分组 | gpt-6.1-terra |
-| 45 | `lbwcxknb.vip` | ¥0.1 | $0.1 / $0.5 | 1 | plus日抛分组 | gpt-6.1-terra |
-| 46 | `new2.ailjf.cc` | ¥0.1 | $0.1 / $0.5 | 1 | Codex-Cheap | gpt-6.1-terra |
-| 47 | `pdhlzy.com` | ¥0.1 | $0.1 / $0.5 | 1 | GPT-plus | gpt-6.1-terra |
-| 48 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.5 | 1 | 🆙 GPT - Codex | gpt-6.1-terra |
-| 49 | `venustoria.com` | ¥0.1 | $0.1 / $0.5 | 1 | gpt-team-pro | gpt-6.1-terra |
-| 50 | `api.yisama.asia` | ¥0.12 | $0.12 / $0.6 | 1 | 稳定gpt_plus | gpt-6.1-terra |
+| 4 | `sub2api.wishtoapp.com` | ¥0.045 | $0.045 / $0.225 | 1 | ChatGPT-Pro【稳定】 | gpt-6.1-terra |
+| 5 | `codeworksta.com` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 6 | `codex101.cf-cdn.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 7 | `grok101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 8 | `llm-all.pro` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 9 | `llmhub.ltd` | ¥0.05 | $0.05 / $0.25 | 1 | GPT-PLUS | gpt-6.1-terra |
+| 10 | `model101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 11 | `new-cdn.dg8.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 12 | `tk.8t.chat` | ¥0.05 | $0.05 / $0.25 | 1 | openai-plus | gpt-6.1-terra |
+| 13 | `token101.site` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 14 | `u-ai.me` | ¥0.05 | $0.05 / $0.25 | 1 | gpt-低价分组 | gpt-6.1-terra |
+| 15 | `faojzoo.cn` | ¥0.055 | $0.11 / $0.55 | 0.5 | GPT Pro退款流不降智 | gpt-6.1-terra |
+| 16 | `1rr.top` | ¥0.06 | $0.06 / $0.3 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-6.1-terra |
+| 17 | `555codex.xyz` | ¥0.06 | $0.06 / $0.3 | 1 | default | gpt-6.1-terra |
+| 18 | `api.tccxy.top` | ¥0.06 | $0.06 / $0.3 | 1 | Plus | gpt-6.1-terra |
+| 19 | `menghuan.si` | ¥0.06 | $0.06 / $0.3 | 1 | Codex 不降智 1 | gpt-6.1-terra |
+| 20 | `tuokeapi.com` | ¥0.06 | $0.06 / $0.3 | 1 | gpt稳定不降智90%缓存 | gpt-6.1-terra |
+| 21 | `vaelo.8t.chat` | ¥0.06 | $0.06 / $0.3 | 1 | openai-plus | gpt-6.1-terra |
+| 22 | `www.token.me.uk` | ¥0.06 | $0.06 / $0.3 | 1 | GPT-Pro-新用户专享 | gpt-6.1-terra |
+| 23 | `xl.8t.chat` | ¥0.06 | $0.06 / $0.3 | 1 | openai-plus | gpt-6.1-terra |
+| 24 | `yzapi.dev` | ¥0.06 | $0.06 / $0.3 | 1 | A004-GPT【品质组】【Pro20x退款流】【超高缓】【不降智】 | gpt-6.1-terra |
+| 25 | `moyuu.cc` | ¥0.065 | $0.065 / $0.325 | 1 | codex_1111 | gpt-6.1-terra |
+| 26 | `api.monkey-tools.cn` | ¥0.07 | $0.07 / $0.35 | 1 | GPT-Plus | gpt-6.1-terra |
+| 27 | `lsapi.cloud` | ¥0.07 | $0.07 / $0.35 | 1 | Plus | gpt-6.1-terra |
+| 28 | `via.8t.chat` | ¥0.072 | $0.072 / $0.36 | 1 | openai-plus | gpt-6.1-terra |
+| 29 | `8stoken.com` | ¥0.08 | $0.08 / $0.4 | 1 | Codex-Team | gpt-6.1-terra |
+| 30 | `api-models.com` | ¥0.08 | $0.08 / $0.4 | 1 | Promo | gpt-6.1-terra |
+| 31 | `cortexlane.cloud` | ¥0.08 | $0.08 / $0.4 | 1 | grp_a6f2ccda-4e98-49c6-8efe-ba62e7ddd65a | gpt-6.1-terra |
+| 32 | `deepkey.top` | ¥0.08 | $0.08 / $0.4 | 1 | codex-team | gpt-6.1-terra |
+| 33 | `ooioo.work` | ¥0.08 | $0.08 / $0.4 | 1 | codex-plus | gpt-6.1-terra |
+| 34 | `www.youzi11.com` | ¥0.08 | $0.08 / $0.4 | 1 | ChatGPT-plus组 | gpt-6.1-terra |
+| 35 | `ai-api.pro` | ¥0.09 | $0.09 / $0.45 | 1 | gpt | gpt-6.1-terra |
+| 36 | `api.zcloudapi.com` | ¥0.1 | $0.0136986 / $0.0684932 | 7.3 | rg_f6a8d1047e754b449b0aaaae349cd0a6 | gpt-6.1-terra |
+| 37 | `ai.lgdfort.com` | ¥0.1 | $0.1 / $0.5 | 1 | ChatGPT-Lite | gpt-6.1-terra |
+| 38 | `ai.wfpromax.xyz` | ¥0.1 | $0.1 / $0.5 | 1 | GPT-Plus-实惠 | gpt-6.1-terra |
+| 39 | `api.thqllm.com` | ¥0.1 | $0.1 / $0.5 | 1 | 文本模型 | gpt-6.1-terra |
+| 40 | `api.yanai.it.com` | ¥0.1 | $0.1 / $0.5 | 1 | codex-plus | gpt-6.1-terra |
+| 41 | `api.zhehentiaohe.cn` | ¥0.1 | $0.1 / $0.5 | 1 | advanced-0.1 | gpt-6.1-terra |
+| 42 | `beehears.com` | ¥0.1 | $0.1 / $0.5 | 1 | 🆙 GPT - Codex | gpt-6.1-terra |
+| 43 | `fushengyunsuan.cn` | ¥0.1 | $0.1 / $0.5 | 1 | 临促分组 | gpt-6.1-terra |
+| 44 | `jiujiuapi.com` | ¥0.1 | $0.1 / $0.5 | 1 | Codex专用分组-自营Plus号池 | gpt-6.1-terra |
+| 45 | `lbwcxknb.ccwu.cc` | ¥0.1 | $0.1 / $0.5 | 1 | plus日抛分组 | gpt-6.1-terra |
+| 46 | `lbwcxknb.vip` | ¥0.1 | $0.1 / $0.5 | 1 | plus日抛分组 | gpt-6.1-terra |
+| 47 | `new2.ailjf.cc` | ¥0.1 | $0.1 / $0.5 | 1 | Codex-Cheap | gpt-6.1-terra |
+| 48 | `pdhlzy.com` | ¥0.1 | $0.1 / $0.5 | 1 | GPT-plus | gpt-6.1-terra |
+| 49 | `ucenter.beehears.com` | ¥0.1 | $0.1 / $0.5 | 1 | 🆙 GPT - Codex | gpt-6.1-terra |
+| 50 | `venustoria.com` | ¥0.1 | $0.1 / $0.5 | 1 | gpt-team-pro | gpt-6.1-terra |
 
-> 另有 322 站未列出。
+> 另有 325 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

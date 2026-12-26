@@ -1,6 +1,6 @@
 # llama-3.1-70b
 
-> 149 站提供 · 正常价 132 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥16.45**/1M 输入（80 站公开充值价） · 推算，未对账
+> 151 站提供 · 正常价 134 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥16.52**/1M 输入（82 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `v2.cloudmist.cloud` | ¥15.38 | $2.3 / $4.6 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
 | 39 | `apiclaw.cn` | ¥16.18 | $2.42 / $4.84 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
 | 40 | `newapi.xueai.me` | ¥16.18 | $2.42 / $4.84 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 41 | `ciyuan.today` | ¥16.72 | $2.5 / $5 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 42 | `makerend.com` | ¥16.72 | $2.5 / $5 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 43 | `gptapi.top` | ¥16.72 | $2.5 / $5 | 6.68934 | Self-Deployed-2 | llama-3.1-70b |
-| 44 | `moliapi.com` | ¥16.85 | $2.52 / $5.04 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 45 | `www.plusapi.cn` | ¥17.38 | $2.6 / $5.2 | 6.68274 | Self-Deployed-2 | llama-3.1-70b |
-| 46 | `ai-api.cc` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 47 | `infai.cc` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 48 | `sucloud.vip` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
-| 49 | `nodapi.com` | ¥17.66 | $2.64 / $5.28 | 6.68934 | Self-Deployed-2 | llama-3.1-70b |
-| 50 | `anyaigc.ai` | ¥18.06 | $2.7 / $5.4 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 41 | `www.cscxigua.com` | ¥16.32 | $2.4 / $4.8 | 6.8 | low-balance | ol/llama-3.1-70b |
+| 42 | `ciyuan.today` | ¥16.72 | $2.5 / $5 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 43 | `makerend.com` | ¥16.72 | $2.5 / $5 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 44 | `gptapi.top` | ¥16.72 | $2.5 / $5 | 6.68934 | Self-Deployed-2 | llama-3.1-70b |
+| 45 | `moliapi.com` | ¥16.85 | $2.52 / $5.04 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 46 | `www.plusapi.cn` | ¥17.38 | $2.6 / $5.2 | 6.68274 | Self-Deployed-2 | llama-3.1-70b |
+| 47 | `ai-api.cc` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 48 | `infai.cc` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 49 | `sucloud.vip` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3.1-70b |
+| 50 | `nodapi.com` | ¥17.66 | $2.64 / $5.28 | 6.68934 | Self-Deployed-2 | llama-3.1-70b |
 
-> 另有 30 站未列出。
+> 另有 32 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

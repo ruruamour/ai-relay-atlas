@@ -1,6 +1,6 @@
 # gpt-image-2.5-flare
 
-> 1426 站提供 · 正常价 790 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（627 站公开充值价） · 推算，未对账
+> 1428 站提供 · 正常价 791 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（628 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,34 +34,34 @@
 | 22 | `api.rinko.ai` | ¥0.012 | $0.012 | 1 | GPTIMAGE超低价1K | gpt-image-2.5-flare |
 | 23 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2.5-flare |
 | 24 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | 超分2.5 | gpt-image-2.5-flare |
-| 25 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5-flare |
-| 26 | `meinianda.top` | ¥0.0125 | $0.0125 | 1 | image2超分 | gpt-image-2.5-flare |
-| 27 | `www.kamiapi.top` | ¥0.013 | $0.013 | 1 | GPT Standard 标准号池 | gpt-image-2.5-flare |
-| 28 | `api.unorouter.com` | ¥0.014 | $0.014 | 1 | pol-3-gpt-image-2.5-flare | gpt-image-2.5-flare |
-| 29 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2.5-flare-1k |
-| 30 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2.5-flare |
-| 31 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5-flare |
-| 32 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2.5-flare |
-| 33 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5-flare |
-| 34 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5-flare |
-| 35 | `api.thqllm.com` | ¥0.0182 | $0.0182 | 1 | 图片模型 | gpt-image-2.5-flare-1k |
-| 36 | `aceoai.com` | ¥0.019 | $0.019 | 1 | gpt-img专用 | gpt-image-2.5-flare |
-| 37 | `api.celestiai.dev` | ¥0.01908 | $0.018 | 1.06 | image画图 | gpt-image-2.5-flare |
-| 38 | `reverix.ai` | ¥0.0192 | $0.0192 | 1 | default | gpt-image-2.5-flare |
-| 39 | `ai.m-hao.com` | ¥0.02 | $0.02 | 1 | 生成图片 | gpt-image-2.5-flare |
-| 40 | `aizzz.shop` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
-| 41 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5-flare |
-| 42 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5-flare |
-| 43 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 1.2-图片生成 | gpt-image-2.5-flare |
-| 44 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5-flare |
-| 45 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
-| 46 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5-flare |
-| 47 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-flare |
-| 48 | `api.xctokens.com` | ¥0.02 | $0.02 | 1 | 低价生图【稳定快速】 | gpt-image-2.5-flare-1k |
-| 49 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
-| 50 | `api.zzswitch.com` | ¥0.02 | $0.02 | 1 | gpt生图 | gpt-image-2.5-flare |
+| 25 | `sub2api.wishtoapp.com` | ¥0.012 | $0.012 | 1 | image 1K(高质量超分 | gpt-image-2.5-flare |
+| 26 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5-flare |
+| 27 | `meinianda.top` | ¥0.0125 | $0.0125 | 1 | image2超分 | gpt-image-2.5-flare |
+| 28 | `www.kamiapi.top` | ¥0.013 | $0.013 | 1 | GPT Standard 标准号池 | gpt-image-2.5-flare |
+| 29 | `api.unorouter.com` | ¥0.014 | $0.014 | 1 | pol-3-gpt-image-2.5-flare | gpt-image-2.5-flare |
+| 30 | `g-aisc.xyz` | ¥0.014 | $0.014 | 1 | web逆向 | gpt-image-2.5-flare-1k |
+| 31 | `api.ciyuanshen.top` | ¥0.015 | $0.015 | 1 | 生图 | gpt-image-2.5-flare |
+| 32 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5-flare |
+| 33 | `api.jinkundong.store` | ¥0.015 | $0.015 | 1 | gpt-image-2低价分组 | gpt-image-2.5-flare |
+| 34 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5-flare |
+| 35 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5-flare |
+| 36 | `api.thqllm.com` | ¥0.0182 | $0.0182 | 1 | 图片模型 | gpt-image-2.5-flare-1k |
+| 37 | `aceoai.com` | ¥0.019 | $0.019 | 1 | gpt-img专用 | gpt-image-2.5-flare |
+| 38 | `api.celestiai.dev` | ¥0.01908 | $0.018 | 1.06 | image画图 | gpt-image-2.5-flare |
+| 39 | `reverix.ai` | ¥0.0192 | $0.0192 | 1 | default | gpt-image-2.5-flare |
+| 40 | `ai.m-hao.com` | ¥0.02 | $0.02 | 1 | 生成图片 | gpt-image-2.5-flare |
+| 41 | `aizzz.shop` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
+| 42 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5-flare |
+| 43 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5-flare |
+| 44 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 1.2-图片生成 | gpt-image-2.5-flare |
+| 45 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5-flare |
+| 46 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
+| 47 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5-flare |
+| 48 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5-flare |
+| 49 | `api.xctokens.com` | ¥0.02 | $0.02 | 1 | 低价生图【稳定快速】 | gpt-image-2.5-flare-1k |
+| 50 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5-flare |
 
-> 另有 577 站未列出。
+> 另有 578 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 113 站未列出。
 
-> 636 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 637 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

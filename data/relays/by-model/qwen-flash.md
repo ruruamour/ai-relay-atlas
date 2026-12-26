@@ -1,6 +1,6 @@
 # qwen-flash
 
-> 182 站提供 · 正常价 155 站 · 名义中位价 **$0.1185**/1M 输入 · 实付中位价 **¥0.2341**/1M 输入（103 站公开充值价） · 推算，未对账
+> 184 站提供 · 正常价 157 站 · 名义中位价 **$0.1125**/1M 输入 · 实付中位价 **¥0.2341**/1M 输入（105 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `v2.cloudmist.cloud` | ¥0.1923 | $0.02875 / $0.23 | 6.68752 | Alibaba-1 | qwen-flash |
 | 40 | `apiclaw.cn` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
 | 41 | `newapi.xueai.me` | ¥0.2023 | $0.03025 / $0.242 | 6.68752 | Alibaba-1 | qwen-flash |
-| 42 | `ciyuan.today` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
-| 43 | `makerend.com` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
-| 44 | `gptapi.top` | ¥0.209 | $0.03125 / $0.25 | 6.68934 | Alibaba-1 | qwen-flash |
-| 45 | `moliapi.com` | ¥0.2107 | $0.0315 / $0.252 | 6.68752 | Alibaba-1 | qwen-flash |
-| 46 | `www.plusapi.cn` | ¥0.2172 | $0.0325 / $0.26 | 6.68274 | Alibaba-1 | qwen-flash |
-| 47 | `ai-api.cc` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
-| 48 | `sucloud.vip` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
-| 49 | `nodapi.com` | ¥0.2207 | $0.033 / $0.264 | 6.68934 | Alibaba-1 | qwen-flash |
-| 50 | `anyaigc.ai` | ¥0.2257 | $0.03375 / $0.27 | 6.68752 | Alibaba-1 | qwen-flash |
+| 42 | `www.cscxigua.com` | ¥0.204 | $0.03 / $0.24 | 6.8 | low-balance | ol/qwen-flash |
+| 43 | `ciyuan.today` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
+| 44 | `makerend.com` | ¥0.209 | $0.03125 / $0.25 | 6.68752 | Alibaba-1 | qwen-flash |
+| 45 | `gptapi.top` | ¥0.209 | $0.03125 / $0.25 | 6.68934 | Alibaba-1 | qwen-flash |
+| 46 | `moliapi.com` | ¥0.2107 | $0.0315 / $0.252 | 6.68752 | Alibaba-1 | qwen-flash |
+| 47 | `www.plusapi.cn` | ¥0.2172 | $0.0325 / $0.26 | 6.68274 | Alibaba-1 | qwen-flash |
+| 48 | `ai-api.cc` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
+| 49 | `sucloud.vip` | ¥0.2173 | $0.0325 / $0.26 | 6.68752 | Alibaba-1 | qwen-flash |
+| 50 | `nodapi.com` | ¥0.2207 | $0.033 / $0.264 | 6.68934 | Alibaba-1 | qwen-flash |
 
-> 另有 53 站未列出。
+> 另有 55 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

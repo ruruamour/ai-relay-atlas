@@ -1,6 +1,6 @@
 # qwen-image-max
 
-> 167 站提供 · 正常价 140 站 · 名义中位价 **$0.13**/次 · 实付中位价 **¥0.455**/次（87 站公开充值价） · 推算，未对账
+> 168 站提供 · 正常价 141 站 · 名义中位价 **$0.13**/次 · 实付中位价 **¥0.4557**/次（88 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -57,11 +57,11 @@
 | 45 | `sheepaiplus.top` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 | 46 | `xiguapi.icu` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 | 47 | `fluxapi.top` | ¥0.4565 | $0.06825 | 6.68934 | Alibaba-image-1 | qwen-image-max |
-| 48 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 49 | `lanbuff.app` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 50 | `new.aigc2d.com` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 48 | `aihuber.xyz` | ¥0.4665 | $0.0697125 | 6.69152 | Alibaba-image-1 | qwen-image-max |
+| 49 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 50 | `lanbuff.app` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 
-> 另有 37 站未列出。
+> 另有 38 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

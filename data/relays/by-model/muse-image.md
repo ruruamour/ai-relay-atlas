@@ -1,6 +1,6 @@
 # muse-image
 
-> 86 站提供 · 正常价 79 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04132**/次（77 站公开充值价） · 推算，未对账
+> 87 站提供 · 正常价 80 站 · 名义中位价 **$0.006618**/次 · 实付中位价 **¥0.04177**/次（78 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `sheepaiplus.top` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
 | 38 | `xiguapi.icu` | ¥0.04131 | $0.0061768 | 6.68752 | Special-Muse-1 | muse-image |
 | 39 | `fluxapi.top` | ¥0.04132 | $0.0061768 | 6.68934 | Special-Muse-1 | muse-image |
-| 40 | `api.88api.chat` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 41 | `lanbuff.app` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 42 | `new.aigc2d.com` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 43 | `open.clai.click` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
-| 44 | `oyy-ai.xyz` | ¥0.04427 | $0.006618 | 6.68934 | Special-Muse-1 | muse-image |
-| 45 | `api.videocaptioner.cn` | ¥0.04721 | $0.0070592 | 6.68752 | Special-Muse-1 | muse-image |
-| 46 | `wodapis.com` | ¥0.04868 | $0.0072798 | 6.68752 | Special-Muse-1 | muse-image |
-| 47 | `api.nixapi.com` | ¥0.04986 | $0.00745628 | 6.68752 | Special-Muse-1 | muse-image |
-| 48 | `api.levogat.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
-| 49 | `apiniuma.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
-| 50 | `aiwuje.com` | ¥0.05901 | $0.008824 | 6.68752 | Special-Muse-1 | muse-image |
+| 40 | `aihuber.xyz` | ¥0.04222 | $0.00630916 | 6.69152 | Special-Muse-1 | muse-image |
+| 41 | `api.88api.chat` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 42 | `lanbuff.app` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 43 | `new.aigc2d.com` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 44 | `open.clai.click` | ¥0.04426 | $0.006618 | 6.68752 | Special-Muse-1 | muse-image |
+| 45 | `oyy-ai.xyz` | ¥0.04427 | $0.006618 | 6.68934 | Special-Muse-1 | muse-image |
+| 46 | `api.videocaptioner.cn` | ¥0.04721 | $0.0070592 | 6.68752 | Special-Muse-1 | muse-image |
+| 47 | `wodapis.com` | ¥0.04868 | $0.0072798 | 6.68752 | Special-Muse-1 | muse-image |
+| 48 | `api.nixapi.com` | ¥0.04986 | $0.00745628 | 6.68752 | Special-Muse-1 | muse-image |
+| 49 | `api.levogat.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
+| 50 | `apiniuma.com` | ¥0.05897 | $0.008824 | 6.68274 | Special-Muse-1 | muse-image |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

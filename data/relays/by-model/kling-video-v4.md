@@ -1,6 +1,6 @@
 # kling-video-v4
 
-> 68 站提供 · 正常价 63 站 · 名义中位价 **$0.001729**/次 · 实付中位价 **¥0.01156**/次（63 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 64 站 · 名义中位价 **$0.001729**/次 · 实付中位价 **¥0.01156**/次（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -39,28 +39,28 @@
 | 27 | `makerend.com` | ¥0.01112 | $0.0016625 | 6.68752 | Kling-3 | kling-video-v4 |
 | 28 | `gptapi.top` | ¥0.01112 | $0.0016625 | 6.68934 | Kling-3 | kling-video-v4 |
 | 29 | `moliapi.com` | ¥0.01121 | $0.0016758 | 6.68752 | Kling-3 | kling-video-v4 |
-| 30 | `ai-api.cc` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
-| 31 | `infai.cc` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
-| 32 | `sucloud.vip` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
-| 33 | `nodapi.com` | ¥0.01174 | $0.0017556 | 6.68934 | Kling-3 | kling-video-v4 |
-| 34 | `anyaigc.ai` | ¥0.01201 | $0.0017955 | 6.68752 | Kling-3 | kling-video-v4 |
-| 35 | `sheepaiplus.top` | ¥0.01245 | $0.001862 | 6.68752 | Kling-3 | kling-video-v4 |
-| 36 | `xiguapi.icu` | ¥0.01245 | $0.001862 | 6.68752 | Kling-3 | kling-video-v4 |
-| 37 | `fluxapi.top` | ¥0.01246 | $0.001862 | 6.68934 | Kling-3 | kling-video-v4 |
-| 38 | `api.88api.chat` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
-| 39 | `lanbuff.app` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
-| 40 | `new.aigc2d.com` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
-| 41 | `oyy-ai.xyz` | ¥0.01335 | $0.001995 | 6.68934 | Kling-3 | kling-video-v4 |
-| 42 | `api.videocaptioner.cn` | ¥0.01423 | $0.002128 | 6.68752 | Kling-3 | kling-video-v4 |
-| 43 | `wodapis.com` | ¥0.01468 | $0.0021945 | 6.68752 | Kling-3 | kling-video-v4 |
-| 44 | `api.nixapi.com` | ¥0.01503 | $0.0022477 | 6.68752 | Kling-3 | kling-video-v4 |
-| 45 | `api.levogat.com` | ¥0.0159 | $0.00238 | 6.68274 | Kling-2 | kling-video-v4 |
-| 46 | `apiniuma.com` | ¥0.0159 | $0.00238 | 6.68274 | Kling-2 | kling-video-v4 |
-| 47 | `aiwuje.com` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
-| 48 | `api.cursorai.art` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
-| 49 | `api.echoflowai.cc` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
-| 50 | `api.n1n.ai` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
+| 30 | `aihuber.xyz` | ¥0.01139 | $0.0017017 | 6.69152 | Kling-2 | kling-video-v4 |
+| 31 | `ai-api.cc` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
+| 32 | `infai.cc` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
+| 33 | `sucloud.vip` | ¥0.01156 | $0.001729 | 6.68752 | Kling-3 | kling-video-v4 |
+| 34 | `nodapi.com` | ¥0.01174 | $0.0017556 | 6.68934 | Kling-3 | kling-video-v4 |
+| 35 | `anyaigc.ai` | ¥0.01201 | $0.0017955 | 6.68752 | Kling-3 | kling-video-v4 |
+| 36 | `sheepaiplus.top` | ¥0.01245 | $0.001862 | 6.68752 | Kling-3 | kling-video-v4 |
+| 37 | `xiguapi.icu` | ¥0.01245 | $0.001862 | 6.68752 | Kling-3 | kling-video-v4 |
+| 38 | `fluxapi.top` | ¥0.01246 | $0.001862 | 6.68934 | Kling-3 | kling-video-v4 |
+| 39 | `api.88api.chat` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
+| 40 | `lanbuff.app` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
+| 41 | `new.aigc2d.com` | ¥0.01334 | $0.001995 | 6.68752 | Kling-3 | kling-video-v4 |
+| 42 | `oyy-ai.xyz` | ¥0.01335 | $0.001995 | 6.68934 | Kling-3 | kling-video-v4 |
+| 43 | `api.videocaptioner.cn` | ¥0.01423 | $0.002128 | 6.68752 | Kling-3 | kling-video-v4 |
+| 44 | `wodapis.com` | ¥0.01468 | $0.0021945 | 6.68752 | Kling-3 | kling-video-v4 |
+| 45 | `api.nixapi.com` | ¥0.01503 | $0.0022477 | 6.68752 | Kling-3 | kling-video-v4 |
+| 46 | `api.levogat.com` | ¥0.0159 | $0.00238 | 6.68274 | Kling-2 | kling-video-v4 |
+| 47 | `apiniuma.com` | ¥0.0159 | $0.00238 | 6.68274 | Kling-2 | kling-video-v4 |
+| 48 | `aiwuje.com` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
+| 49 | `api.cursorai.art` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
+| 50 | `api.echoflowai.cc` | ¥0.01779 | $0.00266 | 6.68752 | Kling-3 | kling-video-v4 |
 
-> 另有 13 站未列出。
+> 另有 14 站未列出。
 
 > 5 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

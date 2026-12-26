@@ -1,6 +1,6 @@
 # minimax-m3.1-flash
 
-> 443 站提供 · 正常价 247 站 · 名义中位价 **$0.149395**/1M 输入 · 实付中位价 **¥0.459**/1M 输入（190 站公开充值价） · 推算，未对账
+> 446 站提供 · 正常价 250 站 · 名义中位价 **$0.14727**/1M 输入 · 实付中位价 **¥0.4514**/1M 输入（193 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `new-cdn.dg8.site` | ¥0.2625 | $0.2625 / $1.05 | 1 | 国产模型-额度计费 | minimax-m3.1-flash |
 | 39 | `kfcv50.link` | ¥0.3 | $0.3 / $1.2 | 1 | minimax_act_03 | MiniMax-M3.1-Flash |
 | 40 | `ooioo.work` | ¥0.3 | $0.3 / $1.2 | 1 | 国产模型-余额 | minimax-m3.1-flash |
-| 41 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3.1-flash |
-| 42 | `wolfai.top` | ¥0.3 | $0.15 / $0.6 | 2 | DeepSeek | minimax-m3.1-flash |
-| 43 | `www.nexotoken.net` | ¥0.3 | $0.3 / $1.2 | 1 | 国产优选 | minimax-m3.1-flash |
-| 44 | `api.openlux.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 45 | `api.relayrouter.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 46 | `openlux.zhongzhuan.chat` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 47 | `fishxcode.com` | ¥0.327 | $0.327 / $1.308 | 1 | tencent-china | minimax-m3.1-flash |
-| 48 | `api.arithcore.com` | ¥0.33 | $0.33 / $1.32 | 1 | 国模分组全有 | MiniMax-M3.1-Flash |
-| 49 | `4zapi.com` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
-| 50 | `aiopus.top` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 41 | `sub2api.wishtoapp.com` | ¥0.3 | $0.3 / $1.2 | 1 | Minimax 【官Key】 | MiniMax-M3.1-Flash |
+| 42 | `tokens1688.cn` | ¥0.3 | $0.3 / $1.2 | 1 | default | minimax-m3.1-flash |
+| 43 | `wolfai.top` | ¥0.3 | $0.15 / $0.6 | 2 | DeepSeek | minimax-m3.1-flash |
+| 44 | `www.nexotoken.net` | ¥0.3 | $0.3 / $1.2 | 1 | 国产优选 | minimax-m3.1-flash |
+| 45 | `api.openlux.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 46 | `api.relayrouter.ai` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 47 | `openlux.zhongzhuan.chat` | ¥0.3009 | $0.045 / $0.18 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
+| 48 | `fishxcode.com` | ¥0.327 | $0.327 / $1.308 | 1 | tencent-china | minimax-m3.1-flash |
+| 49 | `api.arithcore.com` | ¥0.33 | $0.33 / $1.32 | 1 | 国模分组全有 | MiniMax-M3.1-Flash |
+| 50 | `4zapi.com` | ¥0.331 | $0.0495 / $0.198 | 6.68752 | Self-Deployed-1 | MiniMax-M3.1-Flash |
 
-> 另有 140 站未列出。
+> 另有 143 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

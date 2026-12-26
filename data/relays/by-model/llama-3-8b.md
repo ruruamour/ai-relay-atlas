@@ -1,6 +1,6 @@
 # llama-3-8b
 
-> 141 站提供 · 正常价 127 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.362**/1M 输入（75 站公开充值价） · 推算，未对账
+> 143 站提供 · 正常价 129 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.362**/1M 输入（77 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `v2.cloudmist.cloud` | ¥7.691 | $1.15 / $1.15 | 6.68752 | Self-Deployed-2 | llama-3-8b |
 | 34 | `apiclaw.cn` | ¥8.092 | $1.21 / $1.21 | 6.68752 | Self-Deployed-2 | llama-3-8b |
 | 35 | `newapi.xueai.me` | ¥8.092 | $1.21 / $1.21 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 36 | `ciyuan.today` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 37 | `makerend.com` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 38 | `gptapi.top` | ¥8.362 | $1.25 / $1.25 | 6.68934 | Self-Deployed-2 | llama-3-8b |
-| 39 | `moliapi.com` | ¥8.426 | $1.26 / $1.26 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 40 | `www.plusapi.cn` | ¥8.688 | $1.3 / $1.3 | 6.68274 | Self-Deployed-2 | llama-3-8b |
-| 41 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 42 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 43 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 44 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3-8b |
-| 45 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 46 | `sheepaiplus.top` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 47 | `xiguapi.icu` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 48 | `fluxapi.top` | ¥9.365 | $1.4 / $1.4 | 6.68934 | Self-Deployed-2 | llama-3-8b |
-| 49 | `api.88api.chat` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-3-8b |
-| 50 | `lanbuff.app` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 36 | `www.cscxigua.com` | ¥8.16 | $1.2 / $1.2 | 6.8 | low-balance | ol/llama-3-8b |
+| 37 | `ciyuan.today` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 38 | `makerend.com` | ¥8.359 | $1.25 / $1.25 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 39 | `gptapi.top` | ¥8.362 | $1.25 / $1.25 | 6.68934 | Self-Deployed-2 | llama-3-8b |
+| 40 | `moliapi.com` | ¥8.426 | $1.26 / $1.26 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 41 | `www.plusapi.cn` | ¥8.688 | $1.3 / $1.3 | 6.68274 | Self-Deployed-2 | llama-3-8b |
+| 42 | `ai-api.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 43 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 44 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 45 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-3-8b |
+| 46 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 47 | `sheepaiplus.top` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 48 | `xiguapi.icu` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-3-8b |
+| 49 | `fluxapi.top` | ¥9.365 | $1.4 / $1.4 | 6.68934 | Self-Deployed-2 | llama-3-8b |
+| 50 | `aihuber.xyz` | ¥9.569 | $1.43 / $1.43 | 6.69152 | Self-Deployed-2 | llama-3-8b |
 
-> 另有 25 站未列出。
+> 另有 27 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

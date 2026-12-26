@@ -1,6 +1,6 @@
 # gpt-6
 
-> 267 站提供 · 正常价 93 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（23 站公开充值价） · 推算，未对账
+> 268 站提供 · 正常价 94 站 · 名义中位价 **$1.55**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（24 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,28 +11,29 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `www.omniroute.cc` | ¥0.36 | $0.36 / $1.8 | 1 | ChatGPT【不降智稳定】 | gpt-6 |
-| 2 | `www.aicentos.com` | ¥0.6 | $0.6 / $3 | 1 | codex | gpt-6 |
-| 3 | `api.ciyuanshen.top` | ¥1.08 | $1.08 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-6 |
-| 4 | `pianyitoken.gay` | ¥2.4 | $0.328767 / $1.64384 | 7.3 | 官key兜底 | gpt-6 |
-| 5 | `aiapi.world` | ¥2.555 | $0.3757 / $2.2542 | 6.8 | default | gpt-6 |
-| 6 | `api.mxwell.ai` | ¥2.8 | $2.8 / $14 | 1 | GPT-PRO | gpt-6 |
-| 7 | `lsapi.cloud` | ¥3.2 | $3.2 / $3.2 | 1 | pro不降智分组 | gpt-6 |
-| 8 | `feiyuanapi.com` | ¥3.5 | $3.5 / $17.5 | 1 | default | gpt-6 |
-| 9 | `api.wapq.cn` | ¥3.65 | $0.5 / $1 | 7.3 | default | gpt-6 |
-| 10 | `1rr.top` | ¥4.5 | $4.5 / $9 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-6 |
-| 11 | `ai.m-hao.com` | ¥4.5 | $4.5 / $9 | 1 | Codex Plus | gpt-6 |
-| 12 | `ikun.love` | ¥4.5 | $4.5 / $9 | 1 | ChatGPT Pro | gpt-6 |
-| 13 | `superai.sbs` | ¥10.8 | $1.5 / $7.5 | 7.2 | gpt plus号池 | gpt-6 |
-| 14 | `jennyapi.site` | ¥10.95 | $1.5 / $7.5 | 7.3 | GPT-自建pro号池 | gpt-6 |
-| 15 | `aineapi.com` | ¥11.73 | $1.725 / $3.45 | 6.8 | GTP Codex 全家桶 | gpt-6 |
-| 16 | `ai.mowen.vip` | ¥13.37 | $2 / $10 | 6.68494 | default | gpt-6 |
-| 17 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
-| 18 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
-| 19 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
-| 20 | `imixai.xyz` | ¥48 | $48 / $240 | 1 | GPT官key | gpt-6 |
-| 21 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
-| 22 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
-| 23 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
+| 2 | `sub2api.wishtoapp.com` | ¥0.45 | $0.45 / $2.25 | 1 | ChatGPT-Pro【稳定】 | gpt-6 |
+| 3 | `www.aicentos.com` | ¥0.6 | $0.6 / $3 | 1 | codex | gpt-6 |
+| 4 | `api.ciyuanshen.top` | ¥1.08 | $1.08 / $5.4 | 1 | GPT Pro企业 (官转) | gpt-6 |
+| 5 | `pianyitoken.gay` | ¥2.4 | $0.328767 / $1.64384 | 7.3 | 官key兜底 | gpt-6 |
+| 6 | `aiapi.world` | ¥2.555 | $0.3757 / $2.2542 | 6.8 | default | gpt-6 |
+| 7 | `api.mxwell.ai` | ¥2.8 | $2.8 / $14 | 1 | GPT-PRO | gpt-6 |
+| 8 | `lsapi.cloud` | ¥3.2 | $3.2 / $3.2 | 1 | pro不降智分组 | gpt-6 |
+| 9 | `feiyuanapi.com` | ¥3.5 | $3.5 / $17.5 | 1 | default | gpt-6 |
+| 10 | `api.wapq.cn` | ¥3.65 | $0.5 / $1 | 7.3 | default | gpt-6 |
+| 11 | `1rr.top` | ¥4.5 | $4.5 / $9 | 1 | GPT-Plus【高并发-稳定通道】 | gpt-6 |
+| 12 | `ai.m-hao.com` | ¥4.5 | $4.5 / $9 | 1 | Codex Plus | gpt-6 |
+| 13 | `ikun.love` | ¥4.5 | $4.5 / $9 | 1 | ChatGPT Pro | gpt-6 |
+| 14 | `superai.sbs` | ¥10.8 | $1.5 / $7.5 | 7.2 | gpt plus号池 | gpt-6 |
+| 15 | `jennyapi.site` | ¥10.95 | $1.5 / $7.5 | 7.3 | GPT-自建pro号池 | gpt-6 |
+| 16 | `aineapi.com` | ¥11.73 | $1.725 / $3.45 | 6.8 | GTP Codex 全家桶 | gpt-6 |
+| 17 | `ai.mowen.vip` | ¥13.37 | $2 / $10 | 6.68494 | default | gpt-6 |
+| 18 | `hiapi.online` | ¥15 | $15 / $75 | 1 | default | gpt-6 |
+| 19 | `api.inxk.com` | ¥18.2 | $2.6 / $13 | 7 | 【ChatGPT】【Pro 号池 】【不降智】（按量计费） | gpt-6 |
+| 20 | `kelaiapi.cc` | ¥27 | $27 / $135 | 1 | vip_2_azure_t3 (AZ) | gpt-6 |
+| 21 | `imixai.xyz` | ¥48 | $48 / $240 | 1 | GPT官key | gpt-6 |
+| 22 | `api.jiguang.online` | ¥73 | $10 / $50 | 7.3 | openAI--稳定 | gpt-6 |
+| 23 | `jqh3vzff.dataeyes.ai` | ¥73 | $10 / $50 | 7.3 | gpt官方 (官转) | gpt-6 |
+| 24 | `laodaai.com` | ¥73 | $10 / $50 | 7.3 | codex_gpt_standard | gpt-6 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # qwen3.8-omni-flash-realtime
 
-> 73 站提供 · 正常价 61 站 · 名义中位价 **$0.3289**/次 · 实付中位价 **¥2.2**/次（61 站公开充值价） · 推算，未对账
+> 74 站提供 · 正常价 62 站 · 名义中位价 **$0.33143**/次 · 实付中位价 **¥2.217**/次（62 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -46,21 +46,21 @@
 | 34 | `sheepaiplus.top` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 35 | `xiguapi.icu` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 36 | `fluxapi.top` | ¥2.369 | $0.3542 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 37 | `api.88api.chat` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 38 | `lanbuff.app` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 39 | `new.aigc2d.com` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 40 | `open.clai.click` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 41 | `oyy-ai.xyz` | ¥2.539 | $0.3795 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 42 | `api.videocaptioner.cn` | ¥2.707 | $0.4048 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 43 | `wodapis.com` | ¥2.792 | $0.41745 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 44 | `api.nixapi.com` | ¥2.859 | $0.42757 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 45 | `api.levogat.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 46 | `apiniuma.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 47 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 48 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 49 | `api.echoflowai.cc` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 50 | `api.n1n.ai` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 37 | `aihuber.xyz` | ¥2.421 | $0.36179 | 6.69152 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 38 | `api.88api.chat` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 39 | `lanbuff.app` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 40 | `new.aigc2d.com` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 41 | `open.clai.click` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 42 | `oyy-ai.xyz` | ¥2.539 | $0.3795 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 43 | `api.videocaptioner.cn` | ¥2.707 | $0.4048 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 44 | `wodapis.com` | ¥2.792 | $0.41745 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 45 | `api.nixapi.com` | ¥2.859 | $0.42757 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 46 | `api.levogat.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 47 | `apiniuma.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 48 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 49 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 50 | `api.echoflowai.cc` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 
-> 另有 11 站未列出。
+> 另有 12 站未列出。
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # doubao-seed-2-0-code-preview
 
-> 184 站提供 · 正常价 149 站 · 名义中位价 **$0.80625**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（95 站公开充值价） · 推算，未对账
+> 186 站提供 · 正常价 151 站 · 名义中位价 **$0.792**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（97 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `openflare.ai` | ¥2.831 | $0.4237 / $2.1166 | 6.68078 | default | doubao-seed-2-0-code-preview-260215 |
 | 36 | `apiclaw.cn` | ¥2.913 | $0.4356 / $2.178 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 37 | `newapi.xueai.me` | ¥2.913 | $0.4356 / $2.178 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 38 | `modelsell.com` | ¥2.944 | $0.432941 / $2.16471 | 6.8 | Volcengine | doubao-seed-2-0-code-preview-260215 |
-| 39 | `ciyuan.today` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 40 | `makerend.com` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 41 | `gptapi.top` | ¥3.01 | $0.45 / $2.25 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 42 | `moliapi.com` | ¥3.033 | $0.4536 / $2.268 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 43 | `www.plusapi.cn` | ¥3.128 | $0.468 / $2.34 | 6.68274 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 44 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 45 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 46 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 47 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 48 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
-| 49 | `proaiapi.tech` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
-| 50 | `ssvip.dmxapi.com` | ¥3.2 | $0.43836 / $2.1918 | 7.3 | default | doubao-seed-2-0-code-preview-260215 |
+| 38 | `www.cscxigua.com` | ¥2.938 | $0.432 / $2.16 | 6.8 | low-balance | ol/doubao-seed-2-0-code-preview-260215 |
+| 39 | `modelsell.com` | ¥2.944 | $0.432941 / $2.16471 | 6.8 | Volcengine | doubao-seed-2-0-code-preview-260215 |
+| 40 | `ciyuan.today` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 41 | `makerend.com` | ¥3.009 | $0.45 / $2.25 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 42 | `gptapi.top` | ¥3.01 | $0.45 / $2.25 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 43 | `moliapi.com` | ¥3.033 | $0.4536 / $2.268 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 44 | `www.plusapi.cn` | ¥3.128 | $0.468 / $2.34 | 6.68274 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 45 | `ai-api.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 46 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 47 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 48 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
+| 49 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
+| 50 | `proaiapi.tech` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
 
-> 另有 45 站未列出。
+> 另有 47 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

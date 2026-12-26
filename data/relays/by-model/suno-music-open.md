@@ -1,6 +1,6 @@
 # suno-music-open
 
-> 119 站提供 · 正常价 117 站 · 名义中位价 **$0.00431381**/次 · 实付中位价 **¥0.0177**/次（65 站公开充值价） · 推算，未对账
+> 120 站提供 · 正常价 118 站 · 名义中位价 **$0.00431381**/次 · 实付中位价 **¥0.01803**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -46,22 +46,22 @@
 | 34 | `sheepaiplus.top` | ¥0.01836 | $0.00274515 | 6.68752 | Suno-1 | suno_music_open |
 | 35 | `xiguapi.icu` | ¥0.01836 | $0.00274515 | 6.68752 | Suno-1 | suno_music_open |
 | 36 | `fluxapi.top` | ¥0.01836 | $0.00274515 | 6.68934 | Suno-1 | suno_music_open |
-| 37 | `api.88api.chat` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
-| 38 | `lanbuff.app` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
-| 39 | `new.aigc2d.com` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
-| 40 | `open.clai.click` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
-| 41 | `oyy-ai.xyz` | ¥0.01967 | $0.00294124 | 6.68934 | Suno-1 | suno_music_open |
-| 42 | `api.videocaptioner.cn` | ¥0.02098 | $0.00313732 | 6.68752 | Suno-1 | suno_music_open |
-| 43 | `wodapis.com` | ¥0.02164 | $0.00323536 | 6.68752 | Suno-1 | suno_music_open |
-| 44 | `api.nixapi.com` | ¥0.02216 | $0.00331379 | 6.68752 | Suno-1 | suno_music_open |
-| 45 | `api.levogat.com` | ¥0.02621 | $0.00392165 | 6.68274 | Suno-1 | suno_music_open |
-| 46 | `apiniuma.com` | ¥0.02621 | $0.00392165 | 6.68274 | Suno-1 | suno_music_open |
-| 47 | `aiwuje.com` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
-| 48 | `api.cursorai.art` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
-| 49 | `api.echoflowai.cc` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
-| 50 | `api.n1n.ai` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
+| 37 | `aihuber.xyz` | ¥0.01876 | $0.00280398 | 6.69152 | Suno-1 | suno_music_open |
+| 38 | `api.88api.chat` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
+| 39 | `lanbuff.app` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
+| 40 | `new.aigc2d.com` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
+| 41 | `open.clai.click` | ¥0.01967 | $0.00294124 | 6.68752 | Suno-1 | suno_music_open |
+| 42 | `oyy-ai.xyz` | ¥0.01967 | $0.00294124 | 6.68934 | Suno-1 | suno_music_open |
+| 43 | `api.videocaptioner.cn` | ¥0.02098 | $0.00313732 | 6.68752 | Suno-1 | suno_music_open |
+| 44 | `wodapis.com` | ¥0.02164 | $0.00323536 | 6.68752 | Suno-1 | suno_music_open |
+| 45 | `api.nixapi.com` | ¥0.02216 | $0.00331379 | 6.68752 | Suno-1 | suno_music_open |
+| 46 | `api.levogat.com` | ¥0.02621 | $0.00392165 | 6.68274 | Suno-1 | suno_music_open |
+| 47 | `apiniuma.com` | ¥0.02621 | $0.00392165 | 6.68274 | Suno-1 | suno_music_open |
+| 48 | `aiwuje.com` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
+| 49 | `api.cursorai.art` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
+| 50 | `api.echoflowai.cc` | ¥0.02623 | $0.00392165 | 6.68752 | Suno-1 | suno_music_open |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

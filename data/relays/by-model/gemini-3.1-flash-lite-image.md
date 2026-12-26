@@ -1,6 +1,6 @@
 # gemini-3.1-flash-lite-image
 
-> 456 站提供 · 正常价 151 站 · 名义中位价 **$0.375**/1M 输入 · 实付中位价 **¥0.875**/1M 输入（133 站公开充值价） · 推算，未对账
+> 457 站提供 · 正常价 151 站 · 名义中位价 **$0.375**/1M 输入 · 实付中位价 **¥0.875**/1M 输入（133 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -86,4 +86,4 @@
 | 17 | `wish.sillydream.top` | $20 / $2400 | default | 1 | 「KS」gemini-3.1-flash-lite-image |
 | 18 | `openai.sharkmagic.top` | $168.75 / $20250 | tier_3 | 0.9 | [xj]u\|gemini-3.1-flash-lite-image-aistudio |
 
-> 305 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 306 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

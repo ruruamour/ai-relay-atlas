@@ -1,6 +1,6 @@
 # doubao-seed-1-6
 
-> 168 站提供 · 正常价 147 站 · 名义中位价 **$0.52**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（95 站公开充值价） · 推算，未对账
+> 170 站提供 · 正常价 149 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（97 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,28 +40,28 @@
 | 28 | `api.xhuoai.com` | ¥0.72 | $0.48 / $4.8 | 1.5 | deepseek | doubao-seed-1-6-250615 |
 | 29 | `apiclaw.cn` | ¥0.7283 | $0.1089 / $1.089 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
 | 30 | `newapi.xueai.me` | ¥0.7283 | $0.1089 / $1.089 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 31 | `hk.moleapi.com` | ¥0.748 | $0.11 / $0.286 | 6.8 | default | doubao-seed-1-6-251015 |
-| 32 | `ciyuan.today` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 33 | `makerend.com` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 34 | `gptapi.top` | ¥0.7526 | $0.1125 / $1.125 | 6.68934 | Doubao-2 | doubao-seed-1-6-250615 |
-| 35 | `moliapi.com` | ¥0.7584 | $0.1134 / $1.134 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 36 | `api.ocoolai.com` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
-| 37 | `ocool.cn` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
-| 38 | `one.ooo.cool` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
-| 39 | `www.plusapi.cn` | ¥0.7819 | $0.117 / $1.17 | 6.68274 | Doubao-2 | doubao-seed-1-6-250615 |
-| 40 | `ai-api.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 41 | `infai.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 42 | `sucloud.vip` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
-| 43 | `nodapi.com` | ¥0.7947 | $0.1188 / $1.188 | 6.68934 | Doubao-2 | doubao-seed-1-6-250615 |
-| 44 | `api.apiyi.com` | ¥0.798 | $0.114 / $0.285 | 7 | default | doubao-seed-1-6-251015 |
-| 45 | `api.eido.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 46 | `dn.v1api.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 47 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-6-250615 |
-| 48 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 49 | `proaiapi.tech` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 50 | `xinsuanai.com` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 31 | `www.cscxigua.com` | ¥0.7344 | $0.108 / $1.08 | 6.8 | low-balance | ol/doubao-seed-1-6-250615 |
+| 32 | `hk.moleapi.com` | ¥0.748 | $0.11 / $0.286 | 6.8 | default | doubao-seed-1-6-251015 |
+| 33 | `ciyuan.today` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 34 | `makerend.com` | ¥0.7523 | $0.1125 / $1.125 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 35 | `gptapi.top` | ¥0.7526 | $0.1125 / $1.125 | 6.68934 | Doubao-2 | doubao-seed-1-6-250615 |
+| 36 | `moliapi.com` | ¥0.7584 | $0.1134 / $1.134 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 37 | `api.ocoolai.com` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
+| 38 | `ocool.cn` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
+| 39 | `one.ooo.cool` | ¥0.76 | $0.76 / $7.6 | 1 | cn | doubao-seed-1-6-250615 |
+| 40 | `www.plusapi.cn` | ¥0.7819 | $0.117 / $1.17 | 6.68274 | Doubao-2 | doubao-seed-1-6-250615 |
+| 41 | `ai-api.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 42 | `infai.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 43 | `sucloud.vip` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
+| 44 | `nodapi.com` | ¥0.7947 | $0.1188 / $1.188 | 6.68934 | Doubao-2 | doubao-seed-1-6-250615 |
+| 45 | `api.apiyi.com` | ¥0.798 | $0.114 / $0.285 | 7 | default | doubao-seed-1-6-251015 |
+| 46 | `api.eido.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 47 | `dn.v1api.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 48 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-6-250615 |
+| 49 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 50 | `proaiapi.tech` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
 
-> 另有 45 站未列出。
+> 另有 47 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

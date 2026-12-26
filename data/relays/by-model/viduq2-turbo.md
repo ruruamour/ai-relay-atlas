@@ -1,6 +1,6 @@
 # viduq2-turbo
 
-> 139 站提供 · 正常价 127 站 · 名义中位价 **$0.016**/次 · 实付中位价 **¥0.008851**/次（75 站公开充值价） · 推算，未对账
+> 140 站提供 · 正常价 128 站 · 名义中位价 **$0.0124118**/次 · 实付中位价 **¥0.008647**/次（76 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,21 +47,21 @@
 | 35 | `sheepaiplus.top` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-turbo |
 | 36 | `xiguapi.icu` | ¥0.008261 | $0.0012353 | 6.68752 | Vidu-1 | viduq2-turbo |
 | 37 | `fluxapi.top` | ¥0.008263 | $0.0012353 | 6.68934 | Vidu-1 | viduq2-turbo |
-| 38 | `api.88api.chat` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 39 | `lanbuff.app` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 40 | `new.aigc2d.com` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 41 | `open.clai.click` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 42 | `oyy-ai.xyz` | ¥0.008854 | $0.00132354 | 6.68934 | Vidu-1 | viduq2-turbo |
-| 43 | `api.videocaptioner.cn` | ¥0.009441 | $0.00141178 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 44 | `wodapis.com` | ¥0.009736 | $0.00145589 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 45 | `api.nixapi.com` | ¥0.009972 | $0.00149119 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 46 | `api.levogat.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-turbo |
-| 47 | `apiniuma.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-turbo |
-| 48 | `aiwuje.com` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 49 | `api.cursorai.art` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-turbo |
-| 50 | `api.echoflowai.cc` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 38 | `aihuber.xyz` | ¥0.008443 | $0.00126177 | 6.69152 | Vidu-1 | viduq2-turbo |
+| 39 | `api.88api.chat` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 40 | `lanbuff.app` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 41 | `new.aigc2d.com` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 42 | `open.clai.click` | ¥0.008851 | $0.00132354 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 43 | `oyy-ai.xyz` | ¥0.008854 | $0.00132354 | 6.68934 | Vidu-1 | viduq2-turbo |
+| 44 | `api.videocaptioner.cn` | ¥0.009441 | $0.00141178 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 45 | `wodapis.com` | ¥0.009736 | $0.00145589 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 46 | `api.nixapi.com` | ¥0.009972 | $0.00149119 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 47 | `api.levogat.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-turbo |
+| 48 | `apiniuma.com` | ¥0.01179 | $0.00176472 | 6.68274 | Vidu-1 | viduq2-turbo |
+| 49 | `aiwuje.com` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-turbo |
+| 50 | `api.cursorai.art` | ¥0.0118 | $0.00176472 | 6.68752 | Vidu-1 | viduq2-turbo |
 
-> 另有 25 站未列出。
+> 另有 26 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

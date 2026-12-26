@@ -1,6 +1,6 @@
 # doubao-seed-2-0-lite
 
-> 235 站提供 · 正常价 179 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥0.6321**/1M 输入（124 站公开充值价） · 推算，未对账
+> 237 站提供 · 正常价 181 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥0.6321**/1M 输入（126 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `openflare.ai` | ¥0.5331 | $0.0798 / $0.5035 | 6.68078 | default | doubao-seed-2-0-lite-260428 |
 | 39 | `apiclaw.cn` | ¥0.5462 | $0.081675 / $0.499125 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
 | 40 | `newapi.xueai.me` | ¥0.5462 | $0.081675 / $0.499125 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 41 | `modelsell.com` | ¥0.552 | $0.0811765 / $0.487059 | 6.8 | Volcengine | doubao-seed-2-0-lite-260428 |
-| 42 | `ciyuan.today` | ¥0.5643 | $0.084375 / $0.515625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 43 | `makerend.com` | ¥0.5643 | $0.084375 / $0.515625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 44 | `gptapi.top` | ¥0.5644 | $0.084375 / $0.515625 | 6.68934 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 45 | `moliapi.com` | ¥0.5688 | $0.08505 / $0.51975 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 46 | `www.plusapi.cn` | ¥0.5864 | $0.08775 / $0.53625 | 6.68274 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 47 | `ai-api.cc` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 48 | `infai.cc` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 49 | `sucloud.vip` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
-| 50 | `clawrouter.com` | ¥0.5913 | $0.081 / $0.486 | 7.3 | multipurpose | doubao-seed-2.0-lite |
+| 41 | `www.cscxigua.com` | ¥0.5508 | $0.081 / $0.495 | 6.8 | low-balance | ol/doubao-seed-2-0-lite-260215 |
+| 42 | `modelsell.com` | ¥0.552 | $0.0811765 / $0.487059 | 6.8 | Volcengine | doubao-seed-2-0-lite-260428 |
+| 43 | `ciyuan.today` | ¥0.5643 | $0.084375 / $0.515625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 44 | `makerend.com` | ¥0.5643 | $0.084375 / $0.515625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 45 | `gptapi.top` | ¥0.5644 | $0.084375 / $0.515625 | 6.68934 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 46 | `moliapi.com` | ¥0.5688 | $0.08505 / $0.51975 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 47 | `www.plusapi.cn` | ¥0.5864 | $0.08775 / $0.53625 | 6.68274 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 48 | `ai-api.cc` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 49 | `infai.cc` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
+| 50 | `sucloud.vip` | ¥0.5868 | $0.08775 / $0.53625 | 6.68752 | Doubao-2 | doubao-seed-2-0-lite-260215 |
 
-> 另有 74 站未列出。
+> 另有 76 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

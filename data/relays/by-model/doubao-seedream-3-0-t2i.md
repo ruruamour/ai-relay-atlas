@@ -1,6 +1,6 @@
 # doubao-seedream-3-0-t2i
 
-> 144 站提供 · 正常价 139 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.07523**/次（86 站公开充值价） · 推算，未对账
+> 145 站提供 · 正常价 140 站 · 名义中位价 **$0.0775**/次 · 实付中位价 **¥0.07523**/次（87 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `sheepaiplus.top` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
 | 40 | `xiguapi.icu` | ¥0.07022 | $0.0105 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
 | 41 | `fluxapi.top` | ¥0.07024 | $0.0105 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 42 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 43 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 44 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 45 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 46 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 47 | `api.videocaptioner.cn` | ¥0.08025 | $0.012 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 48 | `wodapis.com` | ¥0.08276 | $0.012375 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 49 | `api.nixapi.com` | ¥0.08476 | $0.012675 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
-| 50 | `api.bltcy.ai` | ¥0.1 | $0.1 | 1 | default | doubao-seedream-3-0-t2i-250415 |
+| 42 | `aihuber.xyz` | ¥0.07177 | $0.010725 | 6.69152 | Volcengine-1 | doubao-seedream-3-0-t2i-250415 |
+| 43 | `api.88api.chat` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 44 | `lanbuff.app` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 45 | `new.aigc2d.com` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 46 | `open.clai.click` | ¥0.07523 | $0.01125 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 47 | `oyy-ai.xyz` | ¥0.07526 | $0.01125 | 6.68934 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 48 | `api.videocaptioner.cn` | ¥0.08025 | $0.012 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 49 | `wodapis.com` | ¥0.08276 | $0.012375 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
+| 50 | `api.nixapi.com` | ¥0.08476 | $0.012675 | 6.68752 | Doubao-1 | doubao-seedream-3-0-t2i-250415 |
 
-> 另有 36 站未列出。
+> 另有 37 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

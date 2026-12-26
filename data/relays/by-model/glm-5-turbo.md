@@ -1,6 +1,6 @@
 # glm-5-turbo
 
-> 89 站提供 · 正常价 60 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥4.315**/1M 输入（50 站公开充值价） · 推算，未对账
+> 90 站提供 · 正常价 61 站 · 名义中位价 **$1.2**/1M 输入 · 实付中位价 **¥4.25**/1M 输入（51 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,43 +23,45 @@
 | 11 | `xiaoqie.xyz` | ¥1.2 | $1.2 / $4 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5-turbo |
 | 12 | `feiniu-ai.xyz` | ¥1.235 | $1.235 / $4.118 | 1 | default | glm-5-turbo |
 | 13 | `hk.moleapi.com` | ¥1.489 | $0.219 / $0.9636 | 6.8 | relay | glm-5-turbo |
-| 14 | `api.nbility.ai` | ¥1.75 | $1.75 / $7.7 | 1 | china-官方key (官转) | glm-5-turbo |
-| 15 | `ioll.pp.ua` | ¥1.8 | $0.6 / $2 | 3 | 聊天专属喵 | glm-5-turbo |
-| 16 | `api.mooko.ai` | ¥2 | $2 / $8.8 | 1 | 国产模型-优·省 | glm-5-turbo |
-| 17 | `new.tianluo.ccwu.cc` | ¥2 | $2 / $8.8 | 1 | 国产-官KEY | glm-5-turbo |
-| 18 | `airouter.dev` | ¥2.405 | $0.36 / $1.2 | 6.68 | default | z-ai/glm-5-turbo |
-| 19 | `infistar.ai` | ¥3 | $3 / $13.2 | 1 | zhipu-zhipu-plan | glm-5-turbo |
-| 20 | `kfcv50.link` | ¥3.75 | $3.75 / $16.5 | 1 | cn_discount_0407_075 | glm-5-turbo |
-| 21 | `aiberm.com` | ¥3.913 | $0.56304 / $2.39292 | 6.95 | default | glm-5-turbo |
-| 22 | `gpt777.top` | ¥4 | $4 / $17.6 | 1 | opensource | glm-5-turbo |
-| 23 | `goapi.gptnb.ai` | ¥4.2 | $4.2 / $15.6 | 1 | cn_official (官转) | glm-5-turbo |
-| 24 | `gptnb.ai` | ¥4.2 | $4.2 / $15.5988 | 1 | cn_official (官转) | glm-5-turbo |
-| 25 | `ccapi.ai` | ¥4.25 | $0.615942 / $2.71014 | 6.9 | zhipu-A | glm-5-turbo |
-| 26 | `llm.kagu.one` | ¥4.38 | $0.6 / $2 | 7.3 | 大杂烩 | glm-5-turbo |
-| 27 | `ai.mowen.vip` | ¥4.974 | $0.744039 / $3.27377 | 6.68494 | default | GLM-5-Turbo |
-| 28 | `api.xi-ai.cn` | ¥5 | $5 / $22 | 1 | 国产模型 | glm-5-turbo |
-| 29 | `tokencross.cn` | ¥5 | $5 / $22 | 1 | default | glm-5-turbo |
-| 30 | `apicdn.xyc.ai` | ¥5.044 | $0.730994 / $3.21637 | 6.9 | glm-flow | glm-5-turbo |
-| 31 | `apicdn.xycai.us` | ¥5.044 | $0.730994 / $3.21637 | 6.9 | glm-flow | glm-5-turbo |
-| 32 | `aiapi.world` | ¥5.07 | $0.74562 / $2.37853 | 6.8 | cmodels | glm-5-turbo |
-| 33 | `yibuapi.com` | ¥6 | $4 / $17.6 | 1.5 | default | glm-5-turbo |
-| 34 | `www.hohoapi.com` | ¥6.825 | $2.275 / $10.01 | 3 | sale | glm-5-turbo |
-| 35 | `hboom.ai` | ¥7.344 | $1.08 / $3.6 | 6.8 | GLM-Top | glm-5-turbo |
-| 36 | `hk.hbapis.com` | ¥7.344 | $1.08 / $3.6 | 6.8 | GLM-Top | glm-5-turbo |
-| 37 | `ifapi.org` | ¥7.695 | $1.14 / $3.8 | 6.75 | 智能熔断 | glm-5-turbo |
-| 38 | `crazyrouter.com` | ¥8.4 | $1.2 / $4 | 7 | default | glm-5-turbo |
-| 39 | `or.mux.la` | ¥8.76 | $1.2 / $4 | 7.3 | default | z-ai/glm-5-turbo |
-| 40 | `x.one-origin.ai` | ¥8.76 | $1.2 / $4 | 7.3 | Lynx-ALL | z-ai/glm-5-turbo |
-| 41 | `rockapi.cn` | ¥10.95 | $1.5 / $6.6 | 7.3 | 国产模型 | glm-5-turbo |
-| 42 | `ai2.qiqiai.top` | ¥11.56 | $1.584 / $6.264 | 7.3 | 官方合作渠道 (官转) | z-ai/glm-5-turbo |
-| 43 | `sub.ovo23.com` | ¥11.68 | $1.6 / $4.8 | 7.3 | default | glm-5-turbo |
-| 44 | `api.tacklekey.com` | ¥13.48 | $1.84615 / $6.15385 | 7.3 | default | z-ai/glm-5-turbo |
-| 45 | `api.qinzhiai.com` | ¥30.66 | $4.2 / $14 | 7.3 | openrouter | z-ai/glm-5-turbo |
-| 46 | `hk.apitoken.ai` | ¥36.5 | $5 / $25 | 7.3 | default | glm-5-turbo |
-| 47 | `ruiyumaas.com` | ¥36.5 | $5 / $22 | 7.3 | glm-5.3-O | glm-5-turbo |
-| 48 | `cn.gptapi.asia` | ¥49 | $49 / $181.79 | 1 | enterprise (官转) | glm-5-turbo |
-| 49 | `yutoapi.com` | ¥49 | $49 / $181.79 | 1 | enterprise (官转) | glm-5-turbo |
-| 50 | `api.zhengmi.org` | ¥63.07 | $8.64 / $28.8 | 7.3 | 国模官渠 (官转) | glm-5-turbo |
+| 14 | `sub2api.wishtoapp.com` | ¥1.725 | $1.725 / $7.59 | 1 | GLM【官Key】 | glm-5-turbo |
+| 15 | `api.nbility.ai` | ¥1.75 | $1.75 / $7.7 | 1 | china-官方key (官转) | glm-5-turbo |
+| 16 | `ioll.pp.ua` | ¥1.8 | $0.6 / $2 | 3 | 聊天专属喵 | glm-5-turbo |
+| 17 | `api.mooko.ai` | ¥2 | $2 / $8.8 | 1 | 国产模型-优·省 | glm-5-turbo |
+| 18 | `new.tianluo.ccwu.cc` | ¥2 | $2 / $8.8 | 1 | 国产-官KEY | glm-5-turbo |
+| 19 | `airouter.dev` | ¥2.405 | $0.36 / $1.2 | 6.68 | default | z-ai/glm-5-turbo |
+| 20 | `infistar.ai` | ¥3 | $3 / $13.2 | 1 | zhipu-zhipu-plan | glm-5-turbo |
+| 21 | `kfcv50.link` | ¥3.75 | $3.75 / $16.5 | 1 | cn_discount_0407_075 | glm-5-turbo |
+| 22 | `aiberm.com` | ¥3.913 | $0.56304 / $2.39292 | 6.95 | default | glm-5-turbo |
+| 23 | `gpt777.top` | ¥4 | $4 / $17.6 | 1 | opensource | glm-5-turbo |
+| 24 | `goapi.gptnb.ai` | ¥4.2 | $4.2 / $15.6 | 1 | cn_official (官转) | glm-5-turbo |
+| 25 | `gptnb.ai` | ¥4.2 | $4.2 / $15.5988 | 1 | cn_official (官转) | glm-5-turbo |
+| 26 | `ccapi.ai` | ¥4.25 | $0.615942 / $2.71014 | 6.9 | zhipu-A | glm-5-turbo |
+| 27 | `llm.kagu.one` | ¥4.38 | $0.6 / $2 | 7.3 | 大杂烩 | glm-5-turbo |
+| 28 | `ai.mowen.vip` | ¥4.974 | $0.744039 / $3.27377 | 6.68494 | default | GLM-5-Turbo |
+| 29 | `api.xi-ai.cn` | ¥5 | $5 / $22 | 1 | 国产模型 | glm-5-turbo |
+| 30 | `tokencross.cn` | ¥5 | $5 / $22 | 1 | default | glm-5-turbo |
+| 31 | `apicdn.xyc.ai` | ¥5.044 | $0.730994 / $3.21637 | 6.9 | glm-flow | glm-5-turbo |
+| 32 | `apicdn.xycai.us` | ¥5.044 | $0.730994 / $3.21637 | 6.9 | glm-flow | glm-5-turbo |
+| 33 | `aiapi.world` | ¥5.07 | $0.74562 / $2.37853 | 6.8 | cmodels | glm-5-turbo |
+| 34 | `yibuapi.com` | ¥6 | $4 / $17.6 | 1.5 | default | glm-5-turbo |
+| 35 | `www.hohoapi.com` | ¥6.825 | $2.275 / $10.01 | 3 | sale | glm-5-turbo |
+| 36 | `hboom.ai` | ¥7.344 | $1.08 / $3.6 | 6.8 | GLM-Top | glm-5-turbo |
+| 37 | `hk.hbapis.com` | ¥7.344 | $1.08 / $3.6 | 6.8 | GLM-Top | glm-5-turbo |
+| 38 | `ifapi.org` | ¥7.695 | $1.14 / $3.8 | 6.75 | 智能熔断 | glm-5-turbo |
+| 39 | `crazyrouter.com` | ¥8.4 | $1.2 / $4 | 7 | default | glm-5-turbo |
+| 40 | `or.mux.la` | ¥8.76 | $1.2 / $4 | 7.3 | default | z-ai/glm-5-turbo |
+| 41 | `x.one-origin.ai` | ¥8.76 | $1.2 / $4 | 7.3 | Lynx-ALL | z-ai/glm-5-turbo |
+| 42 | `rockapi.cn` | ¥10.95 | $1.5 / $6.6 | 7.3 | 国产模型 | glm-5-turbo |
+| 43 | `ai2.qiqiai.top` | ¥11.56 | $1.584 / $6.264 | 7.3 | 官方合作渠道 (官转) | z-ai/glm-5-turbo |
+| 44 | `sub.ovo23.com` | ¥11.68 | $1.6 / $4.8 | 7.3 | default | glm-5-turbo |
+| 45 | `api.tacklekey.com` | ¥13.48 | $1.84615 / $6.15385 | 7.3 | default | z-ai/glm-5-turbo |
+| 46 | `api.qinzhiai.com` | ¥30.66 | $4.2 / $14 | 7.3 | openrouter | z-ai/glm-5-turbo |
+| 47 | `hk.apitoken.ai` | ¥36.5 | $5 / $25 | 7.3 | default | glm-5-turbo |
+| 48 | `ruiyumaas.com` | ¥36.5 | $5 / $22 | 7.3 | glm-5.3-O | glm-5-turbo |
+| 49 | `cn.gptapi.asia` | ¥49 | $49 / $181.79 | 1 | enterprise (官转) | glm-5-turbo |
+| 50 | `yutoapi.com` | ¥49 | $49 / $181.79 | 1 | enterprise (官转) | glm-5-turbo |
+
+> 另有 1 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

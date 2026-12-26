@@ -1,6 +1,6 @@
 # llama-3.1-405b
 
-> 152 站提供 · 正常价 135 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥24.79**/1M 输入（82 站公开充值价） · 推算，未对账
+> 154 站提供 · 正常价 137 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥24.79**/1M 输入（84 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `v2.cloudmist.cloud` | ¥23.07 | $3.45 / $6.9 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
 | 38 | `apiclaw.cn` | ¥24.28 | $3.63 / $7.26 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
 | 39 | `newapi.xueai.me` | ¥24.28 | $3.63 / $7.26 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 40 | `api.ifopen.ai` | ¥24.5 | $7 / $8.05 | 3.5 | default | nousresearch/hermes-3-llama-3.1-405b |
-| 41 | `api2.aigcbest.top` | ¥24.5 | $7 / $8.05 | 3.5 | default | nousresearch/hermes-3-llama-3.1-405b |
-| 42 | `ciyuan.today` | ¥25.08 | $3.75 / $7.5 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 43 | `makerend.com` | ¥25.08 | $3.75 / $7.5 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 44 | `gptapi.top` | ¥25.09 | $3.75 / $7.5 | 6.68934 | Self-Deployed-2 | llama-3.1-405b |
-| 45 | `moliapi.com` | ¥25.28 | $3.78 / $7.56 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 46 | `api.qinzhiai.com` | ¥25.55 | $3.5 / $3.5 | 7.3 | openrouter | nousresearch/hermes-3-llama-3.1-405b |
-| 47 | `www.plusapi.cn` | ¥26.06 | $3.9 / $7.8 | 6.68274 | Self-Deployed-2 | llama-3.1-405b |
-| 48 | `ai-api.cc` | ¥26.08 | $3.9 / $7.8 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 49 | `infai.cc` | ¥26.08 | $3.9 / $7.8 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
-| 50 | `sucloud.vip` | ¥26.08 | $3.9 / $7.8 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
+| 40 | `www.cscxigua.com` | ¥24.48 | $3.6 / $7.2 | 6.8 | low-balance | ol/llama-3.1-405b |
+| 41 | `api.ifopen.ai` | ¥24.5 | $7 / $8.05 | 3.5 | default | nousresearch/hermes-3-llama-3.1-405b |
+| 42 | `api2.aigcbest.top` | ¥24.5 | $7 / $8.05 | 3.5 | default | nousresearch/hermes-3-llama-3.1-405b |
+| 43 | `ciyuan.today` | ¥25.08 | $3.75 / $7.5 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
+| 44 | `makerend.com` | ¥25.08 | $3.75 / $7.5 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
+| 45 | `gptapi.top` | ¥25.09 | $3.75 / $7.5 | 6.68934 | Self-Deployed-2 | llama-3.1-405b |
+| 46 | `moliapi.com` | ¥25.28 | $3.78 / $7.56 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
+| 47 | `api.qinzhiai.com` | ¥25.55 | $3.5 / $3.5 | 7.3 | openrouter | nousresearch/hermes-3-llama-3.1-405b |
+| 48 | `www.plusapi.cn` | ¥26.06 | $3.9 / $7.8 | 6.68274 | Self-Deployed-2 | llama-3.1-405b |
+| 49 | `ai-api.cc` | ¥26.08 | $3.9 / $7.8 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
+| 50 | `infai.cc` | ¥26.08 | $3.9 / $7.8 | 6.68752 | Self-Deployed-2 | llama-3.1-405b |
 
-> 另有 32 站未列出。
+> 另有 34 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

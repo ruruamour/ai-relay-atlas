@@ -1,6 +1,6 @@
 # gpt-image-2.5
 
-> 705 站提供 · 正常价 490 站 · 名义中位价 **$0.0755**/次 · 实付中位价 **¥0.08**/次（392 站公开充值价） · 推算，未对账
+> 706 站提供 · 正常价 491 站 · 名义中位价 **$0.075**/次 · 实付中位价 **¥0.08**/次（393 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -32,36 +32,36 @@
 | 20 | `api.rinko.ai` | ¥0.012 | $0.012 | 1 | GPTIMAGE超低价1K | gpt-image-2.5 |
 | 21 | `buliangrenai.com` | ¥0.012 | $0.012 | 1 | image-standard | gpt-image-2.5 |
 | 22 | `lsapi.cloud` | ¥0.012 | $0.012 | 1 | iamge-1k-限定-不超分 | gpt-image-2.5 |
-| 23 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5 |
-| 24 | `api.avemujica.moe` | ¥0.015 | $0.015 | 1 | default | gpt-image-2.5 |
-| 25 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5 |
-| 26 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5 |
-| 27 | `api.xiaoyaoxx.cn` | ¥0.015 | $0.015 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.5 |
-| 28 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5 |
-| 29 | `api.xi-ai.cn` | ¥0.016 | $0.016 | 1 | gpt_codex_0 | gpt-image-2.5 |
-| 30 | `kapibala.asia` | ¥0.01875 | $0.0625 | 0.3 | GPT-混池 | gpt-image-2.5 |
-| 31 | `api-sub.ip233.com` | ¥0.0195 | $0.0195 | 1 | default | gpt-image-2.5 |
-| 32 | `ai.kdysite.cloud` | ¥0.02 | $0.02 | 1 | 生图专用 | gpt-image-2.5 |
-| 33 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5 |
-| 34 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5 |
-| 35 | `api.68886868.xyz` | ¥0.02 | $0.02 | 1 | 生图1 | gpt-image-2.5 |
-| 36 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 9.2-GPT-生图系列 | gpt-image-2.5 |
-| 37 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5 |
-| 38 | `api.julongkj.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5 |
-| 39 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | 图片工作室 | gpt-image-2.5 |
-| 40 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5 |
-| 41 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5 |
-| 42 | `api.vllmproxy.com` | ¥0.02 | $0.02 | 1 | 生图模型 | gpt-image-2.5 |
-| 43 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5 |
-| 44 | `api.zoowyoo.dpdns.org` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5 |
-| 45 | `api9.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 默认 | gpt-image-2.5 |
-| 46 | `apiddt.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.5 |
-| 47 | `ckff.dev` | ¥0.02 | $0.02 | 1 | 生图1 | gpt-image-2.5 |
-| 48 | `cpa057.meta-api.vip` | ¥0.02 | $0.02 | 1 | 1-生图系列 | gpt-image-2.5 |
-| 49 | `miaochuang.setbug.cn` | ¥0.02 | $0.02 | 1 | 【image2&2.5】002 | gpt-image-2.5 |
-| 50 | `sudobug.top` | ¥0.02 | $0.02 | 1 | 生图专用Image-1k | gpt-image-2.5 |
+| 23 | `sub2api.wishtoapp.com` | ¥0.012 | $0.012 | 1 | image 1K(高质量超分 | gpt-image-2.5 |
+| 24 | `www.shenlanqaq.com` | ¥0.012 | $0.012 | 1 | gpt | gpt-image-2.5 |
+| 25 | `api.avemujica.moe` | ¥0.015 | $0.015 | 1 | default | gpt-image-2.5 |
+| 26 | `api.foo` | ¥0.015 | $0.015 | 1 | gpt-image-2 \| 2.5 \| 2.6【生图】 | gpt-image-2.5 |
+| 27 | `api.llmgw.xyz` | ¥0.015 | $0.015 | 1 | 超分生图-image-2 | gpt-image-2.5 |
+| 28 | `api.xiaoyaoxx.cn` | ¥0.015 | $0.015 | 1 | 生图-gpt-web逆向-超分 | gpt-image-2.5 |
+| 29 | `vakv.cn` | ¥0.015 | $0.015 | 1 | 生图专用 | gpt-image-2.5 |
+| 30 | `api.xi-ai.cn` | ¥0.016 | $0.016 | 1 | gpt_codex_0 | gpt-image-2.5 |
+| 31 | `kapibala.asia` | ¥0.01875 | $0.0625 | 0.3 | GPT-混池 | gpt-image-2.5 |
+| 32 | `api-sub.ip233.com` | ¥0.0195 | $0.0195 | 1 | default | gpt-image-2.5 |
+| 33 | `ai.kdysite.cloud` | ¥0.02 | $0.02 | 1 | 生图专用 | gpt-image-2.5 |
+| 34 | `api-models.com` | ¥0.02 | $0.02 | 1 | Image | gpt-image-2.5 |
+| 35 | `api.0elog.com` | ¥0.02 | $0.02 | 1 | GPT生图 | gpt-image-2.5 |
+| 36 | `api.68886868.xyz` | ¥0.02 | $0.02 | 1 | 生图1 | gpt-image-2.5 |
+| 37 | `api.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 9.2-GPT-生图系列 | gpt-image-2.5 |
+| 38 | `api.eido.top` | ¥0.02 | $0.02 | 1 | default | gpt-image-2.5 |
+| 39 | `api.julongkj.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5 |
+| 40 | `api.kkrich.ltd` | ¥0.02 | $0.02 | 1 | 图片工作室 | gpt-image-2.5 |
+| 41 | `api.mxwell.ai` | ¥0.02 | $0.02 | 1 | 生图 GPT-image | gpt-image-2.5 |
+| 42 | `api.rua.chat` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5 |
+| 43 | `api.vllmproxy.com` | ¥0.02 | $0.02 | 1 | 生图模型 | gpt-image-2.5 |
+| 44 | `api.ywcode.top` | ¥0.02 | $0.02 | 1 | image | gpt-image-2.5 |
+| 45 | `api.zoowyoo.dpdns.org` | ¥0.02 | $0.02 | 1 | 生图 | gpt-image-2.5 |
+| 46 | `api9.bjhuiqu.net` | ¥0.02 | $0.02 | 1 | 默认 | gpt-image-2.5 |
+| 47 | `apiddt.com` | ¥0.02 | $0.02 | 1 | gpt-image(1K) | gpt-image-2.5 |
+| 48 | `ckff.dev` | ¥0.02 | $0.02 | 1 | 生图1 | gpt-image-2.5 |
+| 49 | `cpa057.meta-api.vip` | ¥0.02 | $0.02 | 1 | 1-生图系列 | gpt-image-2.5 |
+| 50 | `miaochuang.setbug.cn` | ¥0.02 | $0.02 | 1 | 【image2&2.5】002 | gpt-image-2.5 |
 
-> 另有 342 站未列出。
+> 另有 343 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

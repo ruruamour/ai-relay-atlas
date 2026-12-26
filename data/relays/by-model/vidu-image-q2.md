@@ -1,6 +1,6 @@
 # vidu-image-q2
 
-> 66 站提供 · 正常价 63 站 · 名义中位价 **$0.001664**/次 · 实付中位价 **¥0.01113**/次（63 站公开充值价） · 推算，未对账
+> 67 站提供 · 正常价 64 站 · 名义中位价 **$0.001664**/次 · 实付中位价 **¥0.01113**/次（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,19 +48,19 @@
 | 36 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Vidu-2 | vidu-image-q2 |
 | 37 | `sheepaiplus.top` | ¥0.01198 | $0.001792 | 6.68752 | Vidu-2 | vidu-image-q2 |
 | 38 | `xiguapi.icu` | ¥0.01198 | $0.001792 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 39 | `api.88api.chat` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 40 | `lanbuff.app` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 41 | `open.clai.click` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 42 | `api.videocaptioner.cn` | ¥0.0137 | $0.002048 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 43 | `wodapis.com` | ¥0.01412 | $0.002112 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 44 | `api.nixapi.com` | ¥0.01447 | $0.0021632 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 45 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 46 | `token173.net` | ¥0.01574 | $0.00235296 | 6.68934 | Vidu-2 | vidu-image-q2 |
-| 47 | `api.levogat.com` | ¥0.01711 | $0.00256 | 6.68274 | Vidu-2 | vidu-image-q2 |
-| 48 | `apiniuma.com` | ¥0.01711 | $0.00256 | 6.68274 | Vidu-2 | vidu-image-q2 |
-| 49 | `aiwuje.com` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
-| 50 | `api.cursorai.art` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 39 | `aihuber.xyz` | ¥0.01225 | $0.0018304 | 6.69152 | Vidu-2 | vidu-image-q2 |
+| 40 | `api.88api.chat` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 41 | `lanbuff.app` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 42 | `open.clai.click` | ¥0.01284 | $0.00192 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 43 | `api.videocaptioner.cn` | ¥0.0137 | $0.002048 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 44 | `wodapis.com` | ¥0.01412 | $0.002112 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 45 | `api.nixapi.com` | ¥0.01447 | $0.0021632 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 46 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Vidu-2 | vidu-image-q2 |
+| 47 | `token173.net` | ¥0.01574 | $0.00235296 | 6.68934 | Vidu-2 | vidu-image-q2 |
+| 48 | `api.levogat.com` | ¥0.01711 | $0.00256 | 6.68274 | Vidu-2 | vidu-image-q2 |
+| 49 | `apiniuma.com` | ¥0.01711 | $0.00256 | 6.68274 | Vidu-2 | vidu-image-q2 |
+| 50 | `aiwuje.com` | ¥0.01712 | $0.00256 | 6.68752 | Vidu-2 | vidu-image-q2 |
 
-> 另有 13 站未列出。
+> 另有 14 站未列出。
 
 > 3 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

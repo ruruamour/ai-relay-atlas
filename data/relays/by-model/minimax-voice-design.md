@@ -1,6 +1,6 @@
 # minimax-voice-design
 
-> 128 站提供 · 正常价 125 站 · 名义中位价 **$0.0117648**/次 · 实付中位价 **¥0.0118**/次（73 站公开充值价） · 推算，未对账
+> 129 站提供 · 正常价 126 站 · 名义中位价 **$0.0098824**/次 · 实付中位价 **¥0.01153**/次（74 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -46,22 +46,22 @@
 | 34 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
 | 35 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
 | 36 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Hailuo-1 | MiniMax-Voice-Design |
-| 37 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 38 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 39 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 40 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 41 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | MiniMax-Voice-Design |
-| 42 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 43 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 44 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 45 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | MiniMax-Voice-Design |
-| 46 | `apiniuma.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | MiniMax-Voice-Design |
-| 47 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 48 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 49 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
-| 50 | `api.n1n.ai` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 37 | `aihuber.xyz` | ¥0.01126 | $0.00168237 | 6.69152 | Hailuo-1 | MiniMax-Voice-Design |
+| 38 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 39 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 40 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 41 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 42 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | MiniMax-Voice-Design |
+| 43 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 44 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 45 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 46 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | MiniMax-Voice-Design |
+| 47 | `apiniuma.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | MiniMax-Voice-Design |
+| 48 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 49 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
+| 50 | `api.echoflowai.cc` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | MiniMax-Voice-Design |
 
-> 另有 23 站未列出。
+> 另有 24 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

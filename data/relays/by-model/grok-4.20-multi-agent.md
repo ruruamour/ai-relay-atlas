@@ -1,6 +1,6 @@
 # grok-4.20-multi-agent
 
-> 233 站提供 · 正常价 158 站 · 名义中位价 **$0.4925**/1M 输入 · 实付中位价 **¥2.565**/1M 输入（90 站公开充值价） · 推算，未对账
+> 234 站提供 · 正常价 160 站 · 名义中位价 **$0.46125**/1M 输入 · 实付中位价 **¥2.502**/1M 输入（92 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,49 +19,49 @@
 | 7 | `airouter.mxyhi.com` | ¥0.1363 | $0.13625 / $0.2725 | 1 | grok | grok-4.20-multi-agent-0309 |
 | 8 | `b.kr777.top` | ¥0.1375 | $0.1375 / $0.275 | 1 | grok | grok-4.20-multi-agent-0309 |
 | 9 | `apibasis.com` | ¥0.15 | $0.15 / $0.1875 | 1 | Grok Heavy | grok-4.20-multi-agent-0309 |
-| 10 | `api.hopeplay.online` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok分组 | grok-4.20-multi-agent-0309 |
-| 11 | `menghuan.si` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok Heavy | grok-4.20-multi-agent-0309 |
-| 12 | `newapi.hancat.xyz` | ¥0.2 | $0.2 / $0.003 | 1 | grok | grok-4.20-multi-agent-high |
-| 13 | `yinziapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 稳定grok备用分组2 | grok-4.20-multi-agent-xhigh |
-| 14 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-multi-agent-0309 |
-| 15 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.20-multi-agent-0309 |
-| 16 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-multi-agent-0309 |
-| 17 | `api.996444.cn` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-Heavy | grok-4.20-multi-agent-0309 |
-| 18 | `yunwu.live` | ¥0.375 | $0.375 / $0.75 | 1 | gemini-only-schema | grok-4.20-multi-agent-0309 |
-| 19 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-multi-agent |
-| 20 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-multi-agent-0309 |
-| 21 | `mail.codexplus.shop` | ¥0.5183 | $0.071 / $0.142 | 7.3 | Grok | grok-4.20-multi-agent-high |
-| 22 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.20-multi-agent-0309 |
-| 23 | `new.yihubang.top` | ¥0.6 | $0.6 / $1.8 | 1 | gork 4.5 | grok-4.20-multi-agent-0309 |
-| 24 | `clauddy.com` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.20-multi-agent-0309 |
-| 25 | `tokenflux.cloud` | ¥0.625 | $0.625 / $1.25 | 1 | Gork | grok-4.20-multi-agent-0309 |
-| 26 | `api.mkapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok分组 | grok-4.20-multi-agent-0309 |
-| 27 | `lanxiu.cc` | ¥0.9125 | $0.125 / $0.25 | 7.3 | default | grok-4.20-multi-agent-0309 |
-| 28 | `sub2api.closeapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok | grok-4.20-multi-agent-0309 |
-| 29 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4.20-multi-agent-0309 |
-| 30 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $6 | 0.5 | default | grok-4.20-multi-agent-0309 |
-| 31 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
-| 32 | `api.xkj666.top` | ¥1.25 | $1.25 / $2.5 | 1 | GorkHeavy | grok-4.20-multi-agent-0309 |
-| 33 | `apijing.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | x-ai/grok-4.20-multi-agent |
-| 34 | `easymax.ai` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
-| 35 | `hk-api.shqbb.com` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
-| 36 | `otoken.pro` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
-| 37 | `wzw.pp.ua` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
-| 38 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $2.5 | 1 | OpenRouter官方线路 (官转) | x-ai/grok-4.20-multi-agent |
-| 39 | `linkapi.ai` | ¥1.6 | $1.6 / $4.8 | 1 | Grok | grok-4.20-multi-agent-0309 |
-| 40 | `ioll.pp.ua` | ¥1.875 | $0.625 / $1.25 | 3 | grok专属喵 | grok-4.20-multi-agent-0309 |
-| 41 | `api.2slk.com` | ¥2 | $2 / $6 | 1 | 官转 | grok-4.20-multi-agent-0309 |
-| 42 | `api.zyai.online` | ¥2 | $2 / $6 | 1 | default | grok-4.20-multi-agent-0309 |
-| 43 | `anticode.cn` | ¥2.188 | $0.3125 / $0.625 | 7 | Grok | grok-4.20-multi-agent-0309 |
-| 44 | `chrisapivip.com` | ¥2.5 | $2.5 / $5 | 1 | grok | grok-4.20-multi-agent-0309 |
-| 45 | `airouter.dev` | ¥2.505 | $0.375 / $0.75 | 6.68 | default | x-ai/grok-4.20-multi-agent |
-| 46 | `api.inxk.com` | ¥2.625 | $0.375 / $0.75 | 7 | 【Grok】【官方 API】（按量计费） (官转) | grok-4.20-multi-agent-0309 |
-| 47 | `api.wxiai.com` | ¥2.75 | $2.75 / $5.5 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
-| 48 | `ai.vale.xin` | ¥2.966 | $0.40625 / $0.8125 | 7.3 | vale-text | grok-4.20-multi-agent |
-| 49 | `api.wapq.cn` | ¥3.65 | $0.5 / $0.5 | 7.3 | default | [暴富]grok-4.20-multi-agent-0309 |
-| 50 | `kfcv50.link` | ¥4.75 | $4.75 / $9.5 | 1 | grok_official_Mzg= (官转) | grok-4.20-multi-agent-0309 |
+| 10 | `ai.hebox.net` | ¥0.1642 | $0.0225 / $0.0225 | 7.3 | grok（推荐） | grok-4.20-multi-agent |
+| 11 | `api.hopeplay.online` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok分组 | grok-4.20-multi-agent-0309 |
+| 12 | `menghuan.si` | ¥0.1875 | $0.1875 / $0.375 | 1 | Grok Heavy | grok-4.20-multi-agent-0309 |
+| 13 | `sub2api.wishtoapp.com` | ¥0.1875 | $0.1875 / $0.375 | 1 | grok Ultra | grok-4.20-multi-agent |
+| 14 | `newapi.hancat.xyz` | ¥0.2 | $0.2 / $0.003 | 1 | grok | grok-4.20-multi-agent-high |
+| 15 | `yinziapi.top` | ¥0.3 | $0.3 / $0.6 | 1 | 稳定grok备用分组2 | grok-4.20-multi-agent-xhigh |
+| 16 | `www.treeapi.online` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-multi-agent-0309 |
+| 17 | `yilian.space` | ¥0.3125 | $0.3125 / $0.625 | 1 | grok | grok-4.20-multi-agent-0309 |
+| 18 | `zl.wonderful.edu.kg` | ¥0.3125 | $0.3125 / $0.625 | 1 | Grok | grok-4.20-multi-agent-0309 |
+| 19 | `api.996444.cn` | ¥0.375 | $0.375 / $0.75 | 1 | Grok-Heavy | grok-4.20-multi-agent-0309 |
+| 20 | `yunwu.live` | ¥0.375 | $0.375 / $0.75 | 1 | gemini-only-schema | grok-4.20-multi-agent-0309 |
+| 21 | `www.omniroute.cc` | ¥0.4 | $0.4 / $1.2 | 1 | SuperGrok 【Ultra】 | grok-4.20-multi-agent |
+| 22 | `newapi.ailyyzdk.xyz` | ¥0.5 | $0.5 / $1.5 | 1 | grok | grok-4.20-multi-agent-0309 |
+| 23 | `mail.codexplus.shop` | ¥0.5183 | $0.071 / $0.142 | 7.3 | Grok | grok-4.20-multi-agent-high |
+| 24 | `image.cjyyswq.com` | ¥0.5475 | $0.075 / $0.15 | 7.3 | grok（有缓存 倍率区间：0.04-0.06） | grok-4.20-multi-agent-0309 |
+| 25 | `new.yihubang.top` | ¥0.6 | $0.6 / $1.8 | 1 | gork 4.5 | grok-4.20-multi-agent-0309 |
+| 26 | `clauddy.com` | ¥0.625 | $0.625 / $1.25 | 1 | Grok | grok-4.20-multi-agent-0309 |
+| 27 | `tokenflux.cloud` | ¥0.625 | $0.625 / $1.25 | 1 | Gork | grok-4.20-multi-agent-0309 |
+| 28 | `api.mkapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok分组 | grok-4.20-multi-agent-0309 |
+| 29 | `lanxiu.cc` | ¥0.9125 | $0.125 / $0.25 | 7.3 | default | grok-4.20-multi-agent-0309 |
+| 30 | `sub2api.closeapi.top` | ¥0.9125 | $0.125 / $0.25 | 7.3 | grok | grok-4.20-multi-agent-0309 |
+| 31 | `api.camel-hub.com` | ¥1 | $1.25 / $2.5 | 0.8 | default | grok-4.20-multi-agent-0309 |
+| 32 | `api.luoqianyi.qzz.io` | ¥1 | $2 / $6 | 0.5 | default | grok-4.20-multi-agent-0309 |
+| 33 | `deepkey.top` | ¥1 | $1 / $2 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
+| 34 | `api.xkj666.top` | ¥1.25 | $1.25 / $2.5 | 1 | GorkHeavy | grok-4.20-multi-agent-0309 |
+| 35 | `apijing.com` | ¥1.25 | $1.25 / $2.5 | 1 | default | x-ai/grok-4.20-multi-agent |
+| 36 | `easymax.ai` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
+| 37 | `hk-api.shqbb.com` | ¥1.25 | $1.25 / $2.5 | 1 | grok | grok-4.20-multi-agent-0309 |
+| 38 | `otoken.pro` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
+| 39 | `wzw.pp.ua` | ¥1.25 | $1.25 / $2.5 | 1 | default | grok-4.20-multi-agent-0309 |
+| 40 | `xiaoqie.xyz` | ¥1.25 | $1.25 / $2.5 | 1 | OpenRouter官方线路 (官转) | x-ai/grok-4.20-multi-agent |
+| 41 | `linkapi.ai` | ¥1.6 | $1.6 / $4.8 | 1 | Grok | grok-4.20-multi-agent-0309 |
+| 42 | `ioll.pp.ua` | ¥1.875 | $0.625 / $1.25 | 3 | grok专属喵 | grok-4.20-multi-agent-0309 |
+| 43 | `api.2slk.com` | ¥2 | $2 / $6 | 1 | 官转 | grok-4.20-multi-agent-0309 |
+| 44 | `api.zyai.online` | ¥2 | $2 / $6 | 1 | default | grok-4.20-multi-agent-0309 |
+| 45 | `anticode.cn` | ¥2.188 | $0.3125 / $0.625 | 7 | Grok | grok-4.20-multi-agent-0309 |
+| 46 | `chrisapivip.com` | ¥2.5 | $2.5 / $5 | 1 | grok | grok-4.20-multi-agent-0309 |
+| 47 | `airouter.dev` | ¥2.505 | $0.375 / $0.75 | 6.68 | default | x-ai/grok-4.20-multi-agent |
+| 48 | `api.inxk.com` | ¥2.625 | $0.375 / $0.75 | 7 | 【Grok】【官方 API】（按量计费） (官转) | grok-4.20-multi-agent-0309 |
+| 49 | `api.wxiai.com` | ¥2.75 | $2.75 / $5.5 | 1 | grok-official (官转) | grok-4.20-multi-agent-0309 |
+| 50 | `ai.vale.xin` | ¥2.966 | $0.40625 / $0.8125 | 7.3 | vale-text | grok-4.20-multi-agent |
 
-> 另有 40 站未列出。
+> 另有 42 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 18 站未列出。
 
-> 75 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 74 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

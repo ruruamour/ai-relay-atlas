@@ -1,6 +1,6 @@
 # kimi-k3.1-pro
 
-> 840 站提供 · 正常价 495 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥6.5**/1M 输入（352 站公开充值价） · 推算，未对账
+> 843 站提供 · 正常价 497 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥6.5**/1M 输入（354 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,25 +43,25 @@
 | 31 | `tokeasy.ai` | ¥1.3 | $1.3 / $6.5 | 1 | default | Kimi-K3.1-pro |
 | 32 | `bettertoken.ai` | ¥1.36 | $1.36 / $6.8 | 1 | KIMI | kimi-k3.1-pro |
 | 33 | `brocod.ing` | ¥1.398 | $0.19144 / $1.27787 | 7.3 | default | kimi-k3.1-pro |
-| 34 | `crowllm.com` | ¥1.49 | $1.49 / $8.99 | 1 | pro | kimi-k3.1-pro |
-| 35 | `faroapi.com` | ¥1.5 | $1.5 / $8 | 1 | default | kimi-k3.1-pro |
-| 36 | `routerra.ai` | ¥1.529 | $1.52941 / $7.64705 | 1 | default | kimi-k3.1-pro |
-| 37 | `api.everygpt.site` | ¥1.56 | $1.56 / $8.16 | 1 | 低价国模分组 | kimi-k3.1-pro |
-| 38 | `beiluoxi.top` | ¥1.56 | $1.56 / $8.16 | 1 | Kimi-全系列专供 | kimi-k3.1-pro |
-| 39 | `faojzoo.cn` | ¥1.56 | $3.12 / $16.32 | 0.5 | Kimi自研特供 | kimi-k3.1-pro |
-| 40 | `huablog.org` | ¥1.56 | $1.56 / $8.16 | 1 | 国模 | kimi-k3.1-pro |
-| 41 | `pro.auroai.icu` | ¥1.56 | $1.56 / $8.16 | 1 | 012 | kimi-k3.1-pro |
-| 42 | `cn.gptapi.asia` | ¥1.6 | $1.6 / $8 | 1 | default | kimi-k3.1-pro |
-| 43 | `yutoapi.com` | ¥1.6 | $1.6 / $8 | 1 | default | kimi-k3.1-pro |
-| 44 | `api.strong-api.top` | ¥1.69 | $1.69 / $8.84 | 1 | 国产模型【GLM、MiniMax、Kimi】 | kimi-k3.1-pro |
-| 45 | `laysoai.com` | ¥1.7 | $1.7 / $8.5 | 1 | kimi-1 | kimi-k3.1-pro |
-| 46 | `tokenwenwen.com` | ¥1.8 | $1.8 / $9 | 1 | Kimi | kimi-k3.1-pro |
-| 47 | `infistar.ai` | ¥1.945 | $1.94469 / $10.1722 | 1 | supply-1b019e47bfc4fd58367db24b | kimi-k3.1-pro |
-| 48 | `api.fengying.xin` | ¥1.95 | $0.290667 / $1.52041 | 6.7087 | 国产精选 | kimi-k3.1-pro |
-| 49 | `1.cnmz.de` | ¥1.95 | $1.95 / $10.2 | 1 | 国模精品极致速度分组 | kimi-k3.1-pro |
-| 50 | `api.886365.xyz` | ¥1.95 | $1.95 / $10.2 | 1 | 国模C6 | kimi-k3.1-pro |
+| 34 | `www.cscxigua.com` | ¥1.425 | $0.20952 / $1.0482 | 6.8 | low-balance | l/kimi-k3.1-pro |
+| 35 | `crowllm.com` | ¥1.49 | $1.49 / $8.99 | 1 | pro | kimi-k3.1-pro |
+| 36 | `faroapi.com` | ¥1.5 | $1.5 / $8 | 1 | default | kimi-k3.1-pro |
+| 37 | `routerra.ai` | ¥1.529 | $1.52941 / $7.64705 | 1 | default | kimi-k3.1-pro |
+| 38 | `api.everygpt.site` | ¥1.56 | $1.56 / $8.16 | 1 | 低价国模分组 | kimi-k3.1-pro |
+| 39 | `beiluoxi.top` | ¥1.56 | $1.56 / $8.16 | 1 | Kimi-全系列专供 | kimi-k3.1-pro |
+| 40 | `faojzoo.cn` | ¥1.56 | $3.12 / $16.32 | 0.5 | Kimi自研特供 | kimi-k3.1-pro |
+| 41 | `huablog.org` | ¥1.56 | $1.56 / $8.16 | 1 | 国模 | kimi-k3.1-pro |
+| 42 | `pro.auroai.icu` | ¥1.56 | $1.56 / $8.16 | 1 | 012 | kimi-k3.1-pro |
+| 43 | `cn.gptapi.asia` | ¥1.6 | $1.6 / $8 | 1 | default | kimi-k3.1-pro |
+| 44 | `yutoapi.com` | ¥1.6 | $1.6 / $8 | 1 | default | kimi-k3.1-pro |
+| 45 | `api.strong-api.top` | ¥1.69 | $1.69 / $8.84 | 1 | 国产模型【GLM、MiniMax、Kimi】 | kimi-k3.1-pro |
+| 46 | `laysoai.com` | ¥1.7 | $1.7 / $8.5 | 1 | kimi-1 | kimi-k3.1-pro |
+| 47 | `tokenwenwen.com` | ¥1.8 | $1.8 / $9 | 1 | Kimi | kimi-k3.1-pro |
+| 48 | `infistar.ai` | ¥1.945 | $1.94469 / $10.1722 | 1 | supply-1b019e47bfc4fd58367db24b | kimi-k3.1-pro |
+| 49 | `api.fengying.xin` | ¥1.95 | $0.290667 / $1.52041 | 6.7087 | 国产精选 | kimi-k3.1-pro |
+| 50 | `1.cnmz.de` | ¥1.95 | $1.95 / $10.2 | 1 | 国模精品极致速度分组 | kimi-k3.1-pro |
 
-> 另有 302 站未列出。
+> 另有 304 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 93 站未列出。
 
-> 345 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 346 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

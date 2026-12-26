@@ -1,6 +1,6 @@
 # viduq4-preview
 
-> 72 站提供 · 正常价 62 站 · 名义中位价 **$0.01048**/次 · 实付中位价 **¥0.07009**/次（62 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 63 站 · 名义中位价 **$0.01056**/次 · 实付中位价 **¥0.07064**/次（63 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -46,21 +46,21 @@
 | 34 | `sheepaiplus.top` | ¥0.0749 | $0.0112 | 6.68752 | Vidu-2 | viduq4-preview |
 | 35 | `xiguapi.icu` | ¥0.0749 | $0.0112 | 6.68752 | Vidu-2 | viduq4-preview |
 | 36 | `fluxapi.top` | ¥0.07492 | $0.0112 | 6.68934 | Vidu-2 | viduq4-preview |
-| 37 | `api.88api.chat` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
-| 38 | `lanbuff.app` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
-| 39 | `new.aigc2d.com` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
-| 40 | `open.clai.click` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
-| 41 | `oyy-ai.xyz` | ¥0.08027 | $0.012 | 6.68934 | Vidu-2 | viduq4-preview |
-| 42 | `api.videocaptioner.cn` | ¥0.0856 | $0.0128 | 6.68752 | Vidu-2 | viduq4-preview |
-| 43 | `wodapis.com` | ¥0.08828 | $0.0132 | 6.68752 | Vidu-2 | viduq4-preview |
-| 44 | `api.nixapi.com` | ¥0.09042 | $0.01352 | 6.68752 | Vidu-2 | viduq4-preview |
-| 45 | `api.levogat.com` | ¥0.1069 | $0.016 | 6.68274 | Vidu-2 | viduq4-preview |
-| 46 | `apiniuma.com` | ¥0.1069 | $0.016 | 6.68274 | Vidu-2 | viduq4-preview |
-| 47 | `aiwuje.com` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
-| 48 | `api.cursorai.art` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
-| 49 | `api.echoflowai.cc` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
-| 50 | `api.n1n.ai` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
+| 37 | `aihuber.xyz` | ¥0.07655 | $0.01144 | 6.69152 | Vidu-2 | viduq4-preview |
+| 38 | `api.88api.chat` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
+| 39 | `lanbuff.app` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
+| 40 | `new.aigc2d.com` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
+| 41 | `open.clai.click` | ¥0.08025 | $0.012 | 6.68752 | Vidu-2 | viduq4-preview |
+| 42 | `oyy-ai.xyz` | ¥0.08027 | $0.012 | 6.68934 | Vidu-2 | viduq4-preview |
+| 43 | `api.videocaptioner.cn` | ¥0.0856 | $0.0128 | 6.68752 | Vidu-2 | viduq4-preview |
+| 44 | `wodapis.com` | ¥0.08828 | $0.0132 | 6.68752 | Vidu-2 | viduq4-preview |
+| 45 | `api.nixapi.com` | ¥0.09042 | $0.01352 | 6.68752 | Vidu-2 | viduq4-preview |
+| 46 | `api.levogat.com` | ¥0.1069 | $0.016 | 6.68274 | Vidu-2 | viduq4-preview |
+| 47 | `apiniuma.com` | ¥0.1069 | $0.016 | 6.68274 | Vidu-2 | viduq4-preview |
+| 48 | `aiwuje.com` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
+| 49 | `api.cursorai.art` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
+| 50 | `api.echoflowai.cc` | ¥0.107 | $0.016 | 6.68752 | Vidu-2 | viduq4-preview |
 
-> 另有 12 站未列出。
+> 另有 13 站未列出。
 
 > 10 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # glm-5.3-flashx-legal
 
-> 20 站提供 · 正常价 9 站 · 名义中位价 **$0.29918**/1M 输入 · 实付中位价 **¥0.37**/1M 输入（5 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 10 站 · 名义中位价 **$0.29959**/1M 输入 · 实付中位价 **¥0.53**/1M 输入（6 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,8 +13,9 @@
 | 1 | `www.gptapis.xyz` | ¥0.06 | $0.06 / $0.2 | 1 | glm官key | glm-5.3-flashx-legal |
 | 2 | `yzapi.dev` | ¥0.1 | $0.1 / $0.35 | 1 | Z003-GLM【满血组】【官Key】 | glm-5.3-flashx-legal |
 | 3 | `xiaoqie.xyz` | ¥0.37 | $0.37 / $1.25 | 1 | OpenRouter官方线路 (官转) | z-ai/glm-5.3-flashx-legal |
-| 4 | `ai.mowen.vip` | ¥2 | $0.29918 / $1.04713 | 6.68494 | default | glm-5.3-flashx-legal |
-| 5 | `api.tacklekey.com` | ¥4.155 | $0.569231 / $1.92308 | 7.3 | default | z-ai/glm-5.3-flashx-legal |
+| 4 | `sub2api.wishtoapp.com` | ¥0.69 | $0.69 / $2.415 | 1 | GLM【官Key】 | glm-5.3-flashx-legal |
+| 5 | `ai.mowen.vip` | ¥2 | $0.29918 / $1.04713 | 6.68494 | default | glm-5.3-flashx-legal |
+| 6 | `api.tacklekey.com` | ¥4.155 | $0.569231 / $1.92308 | 7.3 | default | z-ai/glm-5.3-flashx-legal |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

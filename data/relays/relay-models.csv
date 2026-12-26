@@ -12635,9 +12635,9 @@ ai.hebox.net,grok-latest,grok,token,0.06,0.18,,grok（推荐）,0.03,1,newapi:/a
 ai.hebox.net,grok-4.20-0309-reasoning,grok-4.20,token,0.0000125,0.000025,,零元购,0.00001,0.625,newapi:/api/pricing,low,2026-11-19,,,,
 ai.hebox.net,grok-4.20-reasoning,grok-4.20,token,0.0375,0.075,,grok（推荐）,0.03,0.625,newapi:/api/pricing,low,2026-11-19,,,,
 ai.hebox.net,grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,0.0000125,0.000025,,零元购,0.00001,0.625,newapi:/api/pricing,low,2026-11-19,,,,
-ai.hebox.net,grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.0225,0.0225,,grok（推荐）,0.03,0.375,newapi:/api/pricing,low,2026-11-19,,,,
+ai.hebox.net,grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.0225,0.0225,,grok（推荐）,0.03,0.375,newapi:/api/pricing,,2026-11-19,,,,
 ai.hebox.net,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,0.0000125,0.000025,,零元购,0.00001,0.625,newapi:/api/pricing,low,2026-11-19,,,,
-ai.hebox.net,grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.0225,0.0225,,grok（推荐）,0.03,0.375,newapi:/api/pricing,low,2026-11-19,,,,
+ai.hebox.net,grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.0225,0.0225,,grok（推荐）,0.03,0.375,newapi:/api/pricing,,2026-11-19,,,,
 ai.hebox.net,grok-4.20-non-reasoning,grok-4.20-non,token,0.0375,0.075,,grok（推荐）,0.03,0.625,newapi:/api/pricing,,2026-11-19,,,,
 ai.hebox.net,grok-4.3,grok-4.3,token,0.0000125,0.000025,,零元购,0.00001,0.625,newapi:/api/pricing,low,2026-11-19,,,,
 ai.hebox.net,grok-4.3-latest,grok-4.3,token,0.0225,0.0225,,grok（推荐）,0.03,0.375,newapi:/api/pricing,low,2026-11-19,,,,
@@ -15334,7 +15334,7 @@ ai.mowen.vip,DeepSeek-R1-Distill-Qwen-32B,deepseek-r1-distill-qwen-32b,token,0.1
 ai.mowen.vip,DeepSeek-R1-Distill-Qwen-7B,deepseek-r1-distill-qwen-7b,token,0.036,0.072,,default,0.5,0.036,newapi:/api/pricing,,2026-11-14,,,,
 ai.mowen.vip,DeepSeek-V3,deepseek-v3,token,0.1435,0.5735,,default,0.5,0.1435,newapi:/api/pricing,,2026-11-14,,,,
 ai.mowen.vip,DeepSeek-V3-0324,deepseek-v3,token,0.1,0.385,,default,0.5,0.1,newapi:/api/pricing,,2026-11-14,,,,
-ai.mowen.vip,DeepSeek-V3.1,deepseek-v3.1,token,0.095,0.355,,default,0.5,0.095,newapi:/api/pricing,low,2026-11-14,,,,
+ai.mowen.vip,DeepSeek-V3.1,deepseek-v3.1,token,0.095,0.355,,default,0.5,0.095,newapi:/api/pricing,,2026-11-14,,,,
 ai.mowen.vip,DeepSeek-V3.1-Terminus,deepseek-v3.1-terminus,token,0.135,0.5,,default,0.5,0.135,newapi:/api/pricing,,2026-11-14,,,,
 ai.mowen.vip,DeepSeek-V3.2,deepseek-v3.2,token,0.09,0.175,,default,0.5,0.09,newapi:/api/pricing,,2026-11-14,,,,
 ai.mowen.vip,deepseek-v3.2-251201,deepseek-v3.2,token,0.09,0.175,,default,0.5,0.09,newapi:/api/pricing,,2026-11-14,,,,
@@ -20432,7 +20432,7 @@ ai.ufoai.online,qwen3.7-plus,qwen3.7-plus,token,3.6,14.4,,国产模型[阿里直
 ai.ugf.cc,deepseek-v4-pro,deepseek-v4-pro,token,0.09,0.27,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo,2026-11-19,,特价,,
 ai.ugf.cc,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.02,0.08,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo,2026-11-19,,特价,,
 ai.ugf.cc,glm-5.3,glm-5.3,token,0.08,0.28,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo+low,2026-11-19,,特价,,
-ai.ugf.cc,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo+low,2026-11-19,,特价,,
+ai.ugf.cc,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo,2026-11-19,,特价,,
 ai.ugf.cc,kimi-k3,kimi-k3,token,0.2,1,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo,2026-11-19,,特价,,
 ai.ugf.cc,kimi-k3.1-pro,kimi-k3.1-pro,token,0.13,0.68,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo,2026-11-19,,特价,,
 ai.ugf.cc,qwen3.8-max,qwen3.8-max,token,0.12,0.36,,Deepseek渠道福利,0.01,,sub2api:/api/v1/model-plaza,promo+low,2026-11-19,,特价,,
@@ -26025,6 +26025,289 @@ aigw.store,grok-4.7-build-fast,grok-4.7-build-fast,token,0.6,1.8,,Grok Ultra,0.1
 aigw.store,grok-build-0.1,grok-build-0.1,token,0.15,0.3,,Grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 aigw.store,kimi-k3,kimi-k3,token,3,15,,Kimi,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 aigw.store,kimi-k3.1-pro,kimi-k3.1-pro,token,1.95,10.2,,Kimi,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
+aihuber.xyz,aigc-video-hailuo,aigc-video-hailuo,call,,,0.01287,Aigc-Video-1,1.287,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,claude-fable-5,claude-fable-5,token,2.52352,12.6176,,Claude-Code-1,0.252352,5,newapi:/api/pricing,,2026-12-26,0.252352,,2,4.20592
+aihuber.xyz,claude-fable-5-1,claude-fable-5-1,token,2.52352,12.6176,,Claude-Code-1,0.252352,5,newapi:/api/pricing,,2026-12-26,0.063088,,2,4.20592
+aihuber.xyz,claude-fable-5-2,claude-fable-5-2,token,2.01882,10.0941,,Claude-Code-1,0.252352,4,newapi:/api/pricing,,2026-12-26,0.0504704,,2,3.36473
+aihuber.xyz,claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.126183,0.630916,,Kiro-Claude-1,0.126183,0.5,newapi:/api/pricing,,2026-12-26,0.0126183,逆向,4,1.573
+aihuber.xyz,claude-haiku-5-5,claude-haiku-5-5,token,0.0252352,0.126176,,Claude-Code-1,0.252352,0.05,newapi:/api/pricing,,2026-12-26,0.00252352,,5,0.1573
+aihuber.xyz,claude-opus-4-5-20251101,claude-opus-4-5,token,6.30887,31.5444,,AWS-Claude-2,1.26177,2.5,newapi:/api/pricing,,2026-12-26,0.630887,AWS,1,
+aihuber.xyz,claude-opus-4-6,claude-opus-4-6,token,0.630916,3.15458,,Kiro-Claude-1,0.126183,2.5,newapi:/api/pricing,,2026-12-26,0.0630916,逆向,6,7.865
+aihuber.xyz,claude-opus-4-7,claude-opus-4-7,token,0.630916,3.15458,,Kiro-Claude-1,0.126183,2.5,newapi:/api/pricing,,2026-12-26,0.0630916,逆向,6,7.865
+aihuber.xyz,claude-opus-4-8,claude-opus-4-8,token,0.630916,3.15458,,Kiro-Claude-1,0.126183,2.5,newapi:/api/pricing,,2026-12-26,0.0630916,逆向,6,7.865
+aihuber.xyz,claude-opus-5,claude-opus-5,token,0.630916,3.15458,,Kiro-Claude-1,0.126183,2.5,newapi:/api/pricing,,2026-12-26,0.0630916,逆向,6,7.865
+aihuber.xyz,claude-opus-5-5,claude-opus-5-5,token,0.504733,2.52366,,Kiro-Claude-1,0.126183,2,newapi:/api/pricing,,2026-12-26,0.0252366,逆向,6,6.292
+aihuber.xyz,claude-opus-5-6,claude-opus-5-6,token,1.00941,5.04704,,Claude-Code-1,0.252352,2,newapi:/api/pricing,,2026-12-26,0.0504704,,2,1.68237
+aihuber.xyz,claude-sonnet-4-6,claude-sonnet-4-6,token,0.37855,1.89275,,Kiro-Claude-1,0.126183,1.5,newapi:/api/pricing,,2026-12-26,0.037855,逆向,3,1.26177
+aihuber.xyz,claude-sonnet-5,claude-sonnet-5,token,0.252366,1.26183,,Kiro-Claude-1,0.126183,1,newapi:/api/pricing,,2026-12-26,0.0252366,逆向,6,3.146
+aihuber.xyz,claude-sonnet-5-5,claude-sonnet-5-5,token,0.252366,1.26183,,Kiro-Claude-1,0.126183,1,newapi:/api/pricing,,2026-12-26,0.0126183,逆向,6,3.146
+aihuber.xyz,claude-sonnet-5-6,claude-sonnet-5-6,token,0.504704,2.52352,,Claude-Code-1,0.252352,1,newapi:/api/pricing,,2026-12-26,0.0252352,,2,0.841183
+aihuber.xyz,deepseek-v3-1,deepseek-v3.1,token,0.248734,0.746203,,Self-Deployed-1,0.429,0.2899,newapi:/api/pricing,,2026-12-26,,,2,0.414557
+aihuber.xyz,deepseek-v4-flash-0731,deepseek-v4-flash,token,0.3146,0.9438,,Self-Deployed-2,0.715,0.22,newapi:/api/pricing,,2026-12-26,0.0100099,,2,0.69212
+aihuber.xyz,deepseek-v4-pro,deepseek-v4-pro,token,0.56628,1.69884,,Self-Deployed-1,0.429,0.66,newapi:/api/pricing,,2026-12-26,0.0188741,,4,2.07636
+aihuber.xyz,deepseek-v4-pro-0813,deepseek-v4-pro,token,0.9438,2.8314,,Self-Deployed-2,0.715,0.66,newapi:/api/pricing,,2026-12-26,0.0314569,,2,2.07636
+aihuber.xyz,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.1287,0.5148,,Self-Deployed-1,0.429,0.15,newapi:/api/pricing,,2026-12-26,0.002574,,9,0.4719
+aihuber.xyz,deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.2145,0.858,,Self-Deployed-2,0.715,0.15,newapi:/api/pricing,,2026-12-26,0.00429,,8,0.4719
+aihuber.xyz,doubao-seed-1-6-250615,doubao-seed-1-6,token,0.1287,1.287,,Volcengine-2,1.0725,0.06,newapi:/api/pricing,,2026-12-26,,,2,0.18876
+aihuber.xyz,doubao-seed-1-8-251228,doubao-seed-1-8,token,0.1287,1.287,,Volcengine-2,1.0725,0.06,newapi:/api/pricing,,2026-12-26,,,2,0.18876
+aihuber.xyz,doubao-seed-2-0-code-preview-260215,doubao-seed-2-0-code-preview,token,0.5148,2.574,,Volcengine-2,1.0725,0.24,newapi:/api/pricing,,2026-12-26,0.10296,,2,0.75504
+aihuber.xyz,doubao-seed-2-0-lite-260215,doubao-seed-2-0-lite,token,0.096525,0.589875,,Volcengine-2,1.0725,0.045,newapi:/api/pricing,,2026-12-26,0.019305,,2,0.14157
+aihuber.xyz,doubao-seed-2-0-lite-260428,doubao-seed-2-0-lite,token,0.096525,0.589875,,Volcengine-2,1.0725,0.045,newapi:/api/pricing,,2026-12-26,0.019305,,2,0.14157
+aihuber.xyz,doubao-seed-2-0-pro-260215,doubao-seed-2-0-pro,token,0.5148,2.574,,Volcengine-2,1.0725,0.24,newapi:/api/pricing,,2026-12-26,0.10296,,2,0.75504
+aihuber.xyz,doubao-seed-2-1-pro-260628,doubao-seed-2-1-pro,token,0.96525,4.82625,,Volcengine-2,1.0725,0.45,newapi:/api/pricing,,2026-12-26,0.19305,,2,1.4157
+aihuber.xyz,doubao-seed-2-1-pro-260915,doubao-seed-2-1-pro,token,0.96525,4.82625,,Volcengine-2,1.0725,0.45,newapi:/api/pricing,,2026-12-26,0.19305,,2,1.4157
+aihuber.xyz,doubao-seed-2-1-turbo-260628,doubao-seed-2-1-turbo,token,0.482625,2.41313,,Volcengine-2,1.0725,0.225,newapi:/api/pricing,,2026-12-26,0.096525,,2,0.70785
+aihuber.xyz,doubao-seedance-2-0-260128,doubao-seedance-2-0,call,,,0.012155,Seedance-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,doubao-seedance-2-0-fast-260128,doubao-seedance-2-0-fast,call,,,0.009295,Seedance-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedance-2-0-mini-260615,doubao-seedance-2-0-mini,call,,,0.009295,Seedance-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedance-2-5-260628,doubao-seedance-2-5,call,,,0.012155,Seedance-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,doubao-seedance-2-5-flash-261115,doubao-seedance-2-5-flash,call,,,0.012155,Seedance-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,doubao-seedance-2-6-261215,doubao-seedance-2-6,call,,,0.012155,Seedance-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedance-2-6-flash-261215,doubao-seedance-2-6-flash,call,,,0.012155,Seedance-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedream-3-0-t2i-250415,doubao-seedream-3-0-t2i,call,,,0.010725,Volcengine-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,doubao-seedream-4-0-250828,doubao-seedream-4-0,call,,,0.02145,Volcengine-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,doubao-seedream-4-5-251128,doubao-seedream-4-5,call,,,0.0268125,Volcengine-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedream-5-0-260128,doubao-seedream-5-0,call,,,0.023595,Volcengine-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,doubao-seedream-5-0-pro-260628,doubao-seedream-5-0-pro,call,,,0.00155661,Volcengine-image-1,1.0582,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,doubao-seedream-5-5-261028,doubao-seedream-5-5,call,,,0.012155,Volcengine-image-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_flash_v2,eleven-flash-v2,token,34.32,34.32,,Eleven-1,0.858,20,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_flash_v2_5,eleven-flash-v2-5,token,34.32,34.32,,Eleven-1,0.858,20,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_multilingual_v2,eleven-multilingual-v2,token,68.64,68.64,,Eleven-1,0.858,40,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_v3,eleven-v3,token,68.64,68.64,,Eleven-1,0.858,40,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_v3_conversational,eleven-v3-conversational,token,34.32,34.32,,Eleven-1,0.858,20,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_v4,eleven-v4,token,68.64,68.64,,Eleven-1,0.858,40,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,eleven_v4_turbo,eleven-v4-turbo,token,34.32,34.32,,Eleven-1,0.858,20,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,gemini-2.5-flash-image,gemini-2.5-flash-image,call,,,0.06435,Aistudio-Gemini-1,0.429,0,newapi:/api/pricing,,2026-12-26,,,7,
+aihuber.xyz,gemini-3-flash-preview,gemini-3-flash-preview,token,0.102681,0.616087,,Discounted-Gemini-2,0.205362,0.25,newapi:/api/pricing,,2026-12-26,0.0102681,,5,0.683461
+aihuber.xyz,gemini-3-pro-image,gemini-3-pro-image,call,,,0.0346988,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,9,
+aihuber.xyz,gemini-3-pro-image-preview,gemini-3-pro-image-preview,call,,,0.0346988,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,9,
+aihuber.xyz,gemini-3-pro-preview,gemini-3-pro-preview,token,1.26177,7.57065,,Aistudio-Gemini-3,0.630887,1,newapi:/api/pricing,,2026-12-26,0.126177,,2,2.73385
+aihuber.xyz,gemini-3.1-flash-image,gemini-3.1-flash-image,call,,,0.017402,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,9,
+aihuber.xyz,gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview,call,,,0.017402,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,9,
+aihuber.xyz,gemini-3.1-flash-lite,gemini-3.1-flash-lite,token,0.0513406,0.308043,,Discounted-Gemini-2,0.205362,0.125,newapi:/api/pricing,,2026-12-26,0.00513406,,6,0.341731
+aihuber.xyz,gemini-3.1-flash-lite-image,gemini-3.1-flash-lite-image,call,,,0.0692996,Aistudio-Gemini-2,0.53625,0,newapi:/api/pricing,,2026-12-26,,,6,
+aihuber.xyz,gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite-preview,token,0.32175,1.9305,,Vertex-Gemini-3,1.287,0.125,newapi:/api/pricing,,2026-12-26,0.032175,GCP,2,0.341731
+aihuber.xyz,gemini-3.1-flash-tts-preview,gemini-3.1-flash-tts-preview,token,1.287,25.74,,Vertex-Gemini-3,1.287,0.5,newapi:/api/pricing,,2026-12-26,,GCP,2,1.36692
+aihuber.xyz,gemini-3.1-pro-preview,gemini-3.1-pro-preview,token,0.410725,2.46435,,Discounted-Gemini-2,0.205362,1,newapi:/api/pricing,,2026-12-26,0.0410725,,6,2.73385
+aihuber.xyz,gemini-3.5-flash,gemini-3.5-flash,token,0.804375,4.82625,,Vertex-Gemini-1,0.53625,0.75,newapi:/api/pricing,,2026-12-26,0.0804375,GCP,3,1.9305
+aihuber.xyz,gemini-3.5-flash-lite,gemini-3.5-flash-lite,token,0.0616087,0.513406,,Discounted-Gemini-2,0.205362,0.15,newapi:/api/pricing,,2026-12-26,0.00616087,,6,0.410077
+aihuber.xyz,gemini-3.7-flash,gemini-3.7-flash,token,0.402188,2.01094,,Vertex-Gemini-1,0.53625,0.375,newapi:/api/pricing,,2026-12-26,0.0402188,GCP,3,0.96525
+aihuber.xyz,gemini-3.8-flash,gemini-3.8-flash,token,0.154022,0.770109,,Discounted-Gemini-2,0.205362,0.375,newapi:/api/pricing,,2026-12-26,0.0154022,,7,1.02519
+aihuber.xyz,gemini-3.8-flash-tts,gemini-3.8-flash-tts,token,0.268125,4.82625,,Aistudio-Gemini-2,0.53625,0.25,newapi:/api/pricing,,2026-12-26,,,4,0.683461
+aihuber.xyz,gemini-4-carbon,gemini-4-carbon,token,0.821449,4.10725,,Discounted-Gemini-2,0.205362,2,newapi:/api/pricing,,2026-12-26,0.0410725,,3,5.46769
+aihuber.xyz,gemini-4-hydrogen,gemini-4-hydrogen,token,0.308043,1.54022,,Discounted-Gemini-2,0.205362,0.75,newapi:/api/pricing,,2026-12-26,0.0154022,,7,2.05038
+aihuber.xyz,gemini-4-neon,gemini-4-neon,token,0.616087,3.08043,,Discounted-Gemini-2,0.205362,1.5,newapi:/api/pricing,,2026-12-26,0.0308043,,5,4.10077
+aihuber.xyz,gemini-helium,gemini-helium,token,0.308043,1.54022,,Discounted-Gemini-2,0.205362,0.75,newapi:/api/pricing,,2026-12-26,0.0154022,,6,2.05038
+aihuber.xyz,gemini-nano-banana-2.1,gemini-nano-banana-2.1,call,,,0.0135883,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,8,
+aihuber.xyz,gemini-nano-banana-3,gemini-nano-banana-3,call,,,0.0135883,Discounted-Banana-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,7,
+aihuber.xyz,glm-5,glm-5,token,0.715,2.288,,Self-Deployed-2,0.715,0.5,newapi:/api/pricing,,2026-12-26,,,2,1.0725
+aihuber.xyz,glm-5.1,glm-5.1,token,1.5015,4.719,,Alibaba-2,1.0725,0.7,newapi:/api/pricing,,2026-12-26,0.27885,,3,2.2022
+aihuber.xyz,glm-5.2,glm-5.2,token,1.001,3.146,,Self-Deployed-2,0.715,0.7,newapi:/api/pricing,,2026-12-26,0.1859,,6,2.2022
+aihuber.xyz,glm-5.3,glm-5.3,token,0.6006,1.8876,,Self-Deployed-1,0.429,0.7,newapi:/api/pricing,,2026-12-26,0.11154,,5,2.2022
+aihuber.xyz,glm-5.3-flash,glm-5.3-flash,token,0.06435,0.2145,,Self-Deployed-1,0.429,0.075,newapi:/api/pricing,,2026-12-26,0.01287,,5,0.23595
+aihuber.xyz,glm-5.4,glm-5.4,token,1.5015,4.719,,Activity-Text-2,1.0725,0.7,newapi:/api/pricing,,2026-12-26,0.27885,,3,2.2022
+aihuber.xyz,gpt-4.1,gpt-4.1,token,0.6292,2.5168,,Azure-Gpt-3,0.3146,1,newapi:/api/pricing,,2026-12-26,0.3146,AZ,6,2.574
+aihuber.xyz,gpt-4.1-2025-04-14,gpt-4.1,token,1.2584,5.0336,,Azure-Gpt-4,0.6292,1,newapi:/api/pricing,,2026-12-26,0.3146,AZ,5,2.574
+aihuber.xyz,gpt-4.1-mini,gpt-4.1-mini,token,0.0572,0.2288,,Azure-Gpt-2,0.143,0.2,newapi:/api/pricing,,2026-12-26,,AZ,7,0.5148
+aihuber.xyz,gpt-4.1-mini-2025-04-14,gpt-4.1-mini,token,0.025168,0.100672,,Azure-Gpt-1,0.06292,0.2,newapi:/api/pricing,,2026-12-26,0.006292,AZ,8,0.5148
+aihuber.xyz,gpt-4.1-nano,gpt-4.1-nano,token,0.06292,0.25168,,Azure-Gpt-4,0.6292,0.05,newapi:/api/pricing,,2026-12-26,,AZ,3,0.1287
+aihuber.xyz,gpt-4.1-nano-2025-04-14,gpt-4.1-nano,token,0.06292,0.25168,,Azure-Gpt-4,0.6292,0.05,newapi:/api/pricing,,2026-12-26,0.01573,AZ,3,0.1287
+aihuber.xyz,gpt-4o,gpt-4o,token,0.1573,0.6292,,Azure-Gpt-1,0.06292,1.25,newapi:/api/pricing,,2026-12-26,0.07865,AZ,8,3.2175
+aihuber.xyz,gpt-4o-2024-05-13,gpt-4o,token,0.3146,0.9438,,Azure-Gpt-1,0.06292,2.5,newapi:/api/pricing,,2026-12-26,,AZ,6,6.435
+aihuber.xyz,gpt-4o-2024-08-06,gpt-4o,token,0.3575,1.43,,Azure-Gpt-2,0.143,1.25,newapi:/api/pricing,,2026-12-26,0.17875,AZ,7,3.2175
+aihuber.xyz,gpt-4o-2024-11-20,gpt-4o,token,0.3575,1.43,,Azure-Gpt-2,0.143,1.25,newapi:/api/pricing,,2026-12-26,0.17875,AZ,7,3.2175
+aihuber.xyz,gpt-4o-mini,gpt-4o-mini,token,0.04719,0.18876,,Azure-Gpt-3,0.3146,0.075,newapi:/api/pricing,,2026-12-26,0.023595,AZ,6,0.19305
+aihuber.xyz,gpt-4o-mini-2024-07-18,gpt-4o-mini,token,0.04719,0.18876,,Azure-Gpt-3,0.3146,0.075,newapi:/api/pricing,,2026-12-26,0.023595,AZ,6,0.19305
+aihuber.xyz,gpt-4o-mini-tts,gpt-4o-mini-tts,token,0.18876,3.7752,,Azure-Gpt-3,0.3146,0.3,newapi:/api/pricing,,2026-12-26,,AZ,3,0.5148
+aihuber.xyz,gpt-5.1,gpt-5.1,token,0.07865,0.6292,,Azure-Gpt-1,0.06292,0.625,newapi:/api/pricing,,2026-12-26,0.007865,AZ,8,1.60875
+aihuber.xyz,gpt-5.1-2025-11-13,gpt-5.1,token,0.07865,0.6292,,Azure-Gpt-1,0.06292,0.625,newapi:/api/pricing,,2026-12-26,0.007865,AZ,6,1.60875
+aihuber.xyz,gpt-5.2,gpt-5.2,token,0.55055,4.4044,,Azure-Gpt-3,0.3146,0.875,newapi:/api/pricing,,2026-12-26,0.055055,AZ,6,2.25225
+aihuber.xyz,gpt-5.4,gpt-5.4,token,0.7865,4.719,,Azure-Gpt-3,0.3146,1.25,newapi:/api/pricing,,2026-12-26,0.07865,AZ,6,3.2175
+aihuber.xyz,gpt-5.4-mini,gpt-5.4-mini,token,0.4719,2.8314,,Azure-Gpt-4,0.6292,0.375,newapi:/api/pricing,,2026-12-26,0.04719,AZ,5,0.96525
+aihuber.xyz,gpt-5.4-nano,gpt-5.4-nano,token,0.06292,0.39325,,Azure-Gpt-3,0.3146,0.1,newapi:/api/pricing,,2026-12-26,0.006292,AZ,6,0.2574
+aihuber.xyz,gpt-5.4-nano-2026-03-17,gpt-5.4-nano,token,0.168237,1.05148,,Openai-Gpt-1,0.841183,0.1,newapi:/api/pricing,,2026-12-26,0.0168237,,2,0.210296
+aihuber.xyz,gpt-5.4-pro,gpt-5.4-pro,token,18.876,113.256,,Azure-Gpt-4,0.6292,15,newapi:/api/pricing,,2026-12-26,,AZ,5,38.61
+aihuber.xyz,gpt-5.5,gpt-5.5,token,3.146,18.876,,Azure-Gpt-4,0.6292,2.5,newapi:/api/pricing,,2026-12-26,0.3146,AZ,5,6.435
+aihuber.xyz,gpt-5.6-luna,gpt-5.6-luna,token,0.12584,0.75504,,Azure-Gpt-4,0.6292,0.1,newapi:/api/pricing,,2026-12-26,0.012584,AZ,5,0.2574
+aihuber.xyz,gpt-5.6-sol,gpt-5.6-sol,token,1.573,9.438,,Azure-Gpt-3,0.3146,2.5,newapi:/api/pricing,,2026-12-26,0.1573,AZ,6,6.435
+aihuber.xyz,gpt-5.6-terra,gpt-5.6-terra,token,0.6292,3.7752,,Azure-Gpt-3,0.3146,1,newapi:/api/pricing,,2026-12-26,0.06292,AZ,6,2.574
+aihuber.xyz,gpt-6-astra,gpt-6-astra,token,0.525811,2.62906,,Codex-Gpt-1,0.0525811,5,newapi:/api/pricing,,2026-12-26,0.0525811,,9,12.87
+aihuber.xyz,gpt-6-luna,gpt-6-luna,token,0.06292,0.3146,,Azure-Gpt-4,0.6292,0.05,newapi:/api/pricing,,2026-12-26,0.006292,AZ,5,0.1287
+aihuber.xyz,gpt-6-sol,gpt-6-sol,token,0.105162,0.525811,,Codex-Gpt-1,0.0525811,1,newapi:/api/pricing,,2026-12-26,0.0105162,,9,2.574
+aihuber.xyz,gpt-6.1-sol,gpt-6.1-sol,token,0.105162,0.525811,,Codex-Gpt-1,0.0525811,1,newapi:/api/pricing,,2026-12-26,0.00525811,,9,2.574
+aihuber.xyz,gpt-6.1-terra,gpt-6.1-terra,token,0.0525811,0.262906,,Codex-Gpt-1,0.0525811,0.5,newapi:/api/pricing,,2026-12-26,0.00262905,,7,1.287
+aihuber.xyz,gpt-6.2-astra,gpt-6.2-astra,token,0.420649,2.10324,,Codex-Gpt-1,0.0525811,4,newapi:/api/pricing,,2026-12-26,0.0210324,,9,10.296
+aihuber.xyz,gpt-6.2-sol,gpt-6.2-sol,token,0.105162,0.525811,,Codex-Gpt-1,0.0525811,1,newapi:/api/pricing,,2026-12-26,0.00525811,,9,2.574
+aihuber.xyz,gpt-6.3-astra,gpt-6.3-astra,token,0.420649,2.10324,,Codex-Gpt-1,0.0525811,4,newapi:/api/pricing,,2026-12-26,0.0210324,,9,10.296
+aihuber.xyz,gpt-chat-latest,gpt-chat,token,3.146,18.876,,Azure-Gpt-4,0.6292,2.5,newapi:/api/pricing,,2026-12-26,,AZ,3,6.435
+aihuber.xyz,gpt-image-2,gpt-image-2,token,0.420635,2.52381,,Codex-Gpt-2,0.0841269,2.5,newapi:/api/pricing,,2026-12-26,0.168254,,7,6.435
+aihuber.xyz,gpt-image-2-c,gpt-image-2-c,call,,,0.0126177,Gpt-Image-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,gpt-image-2.5-flare,gpt-image-2.5-flare,token,0.420635,2.52381,,Codex-Gpt-2,0.0841269,2.5,newapi:/api/pricing,,2026-12-26,0.168254,,7,6.435
+aihuber.xyz,gpt-image-2.5-flare-c,gpt-image-2.5-flare-c,call,,,0.0168237,Gpt-Image-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,token,0.420635,2.52381,,Codex-Gpt-2,0.0841269,2.5,newapi:/api/pricing,,2026-12-26,0.168254,,7,6.435
+aihuber.xyz,gpt-image-2.5-sunburst-c,gpt-image-2.5-sunburst-c,call,,,0.0168237,Gpt-Image-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,gpt-image-2.6-flare,gpt-image-2.6-flare,token,0.420635,2.52381,,Codex-Gpt-2,0.0841269,2.5,newapi:/api/pricing,,2026-12-26,0.168254,,4,5.2574
+aihuber.xyz,gpt-image-2.6-flare-c,gpt-image-2.6-flare-c,call,,,0.0168237,Gpt-Image-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,token,0.420635,2.52381,,Codex-Gpt-2,0.0841269,2.5,newapi:/api/pricing,,2026-12-26,0.168254,,4,5.2574
+aihuber.xyz,gpt-image-2.6-sunburst-c,gpt-image-2.6-sunburst-c,call,,,0.0168237,Gpt-Image-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,grok-1.5-video,grok-1.5-video,call,,,0.34699,Cli-Grok-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,逆向,1,
+aihuber.xyz,grok-4,grok-4,token,0.315444,1.57722,,Cli-Grok-1,0.105148,1.5,newapi:/api/pricing,,2026-12-26,,逆向,2,0.441656
+aihuber.xyz,grok-4.3,grok-4.3,token,0.131435,0.26287,,Azure-Grok-1,0.105148,0.625,newapi:/api/pricing,,2026-12-26,0.0210296,AZ,3,0.184023
+aihuber.xyz,grok-4.5,grok-4.5,token,0.210296,0.630887,,Cli-Grok-1,0.105148,1,newapi:/api/pricing,,2026-12-26,0.0315444,逆向,3,1.26177
+aihuber.xyz,grok-4.6,grok-4.6,token,0.210296,0.630887,,Cli-Grok-1,0.105148,1,newapi:/api/pricing,,2026-12-26,0.052574,逆向,2,0.294437
+aihuber.xyz,grok-4.7,grok-4.7,token,0.210296,0.630887,,Cli-Grok-1,0.105148,1,newapi:/api/pricing,,2026-12-26,0.052574,逆向,2,0.294437
+aihuber.xyz,grok-imagine-image,grok-imagine-image,call,,,0.0126177,Xai-Grok-1,0.630887,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,happyhorse-1.0-i2v,happyhorse-1.0-i2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.0-r2v,happyhorse-1.0-r2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.0-t2v,happyhorse-1.0-t2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.0-video-edit,happyhorse-1.0-video-edit,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.1-i2v,happyhorse-1.1-i2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.1-r2v,happyhorse-1.1-r2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happyhorse-1.1-t2v,happyhorse-1.1-t2v,call,,,0.00136692,Alibaba-video-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happywan,happywan,call,,,0.012584,Alibaba-video-2,1.2584,5,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,happywan-prime,happywan-prime,call,,,0.012584,Alibaba-video-2,1.2584,6.8,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,hy4,hy4,token,0.357786,1.07293,,Self-Deployed-1,0.429,0.417,newapi:/api/pricing,,2026-12-26,0.018018,,5,1.13299
+aihuber.xyz,hy4-flash,hy4-flash,token,0.06006,0.241098,,Activity-Text-1,0.858,0.035,newapi:/api/pricing,,2026-12-26,0.002574,,3,0.095095
+aihuber.xyz,hy4-preview,hy4-preview,token,0.357786,1.07293,,Self-Deployed-1,0.429,0.417,newapi:/api/pricing,,2026-12-26,0.0178893,,3,1.13299
+aihuber.xyz,jev-1.13.0,jev-1.13.0,token,0.036036,0,,jev-1,0.858,0.021,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,jev-1.14.0,jev-1.14.0,token,0.036036,0,,jev-1,0.858,0.021,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,jev-1.16.0,jev-1.16.0,token,0.018018,0,,jev-1,0.858,0.0105,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kimi-k2.5,kimi-k2.5,token,0.429,2.25225,,Self-Deployed-2,0.715,0.3,newapi:/api/pricing,,2026-12-26,,,5,0.9438
+aihuber.xyz,kimi-k2.6,kimi-k2.6,token,0.67925,2.86,,Self-Deployed-2,0.715,0.475,newapi:/api/pricing,,2026-12-26,0.1144,,2,1.01888
+aihuber.xyz,kimi-k2.7-code,kimi-k2.7-code,token,0.67925,2.86,,Self-Deployed-2,0.715,0.475,newapi:/api/pricing,,2026-12-26,0.13585,,2,1.01888
+aihuber.xyz,kimi-k3,kimi-k3,token,1.287,6.435,,Self-Deployed-1,0.429,1.5,newapi:/api/pricing,,2026-12-26,0.1287,,5,4.719
+aihuber.xyz,kimi-k3.1-pro,kimi-k3.1-pro,token,0.858,4.29,,Self-Deployed-1,0.429,1,newapi:/api/pricing,,2026-12-26,0.0858,,6,3.146
+aihuber.xyz,kimi-k3.2-flash,kimi-k3.2-flash,token,0.1287,0.5148,,Self-Deployed-1,0.429,0.15,newapi:/api/pricing,,2026-12-26,0.002574,,5,0.4719
+aihuber.xyz,kling-3.0-turbo,kling-3.0-turbo,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-advanced-custom-elements,kling-advanced-custom-elements,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-advanced-lip-sync,kling-advanced-lip-sync,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-audio,kling-audio,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-avatar-image2video,kling-avatar-image2video,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-custom-elements,kling-custom-elements,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-custom-voices,kling-custom-voices,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-effects,kling-effects,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-image,kling-image,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,low,2026-12-26,,,2,
+aihuber.xyz,kling-image-recognize,kling-image-recognize,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-image-v4,kling-image-v4,call,,,0.0012155,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-motion-control,kling-motion-control,call,,,0.001788,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-multi-elements,kling-multi-elements,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,kling-omni-video,kling-omni-video,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,kling-video,kling-video,call,,,0.00178751,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,kling-video-v4,kling-video-v4,call,,,0.0017017,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,kling-video-v4-flash,kling-video-v4-flash,call,,,0.012155,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,kling-video-v4.5-preview,kling-video-v4.5-preview,call,,,0.012155,Kling-2,1.2155,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,llama-2-70b,llama-2-70b,token,1.43,1.43,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,,,2,2.145
+aihuber.xyz,llama-2-7b,llama-2-7b,token,1.43,1.43,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,,,2,2.145
+aihuber.xyz,llama-3-70b,llama-3-70b,token,2.86,5.72,,Self-Deployed-2,0.715,2,newapi:/api/pricing,,2026-12-26,,,2,4.29
+aihuber.xyz,llama-3-8b,llama-3-8b,token,1.43,1.43,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,,,2,2.145
+aihuber.xyz,llama-3.1-405b,llama-3.1-405b,token,4.29,8.58,,Self-Deployed-2,0.715,3,newapi:/api/pricing,,2026-12-26,,,2,6.435
+aihuber.xyz,llama-3.1-70b,llama-3.1-70b,token,2.86,5.72,,Self-Deployed-2,0.715,2,newapi:/api/pricing,,2026-12-26,,,2,4.29
+aihuber.xyz,llama-3.1-8b,llama-3.1-8b,token,1.43,1.43,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,,,2,2.145
+aihuber.xyz,llama-3.2-11b-vision-instruct,llama-3.2-11b-vision-instruct,token,1.43,1.43,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,,,2,2.145
+aihuber.xyz,llama-3.2-1b-instruct,llama-3.2-1b-instruct,token,0.3575,0.089375,,Self-Deployed-2,0.715,0.25,newapi:/api/pricing,,2026-12-26,,,2,0.53625
+aihuber.xyz,llama-3.2-3b-instruct,llama-3.2-3b-instruct,token,0.715,0.3575,,Self-Deployed-2,0.715,0.5,newapi:/api/pricing,,2026-12-26,,,2,1.0725
+aihuber.xyz,llama-3.2-90b-vision-instruct,llama-3.2-90b-vision-instruct,token,4.29,12.87,,Self-Deployed-2,0.715,3,newapi:/api/pricing,,2026-12-26,,,2,6.435
+aihuber.xyz,magi-2,magi-2,call,,,0.10868,Magi-video-1,1.3585,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mimo-v2.6-flash,mimo-v2.6-flash,token,0.1001,0.2002,,Self-Deployed-2,0.715,0.07,newapi:/api/pricing,,2026-12-26,0.002002,,3,0.15015
+aihuber.xyz,mimo-v2.6-pro,mimo-v2.6-pro,token,0.466538,0.933075,,Activity-Text-2,1.0725,0.2175,newapi:/api/pricing,,2026-12-26,0.00387226,,2,0.466538
+aihuber.xyz,MiniMax-H3,minimax-h3,call,,,0.010725,Hailuo-2,1.0725,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,minimax-h3-z,minimax-h3-z,call,,,0.00429,Self-Deployed-1,0.429,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,MiniMax-M2.5,minimax-m2.5,token,0.2145,0.858,,Self-Deployed-2,0.715,0.15,newapi:/api/pricing,,2026-12-26,,,2,0.32175
+aihuber.xyz,MiniMax-M2.7,minimax-m2.7,token,0.4719,1.8876,,Hailuo-3,1.573,0.15,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,MiniMax-M3,minimax-m3,token,0.2145,0.858,,Self-Deployed-2,0.715,0.15,newapi:/api/pricing,,2026-12-26,0.0429,,2,0.32175
+aihuber.xyz,MiniMax-M3.1-Flash,minimax-m3.1-flash,token,0.06435,0.2574,,Self-Deployed-1,0.429,0.075,newapi:/api/pricing,,2026-12-26,0.006435,,3,0.160875
+aihuber.xyz,MiniMax-M4,minimax-m4,token,0.3432,1.3299,,Self-Deployed-1,0.429,0.4,newapi:/api/pricing,,2026-12-26,0.02145,,3,0.9152
+aihuber.xyz,MiniMax-Voice-Design,minimax-voice-design,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_blend,mj-blend,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_custom_zoom,mj-custom-zoom,call,,,0,MJ-3,0.3575,0,newapi:/api/pricing,zero,2026-12-26,,,1,
+aihuber.xyz,mj_high_variation,mj-high-variation,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_imagine,mj-imagine,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_inpaint,mj-inpaint,call,,,0,MJ-3,0.3575,0,newapi:/api/pricing,zero,2026-12-26,,,1,
+aihuber.xyz,mj_low_variation,mj-low-variation,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_modal,mj-modal,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_pan,mj-pan,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_reroll,mj-reroll,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_upload,mj-upload,call,,,0.0010725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_upscale,mj-upscale,call,,,0.053625,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_variation,mj-variation,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,mj_zoom,mj-zoom,call,,,0.10725,MJ-3,0.3575,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,muse-image,muse-image,call,,,0.00630916,Special-Muse-1,0.630916,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,muse-video,muse-video,call,,,0.0420563,Special-Muse-Video-1,0.841126,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,muse-video-2.0,muse-video-2.0,call,,,0.0420563,Special-Muse-Video-1,0.841126,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,o1,o1,token,2.145,8.58,,Azure-Gpt-2,0.143,7.5,newapi:/api/pricing,,2026-12-26,1.0725,AZ,4,12.87
+aihuber.xyz,o1-2024-12-17,o1,token,2.145,8.58,,Azure-Gpt-2,0.143,7.5,newapi:/api/pricing,,2026-12-26,1.0725,AZ,4,12.87
+aihuber.xyz,o3,o3,token,0.286,1.144,,Azure-Gpt-2,0.143,1,newapi:/api/pricing,,2026-12-26,0.0715,AZ,4,1.716
+aihuber.xyz,o3-2025-04-16,o3,token,0.286,1.144,,Azure-Gpt-2,0.143,1,newapi:/api/pricing,,2026-12-26,0.0715,AZ,4,1.716
+aihuber.xyz,o3-mini,o3-mini,token,0.1573,0.6292,,Azure-Gpt-2,0.143,0.55,newapi:/api/pricing,,2026-12-26,0.07865,AZ,4,0.9438
+aihuber.xyz,o3-mini-2025-01-31,o3-mini,token,0.1573,0.6292,,Azure-Gpt-2,0.143,0.55,newapi:/api/pricing,,2026-12-26,0.07865,AZ,4,0.9438
+aihuber.xyz,o4-mini,o4-mini,token,0.34606,1.38424,,Azure-Gpt-3,0.3146,0.55,newapi:/api/pricing,,2026-12-26,0.086515,AZ,3,0.9438
+aihuber.xyz,omni-1.2-flash,omni-1.2-flash,call,,,0.0002574,Omni-Video-1,0.2574,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,pixverse-image-template,pixverse-image-template,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-lipsync,pixverse-lipsync,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-mask-selection,pixverse-mask-selection,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-mimic,pixverse-mimic,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-modify,pixverse-modify,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-multi-transition,pixverse-multi-transition,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-restyle,pixverse-restyle,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-sound-effect,pixverse-sound-effect,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-swap,pixverse-swap,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-video,pixverse-video,call,,,0.00147247,Pix-CN-1,1.001,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,pixverse-video-v7,pixverse-video-v7,call,,,0.0013585,Pix-GL-2,1.3585,36,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-flash,qwen-flash,token,0.03575,0.286,,Alibaba-1,0.715,0.025,newapi:/api/pricing,,2026-12-26,,,4,0.07865
+aihuber.xyz,qwen-image-2.0-2026-03-03,qwen-image-2.0,call,,,0.0273385,Alibaba-image-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-image-3.0,qwen-image-3.0,call,,,0.001144,Alibaba-image-2,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.001144,Alibaba-image-2,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-image-max,qwen-image-max,call,,,0.0697125,Alibaba-image-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-image-max-2025-12-30,qwen-image-max,call,,,0.0697125,Alibaba-image-1,0.9295,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen-max,qwen-max,token,1.144,4.576,,Alibaba-1,0.715,0.8,newapi:/api/pricing,,2026-12-26,0.2288,,4,2.5168
+aihuber.xyz,qwen-plus,qwen-plus,token,0.286,0.858,,Alibaba-1,0.715,0.2,newapi:/api/pricing,,2026-12-26,,,5,0.6292
+aihuber.xyz,qwen-plus-2025-12-01,qwen-plus,token,0.286,0.858,,Alibaba-1,0.715,0.2,newapi:/api/pricing,,2026-12-26,,,4,0.6292
+aihuber.xyz,qwen-plus-character,qwen-plus-character,token,0.3575,1.001,,Alibaba-1,0.715,0.25,newapi:/api/pricing,,2026-12-26,,,4,0.7865
+aihuber.xyz,qwen3-rerank,qwen3-rerank,token,0.0715,0,,Alibaba-1,0.715,0.05,newapi:/api/pricing,,2026-12-26,,,4,0.1573
+aihuber.xyz,qwen3-vl-plus,qwen3-vl-plus,token,0.143,1.144,,Alibaba-1,0.715,0.1,newapi:/api/pricing,,2026-12-26,,,5,0.3146
+aihuber.xyz,qwen3.5-122b-a10b,qwen3.5-122b-a10b,token,0.429,3.432,,Alibaba-2,1.0725,0.2,newapi:/api/pricing,,2026-12-26,,,2,0.6292
+aihuber.xyz,qwen3.5-27b,qwen3.5-27b,token,0.32175,2.574,,Alibaba-2,1.0725,0.15,newapi:/api/pricing,,2026-12-26,,,2,0.4719
+aihuber.xyz,qwen3.5-35b-a3b,qwen3.5-35b-a3b,token,0.268125,2.145,,Alibaba-2,1.0725,0.125,newapi:/api/pricing,,2026-12-26,,,2,0.39325
+aihuber.xyz,qwen3.5-397b-a17b,qwen3.5-397b-a17b,token,0.6435,3.861,,Alibaba-2,1.0725,0.3,newapi:/api/pricing,,2026-12-26,,,2,0.9438
+aihuber.xyz,qwen3.5-plus,qwen3.5-plus,token,0.429,2.574,,Alibaba-2,1.0725,0.2,newapi:/api/pricing,,2026-12-26,,,2,0.6292
+aihuber.xyz,qwen3.5-plus-2026-02-15,qwen3.5-plus,token,0.429,2.574,,Alibaba-2,1.0725,0.2,newapi:/api/pricing,,2026-12-26,,,2,0.6292
+aihuber.xyz,qwen3.6-27b,qwen3.6-27b,token,0.6435,3.861,,Alibaba-2,1.0725,0.3,newapi:/api/pricing,,2026-12-26,,,2,0.9438
+aihuber.xyz,qwen3.6-35b-a3b,qwen3.6-35b-a3b,token,0.402188,2.41313,,Alibaba-2,1.0725,0.1875,newapi:/api/pricing,,2026-12-26,,,2,0.589875
+aihuber.xyz,qwen3.6-plus,qwen3.6-plus,token,0.53625,3.2175,,Alibaba-2,1.0725,0.25,newapi:/api/pricing,,2026-12-26,,,2,0.7865
+aihuber.xyz,qwen3.6-plus-2026-04-02,qwen3.6-plus,token,0.53625,3.2175,,Alibaba-2,1.0725,0.25,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen3.7-max,qwen3.7-max,token,1.7875,5.3625,,Self-Deployed-2,0.715,1.25,newapi:/api/pricing,,2026-12-26,0.3575,,4,3.9325
+aihuber.xyz,qwen3.7-plus,qwen3.7-plus,token,0.429,1.716,,Alibaba-2,1.0725,0.2,newapi:/api/pricing,,2026-12-26,0.0858,,2,0.6292
+aihuber.xyz,qwen3.8-27b,qwen3.8-27b,token,0.53625,3.2175,,Self-Deployed-3,1.0725,0.25,newapi:/api/pricing,,2026-12-26,0.10725,,2,0.7865
+aihuber.xyz,qwen3.8-flash,qwen3.8-flash,token,0.10725,0.33605,,Self-Deployed-2,0.715,0.075,newapi:/api/pricing,,2026-12-26,0.0114436,,4,0.23595
+aihuber.xyz,qwen3.8-max,qwen3.8-max,token,0.858,2.574,,Self-Deployed-1,0.429,1,newapi:/api/pricing,,2026-12-26,0.10725,,6,3.146
+aihuber.xyz,qwen3.8-max-0902,qwen3.8-max,token,1.43,4.29,,Self-Deployed-2,0.715,1,newapi:/api/pricing,,2026-12-26,0.17875,,3,3.146
+aihuber.xyz,qwen3.8-omni-flash,qwen3.8-omni-flash,token,0.10725,0.33605,,Self-Deployed-2,0.715,0.075,newapi:/api/pricing,,2026-12-26,0.01144,,3,0.23595
+aihuber.xyz,qwen3.8-omni-flash-realtime,qwen3.8-omni-flash-realtime,call,,,0.36179,Alibaba-3,1.573,0.115,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,qwen4-max,qwen4-max,token,0.6435,1.9305,,Self-Deployed-1,0.429,0.75,newapi:/api/pricing,,2026-12-26,0.032175,,6,2.3595
+aihuber.xyz,qwq-32b,qwq-32b,token,1.43,4.29,,Alibaba-1,0.715,1,newapi:/api/pricing,,2026-12-26,,,4,3.146
+aihuber.xyz,scribe_v2,scribe-v2,call,,,0.0000476667,Eleven-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,scribe_v3,scribe-v3,call,,,0.0000476667,Eleven-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-02-hd,speech-02-hd,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-02-turbo,speech-02-turbo,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-2.6-hd,speech-2.6-hd,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-2.6-turbo,speech-2.6-turbo,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-2.8-hd,speech-2.8-hd,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,speech-2.8-turbo,speech-2.8-turbo,call,,,0.00168237,Hailuo-1,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,suno_music_open,suno-music-open,call,,,0.00280398,Suno-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,suno_uploads,suno-uploads,call,,,0.00105148,Suno-1,0.105148,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,text-embedding-3-large,text-embedding-3-large,token,0.0081796,0.0081796,,Azure-Gpt-1,0.06292,0.065,newapi:/api/pricing,,2026-12-26,,AZ,8,0.16731
+aihuber.xyz,text-embedding-3-small,text-embedding-3-small,token,0.0012584,0.0012584,,Azure-Gpt-1,0.06292,0.01,newapi:/api/pricing,,2026-12-26,,AZ,8,0.02574
+aihuber.xyz,text-embedding-ada-002,text-embedding-ada-002,token,0.0143,0.0143,,Azure-Gpt-2,0.143,0.05,newapi:/api/pricing,,2026-12-26,,AZ,7,0.1287
+aihuber.xyz,vidu-image-q2,vidu-image-q2,call,,,0.0018304,Vidu-2,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,viduq2,viduq2,call,,,0.00126177,Vidu-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,viduq2-pro,viduq2-pro,call,,,0.00126177,Vidu-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,viduq2-turbo,viduq2-turbo,call,,,0.00126177,Vidu-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,viduq3-pro,viduq3-pro,call,,,0.00126177,Vidu-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,viduq3-turbo,viduq3-turbo,call,,,0.00126177,Vidu-1,0.858,0,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,viduq4-preview,viduq4-preview,call,,,0.01144,Vidu-2,1.144,0,newapi:/api/pricing,,2026-12-26,,,1,
+aihuber.xyz,wan2.5-i2v-preview,wan2.5-i2v-preview,call,,,0.102497,Alibaba-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,3,
+aihuber.xyz,wan3.0-video,wan3.0-video,call,,,0.009295,Alibaba-video-1,0.9295,5,newapi:/api/pricing,,2026-12-26,,,2,
+aihuber.xyz,z-image-turbo,z-image-turbo,call,,,0.010725,Alibaba-1,0.715,0,newapi:/api/pricing,,2026-12-26,,,3,
 aihubmix.com,Gemini 3.8 Flash,gemini-3.8-flash,token,0.75,3.75,,,,,browser-render,,2026-09-25,,,,
 aihubmix.com,Gemini 3.8 Flash Lite Tts,gemini-3.8-flash-lite-tts,token,1.0,1.0,,,,,browser-render,,2026-09-25,,,,
 aihubmix.com,Gemini 3.8 Flash Tts,gemini-3.8-flash-tts,token,0.5,9.0,,,,,browser-render,,2026-09-25,,,,
@@ -32814,7 +33097,7 @@ api-x.vip,suno_chirp-v5.5,suno-chirp-v5.5,call,,,0.68,default,6.8,0,newapi:/api/
 api-x.vip,suno_lyrics,suno-lyrics,call,,,0.34,default,6.8,0,newapi:/api/pricing,,2026-11-19,,,,
 api-x.vip,suno_music,suno-music,call,,,10.2,default,6.8,0,newapi:/api/pricing,high,2026-11-19,,,,
 api-x.vip,suno_music_open,suno-music-open,call,,,0.68,default,6.8,0,newapi:/api/pricing,high,2026-11-19,,,,
-api-x.vip,suno_uploads,suno-uploads,call,,,0.136,default,6.8,0,newapi:/api/pricing,,2026-11-19,,,,
+api-x.vip,suno_uploads,suno-uploads,call,,,0.136,default,6.8,0,newapi:/api/pricing,high,2026-11-19,,,,
 api-x.vip,suno-v6,suno-v6,call,,,0.68,default,6.8,0,newapi:/api/pricing,,2026-11-19,,,,
 api-x.vip,text-embedding-3-large,text-embedding-3-large,token,0.442,0.442,,image2-vip,3.4,0.065,newapi:/api/pricing,,2026-11-19,,,,
 api-x.vip,text-embedding-3-small,text-embedding-3-small,token,0.068,0.068,,image2-vip,3.4,0.01,newapi:/api/pricing,,2026-11-19,,,,
@@ -52794,7 +53077,7 @@ api.dogrouter.ai,nano-banana-pro,nano-banana-pro,call,,,0.05,default,1,,newapi:/
 api.dogrouter.ai,qwen-audio-3.0-realtime-flash,qwen-audio-3.0-realtime-flash,token,0.45,4.5,,default,1,0.225,newapi:/api/pricing,,2026-11-19,,,,
 api.dogrouter.ai,qwen-audio-3.0-realtime-plus,qwen-audio-3.0-realtime-plus,token,0.8,6.4,,default,1,0.4,newapi:/api/pricing,,2026-11-19,,,,
 api.dogrouter.ai,qwen-image-3.0,qwen-image-3.0,call,,,0.03,default,1,,newapi:/api/pricing,,2026-11-19,,,,
-api.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,,2026-11-19,,,,
+api.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,high,2026-11-19,,,,
 api.dogrouter.ai,qwen3.7-max,qwen3.7-max,token,2.375,7.125,,default,1,1.1875,newapi:/api/pricing,,2026-11-19,,,,
 api.dogrouter.ai,qwen3.7-plus,qwen3.7-plus,token,0.32,1.28,,default,1,0.16,newapi:/api/pricing,,2026-11-19,,,,
 api.dogrouter.ai,qwen3.7-text-embedding,qwen3.7-text-embedding,token,0.07,0.07,,default,1,0.035,newapi:/api/pricing,,2026-11-19,,,,
@@ -62561,7 +62844,7 @@ api.ikhdev.xyz,deepseek-v4.1-flash-1017-uncensored,deepseek-v4.1-flash-1017-unce
 api.ikhdev.xyz,glm-5.2,glm-5.2,token,0.006,0.021,,default,1,0.003,newapi:/api/pricing,low,2026-11-14,,,,
 api.ikhdev.xyz,glm-5.3,glm-5.3,token,0.012,0.036,,default,1,0.006,newapi:/api/pricing,low,2026-11-14,,,,
 api.ikhdev.xyz,glm-5.3-abliterated,glm-5.3-abliterated,token,0.52,1.729,,paid,1,0.26,newapi:/api/pricing,,2026-11-14,,,,
-api.ikhdev.xyz,glm-5.3-flash,glm-5.3-flash,token,0.008,0.024,,default,1,0.004,newapi:/api/pricing,low,2026-11-14,,,,
+api.ikhdev.xyz,glm-5.3-flash,glm-5.3-flash,token,0.008,0.024,,default,1,0.004,newapi:/api/pricing,,2026-11-14,,,,
 api.ikhdev.xyz,glm-5.3-flash-abliterated,glm-5.3-flash-abliterated,token,0.156,0.65,,paid,1,0.078,newapi:/api/pricing,,2026-11-14,,,,
 api.ikhdev.xyz,glm-5.3-prime,glm-5.3-prime,token,0.018,0.054,,paid,1,0.009,newapi:/api/pricing,low,2026-11-14,,,,
 api.ikhdev.xyz,gpt-6-astra,gpt-6-astra,token,0.144,0.54,,default,1,0.072,newapi:/api/pricing,,2026-11-14,,,,
@@ -70368,7 +70651,7 @@ api.muzeai.top,glm-5-turbo,glm-5-turbo,token,0.72,2.4,,glm-official,0.6,0.6,newa
 api.muzeai.top,glm-5.1,glm-5.1,token,0.84,2.64,,glm-official,0.6,0.7,newapi:/api/pricing,,2026-11-19,,官转,,
 api.muzeai.top,glm-5.2,glm-5.2,token,4.8,16.8,,glm-official,0.6,4,newapi:/api/pricing,,2026-11-19,,官转,,
 api.muzeai.top,glm-5.3,glm-5.3,token,2,7,,3rd,0.25,4,newapi:/api/pricing,,2026-11-19,,,,
-api.muzeai.top,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,perk,0.01,0.4,newapi:/api/pricing,low,2026-11-19,,,,
+api.muzeai.top,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,perk,0.01,0.4,newapi:/api/pricing,,2026-11-19,,,,
 api.muzeai.top,glm-5.3-flashx,glm-5.3-flashx,token,1.2,4.2,,glm-official,0.6,1,newapi:/api/pricing,,2026-11-19,,官转,,
 api.muzeai.top,gpt-5.6-luna,gpt-5.6-luna,token,0.036,0.216,,codex_pro,0.18,0.1,newapi:/api/pricing,,2026-11-19,,,,
 api.muzeai.top,gpt-5.6-sol,gpt-5.6-sol,token,0.9,5.4,,codex_pro,0.18,2.5,newapi:/api/pricing,,2026-11-19,,,,
@@ -89138,7 +89421,7 @@ api.wapq.cn,labs-leanstral-1-5-1,labs-leanstral-1-5-1,token,0.5,0.5,,default,0.5
 api.wapq.cn,laguna-xs-2.1,laguna-xs-2.1,token,2.5,2.5,,default,0.5,2.5,newapi:/api/pricing,,2026-11-19,,,,
 api.wapq.cn,[暴富]ling-3.0-flash-fin,ling-3.0-flash-fin,token,5,5,,default,0.5,5,newapi:/api/pricing,high,2026-11-19,,,,
 api.wapq.cn,[暴富]ling-3.0-flash-sante,ling-3.0-flash-sante,token,5,5,,default,0.5,5,newapi:/api/pricing,,2026-11-19,,,,
-api.wapq.cn,[暴富]ling-3.1-flash,ling-3.1-flash,token,5,5,,default,0.5,5,newapi:/api/pricing,high,2026-11-19,,,,
+api.wapq.cn,[暴富]ling-3.1-flash,ling-3.1-flash,token,5,5,,default,0.5,5,newapi:/api/pricing,,2026-11-19,,,,
 api.wapq.cn,llama-3.1-70b-instruct,llama-3.1-70b-instruct,token,2.5,2.5,,default,0.5,2.5,newapi:/api/pricing,,2026-11-19,,,,
 api.wapq.cn,llama-3.1-8b-instruct,llama-3.1-8b-instruct,token,2.5,2.5,,国模,0.5,2.5,newapi:/api/pricing,high,2026-11-19,,,,
 api.wapq.cn,llama-3.1-nemoguard-8b-content-safety,llama-3.1-nemoguard-8b-content-safety,token,2.5,2.5,,default,0.5,2.5,newapi:/api/pricing,,2026-11-19,,,,
@@ -94746,7 +95029,7 @@ api.xkj666.top,doubao-seed-2-0-code-preview-260215,doubao-seed-2-0-code-preview,
 api.xkj666.top,doubao-seed-2-1-pro,doubao-seed-2-1-pro,token,2.7,13.5,,国模分组,0.45,3,newapi:/api/pricing,,2026-11-19,,,,
 api.xkj666.top,doubao-seed-2-1-turbo,doubao-seed-2-1-turbo,token,1.35,6.75,,国模分组,0.45,1.5,newapi:/api/pricing,,2026-11-19,,,,
 api.xkj666.top,gemini-3-pro-image,gemini-3-pro-image,call,,,0.0078,gemini 生图,0.06,0,newapi:/api/pricing,low,2026-11-19,,,,
-api.xkj666.top,gemini-3-pro-image-preview,gemini-3-pro-image-preview,call,,,0.0078,gemini 生图,0.06,0,newapi:/api/pricing,low,2026-11-19,,,,
+api.xkj666.top,gemini-3-pro-image-preview,gemini-3-pro-image-preview,call,,,0.0078,gemini 生图,0.06,0,newapi:/api/pricing,,2026-11-19,,,,
 api.xkj666.top,gemini-3.1-flash-image,gemini-3.1-flash-image,call,,,0.0072,gemini 生图,0.06,0,newapi:/api/pricing,,2026-11-19,,,,
 api.xkj666.top,gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview,call,,,0.0072,gemini 生图,0.06,0,newapi:/api/pricing,,2026-11-19,,,,
 api.xkj666.top,glm-4.5,glm-4.5,token,0.2345,0.861,,智谱模型,0.35,0.335,newapi:/api/pricing,,2026-11-19,,,,
@@ -96250,7 +96533,7 @@ api.ycapi.xyz,kimi-k3,kimi-k3,token,12.2449,61.2245,,CC Code专属特惠,0.3,20.
 api.ycapi.xyz,kimi-k3.1-pro,kimi-k3.1-pro,token,7.95918,41.6327,,CC Code专属特惠,0.3,13.2653,newapi:/api/pricing,promo,2026-11-19,,特价,,
 api.ycapi.xyz,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,15.9184,83.2653,,Kimi,0.4,19.898,newapi:/api/pricing,,2026-11-19,,,,
 api.ycapi.xyz,laguna-s-2.1,laguna-s-2.1,token,0.00204082,0.00408163,,限时免费,0.01,0.102041,newapi:/api/pricing,promo+low,2026-11-19,,特价,,
-api.ycapi.xyz,ling-3.1-flash,ling-3.1-flash,token,0.00612245,0.0183673,,限时免费,0.01,0.306122,newapi:/api/pricing,promo,2026-11-19,,特价,,
+api.ycapi.xyz,ling-3.1-flash,ling-3.1-flash,token,0.00612245,0.0183673,,限时免费,0.01,0.306122,newapi:/api/pricing,promo+low,2026-11-19,,特价,,
 api.ycapi.xyz,longcat-2.0,longcat-2.0,token,0.102041,0.408163,,限时免费,0.01,5.10204,newapi:/api/pricing,promo,2026-11-19,,特价,,
 api.ycapi.xyz,mimo-v2.5,mimo-v2.5,token,1.02041,2.04082,,MiMo,0.5,1.02041,newapi:/api/pricing,,2026-11-19,,,,
 api.ycapi.xyz,mimo-v2.5-pro,mimo-v2.5-pro,token,3.06122,6.12245,,MiMo,0.5,3.06122,newapi:/api/pricing,,2026-11-19,,,,
@@ -118584,7 +118867,7 @@ ccapi.ai,viduq1,viduq1,call,,,0.333333,vidu-A,0.92,0,newapi:/api/pricing,high,20
 ccapi.ai,viduq2,viduq2,call,,,0.25,vidu-A,0.92,0,newapi:/api/pricing,high,2026-11-19,,,,
 ccapi.ai,viduq2-pro,viduq2-pro,call,,,0.25,vidu-A,0.92,0,newapi:/api/pricing,,2026-11-19,,,,
 ccapi.ai,viduq2-pro-fast,viduq2-pro-fast,call,,,0.25,vidu-A,0.92,0,newapi:/api/pricing,,2026-11-19,,,,
-ccapi.ai,viduq2-turbo,viduq2-turbo,call,,,0.25,vidu-A,0.92,0,newapi:/api/pricing,,2026-11-19,,,,
+ccapi.ai,viduq2-turbo,viduq2-turbo,call,,,0.25,vidu-A,0.92,0,newapi:/api/pricing,high,2026-11-19,,,,
 ccapi.ai,viduq3-pro,viduq3-pro,call,,,0.666667,vidu-A,0.92,0,newapi:/api/pricing,high,2026-11-19,,,,
 ccapi.ai,viduq3-turbo,viduq3-turbo,call,,,0.333333,vidu-A,0.92,0,newapi:/api/pricing,high,2026-11-19,,,,
 ccapi.ai,z-image-turbo,z-image-turbo,call,,,0.0123188,qwen-A,0.85,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -124751,7 +125034,7 @@ cn.gptapi.asia,grok-4-1-fast-reasoning,grok-4.1-fast,token,1.4,3.5,,enterprise,7
 cn.gptapi.asia,grok-4-1-fast-non-reasoning,grok-4.1-fast-non,token,1.4,3.5,,enterprise,7,0.1,newapi:/api/pricing,,2026-11-19,,官转,,
 cn.gptapi.asia,grok-4.20-0309-reasoning,grok-4.20,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
 cn.gptapi.asia,grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
-cn.gptapi.asia,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
+cn.gptapi.asia,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,high,2026-11-19,,官转,,
 cn.gptapi.asia,grok-4.3,grok-4.3,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
 cn.gptapi.asia,grok-4.5,grok-4.5,token,1.6,4.8,,default,0.8,1,newapi:/api/pricing,,2026-11-19,,,,
 cn.gptapi.asia,grok-4.6,grok-4.6,token,3.2,9.6,,default,0.8,2,newapi:/api/pricing,,2026-11-19,,,,
@@ -125545,7 +125828,7 @@ cn.sandbox.dogrouter.ai,nano-banana,nano-banana,call,,,0.038,default,1,,newapi:/
 cn.sandbox.dogrouter.ai,nano-banana-2,nano-banana-2,call,,,0.03,default,1,,newapi:/api/pricing,,2026-11-19,,,,
 cn.sandbox.dogrouter.ai,nano-banana-pro,nano-banana-pro,call,,,0.05,default,1,,newapi:/api/pricing,,2026-11-19,,,,
 cn.sandbox.dogrouter.ai,qwen-image-3.0,qwen-image-3.0,call,,,0.03,default,1,,newapi:/api/pricing,,2026-11-19,,,,
-cn.sandbox.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,,2026-11-19,,,,
+cn.sandbox.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,high,2026-11-19,,,,
 cn.sandbox.dogrouter.ai,qwen3.6-flash,qwen3.6-flash,token,0.01,0.01,,default,1,0.005,newapi:/api/pricing,low,2026-11-19,,,,
 cn.sandbox.dogrouter.ai,qwen3.7-max,qwen3.7-max,token,75,75,,default,1,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 cn.sandbox.dogrouter.ai,qwen3.7-plus,qwen3.7-plus,token,75,75,,default,1,37.5,newapi:/api/pricing,default,2026-11-19,,,,
@@ -152155,7 +152438,7 @@ iai.iisbo.com,[AWS官B]claude-opus-5,claude-opus-5,token,26,130,,svipkld,1,13,ne
 iai.iisbo.com,[Claude-cc-max]claude-opus-5,claude-opus-5,token,37.1168,185.584,,svipkld,1,18.5584,newapi:/api/pricing,,2026-11-19,,,,
 iai.iisbo.com,[QQ]claude-opus-5,claude-opus-5,token,34.6668,173.334,,svipkld,1,17.3334,newapi:/api/pricing,,2026-11-19,,,,
 iai.iisbo.com,[kiro企业优化]claude-opus-5,claude-opus-5,token,18.34,91.7,,svipkld,1,9.17,newapi:/api/pricing,,2026-11-19,,逆向,,
-iai.iisbo.com,[官转CC]claude-opus-5,claude-opus-5,token,45.5,227.5,,svipkld,1,22.75,newapi:/api/pricing,,2026-11-19,,官转,,
+iai.iisbo.com,[官转CC]claude-opus-5,claude-opus-5,token,45.5,227.5,,svipkld,1,22.75,newapi:/api/pricing,high,2026-11-19,,官转,,
 iai.iisbo.com,[椰果2按量pro]claude-opus-5,claude-opus-5,token,27.321,136.605,,bhkld,1,13.6605,newapi:/api/pricing,,2026-11-19,,,,
 iai.iisbo.com,[椰果cc按量]claude-opus-5,claude-opus-5,token,334.05,1670.25,,bhkld,1,167.025,newapi:/api/pricing,high,2026-11-19,,,,
 iai.iisbo.com,[椰果pro]claude-opus-5-thinking-15,claude-opus-5,call,,,15,bhkld,1,0,newapi:/api/pricing,high,2026-11-19,,,,
@@ -155182,8 +155465,8 @@ jiugx.com,doubao-seedream-5-0-flash-260915,doubao-seedream-5-0-flash,call,,,0.24
 jiugx.com,doubao-seedream-5.0-flash,doubao-seedream-5-0-flash,call,,,0.242,default,1.1,0,newapi:/api/pricing,,2026-11-19,,,,
 jiugx.com,doubao-seedream-5-0-pro-260628,doubao-seedream-5-0-pro,call,,,0.33,default,1.1,0,newapi:/api/pricing,,2026-11-19,,,,
 jiugx.com,doubao-seedream-5.0-pro,doubao-seedream-5-0-pro,call,,,0.33,default,1.1,0,newapi:/api/pricing,,2026-11-19,,,,
-jiugx.com,doubao-seedream-5-5-261028,doubao-seedream-5-5,call,,,0.275,default,1.1,0,newapi:/api/pricing,,2026-11-19,,,,
-jiugx.com,doubao-seedream-5.5,doubao-seedream-5-5,call,,,0.275,default,1.1,0,newapi:/api/pricing,,2026-11-19,,,,
+jiugx.com,doubao-seedream-5-5-261028,doubao-seedream-5-5,call,,,0.275,default,1.1,0,newapi:/api/pricing,high,2026-11-19,,,,
+jiugx.com,doubao-seedream-5.5,doubao-seedream-5-5,call,,,0.275,default,1.1,0,newapi:/api/pricing,high,2026-11-19,,,,
 jiugx.com,baidu/ernie-5.5-flash-preview:free,ernie-5.5-flash-preview:free,call,,,0.0455,free-pool,1,0,newapi:/api/pricing,promo,2026-11-19,,号池,,
 jiugx.com,recursive/flint-v1.0:free,flint-v1.0:free,call,,,0.0455,free-pool,1,0,newapi:/api/pricing,promo,2026-11-19,,号池,,
 jiugx.com,free-auto,free,call,,,0.0455,free-pool,1,0,newapi:/api/pricing,promo,2026-11-19,,号池,,
@@ -158295,7 +158578,7 @@ keypool.space,grok-4.6-latest,grok-4.6,token,10,10,,vip,1,5,newapi:/api/pricing,
 keypool.space,grok-build,grok-build,token,10,10,,vip,1,5,newapi:/api/pricing,high,2026-11-19,,,,
 keypool.space,grok-build-latest,grok-build,token,10,10,,vip,1,5,newapi:/api/pricing,high,2026-11-19,,,,
 keypool.space,grok-build-0.1,grok-build-0.1,token,10,10,,vip,1,5,newapi:/api/pricing,high,2026-11-19,,,,
-keypool.space,grok-composer,grok-composer,token,10,10,,vip,1,5,newapi:/api/pricing,,2026-11-19,,,,
+keypool.space,grok-composer,grok-composer,token,10,10,,vip,1,5,newapi:/api/pricing,high,2026-11-19,,,,
 keypool.space,grok-composer-2.5-fast,grok-composer-2.5-fast,token,10,10,,vip,1,5,newapi:/api/pricing,high,2026-11-19,,,,
 keypool.space,grok-imagine-image,grok-imagine-image,token,10,10,,default,1,5,newapi:/api/pricing,,2026-11-19,,,,
 keypool.space,grok-imagine-image-pro,grok-imagine-image-pro,call,,,0.728,default,1,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -169421,7 +169704,7 @@ luyishiliu.com,gemini-3.5-flash,gemini-3.5-flash,token,0.9,5.4,,Gemini,0.6,0.75,
 luyishiliu.com,gemini-3.5-flash-low,gemini-3.5-flash,token,0.9,4.5,,Gemini,0.6,0.75,newapi:/api/pricing,,2026-11-19,,,,
 luyishiliu.com,gemini-3.5-flash-lite,gemini-3.5-flash-lite,token,45,180,,Gemini,0.6,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 luyishiliu.com,gemini-3.6-flash,gemini-3.6-flash,token,0.9,4.5,,Gemini,0.6,0.75,newapi:/api/pricing,,2026-11-19,,,,
-luyishiliu.com,gemini-3.6-flash-high,gemini-3.6-flash,call,,,0.00192,Gemini,0.6,0,newapi:/api/pricing,low,2026-11-19,,,,
+luyishiliu.com,gemini-3.6-flash-high,gemini-3.6-flash,call,,,0.00192,Gemini,0.6,0,newapi:/api/pricing,,2026-11-19,,,,
 luyishiliu.com,gemini-3.7-flash,gemini-3.7-flash,token,0.45,2.25,,Gemini,0.6,0.375,newapi:/api/pricing,,2026-11-19,,,,
 luyishiliu.com,gemini-3.8-flash,gemini-3.8-flash,token,0.45,2.25,,Gemini,0.6,0.375,newapi:/api/pricing,,2026-11-19,,,,
 luyishiliu.com,gemini-3.8-flash-high,gemini-3.8-flash,token,0.45,2.25,,Gemini,0.6,0.375,newapi:/api/pricing,,2026-11-19,,,,
@@ -204987,7 +205270,7 @@ poolai.chat,grok-4.6,grok-4.6,token,0.34,1.02,,grok heavy,0.17,,sub2api:/api/v1/
 poolai.chat,grok-4.7,grok-4.7,token,0.34,1.02,,grok heavy,0.17,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 poolai.chat,grok-build-0.1,grok-build-0.1,token,0.17,0.34,,grok heavy,0.17,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 poolai.chat,k3,k3,token,0.45,2.25,,KIMI,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
-poolai.chat,kimi-k2.5,kimi-k2.5,token,0.09,0.3375,,KIMI,0.15,,sub2api:/api/v1/model-plaza,low,2026-11-19,,,,
+poolai.chat,kimi-k2.5,kimi-k2.5,token,0.09,0.3375,,KIMI,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 poolai.chat,kimi-k2.6,kimi-k2.6,token,0.1431,0.59415,,KIMI,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 poolai.chat,kimi-k2.7-code,kimi-k2.7-code,token,0.143718,0.596984,,KIMI,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 poolai.chat,kimi-k3,kimi-k3,token,0.44221,2.21105,,KIMI,0.15,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
@@ -211768,7 +212051,7 @@ sandbox.dogrouter.ai,nano-banana-pro,nano-banana-pro,call,,,0.05,default,1,,newa
 sandbox.dogrouter.ai,qwen-audio-3.0-realtime-flash,qwen-audio-3.0-realtime-flash,token,0.45,4.5,,default,1,0.225,newapi:/api/pricing,,2026-11-19,,,,
 sandbox.dogrouter.ai,qwen-audio-3.0-realtime-plus,qwen-audio-3.0-realtime-plus,token,0.8,6.4,,default,1,0.4,newapi:/api/pricing,,2026-11-19,,,,
 sandbox.dogrouter.ai,qwen-image-3.0,qwen-image-3.0,call,,,0.03,default,1,,newapi:/api/pricing,,2026-11-19,,,,
-sandbox.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,,2026-11-19,,,,
+sandbox.dogrouter.ai,qwen-image-3.0-pro,qwen-image-3.0-pro,call,,,0.04,default,1,,newapi:/api/pricing,high,2026-11-19,,,,
 sandbox.dogrouter.ai,qwen3.6-flash,qwen3.6-flash,token,0.01,0.01,,default,1,0.005,newapi:/api/pricing,low,2026-11-19,,,,
 sandbox.dogrouter.ai,qwen3.7-max,qwen3.7-max,token,75,75,,default,1,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 sandbox.dogrouter.ai,qwen3.7-plus,qwen3.7-plus,token,75,75,,default,1,37.5,newapi:/api/pricing,default,2026-11-19,,,,
@@ -219072,6 +219355,295 @@ sub2api.simplaj.top,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,call,,,0.12,GP
 sub2api.simplaj.top,grok-4.5,grok-4.5,token,0.4,1.2,,GROK heavy,0.2,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 sub2api.simplaj.top,grok-4.6,grok-4.6,token,0.4,1.2,,GROK heavy,0.2,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 sub2api.simplaj.top,grok-4.7,grok-4.7,token,0.4,1.2,,GROK heavy,0.2,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
+sub2api.wishtoapp.com,banana-pro-1k,banana-pro,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,banana-pro-2k,banana-pro,call,,,0.165,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,banana-pro-4k,banana-pro,call,,,0.165,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,banana2-1k,banana2,call,,,0.135,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,banana2-2k,banana2,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,banana2-4k,banana2,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,claude-fable-5,claude-fable-5,token,2.5,12.5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.25,逆向,3,15
+sub2api.wishtoapp.com,claude-fable-5-1,claude-fable-5-1,token,2.5,12.5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0625,逆向,3,15
+sub2api.wishtoapp.com,claude-fable-5-2,claude-fable-5-2,token,2,10,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.05,逆向,6,12
+sub2api.wishtoapp.com,claude-haiku-4-5,claude-haiku-4-5,token,0.25,1.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.025,逆向,1,
+sub2api.wishtoapp.com,claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.25,1.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.025,逆向,3,1.5
+sub2api.wishtoapp.com,claude-haiku-4.5,claude-haiku-4-5,token,0.0625,0.3125,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0075,逆向,1,
+sub2api.wishtoapp.com,claude-haiku-5-5,claude-haiku-5-5,token,0.025,0.125,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0025,逆向,6,0.15
+sub2api.wishtoapp.com,claude-mythos-5-2,claude-mythos-5-2,token,12,60,,CCMAX 注入池,1.5,,sub2api:/api/v1/model-plaza,,2026-12-26,0.3,,1,
+sub2api.wishtoapp.com,claude-opus-4-5,claude-opus-4-5,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,1,
+sub2api.wishtoapp.com,claude-opus-4-5-20251101,claude-opus-4-5,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,2,7.5
+sub2api.wishtoapp.com,claude-opus-4-5-20251101-thinking,claude-opus-4-5,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,1,
+sub2api.wishtoapp.com,claude-opus-4-6,claude-opus-4-6,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,2,7.5
+sub2api.wishtoapp.com,claude-opus-4.6,claude-opus-4-6,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,1,
+sub2api.wishtoapp.com,claude-opus-4-7,claude-opus-4-7,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,2,7.5
+sub2api.wishtoapp.com,claude-opus-4-8,claude-opus-4-8,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,2,7.5
+sub2api.wishtoapp.com,claude-opus-4.8,claude-opus-4-8,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,1,
+sub2api.wishtoapp.com,claude-opus-5,claude-opus-5,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,3,7.5
+sub2api.wishtoapp.com,claude-opus-5-thinking,claude-opus-5,token,1.25,6.25,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.125,逆向,1,
+sub2api.wishtoapp.com,claude-opus-5-5,claude-opus-5-5,token,0.736,3.68,,CC_AWSQ(尊享),0.184,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0368,,7,6
+sub2api.wishtoapp.com,claude-opus-5.5,claude-opus-5-5,token,1,5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.05,逆向,1,
+sub2api.wishtoapp.com,claude-opus-5-6,claude-opus-5-6,token,1,5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.05,逆向,6,6
+sub2api.wishtoapp.com,claude-sonnet-4-5,claude-sonnet-4-5,token,0.75,3.75,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,逆向,1,
+sub2api.wishtoapp.com,claude-sonnet-4-5-20250929,claude-sonnet-4-5,token,0.75,3.75,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,逆向,2,4.5
+sub2api.wishtoapp.com,claude-sonnet-4-5-20250929-thinking,claude-sonnet-4-5,token,0.75,3.75,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,逆向,1,
+sub2api.wishtoapp.com,claude-sonnet-4-6,claude-sonnet-4-6,token,0.75,3.75,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,逆向,2,4.5
+sub2api.wishtoapp.com,claude-sonnet-4.6,claude-sonnet-4-6,token,0.75,3.75,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,逆向,1,
+sub2api.wishtoapp.com,claude-sonnet-5,claude-sonnet-5,token,0.5,2.5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.05,逆向,3,3
+sub2api.wishtoapp.com,claude-sonnet-5-5,claude-sonnet-5-5,token,0.368,1.84,,CC_AWSQ(尊享),0.184,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0184,,7,3
+sub2api.wishtoapp.com,claude-sonnet-5.5,claude-sonnet-5-5,token,0.5,2.5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.025,逆向,1,
+sub2api.wishtoapp.com,claude-sonnet-5-6,claude-sonnet-5-6,token,0.5,2.5,,Claude-Kiro【企业】,0.25,,sub2api:/api/v1/model-plaza,,2026-12-26,0.025,逆向,6,3
+sub2api.wishtoapp.com,codex-auto-review,codex-auto-review,token,0.009,0.054,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.0009,,3,0.0346
+sub2api.wishtoapp.com,composer-latest,composer,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,composer-2.5,composer-2.5,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/composer-2.5,composer-2.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/composer-2.5,composer-2.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/composer-2.5,composer-2.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,composer-2.5-fast,composer-2.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,deepseek-flash,deepseek-flash,token,0.874,3.496,,DeepSeek【官Key】,0.437,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01748,,2,0.92
+sub2api.wishtoapp.com,deepseek-v4-flash,deepseek-v4-flash,token,0.192,0.576,,DeepSeek【特惠】,0.064,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0064,特价,4,1.38
+sub2api.wishtoapp.com,deepseek-v4-pro,deepseek-v4-pro,token,0.576,1.728,,DeepSeek【特惠】,0.064,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0192,特价,6,4.51636
+sub2api.wishtoapp.com,deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.128,0.512,,DeepSeek【特惠】,0.064,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.00256,特价,6,1.00364
+sub2api.wishtoapp.com,deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,0.128,0.512,,DeepSeek【特惠】,0.064,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.00256,特价,3,0.874
+sub2api.wishtoapp.com,deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.128,0.512,,DeepSeek【特惠】,0.064,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.00256,特价,6,0.92
+sub2api.wishtoapp.com,deepseek-v4.1-flash-nothink,deepseek-v4.1-flash,token,0.92,3.68,,国产全能【官模】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0184,,1,
+sub2api.wishtoapp.com,doubao-seed-2.1-pro,doubao-seed-2-1-pro,token,0.828,4.14,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0828,特价,2,0.828
+sub2api.wishtoapp.com,doubao-seed-2.1-turbo,doubao-seed-2-1-turbo,token,0.414,2.07,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0414,特价,2,0.414
+sub2api.wishtoapp.com,doubao-seed-2.2-turbo,doubao-seed-2-2-turbo,token,0.414,2.07,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0414,特价,2,0.414
+sub2api.wishtoapp.com,Doubao-Seed-Code,doubao-seed-code,token,0.1656,1.104,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.01656,特价,2,0.1656
+sub2api.wishtoapp.com,doubao-seed-evolving,doubao-seed-evolving,token,0.828,4.14,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0828,特价,2,0.828
+sub2api.wishtoapp.com,gemini-2.5-flash-image,gemini-2.5-flash-image,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3-flash,gemini-3-flash,call,,,0.023,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3-flash-preview,gemini-3-flash-preview,token,0.23,1.38,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.023,,2,0.259
+sub2api.wishtoapp.com,gemini-3-pro-image,gemini-3-pro-image,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3-pro-image-preview,gemini-3-pro-image-preview,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,gemini-3.1-flash-image,gemini-3.1-flash-image,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,gemini-3.1-flash-lite,gemini-3.1-flash-lite,call,,,0.01725,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3.1-pro,gemini-3.1-pro,call,,,0.05175,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3.1-pro-preview,gemini-3.1-pro-preview,token,0.92,5.52,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.092,,2,1.036
+sub2api.wishtoapp.com,gemini-3.5-flash,gemini-3.5-flash,call,,,0.023,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-3.5-flash-lite,gemini-3.5-flash-lite,call,,,0.01725,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,gemini-3.6-flash,gemini-3.6-flash,call,,,0.023,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,0.777
+sub2api.wishtoapp.com,gemini-3.8-flash,gemini-3.8-flash,call,,,0.01725,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,4,0.3885
+sub2api.wishtoapp.com,gemini-4-argon,gemini-4-argon,call,,,0.0575,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,2.072
+sub2api.wishtoapp.com,gemini-4-carbon,gemini-4-carbon,call,,,0.06325,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,2.072
+sub2api.wishtoapp.com,gemini-4-carbon-high,gemini-4-carbon,token,1.84,9.2,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.092,,2,2.072
+sub2api.wishtoapp.com,gemini-4-carbon-low,gemini-4-carbon,token,0.92,4.6,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.046,,2,1.036
+sub2api.wishtoapp.com,gemini-4-carbon-medium,gemini-4-carbon,token,1.84,9.2,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.092,,2,2.072
+sub2api.wishtoapp.com,gemini-4-helium,gemini-4-helium,call,,,0.023,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,4,0.777
+sub2api.wishtoapp.com,gemini-4-hydrogen,gemini-4-hydrogen,call,,,0.0345,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,4,0.777
+sub2api.wishtoapp.com,gemini-4-hydrogen-high,gemini-4-hydrogen,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-4-hydrogen-low,gemini-4-hydrogen,token,0.69,3.45,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0345,,2,0.777
+sub2api.wishtoapp.com,gemini-4-hydrogen-medium,gemini-4-hydrogen,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-4-hydrogen-xhigh,gemini-4-hydrogen,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-4-neon,gemini-4-neon,call,,,0.0575,Gemini【按次超长上下文】,1.15,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,1.554
+sub2api.wishtoapp.com,gemini-4-neon-high,gemini-4-neon,token,1.554,7.77,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0777,官转,1,
+sub2api.wishtoapp.com,gemini-4-neon-low,gemini-4-neon,token,1.554,7.77,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0777,官转,1,
+sub2api.wishtoapp.com,gemini-4-neon-medium,gemini-4-neon,token,1.554,7.77,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0777,官转,1,
+sub2api.wishtoapp.com,gemini-4-neon-xhigh,gemini-4-neon,token,1.554,7.77,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0777,官转,1,
+sub2api.wishtoapp.com,gemini-helium,gemini-helium,token,0.69,3.45,,Gemini-Ultra【稳定】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0345,,2,0.777
+sub2api.wishtoapp.com,gemini-helium-high,gemini-helium,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-helium-low,gemini-helium,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-helium-medium,gemini-helium,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-helium-xhigh,gemini-helium,token,0.777,3.885,,Gemini-Ultra【企业】,0.518,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03885,官转,1,
+sub2api.wishtoapp.com,gemini-nano-banana-2.1,gemini-nano-banana-2.1,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-nano-banana-3,gemini-nano-banana-3,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-nano-banana-3-8k,gemini-nano-banana-3,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gemini-nano-banana-3-svg,gemini-nano-banana-3-svg,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,glm-4.5-air,glm-4.5-air,token,0.276,0.69,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0552,,1,
+sub2api.wishtoapp.com,glm-4.7,glm-4.7,token,0.69,2.76,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.138,,1,
+sub2api.wishtoapp.com,glm-5,glm-5,token,1.38,6.21,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.345,,1,
+sub2api.wishtoapp.com,glm-5-turbo,glm-5-turbo,token,1.725,7.59,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.414,,1,
+sub2api.wishtoapp.com,glm-5.1,glm-5.1,token,2.07,8.28,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.4485,,2,3.68
+sub2api.wishtoapp.com,glm-5.2,glm-5.2,token,1.104,3.864,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.2208,特价,3,3.68
+sub2api.wishtoapp.com,glm-5.3,glm-5.3,token,0.736,2.576,,GLM【特惠】,0.092,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.184,特价,5,3.68
+sub2api.wishtoapp.com,glm-5-3-flash-260828,glm-5.3-flash,token,0.368,1.288,,国产全能【官模】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.1058,,1,
+sub2api.wishtoapp.com,glm-5.3-flash,glm-5.3-flash,token,0.092,0.276,,GLM【特惠】,0.092,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.02116,特价,5,0.46
+sub2api.wishtoapp.com,glm-5.3-flashx,glm-5.3-flashx,token,0.276,0.966,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0552,特价,3,0.92
+sub2api.wishtoapp.com,glm-5.3-flashx-legal,glm-5.3-flashx-legal,token,0.69,2.415,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.19665,,1,
+sub2api.wishtoapp.com,glm-5.3-prime,glm-5.3-prime,token,5.52,19.32,,GLM【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,1.38,,3,7.36
+sub2api.wishtoapp.com,glm-5.4,glm-5.4,token,1.104,3.864,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.2208,特价,4,34.5
+sub2api.wishtoapp.com,gpt-5.6,gpt-5.6,token,0.225,1.35,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0225,,3,0.865
+sub2api.wishtoapp.com,gpt-5.6-luna,gpt-5.6-luna,token,0.009,0.054,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.0009,,2,0.196
+sub2api.wishtoapp.com,gpt-5.6-sol,gpt-5.6-sol,token,0.225,1.35,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0225,,3,0.865
+sub2api.wishtoapp.com,gpt-5.6-terra,gpt-5.6-terra,token,0.09,0.54,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.009,,3,0.346
+sub2api.wishtoapp.com,gpt-6,gpt-6,token,0.45,2.25,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,3,1.73
+sub2api.wishtoapp.com,gpt-6-astra,gpt-6-astra,token,0.45,2.25,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,3,1.73
+sub2api.wishtoapp.com,gpt-6-luna,gpt-6-luna,token,0.045,0.225,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0045,,2,0.098
+sub2api.wishtoapp.com,gpt-6-sol,gpt-6-sol,token,0.09,0.45,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.009,,3,0.346
+sub2api.wishtoapp.com,gpt-6.1-sol,gpt-6.1-sol,token,0.09,0.45,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0045,,3,0.346
+sub2api.wishtoapp.com,gpt-6.1-terra,gpt-6.1-terra,token,0.045,0.225,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00225,,2,0.098
+sub2api.wishtoapp.com,gpt-6.2-astra,gpt-6.2-astra,token,0.36,1.8,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,1.384
+sub2api.wishtoapp.com,gpt-6.2-astra-pro,gpt-6.2-astra-pro,token,0.9,4.5,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,1,
+sub2api.wishtoapp.com,gpt-6.2-sol,gpt-6.2-sol,token,0.09,0.45,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0045,,3,0.346
+sub2api.wishtoapp.com,gpt-6.3-astra,gpt-6.3-astra,token,0.36,1.8,,ChatGPT-Pro【稳定】,0.045,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,1.384
+sub2api.wishtoapp.com,gpt-image-1,gpt-image-1,call,,,0.03,GPT 原生生图【4K · C2PA 签名】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gpt-image-2,gpt-image-2,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2-2k,gpt-image-2,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gpt-image-2-4k,gpt-image-2,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gpt-image-2.5,gpt-image-2.5,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2.5-ext-2k,gpt-image-2.5-ext,call,,,0.45,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gpt-image-2.5-ext-4k,gpt-image-2.5-ext,call,,,0.45,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,gpt-image-2.5-flare,gpt-image-2.5-flare,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2.6,gpt-image-2.6,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2.6-flare,gpt-image-2.6-flare,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,call,,,0.012,image 1K(高质量超分,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,
+sub2api.wishtoapp.com,grok,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-latest,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-latest,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-latest,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-latest,grok,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-3-mini,grok-3-mini,token,0.045,0.075,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01125,,1,
+sub2api.wishtoapp.com,grok/grok-3-mini,grok-3-mini,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-3-mini,grok-3-mini,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-3-mini,grok-3-mini,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-3-mini-fast,grok-3-mini-fast,token,0.09,0.6,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0225,,1,
+sub2api.wishtoapp.com,grok/grok-3-mini-fast,grok-3-mini-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-3-mini-fast,grok-3-mini-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-3-mini-fast,grok-3-mini-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.20-0309-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-0309-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-0309-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-0309-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-reasoning,grok-4.20,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-multi-agent,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-multi-agent-latest,grok-4.20-multi-agent,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.20-non-reasoning,grok-4.20-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.20-non-reasoning,grok-4.20-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.20-non-reasoning,grok-4.20-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.20-non-reasoning,grok-4.20-non,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.3,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.3-latest,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.3,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-4.3-latest,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.3,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.3-latest,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.3,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-4.3-latest,grok-4.3,token,0.1875,0.375,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-4.5,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-high,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-latest,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,grok-4.5-medium,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-xhigh,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-4.5,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,grok/grok-4.5-latest,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.5,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.5-latest,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-4.5,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,xai/grok-4.5-latest,grok-4.5,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-fast-high,grok-4.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-fast-medium,grok-4.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.5-fast-xhigh,grok-4.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.6,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.6-latest,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-4.6,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-4.6-latest,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.6,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.6-latest,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-4.6,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-4.6-latest,grok-4.6,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-high,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-latest,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-low,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-medium,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-xhigh,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-4.7,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-4.7-latest,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.7,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-4.7-latest,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-4.7,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-4.7-latest,grok-4.7,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-build-fast,grok-4.7-build-fast,token,0.6,1.8,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.15,,1,
+sub2api.wishtoapp.com,grok-4.7-high-fast,grok-4.7-high-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-low-fast,grok-4.7-low-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-medium-fast,grok-4.7-medium-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-4.7-xhigh-fast,grok-4.7-xhigh-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-build,grok-build,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-build-latest,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,grok/grok-build,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok/grok-build-latest,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,x-ai/grok-build,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-build-latest,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,xai/grok-build,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-build-latest,grok-build,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,1,
+sub2api.wishtoapp.com,grok-build-0.1,grok-build-0.1,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-build-0.1,grok-build-0.1,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,x-ai/grok-build-0.1,grok-build-0.1,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,xai/grok-build-0.1,grok-build-0.1,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok-composer,grok-composer,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-composer,grok-composer,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-composer,grok-composer,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-composer,grok-composer,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-composer-2.5-fast,grok-composer-2.5-fast,token,0.15,0.3,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,grok/grok-composer-2.5-fast,grok-composer-2.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,x-ai/grok-composer-2.5-fast,grok-composer-2.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,xai/grok-composer-2.5-fast,grok-composer-2.5-fast,token,0.3,0.9,,grok Ultra,0.15,,sub2api:/api/v1/model-plaza,,2026-12-26,0.075,,1,
+sub2api.wishtoapp.com,grok-imagine-image,grok-imagine-image,call,,,0.105,Grok【生图与视频】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,grok-imagine-image-2.0,grok-imagine-image-2.0,call,,,0.105,Grok【生图与视频】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,grok-imagine-image-quality,grok-imagine-image-quality,call,,,0.105,Grok【生图与视频】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,2,
+sub2api.wishtoapp.com,k3,k3,token,6.9,34.5,,Kimi【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.69,,1,
+sub2api.wishtoapp.com,kimi-k2.5,kimi-k2.5,token,0.552,2.898,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0552,特价,1,
+sub2api.wishtoapp.com,kimi-k2.6,kimi-k2.6,token,0.897,3.726,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0897,特价,1,
+sub2api.wishtoapp.com,kimi-k2.7-code,kimi-k2.7-code,token,0.897,3.726,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0897,特价,3,2.99
+sub2api.wishtoapp.com,kimi-k2.7-code-highspeed,kimi-k2.7-code-highspeed,token,1.794,7.452,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.1794,特价,1,
+sub2api.wishtoapp.com,kimi-k2.8-preview,kimi-k2.8-preview,token,0.897,3.726,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0897,特价,1,
+sub2api.wishtoapp.com,kimi-k3,kimi-k3,token,2.3,11.5,,Kimi【特惠】,0.115,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.23,特价,5,11.8266
+sub2api.wishtoapp.com,kimi-k3-1,kimi-k3.1,token,6.9,34.5,,Kimi【官Key】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.69,,1,
+sub2api.wishtoapp.com,kimi-k3.1-pro,kimi-k3.1-pro,token,1.495,7.82,,Kimi【特惠】,0.115,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.1725,特价,5,7.68729
+sub2api.wishtoapp.com,kimi-k3.1-pro-highspeed,kimi-k3.1-pro-highspeed,token,3.588,18.768,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.3588,特价,2,34.04
+sub2api.wishtoapp.com,kimi-k3.1-pro-prime,kimi-k3.1-pro-prime,token,8.97,46.92,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.897,官转,2,11.96
+sub2api.wishtoapp.com,kimi-k3.2-flash,kimi-k3.2-flash,token,0.23,0.92,,Kimi【特惠】,0.115,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0046,特价,5,2.3
+sub2api.wishtoapp.com,ling-3.1-flash,ling-3.1-flash,token,0.92,2.76,,国产全能【官模】,0.46,,sub2api:/api/v1/model-plaza,,2026-12-26,0.138,,1,
+sub2api.wishtoapp.com,mimo-v2.6-flash,mimo-v2.6-flash,token,0.138,0.276,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0138,特价,1,
+sub2api.wishtoapp.com,mimo-v2.6-pro,mimo-v2.6-pro,token,0.414,0.828,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0414,特价,1,
+sub2api.wishtoapp.com,MiniMax-M3,minimax-m3,token,0.63,2.52,,Minimax 【官Key】,0.3,,sub2api:/api/v1/model-plaza,,2026-12-26,0.126,,2,0.966
+sub2api.wishtoapp.com,minimax-m3,minimax-m3,token,0.2898,1.1592,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.02898,特价,1,
+sub2api.wishtoapp.com,MiniMax-M3.1-Flash,minimax-m3.1-flash,token,0.3,1.2,,Minimax 【官Key】,0.3,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,1,
+sub2api.wishtoapp.com,minimax-m3.1-flash,minimax-m3.1-flash,token,0.138,0.552,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.0138,特价,2,0.46
+sub2api.wishtoapp.com,MiniMax-M4,minimax-m4,token,1.5,6,,Minimax 【官Key】,0.3,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,1,
+sub2api.wishtoapp.com,minimax-m4,minimax-m4,token,0.69,2.76,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.069,特价,2,2.3
+sub2api.wishtoapp.com,MiniMax-M4-Highspeed,minimax-m4-highspeed,token,3,12,,Minimax 【官Key】,0.3,,sub2api:/api/v1/model-plaza,,2026-12-26,0.18,,1,
+sub2api.wishtoapp.com,minimax-m4-highspeed,minimax-m4-highspeed,token,1.38,5.52,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.138,特价,1,
+sub2api.wishtoapp.com,nano-banana,nano-banana,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-2,nano-banana-2,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-2.1,nano-banana-2.1,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-2.1-1k,nano-banana-2.1,call,,,0.12,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-2.1-2k,nano-banana-2.1,call,,,0.135,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-2.1-4k,nano-banana-2.1,call,,,0.15,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,nano-banana-pro,nano-banana-pro,call,,,0.105,香蕉生图,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,qwen3.7-max,qwen3.7-max,token,4.14,12.42,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.414,官转,2,5.52
+sub2api.wishtoapp.com,qwen3.7-plus,qwen3.7-plus,token,0.1656,0.828,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.01656,特价,2,0.92
+sub2api.wishtoapp.com,qwen3.8-2.4t-a95b,qwen3.8-2.4t-a95b,token,4.14,12.42,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.414,官转,2,5.52
+sub2api.wishtoapp.com,qwen3.8-27b,qwen3.8-27b,token,1.035,4.14,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.1035,官转,2,1.38
+sub2api.wishtoapp.com,qwen3.8-flash,qwen3.8-flash,token,0.1104,0.3726,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.01104,特价,3,0.368
+sub2api.wishtoapp.com,qwen3.8-max,qwen3.8-max,token,1.656,4.968,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.1656,特价,4,5.52
+sub2api.wishtoapp.com,qwen3.8-omni-flash,qwen3.8-omni-flash,token,0.0405882,0.136985,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00507357,官转,2,0.0541176
+sub2api.wishtoapp.com,qwen4-35b-a3b,qwen4-35b-a3b,token,0.138,0.828,,国模聚合【百炼官转】,0.345,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0138,官转,2,0.184
+sub2api.wishtoapp.com,qwen4-max,qwen4-max,token,1.38,4.14,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.138,特价,3,4.6
+sub2api.wishtoapp.com,seedream-5.0-pro,seedream-5.0-pro,call,,,0.45,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,seedream-5.5,seedream-5.5,call,,,0.45,AI 图像新模【多源】,1,,sub2api:/api/v1/model-plaza,,2026-12-26,,,1,
+sub2api.wishtoapp.com,step-5-preview,step-5-preview,token,1.38,4.14,,国产全家桶【超级特惠】,0.138,,sub2api:/api/v1/model-plaza,promo,2026-12-26,0.138,特价,1,
 sub2api.xybbz.xyz,codex-auto-review,codex-auto-review,token,0.016,0.096,,福利分组-0.08,0.08,,sub2api:/api/v1/model-plaza,promo+low,2026-11-19,,特价,,
 sub2api.xybbz.xyz,deepseek-v4-flash,deepseek-v4-flash,token,0.9,2.7,,GLM-按量,0.3,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
 sub2api.xybbz.xyz,deepseek-v4-flash-0731,deepseek-v4-flash,token,0.9,2.7,,GLM-按量,0.3,,sub2api:/api/v1/model-plaza,,2026-11-19,,,,
@@ -229277,7 +229849,7 @@ token2u.ai,gpt-5.6-terra,gpt-5.6-terra,token,4.275,25.65,,codex,0.057,37.5,newap
 token2u.ai,gpt-6-astra,gpt-6-astra,token,0.57,2.85,,codex,0.057,5,newapi:/api/pricing,,2026-11-19,,,,
 token2u.ai,gpt-6-sol,gpt-6-sol,token,0.114,0.57,,codex,0.057,1,newapi:/api/pricing,,2026-11-19,,,,
 token2u.ai,gpt-6.1-sol,gpt-6.1-sol,token,4.275,8.55,,codex,0.057,37.5,newapi:/api/pricing,default,2026-11-19,,,,
-token2u.ai,gpt-6.2-astra,gpt-6.2-astra,token,4.275,8.55,,codex,0.057,37.5,newapi:/api/pricing,,2026-11-19,,,,
+token2u.ai,gpt-6.2-astra,gpt-6.2-astra,token,4.275,8.55,,codex,0.057,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 token2u.ai,gpt-6.2-sol,gpt-6.2-sol,token,4.275,8.55,,codex,0.057,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 token2u.ai,gpt-image-2,gpt-image-2,call,,,0.03,image-2,1,0,newapi:/api/pricing,,2026-11-19,,,,
 token2u.ai,gpt-image-2.5-flare,gpt-image-2.5-flare,call,,,0.06,image-2.5,1,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -237230,7 +237802,7 @@ vbcode.io,kimi-k2.5,kimi-k2.5,token,3,15.75,,阿里API渠道,0.75,2,newapi:/api/
 vbcode.io,kimi-k2.6,kimi-k2.6,token,4.875,20.25,,阿里API渠道,0.75,3.25,newapi:/api/pricing,,2026-11-19,,,,
 vbcode.io,kimi-k3,kimi-k3,token,2,10,,国模限时特惠,0.1,10,newapi:/api/pricing,promo,2026-11-19,,特价,,
 vbcode.io,MiniMax-M2.5,minimax-m2.5,token,56.25,56.25,,阿里API渠道,0.75,37.5,newapi:/api/pricing,default,2026-11-19,,,,
-vbcode.io,qwen-plus,qwen-plus,token,15,15,,阿里API渠道,0.75,10,newapi:/api/pricing,,2026-11-19,,,,
+vbcode.io,qwen-plus,qwen-plus,token,15,15,,阿里API渠道,0.75,10,newapi:/api/pricing,high,2026-11-19,,,,
 vbcode.io,qwen3-coder-next,qwen3-coder-next,token,56.25,56.25,,阿里API渠道,0.75,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 vbcode.io,qwen3-coder-plus,qwen3-coder-plus,token,56.25,56.25,,阿里API渠道,0.75,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 vbcode.io,qwen3-max,qwen3-max,token,56.25,56.25,,阿里API渠道,0.75,37.5,newapi:/api/pricing,default,2026-11-19,,,,
@@ -245204,7 +245776,7 @@ www.aicentos.com,deepseek-v4.1-flash,deepseek-v4.1-flash,token,7.5,7.5,,workbudd
 www.aicentos.com,deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,1.6,6.4,,china,0.8,1,newapi:/api/pricing,,2026-11-19,,,,
 www.aicentos.com,glm-5.2,glm-5.2,token,0.8,2.8,,workbuddy,0.1,4,newapi:/api/pricing,,2026-11-19,,,,
 www.aicentos.com,glm-5.3,glm-5.3,token,0.08,0.28,,free,0.01,4,newapi:/api/pricing,promo+low,2026-11-19,,特价,,
-www.aicentos.com,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,free,0.01,0.4,newapi:/api/pricing,promo+low,2026-11-19,,特价,,
+www.aicentos.com,glm-5.3-flash,glm-5.3-flash,token,0.008,0.028,,free,0.01,0.4,newapi:/api/pricing,promo,2026-11-19,,特价,,
 www.aicentos.com,gpt-5.6,gpt-5.6,token,1.2,6,,codex,0.3,2,newapi:/api/pricing,,2026-11-19,,,,
 www.aicentos.com,gpt-5.6-luna,gpt-5.6-luna,token,22.5,135,,codex,0.3,37.5,newapi:/api/pricing,default,2026-11-19,,,,
 www.aicentos.com,gpt-5.6-sol,gpt-5.6-sol,token,6.825,40.95,,codex-lite,0.091,37.5,newapi:/api/pricing,default,2026-11-19,,,,
@@ -247600,6 +248172,284 @@ www.computinger.com,gpt-6-astra,gpt-6-astra,token,10,50,,resale,1,5,newapi:/api/
 www.computinger.com,gpt-6-luna,gpt-6-luna,token,0.1,0.5,,default,1,0.05,newapi:/api/pricing,,2026-11-14,,,,
 www.computinger.com,gpt-6-sol,gpt-6-sol,token,2,10,,default,1,1,newapi:/api/pricing,,2026-11-14,,,,
 www.computinger.com,gpt-image-1.5,gpt-image-1.5,token,75,150,,default,1,37.5,newapi:/api/pricing,default,2026-11-14,,,,
+www.cscxigua.com,B2/claude-fable-5,claude-fable-5,token,2.11764,10.5882,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.211764,,3,2.11764
+www.cscxigua.com,ol/claude-fable-5,claude-fable-5,token,2.11764,10.5882,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.211764,,3,2.11764
+www.cscxigua.com,B2/claude-fable-5-1,claude-fable-5-1,token,2.11764,10.5882,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0529416,,3,2.11764
+www.cscxigua.com,ol/claude-fable-5-1,claude-fable-5-1,token,2.11764,10.5882,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0529416,,3,2.11764
+www.cscxigua.com,B2/claude-fable-5-2,claude-fable-5-2,token,1.69411,8.47056,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,1.69411
+www.cscxigua.com,claude-fable-5-2,claude-fable-5-2,token,3.14,15.72,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0800004,,3,3.14
+www.cscxigua.com,ol/claude-fable-5-2,claude-fable-5-2,token,1.69411,8.47056,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,1.69411
+www.cscxigua.com,B1/claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.105888,0.52944,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0105888,,3,0.105888
+www.cscxigua.com,ol/claude-haiku-4-5-20251001,claude-haiku-4-5,token,0.105888,0.52944,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0105888,,3,0.105888
+www.cscxigua.com,claude-haiku-5-5,claude-haiku-5-5,token,0.17,0.87,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,0.17
+www.cscxigua.com,q/claude-haiku-5-5,claude-haiku-5-5,token,0.018,0.09,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0036,,3,0.018
+www.cscxigua.com,q/claude-haiku-5-5-max,claude-haiku-5-5-max,token,0.06,0.3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.006,,3,0.06
+www.cscxigua.com,B2/claude-opus-4-5-20251101,claude-opus-4-5,token,5.29416,26.4708,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.529416,,3,5.29416
+www.cscxigua.com,ol/claude-opus-4-5-20251101,claude-opus-4-5,token,5.29416,26.4708,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.529416,,3,5.29416
+www.cscxigua.com,B1/claude-opus-4-6,claude-opus-4-6,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B2/claude-opus-4-6,claude-opus-4-6,token,1.05882,5.2941,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.105882,,3,1.05882
+www.cscxigua.com,ol/claude-opus-4-6,claude-opus-4-6,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B1/claude-opus-4-7,claude-opus-4-7,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B2/claude-opus-4-7,claude-opus-4-7,token,1.05882,5.2941,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.105882,,3,1.05882
+www.cscxigua.com,ol/claude-opus-4-7,claude-opus-4-7,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B1/claude-opus-4-8,claude-opus-4-8,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B2/claude-opus-4-8,claude-opus-4-8,token,1.05882,5.2941,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.105882,,3,1.05882
+www.cscxigua.com,ol/claude-opus-4-8,claude-opus-4-8,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B1/claude-opus-5,claude-opus-5,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,B2/claude-opus-5,claude-opus-5,token,1.05882,5.2941,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.105882,,3,1.05882
+www.cscxigua.com,ol/claude-opus-5,claude-opus-5,token,0.52944,2.6472,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.052944,,3,0.52944
+www.cscxigua.com,q/claude-opus-5,claude-opus-5,token,0.1356,0.684,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01356,,3,0.1356
+www.cscxigua.com,B1/claude-opus-5-5,claude-opus-5-5,token,0.423552,2.11776,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211776,,3,0.423552
+www.cscxigua.com,B2/claude-opus-5-5,claude-opus-5-5,token,0.847056,4.23528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,0.847056
+www.cscxigua.com,c/claude-opus-5-5,claude-opus-5-5,token,0.264,1.32,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.02112,,3,0.264
+www.cscxigua.com,claude-opus-5-5,claude-opus-5-5,token,1.39,6.93,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0710004,,3,1.39
+www.cscxigua.com,ol/claude-opus-5-5,claude-opus-5-5,token,0.423552,2.11776,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211776,,3,0.423552
+www.cscxigua.com,claude-opus-5-5-cursor,claude-opus-5-5-cursor,token,0.269568,1.01088,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0269568,逆向,3,0.269568
+www.cscxigua.com,claude-opus-5.5-kiro,claude-opus-5-5-kiro,token,0.358246,1.79105,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0179544,逆向,3,0.358246
+www.cscxigua.com,B2/claude-opus-5-6,claude-opus-5-6,token,0.847056,4.23528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,0.847056
+www.cscxigua.com,c/claude-opus-5-6,claude-opus-5-6,token,0.580608,2.17728,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0580608,,3,0.580608
+www.cscxigua.com,claude-opus-5-6,claude-opus-5-6,token,1.39,6.93,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0710004,,3,1.39
+www.cscxigua.com,ol/claude-opus-5-6,claude-opus-5-6,token,0.847056,4.23528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,0.847056
+www.cscxigua.com,q/claude-opus-5-6,claude-opus-5-6,token,0.108,0.54,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0054,,3,0.108
+www.cscxigua.com,q/claude-opus-5-6-max,claude-opus-5-6-max,token,2.4,6.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.108,,3,2.4
+www.cscxigua.com,B1/claude-sonnet-4-6,claude-sonnet-4-6,token,0.317664,1.58832,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0317664,,3,0.317664
+www.cscxigua.com,B2/claude-sonnet-4-6,claude-sonnet-4-6,token,0.635292,3.17646,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0635292,,3,0.635292
+www.cscxigua.com,ol/claude-sonnet-4-6,claude-sonnet-4-6,token,0.317664,1.58832,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0317664,,3,0.317664
+www.cscxigua.com,B1/claude-sonnet-5,claude-sonnet-5,token,0.211776,1.05888,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211776,,3,0.211776
+www.cscxigua.com,B2/claude-sonnet-5,claude-sonnet-5,token,0.423528,2.11764,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0423528,,3,0.423528
+www.cscxigua.com,ol/claude-sonnet-5,claude-sonnet-5,token,0.211776,1.05888,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211776,,3,0.211776
+www.cscxigua.com,q/claude-sonnet-5,claude-sonnet-5,token,0.054,0.276,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0054,,3,0.054
+www.cscxigua.com,B1/claude-sonnet-5-5,claude-sonnet-5-5,token,0.211776,1.05888,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0105888,,3,0.211776
+www.cscxigua.com,B2/claude-sonnet-5-5,claude-sonnet-5-5,token,0.423528,2.11764,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211764,,3,0.423528
+www.cscxigua.com,claude-sonnet-5-5,claude-sonnet-5-5,token,0.69,3.46,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0369996,,3,0.69
+www.cscxigua.com,ol/claude-sonnet-5-5,claude-sonnet-5-5,token,0.211776,1.05888,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0105888,,3,0.211776
+www.cscxigua.com,claude-sonnet-5-5-cursor,claude-sonnet-5-5-cursor,token,0.144,0.54,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0144,逆向,3,0.144
+www.cscxigua.com,claude-sonnet-5-5-kiro,claude-sonnet-5-5-kiro,token,0.179123,0.895523,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.009,逆向,3,0.179123
+www.cscxigua.com,B2/claude-sonnet-5-6,claude-sonnet-5-6,token,0.423528,2.11764,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211764,,3,0.423528
+www.cscxigua.com,claude-sonnet-5-6,claude-sonnet-5-6,token,0.69,3.46,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0369996,,3,0.69
+www.cscxigua.com,ol/claude-sonnet-5-6,claude-sonnet-5-6,token,0.423528,2.11764,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0211764,,3,0.423528
+www.cscxigua.com,q/claude-sonnet-5-6,claude-sonnet-5-6,token,0.054,0.276,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00276,,3,0.054
+www.cscxigua.com,q/claude-sonnet-5-6-max,claude-sonnet-5-6-max,token,1.2,4.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.054,,3,1.2
+www.cscxigua.com,c/cogview-3-flash,cogview-3-flash,call,,,0,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,,,3,
+www.cscxigua.com,cogview-3-flash,cogview-3-flash,call,,,0,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,,,3,
+www.cscxigua.com,c/deepseek-ai/DeepSeek-OCR,deepseek-ocr,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/deepseek-v3-1,deepseek-v3.1,token,0.208728,0.626184,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.208728,,3,0.208728
+www.cscxigua.com,c/deepseek-v4-flash,deepseek-v4-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/deepseek-v4-flash-0731,deepseek-v4-flash,token,0.264,0.792,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0084,,3,0.264
+www.cscxigua.com,ol/deepseek-v4-pro,deepseek-v4-pro,token,0.4752,1.4256,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0158388,,3,0.4752
+www.cscxigua.com,ol/deepseek-v4-pro-0813,deepseek-v4-pro,token,0.792,2.376,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0263976,,3,0.792
+www.cscxigua.com,c/deepseek-v4.1-flash,deepseek-v4.1-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,i/deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.036,0.144,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00072,,3,0.036
+www.cscxigua.com,l/deepseek-v4.1-flash-1017,deepseek-v4.1-flash,token,0.0024,0.0072,,low-balance,1.2,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.0006,,3,0.0024
+www.cscxigua.com,o/deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.018,0.072,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00036,,3,0.018
+www.cscxigua.com,ol/deepseek-v4.1-flash,deepseek-v4.1-flash,token,0.108,0.432,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00216,,3,0.108
+www.cscxigua.com,ol/deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.18,0.72,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0036,,3,0.18
+www.cscxigua.com,q/deepseek-v4.1-flash-1214,deepseek-v4.1-flash,token,0.0192,0.078,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0006,,3,0.0192
+www.cscxigua.com,i/deepseek-v4.1-flash-1214-flex,deepseek-v4.1-flash-1214-flex,token,0.018,0.144,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0,,3,0.018
+www.cscxigua.com,i/deepseek-v4.1-flash-1214-ultrafast,deepseek-v4.1-flash-1214-ultrafast,token,0.09,0.36,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0018,,3,0.09
+www.cscxigua.com,m/deepseek-v4.1-flash-1214-uncensored,deepseek-v4.1-flash-1214-uncensored,token,0.09456,0.4728,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01428,,3,0.09456
+www.cscxigua.com,i/deepseek-v4.1-flash-1214-us,deepseek-v4.1-flash-1214-us,token,0.045,0.18,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0009,,3,0.045
+www.cscxigua.com,j/deepseek-v4.1-flash-abliterated,deepseek-v4.1-flash-abliterated,token,0.12,0.456,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0156,,3,0.12
+www.cscxigua.com,q/deepseek-v4.1-flash-abliterated,deepseek-v4.1-flash-abliterated,token,0.18,0.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0216,,3,0.18
+www.cscxigua.com,j/deepseek-v4.1-flash-abliterated-fast,deepseek-v4.1-flash-abliterated-fast,token,0.144,0.54,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,3,0.144
+www.cscxigua.com,deepseek-v4.1-flash-eco,deepseek-v4.1-flash-eco,token,0.036,0.144,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00072,,3,0.036
+www.cscxigua.com,deepseek-v4.1-flash-santa,deepseek-v4.1-flash-santa,token,0.0036,0.0144,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.000072,,3,0.0036
+www.cscxigua.com,deepseek-v4.1-flash-ultrafast,deepseek-v4.1-flash-ultrafast,token,0.216,0.864,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00432,,3,0.216
+www.cscxigua.com,ol/doubao-seed-1-6-250615,doubao-seed-1-6,token,0.108,1.08,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.108,,3,0.108
+www.cscxigua.com,ol/doubao-seed-1-8-251228,doubao-seed-1-8,token,0.108,1.08,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.108,,3,0.108
+www.cscxigua.com,ol/doubao-seed-2-0-code-preview-260215,doubao-seed-2-0-code-preview,token,0.432,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0864,,3,0.432
+www.cscxigua.com,ol/doubao-seed-2-0-lite-260215,doubao-seed-2-0-lite,token,0.081,0.495,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0162,,3,0.081
+www.cscxigua.com,ol/doubao-seed-2-0-lite-260428,doubao-seed-2-0-lite,token,0.081,0.495,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0162,,3,0.081
+www.cscxigua.com,ol/doubao-seed-2-0-pro-260215,doubao-seed-2-0-pro,token,0.432,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0864,,3,0.432
+www.cscxigua.com,ol/doubao-seed-2-1-pro-260628,doubao-seed-2-1-pro,token,0.81,4.05,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.162,,3,0.81
+www.cscxigua.com,ol/doubao-seed-2-1-pro-260915,doubao-seed-2-1-pro,token,0.81,4.05,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.162,,3,0.81
+www.cscxigua.com,ol/doubao-seed-2-1-turbo-260628,doubao-seed-2-1-turbo,token,0.405,2.025,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.081,,3,0.405
+www.cscxigua.com,ergo-1.0-ultrafast,ergo-1.0-ultrafast,token,0.084,0.252,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00252,,3,0.084
+www.cscxigua.com,ol/gemini-3-flash-preview,gemini-3-flash-preview,token,0.09,0.54,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.009,,3,0.09
+www.cscxigua.com,ol/gemini-3-pro-preview,gemini-3-pro-preview,token,0.9,5.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,3,0.9
+www.cscxigua.com,ol/gemini-3.1-flash-lite,gemini-3.1-flash-lite,token,0.0430824,0.258498,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.004308,,3,0.0430824
+www.cscxigua.com,ol/gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite-preview,token,0.18,1.08,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,0.18
+www.cscxigua.com,ol/gemini-3.1-pro-preview,gemini-3.1-pro-preview,token,0.344664,2.06798,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0344664,,3,0.344664
+www.cscxigua.com,ol/gemini-3.5-flash,gemini-3.5-flash,token,0.675,4.05,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0675,,3,0.675
+www.cscxigua.com,ol/gemini-3.5-flash-lite,gemini-3.5-flash-lite,token,0.0516996,0.43083,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0051696,,3,0.0516996
+www.cscxigua.com,ol/gemini-3.7-flash,gemini-3.7-flash,token,0.3375,1.6875,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03375,,3,0.3375
+www.cscxigua.com,ol/gemini-3.8-flash,gemini-3.8-flash,token,0.12925,0.646246,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0129252,,3,0.12925
+www.cscxigua.com,gemini-4-carbon,gemini-4-carbon,token,1.92,9.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.096,,3,1.92
+www.cscxigua.com,ol/gemini-4-carbon,gemini-4-carbon,token,0.689328,3.44664,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0344664,,3,0.689328
+www.cscxigua.com,q/gemini-4-helium,gemini-4-helium,token,0.3,1.5,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0162,,3,0.3
+www.cscxigua.com,gemini-4-hydrogen,gemini-4-hydrogen,token,0.48,2.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.024,,3,0.48
+www.cscxigua.com,ol/gemini-4-hydrogen,gemini-4-hydrogen,token,0.258498,1.29249,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0129252,,3,0.258498
+www.cscxigua.com,q/gemini-4-hydrogen,gemini-4-hydrogen,token,0.3,1.5,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0162,,3,0.3
+www.cscxigua.com,gemini-4-hydrogen-ultra,gemini-4-hydrogen-ultra,token,0.198,0.99,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0198,,3,0.198
+www.cscxigua.com,gemini-4-neon,gemini-4-neon,token,0.72,3.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.036,,3,0.72
+www.cscxigua.com,ol/gemini-4-neon,gemini-4-neon,token,0.516996,2.58498,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0258504,,3,0.516996
+www.cscxigua.com,q/gemini-4-neon,gemini-4-neon,token,0.6,3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0324,,3,0.6
+www.cscxigua.com,gemini-antseed-cogview-3-flash-image,gemini-antseed-cogview-3-flash-image,call,,,0,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,,,3,
+www.cscxigua.com,ol/gemini-helium,gemini-helium,token,0.258498,1.29249,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0129252,,3,0.258498
+www.cscxigua.com,c/gemma-4-26b-a4b-it,gemma-4-26b-a4b-it,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/google-gemma-4-31b-it,gemma-4-31b-it,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/gemma-4-e4b,gemma-4-e4b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/THUDM/GLM-4-9B-0414,glm-4-9b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/glm-4-flash-250414,glm-4-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/glm-4.1v-thinking-flash,glm-4.1v-thinking-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/glm-4v-flash,glm-4v-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/glm-5,glm-5,token,0.6,1.92,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.6,,3,0.6
+www.cscxigua.com,ol/glm-5.1,glm-5.1,token,1.26,3.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.234,,3,1.26
+www.cscxigua.com,ol/glm-5.2,glm-5.2,token,0.84,2.64,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.156,,3,0.84
+www.cscxigua.com,m/glm-5.3,glm-5.3,token,0.054,0.1608,,low-balance,1.2,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.00888,,3,0.054
+www.cscxigua.com,ol/glm-5.3,glm-5.3,token,0.84,2.64,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.156,,3,0.84
+www.cscxigua.com,q/glm-5.3,glm-5.3,token,0.18,0.54,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.036,,3,0.18
+www.cscxigua.com,q/glm-5.3-abliterated,glm-5.3-abliterated,token,1.08,2.52,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.2688,,3,1.08
+www.cscxigua.com,c/glm-5.3-flash,glm-5.3-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,l/glm-5.3-flash,glm-5.3-flash,token,0.0024,0.0072,,low-balance,1.2,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.0006,,3,0.0024
+www.cscxigua.com,ol/glm-5.3-flash,glm-5.3-flash,token,0.054,0.18,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0108,,3,0.054
+www.cscxigua.com,i/glm-5.3-flash-ultrafast,glm-5.3-flash-ultrafast,token,0.09,0.3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,0.09
+www.cscxigua.com,ol/glm-5.4,glm-5.4,token,1.26,3.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.234,,3,1.26
+www.cscxigua.com,j/glm-5.4-abliterated,glm-5.4-abliterated,token,1.44,2.64,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.192,,3,1.44
+www.cscxigua.com,c/glm-z1-flash,glm-z1-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/gpt-4.1,gpt-4.1,token,0.24,0.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.12,,3,0.24
+www.cscxigua.com,ol/gpt-4.1-2025-04-14,gpt-4.1,token,0.1056,0.4224,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0264,,3,0.1056
+www.cscxigua.com,ol/gpt-4.1-mini,gpt-4.1-mini,token,0.048,0.192,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.048,,3,0.048
+www.cscxigua.com,ol/gpt-4.1-mini-2025-04-14,gpt-4.1-mini,token,0.02112,0.08448,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00528,,3,0.02112
+www.cscxigua.com,ol/gpt-4.1-nano,gpt-4.1-nano,token,0.0528,0.2112,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0528,,3,0.0528
+www.cscxigua.com,ol/gpt-4o,gpt-4o,token,0.132,0.528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.066,,3,0.132
+www.cscxigua.com,ol/gpt-4o-2024-05-13,gpt-4o,token,0.264,0.792,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.264,,3,0.264
+www.cscxigua.com,ol/gpt-4o-2024-08-06,gpt-4o,token,0.3,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.15,,3,0.3
+www.cscxigua.com,ol/gpt-4o-2024-11-20,gpt-4o,token,0.3,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.15,,3,0.3
+www.cscxigua.com,ol/gpt-4o-mini,gpt-4o-mini,token,0.0396,0.1584,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0198,,3,0.0396
+www.cscxigua.com,ol/gpt-4o-mini-2024-07-18,gpt-4o-mini,token,0.0396,0.1584,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0198,,3,0.0396
+www.cscxigua.com,ol/gpt-5.1,gpt-5.1,token,0.066,0.528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0066,,3,0.066
+www.cscxigua.com,ol/gpt-5.1-2025-11-13,gpt-5.1,token,0.066,0.528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0066,,3,0.066
+www.cscxigua.com,ol/gpt-5.2,gpt-5.2,token,0.462,3.696,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0462,,3,0.462
+www.cscxigua.com,ol/gpt-5.2-codex,gpt-5.2-codex,token,0.924,7.392,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0924,,3,0.924
+www.cscxigua.com,ol/gpt-5.3-codex,gpt-5.3-codex,token,0.924,7.392,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0924,,3,0.924
+www.cscxigua.com,ol/gpt-5.4,gpt-5.4,token,0.66,3.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.066,,3,0.66
+www.cscxigua.com,ol/gpt-5.4-mini,gpt-5.4-mini,token,0.396,2.376,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0396,,3,0.396
+www.cscxigua.com,ol/gpt-5.4-nano,gpt-5.4-nano,token,0.0528,0.33,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00528,,3,0.0528
+www.cscxigua.com,ol/gpt-5.4-nano-2026-03-17,gpt-5.4-nano,token,0.141178,0.88236,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.014118,,3,0.141178
+www.cscxigua.com,ol/gpt-5.4-pro,gpt-5.4-pro,token,15.84,95.04,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,15.84,,3,15.84
+www.cscxigua.com,ol/gpt-5.5,gpt-5.5,token,2.64,15.84,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.264,,3,2.64
+www.cscxigua.com,c/gpt-5.6-luna,gpt-5.6-luna,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/gpt-5.6-luna,gpt-5.6-luna,token,0.1056,0.6336,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01056,,3,0.1056
+www.cscxigua.com,ol/gpt-5.6-sol,gpt-5.6-sol,token,0.22062,1.32372,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.022062,,3,0.22062
+www.cscxigua.com,q/gpt-5.6-sol,gpt-5.6-sol,token,0.54,3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,3,0.54
+www.cscxigua.com,ol/gpt-5.6-terra,gpt-5.6-terra,token,0.088248,0.529488,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0088248,,3,0.088248
+www.cscxigua.com,ol/gpt-6-astra,gpt-6-astra,token,0.44124,2.2062,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.044124,,3,0.44124
+www.cscxigua.com,q/gpt-6-astra,gpt-6-astra,token,0.78,3.048,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0816,,3,0.78
+www.cscxigua.com,gpt-6-luna,gpt-6-luna,token,0.0108,0.0576,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0012,,3,0.0108
+www.cscxigua.com,ol/gpt-6-luna,gpt-6-luna,token,0.0528,0.264,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00528,,3,0.0528
+www.cscxigua.com,q/gpt-6-luna,gpt-6-luna,token,0.0408,0.204,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00408,,3,0.0408
+www.cscxigua.com,ol/gpt-6-sol,gpt-6-sol,token,0.088248,0.44124,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0088248,,3,0.088248
+www.cscxigua.com,q/gpt-6-sol,gpt-6-sol,token,0.162,0.612,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0162,,3,0.162
+www.cscxigua.com,ol/gpt-6.1-sol,gpt-6.1-sol,token,0.088248,0.44124,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0044124,,3,0.088248
+www.cscxigua.com,q/gpt-6.1-sol,gpt-6.1-sol,token,0.162,0.612,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00816,,3,0.162
+www.cscxigua.com,gpt-6.1-terra,gpt-6.1-terra,token,0.12,0.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.006,,3,0.12
+www.cscxigua.com,m/gpt-6.1-terra,gpt-6.1-terra,token,0.0468,0.234,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0036,,3,0.0468
+www.cscxigua.com,ol/gpt-6.1-terra,gpt-6.1-terra,token,0.044124,0.22062,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0022056,,3,0.044124
+www.cscxigua.com,gpt-6.2-astra,gpt-6.2-astra,token,0.96,4.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.048,,3,0.96
+www.cscxigua.com,ol/gpt-6.2-astra,gpt-6.2-astra,token,0.352992,1.76496,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0176496,,3,0.352992
+www.cscxigua.com,q/gpt-6.2-astra,gpt-6.2-astra,token,0.648,2.436,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0324,,3,0.648
+www.cscxigua.com,gpt-6.2-sol,gpt-6.2-sol,token,0.24,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.012,,3,0.24
+www.cscxigua.com,ol/gpt-6.2-sol,gpt-6.2-sol,token,0.088248,0.44124,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0044124,,3,0.088248
+www.cscxigua.com,p/gpt-6.2-sol,gpt-6.2-sol,token,0.0168,0.0948,,low-balance,1.2,,sub2api:/api/v1/model-plaza,low,2026-12-26,0.0156,,3,0.0168
+www.cscxigua.com,q/gpt-6.2-sol,gpt-6.2-sol,token,0.162,0.612,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00816,,3,0.162
+www.cscxigua.com,gpt-6.3-astra,gpt-6.3-astra,token,0.912,4.56,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0456,,3,0.912
+www.cscxigua.com,ol/gpt-6.3-astra,gpt-6.3-astra,token,0.352992,1.76496,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0176496,,3,0.352992
+www.cscxigua.com,q/gpt-6.3-astra,gpt-6.3-astra,token,0.648,2.436,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0324,,3,0.648
+www.cscxigua.com,gpt-6.3-astra-team,gpt-6.3-astra-team,token,0.156,0.78,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0078,,3,0.156
+www.cscxigua.com,q/GPT-Ada,gpt-ada,token,2.4,6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0324,,3,2.4
+www.cscxigua.com,ol/gpt-chat-latest,gpt-chat,token,2.64,15.84,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,2.64,,3,2.64
+www.cscxigua.com,gpt-image-2.6-flare,gpt-image-2.6-flare,token,6,,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,6
+www.cscxigua.com,gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,token,6,,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,,,3,6
+www.cscxigua.com,c/gpt-oss-120b,gpt-oss-120b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/grok-4,grok-4,token,0.264708,1.32354,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.264708,,3,0.264708
+www.cscxigua.com,ol/grok-4.3,grok-4.3,token,0.110294,0.22059,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0176472,,3,0.110294
+www.cscxigua.com,ol/grok-4.5,grok-4.5,token,0.176472,0.529416,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0264708,,3,0.176472
+www.cscxigua.com,q/grok-4.5,grok-4.5,token,0.096,0.288,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0276,,3,0.096
+www.cscxigua.com,ol/grok-4.6,grok-4.6,token,0.176472,0.529416,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.044118,,3,0.176472
+www.cscxigua.com,q/grok-4.6,grok-4.6,token,0.144,0.432,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.048,,3,0.144
+www.cscxigua.com,ol/grok-4.7,grok-4.7,token,0.176472,0.529416,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.044118,,3,0.176472
+www.cscxigua.com,q/grok-4.7,grok-4.7,token,0.096,0.288,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0276,,3,0.096
+www.cscxigua.com,c/tencent/Hunyuan-MT-7B,hunyuan-mt-7b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/hy4,hy4,token,0.30024,0.90036,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.01512,,3,0.30024
+www.cscxigua.com,i/hy4-flash,hy4-flash,token,0.0168,0.06744,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00072,,3,0.0168
+www.cscxigua.com,ol/hy4-flash,hy4-flash,token,0.0504,0.20232,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00216,,3,0.0504
+www.cscxigua.com,ol/hy4-preview,hy4-preview,token,0.30024,0.90036,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.015012,,3,0.30024
+www.cscxigua.com,i/inkling-2-mini,inkling-2-mini,token,0.036,0.12,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0036,,3,0.036
+www.cscxigua.com,ol/kimi-k2.5,kimi-k2.5,token,0.36,1.89,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.36,,3,0.36
+www.cscxigua.com,ol/kimi-k2.6,kimi-k2.6,token,0.57,2.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.096,,3,0.57
+www.cscxigua.com,ol/kimi-k2.7-code,kimi-k2.7-code,token,0.57,2.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.114,,3,0.57
+www.cscxigua.com,ol/kimi-k3,kimi-k3,token,1.08,5.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.108,,3,1.08
+www.cscxigua.com,l/kimi-k3.1-pro,kimi-k3.1-pro,token,0.20952,1.0482,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.05508,,3,0.20952
+www.cscxigua.com,n/kimi-k3.1-pro,kimi-k3.1-pro,token,0.36,1.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,3,0.36
+www.cscxigua.com,ol/kimi-k3.1-pro,kimi-k3.1-pro,token,0.72,3.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.072,,3,0.72
+www.cscxigua.com,q/kimi-k3.1-pro,kimi-k3.1-pro,token,0.276,1.356,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0276,,3,0.276
+www.cscxigua.com,q/kimi-k3.1-pro-abliterated,kimi-k3.1-pro-abliterated,token,2.7,5.4,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.312,,3,2.7
+www.cscxigua.com,i/kimi-k3.1-pro-ultrafast,kimi-k3.1-pro-ultrafast,token,1.2,6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.12,,3,1.2
+www.cscxigua.com,ol/llama-2-70b,llama-2-70b,token,1.2,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/llama-2-7b,llama-2-7b,token,1.2,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/llama-3-70b,llama-3-70b,token,2.4,4.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,2.4,,3,2.4
+www.cscxigua.com,ol/llama-3-8b,llama-3-8b,token,1.2,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/llama-3.1-405b,llama-3.1-405b,token,3.6,7.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,3.6,,3,3.6
+www.cscxigua.com,ol/llama-3.1-70b,llama-3.1-70b,token,2.4,4.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,2.4,,3,2.4
+www.cscxigua.com,c/llama-3.1-8b,llama-3.1-8b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/llama-3.1-8b,llama-3.1-8b,token,1.2,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/llama-3.2-11b-vision-instruct,llama-3.2-11b-vision-instruct,token,1.2,1.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/llama-3.2-1b-instruct,llama-3.2-1b-instruct,token,0.3,0.075,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.3,,3,0.3
+www.cscxigua.com,ol/llama-3.2-3b-instruct,llama-3.2-3b-instruct,token,0.6,0.3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.6,,3,0.6
+www.cscxigua.com,ol/llama-3.2-90b-vision-instruct,llama-3.2-90b-vision-instruct,token,3.6,10.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,3.6,,3,3.6
+www.cscxigua.com,ol/mimo-v2.6-flash,mimo-v2.6-flash,token,0.084,0.168,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.00168,,3,0.084
+www.cscxigua.com,c/mimo-v2.6-pro,mimo-v2.6-pro,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/mimo-v2.6-pro,mimo-v2.6-pro,token,0.3915,0.783,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0032496,,3,0.3915
+www.cscxigua.com,ol/MiniMax-M2.5,minimax-m2.5,token,0.18,0.72,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.18,,3,0.18
+www.cscxigua.com,ol/MiniMax-M2.7,minimax-m2.7,token,0.396,1.584,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.396,,3,0.396
+www.cscxigua.com,ol/MiniMax-M3,minimax-m3,token,0.18,0.72,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.036,,3,0.18
+www.cscxigua.com,c/MiniMax-M3.1-Flash,minimax-m3.1-flash,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/MiniMax-M3.1-Flash,minimax-m3.1-flash,token,0.054,0.216,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0054,,3,0.054
+www.cscxigua.com,i/minimax-m4,minimax-m4,token,0.192,0.744,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.012,,3,0.192
+www.cscxigua.com,ol/MiniMax-M4,minimax-m4,token,0.288,1.116,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,0.288
+www.cscxigua.com,c/mistral-nemo,mistral-nemo,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/mistral-small-3-2-24b-instruct,mistral-small-3-2-24b-instruct,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/nvidia-nemotron-3-5-lightning-30b-a3b,nvidia-nemotron-3-5-lightning-30b-a3b,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/o1,o1,token,1.8,7.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.9,,3,1.8
+www.cscxigua.com,ol/o1-2024-12-17,o1,token,1.8,7.2,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.9,,3,1.8
+www.cscxigua.com,ol/o3,o3,token,0.24,0.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.06,,3,0.24
+www.cscxigua.com,ol/o3-2025-04-16,o3,token,0.24,0.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.06,,3,0.24
+www.cscxigua.com,ol/o3-mini,o3-mini,token,0.132,0.528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.066,,3,0.132
+www.cscxigua.com,ol/o3-mini-2025-01-31,o3-mini,token,0.132,0.528,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.066,,3,0.132
+www.cscxigua.com,ol/o4-mini,o4-mini,token,0.2904,1.1616,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0726,,3,0.2904
+www.cscxigua.com,ol/qwen-flash,qwen-flash,token,0.03,0.24,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.03,,3,0.03
+www.cscxigua.com,ol/qwen-max,qwen-max,token,0.96,3.84,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.192,,3,0.96
+www.cscxigua.com,ol/qwen-plus-character,qwen-plus-character,token,0.3,0.84,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.3,,3,0.3
+www.cscxigua.com,c/Qwen/Qwen2.5-7B-Instruct,qwen2.5-7b-instruct,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,c/qwen3-235b-instruct,qwen3-235b-instruct,token,0,0,,low-balance,1.2,,sub2api:/api/v1/model-plaza,zero,2026-12-26,0,,3,
+www.cscxigua.com,ol/qwen3-vl-plus,qwen3-vl-plus,token,0.12,0.96,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.12,,3,0.12
+www.cscxigua.com,ol/qwen3.5-122b-a10b,qwen3.5-122b-a10b,token,0.36,2.88,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.36,,3,0.36
+www.cscxigua.com,ol/qwen3.5-27b,qwen3.5-27b,token,0.27,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.27,,3,0.27
+www.cscxigua.com,ol/qwen3.5-35b-a3b,qwen3.5-35b-a3b,token,0.225,1.8,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.225,,3,0.225
+www.cscxigua.com,ol/qwen3.5-397b-a17b,qwen3.5-397b-a17b,token,0.54,3.24,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.54,,3,0.54
+www.cscxigua.com,ol/qwen3.5-plus,qwen3.5-plus,token,0.36,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.36,,3,0.36
+www.cscxigua.com,ol/qwen3.5-plus-2026-02-15,qwen3.5-plus,token,0.36,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.36,,3,0.36
+www.cscxigua.com,ol/qwen3.6-27b,qwen3.6-27b,token,0.54,3.24,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.54,,3,0.54
+www.cscxigua.com,ol/qwen3.6-35b-a3b,qwen3.6-35b-a3b,token,0.3375,2.025,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.3375,,3,0.3375
+www.cscxigua.com,ol/qwen3.6-plus,qwen3.6-plus,token,0.45,2.7,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.45,,3,0.45
+www.cscxigua.com,ol/qwen3.6-plus-2026-04-02,qwen3.6-plus,token,0.45,2.7,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.45,,3,0.45
+www.cscxigua.com,ol/qwen3.7-max,qwen3.7-max,token,1.5,4.5,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.3,,3,1.5
+www.cscxigua.com,ol/qwen3.7-plus,qwen3.7-plus,token,0.36,1.44,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.072,,3,0.36
+www.cscxigua.com,ol/qwen3.8-27b,qwen3.8-27b,token,0.45,2.7,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,3,0.45
+www.cscxigua.com,ol/qwen3.8-flash,qwen3.8-flash,token,0.09,0.282,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0096024,,3,0.09
+www.cscxigua.com,ol/qwen3.8-max,qwen3.8-max,token,0.72,2.16,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.09,,3,0.72
+www.cscxigua.com,ol/qwen3.8-max-0902,qwen3.8-max,token,1.2,3.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.15,,3,1.2
+www.cscxigua.com,ol/qwen3.8-omni-flash,qwen3.8-omni-flash,token,0.09,0.282,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0096,,3,0.09
+www.cscxigua.com,j/qwen4-35b-abliterated,qwen4-35b-abliterated,token,0.06,0.192,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.009,,3,0.06
+www.cscxigua.com,q/qwen4-35b-abliterated,qwen4-35b-abliterated,token,0.084,0.3,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.0126,,3,0.084
+www.cscxigua.com,i/qwen4-max,qwen4-max,token,0.36,1.08,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.018,,3,0.36
+www.cscxigua.com,n/qwen4-max,qwen4-max,token,0.18,0.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.06,,3,0.18
+www.cscxigua.com,ol/qwen4-max,qwen4-max,token,0.9,2.7,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.045,,3,0.9
+www.cscxigua.com,ol/qwq-32b,qwq-32b,token,1.2,3.6,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,1.2,,3,1.2
+www.cscxigua.com,ol/text-embedding-3-large,text-embedding-3-large,token,0.006864,0.006864,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.006864,,3,0.006864
+www.cscxigua.com,ol/text-embedding-3-small,text-embedding-3-small,token,0.001056,0.001056,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.001056,,3,0.001056
+www.cscxigua.com,ol/text-embedding-ada-002,text-embedding-ada-002,token,0.012,0.012,,low-balance,1.2,,sub2api:/api/v1/model-plaza,,2026-12-26,0.012,,3,0.012
 www.cybersol.net,babbage-002,babbage-002,token,0.96,0.96,,GPT Premium,2.4,0.2,newapi:/api/pricing,,2026-11-19,,,,
 www.cybersol.net,chatgpt-image-latest,chatgpt-image,token,9,57.6,,GPT Advance,1.8,2.5,newapi:/api/pricing,,2026-11-19,,,,
 www.cybersol.net,[酒馆Max-联网搜索]claude-fable-5,claude-fable-5,call,,,6,酒馆专用,1,0,newapi:/api/pricing,,2026-11-19,,,,
@@ -272155,7 +273005,7 @@ yutoapi.com,grok-4-1-fast-reasoning,grok-4.1-fast,token,1.4,3.5,,enterprise,7,0.
 yutoapi.com,grok-4-1-fast-non-reasoning,grok-4.1-fast-non,token,1.4,3.5,,enterprise,7,0.1,newapi:/api/pricing,,2026-11-19,,官转,,
 yutoapi.com,grok-4.20-0309-reasoning,grok-4.20,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
 yutoapi.com,grok-4.20-0309-non-reasoning,grok-4.20-0309-non,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
-yutoapi.com,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
+yutoapi.com,grok-4.20-multi-agent-0309,grok-4.20-multi-agent,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,high,2026-11-19,,官转,,
 yutoapi.com,grok-4.3,grok-4.3,token,8.82,17.64,,enterprise,7,0.63,newapi:/api/pricing,,2026-11-19,,官转,,
 yutoapi.com,grok-4.5,grok-4.5,token,1.6,4.8,,default,0.8,1,newapi:/api/pricing,,2026-11-19,,,,
 yutoapi.com,grok-4.6,grok-4.6,token,3.2,9.6,,default,0.8,2,newapi:/api/pricing,,2026-11-19,,,,
