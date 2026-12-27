@@ -1,6 +1,6 @@
 # seedance-2.0
 
-> 74 站提供 · 正常价 37 站 · 名义中位价 **$0.65**/次 · 实付中位价 **¥1.714**/次（28 站公开充值价） · 推算，未对账
+> 73 站提供 · 正常价 36 站 · 名义中位价 **$0.721**/次 · 实付中位价 **¥1.714**/次（28 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,14 +43,13 @@
 
 | # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `api.wopally.cn` | $0.18 | Seedance视频 | 1 | seedance-2.0 |
-| 2 | `ai.yusflow.com` | $0.4 | seedance | 1 | seedance-2.0 |
-| 3 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/seedance-2.0 |
-| 4 | `hetune.top` | $0.52 | 视频统一分组 | 1 | Seedance-2.0 |
-| 5 | `levelup.mom` | $0.6 | Seedance（可视频） | 1 | Seedance-2.0 |
-| 6 | `api.zayuapi.com` | $0.65 | Media-视频生成① | 1 | seedance-2.0 |
-| 7 | `api.api2cn.com` | $1.2 | SeeDance视频分组 | 1 | Seedance-2.0 |
-| 8 | `api.yescale.io` | $1.25 | drawing | 1.25 | seedance-2.0 |
-| 9 | `foxbeeai.com` | $10 | seedance视频 | 1 | seedance-2.0 |
+| 1 | `ai.yusflow.com` | $0.4 | seedance | 1 | seedance-2.0 |
+| 2 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/seedance-2.0 |
+| 3 | `hetune.top` | $0.52 | 视频统一分组 | 1 | Seedance-2.0 |
+| 4 | `levelup.mom` | $0.6 | Seedance（可视频） | 1 | Seedance-2.0 |
+| 5 | `api.zayuapi.com` | $0.65 | Media-视频生成① | 1 | seedance-2.0 |
+| 6 | `api.api2cn.com` | $1.2 | SeeDance视频分组 | 1 | Seedance-2.0 |
+| 7 | `api.yescale.io` | $1.25 | drawing | 1.25 | seedance-2.0 |
+| 8 | `foxbeeai.com` | $10 | seedance视频 | 1 | seedance-2.0 |
 
 > 37 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

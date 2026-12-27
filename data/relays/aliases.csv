@@ -2435,6 +2435,8 @@ ia-direct.iagent.dev,iagent.dev,mirror,scan
 aia.iisbo.com,iai.iisbo.com,mirror,scan
 sub.iaigc.fun,iaigc.fun,same-host,scan
 www.ican-gpt.com,ican-gpt.com,same-host,scan
+icodeeasy.cc,icodeeasy.ai,mirror,directory
+jp.icodeeasy.cc,icodeeasy.ai,mirror,veridrop
 app.ideastead.com,ideastead.com,mirror,scan
 api.ifapi.dev,ifapi.org,mirror,scan
 api.ifapi.org,ifapi.org,same-host,scan

@@ -1,6 +1,6 @@
 # gpt-image-2
 
-> 1895 站提供 · 正常价 1159 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（947 站公开充值价） · 推算，未对账
+> 1894 站提供 · 正常价 1158 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（947 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -112,12 +112,12 @@
 | 43 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2 |
 | 44 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2 |
 | 45 | `api.tyasai.com` | $0.03 | image 3分 | 1 | gpt-image-2 |
-| 46 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2 |
-| 47 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2 |
-| 48 | `sub.jui87.com` | $0.03 | 灵铉组 | 1 | gpt-image-2 |
-| 49 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2 |
-| 50 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2 |
+| 46 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2 |
+| 47 | `sub.jui87.com` | $0.03 | 灵铉组 | 1 | gpt-image-2 |
+| 48 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2 |
+| 49 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2 |
+| 50 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2 |
 
-> 另有 162 站未列出。
+> 另有 161 站未列出。
 
 > 736 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

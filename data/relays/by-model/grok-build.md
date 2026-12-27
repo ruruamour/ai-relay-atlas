@@ -1,6 +1,6 @@
 # grok-build
 
-> 77 站提供 · 正常价 57 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（30 站公开充值价） · 推算，未对账
+> 76 站提供 · 正常价 56 站 · 名义中位价 **$0.22**/1M 输入 · 实付中位价 **¥0.55**/1M 输入（30 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -48,29 +48,28 @@
 | 1 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-build |
 | 2 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-build |
 | 3 | `salcara.top` | $0.11 / $0.22 | grok | 0.11 | grok-build-latest |
-| 4 | `api.wopally.cn` | $0.12 / $0.24 | grok 破甲 | 0.12 | grok-build |
-| 5 | `www.kk-vibe.top` | $0.12 / $0.24 | Grok-Heavy | 0.12 | grok-build |
-| 6 | `xigong.cloud` | $0.12 / $0.24 | Grok-全模型 | 0.12 | grok-build-latest |
-| 7 | `kimera.cc` | $0.13 / $0.26 | Grok Ultra | 0.13 | grok-build-latest |
-| 8 | `sub.callai.one` | $0.13 / $0.26 | grok heavy | 0.13 | grok-build-latest |
-| 9 | `sub.hotapi.top` | $0.14 / $0.28 | grok heavy | 0.14 | grok-build |
-| 10 | `api.lumenai.cc` | $0.15 / $0.3 | Grok 分组 | 0.15 | grok-build |
-| 11 | `chat.aiprox.net` | $0.15 / $0.3 | grok | 0.15 | grok-build |
-| 12 | `create.99ai.club` | $0.15 / $0.3 | Grok Heavy | 0.15 | grok-build |
-| 13 | `loveapi.top` | $0.19 / $0.38 | Grok 0.19 super heavy | 0.19 | grok-build-latest |
-| 14 | `api.hpeak.net` | $0.2 / $0.4 | Grok - heavy | 0.2 | grok-build-latest |
-| 15 | `api.tameac.com` | $0.2 / $0.4 | grok heavy | 0.2 | grok-build-latest |
-| 16 | `cfjwlpro.com` | $0.2 / $0.4 | grok | 0.2 | grok-build |
-| 17 | `llmp.cc` | $0.2 / $0.4 | SuperGrok 0.2倍率 | 0.2 | grok-build |
-| 18 | `myai-gateway.kdns.fr` | $0.2 / $0.6 | Grok-中端 | 0.1 | grok-build |
-| 19 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-build |
-| 20 | `xindu.xyz` | $0.2 / $0.4 | Grok heavy 纯血 | 0.2 | grok-build-latest |
-| 21 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-build |
-| 22 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | grok-build |
-| 23 | `api.akko.space` | $0.4 / $1.2 | SuperGrok | 0.2 | grok-build |
-| 24 | `ovo1.vip` | $0.4 / $1.2 | Grok Heavy+ | 0.2 | grok-build-latest |
-| 25 | `xmarch.xyz` | $0.44 / $1.32 | GROK heavy | 0.22 | grok-build-latest |
-| 26 | `nodeai.click` | $1 / $2 | grok | 1 | grok-build-latest |
-| 27 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-build |
+| 4 | `www.kk-vibe.top` | $0.12 / $0.24 | Grok-Heavy | 0.12 | grok-build |
+| 5 | `xigong.cloud` | $0.12 / $0.24 | Grok-全模型 | 0.12 | grok-build-latest |
+| 6 | `kimera.cc` | $0.13 / $0.26 | Grok Ultra | 0.13 | grok-build-latest |
+| 7 | `sub.callai.one` | $0.13 / $0.26 | grok heavy | 0.13 | grok-build-latest |
+| 8 | `sub.hotapi.top` | $0.14 / $0.28 | grok heavy | 0.14 | grok-build |
+| 9 | `api.lumenai.cc` | $0.15 / $0.3 | Grok 分组 | 0.15 | grok-build |
+| 10 | `chat.aiprox.net` | $0.15 / $0.3 | grok | 0.15 | grok-build |
+| 11 | `create.99ai.club` | $0.15 / $0.3 | Grok Heavy | 0.15 | grok-build |
+| 12 | `loveapi.top` | $0.19 / $0.38 | Grok 0.19 super heavy | 0.19 | grok-build-latest |
+| 13 | `api.hpeak.net` | $0.2 / $0.4 | Grok - heavy | 0.2 | grok-build-latest |
+| 14 | `api.tameac.com` | $0.2 / $0.4 | grok heavy | 0.2 | grok-build-latest |
+| 15 | `cfjwlpro.com` | $0.2 / $0.4 | grok | 0.2 | grok-build |
+| 16 | `llmp.cc` | $0.2 / $0.4 | SuperGrok 0.2倍率 | 0.2 | grok-build |
+| 17 | `myai-gateway.kdns.fr` | $0.2 / $0.6 | Grok-中端 | 0.1 | grok-build |
+| 18 | `sub2api.luchikey.com` | $0.2 / $0.4 | SuperGrok Heavy | 0.2 | grok-build |
+| 19 | `xindu.xyz` | $0.2 / $0.4 | Grok heavy 纯血 | 0.2 | grok-build-latest |
+| 20 | `yyds.chybenzun.top` | $0.24 / $0.72 | 【文本模型】Grok Heavy 4.7 | 0.12 | grok-build |
+| 21 | `api.gohok.top` | $0.3 / $0.6 | grok | 0.3 | grok-build |
+| 22 | `api.akko.space` | $0.4 / $1.2 | SuperGrok | 0.2 | grok-build |
+| 23 | `ovo1.vip` | $0.4 / $1.2 | Grok Heavy+ | 0.2 | grok-build-latest |
+| 24 | `xmarch.xyz` | $0.44 / $1.32 | GROK heavy | 0.22 | grok-build-latest |
+| 25 | `nodeai.click` | $1 / $2 | grok | 1 | grok-build-latest |
+| 26 | `big-model.smart-agi.com` | $2 / $4 | Gork Heavy 年费账号【稳定】 | 2 | grok-build |
 
 > 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

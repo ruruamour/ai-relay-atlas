@@ -102,21 +102,21 @@
 | 33 | `ai.websee.top` | $0.12 / $0.6 | ChatGPT Plus | 0.06 | gpt-6.1-sol |
 | 34 | `api.123uq.com` | $0.12 / $0.6 | plus狂欢 | 0.06 | gpt-6.1-sol |
 | 35 | `api.hualong.online` | $0.12 / $0.6 | GPT万亿补贴分组 | 0.06 | gpt-6.1-sol |
-| 36 | `api.wopally.cn` | $0.12 / $0.6 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6.1-sol |
-| 37 | `api.xag-api.com` | $0.12 / $0.6 | GPT PLUS组 | 0.06 | gpt-6.1-sol |
-| 38 | `hetune.top` | $0.12 / $0.6 | Codex-team | 0.06 | gpt-6.1-sol |
-| 39 | `kuafushe.cc` | $0.12 / $0.6 | GPT-王炸组 | 0.06 | gpt-6.1-sol |
-| 40 | `linfengx.xyz` | $0.12 / $0.6 | 常规 | 0.06 | gpt-6.1-sol |
-| 41 | `pureai.ink` | $0.12 / $0.6 | Z-GPT-Team | 0.06 | gpt-6.1-sol |
-| 42 | `sub.callai.one` | $0.12 / $0.6 | gpt | 0.06 | gpt-6.1-sol |
-| 43 | `sub.pikaqiu.shop` | $0.12 / $0.6 | team | 0.06 | gpt-6.1-sol |
-| 44 | `sub.rkshadow.com` | $0.12 / $0.6 | PLUS不降智 | 0.06 | gpt-6.1-sol |
-| 45 | `supercodes.vip` | $0.12 / $0.6 | GPT Plus | 0.06 | gpt-6.1-sol |
-| 46 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.1-sol |
-| 47 | `11book.ai` | $0.13 / $0.65 | codex | 0.065 | gpt-6.1-sol |
-| 48 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.1-sol |
-| 49 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.1-sol |
-| 50 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.1-sol |
+| 36 | `api.xag-api.com` | $0.12 / $0.6 | GPT PLUS组 | 0.06 | gpt-6.1-sol |
+| 37 | `hetune.top` | $0.12 / $0.6 | Codex-team | 0.06 | gpt-6.1-sol |
+| 38 | `kuafushe.cc` | $0.12 / $0.6 | GPT-王炸组 | 0.06 | gpt-6.1-sol |
+| 39 | `linfengx.xyz` | $0.12 / $0.6 | 常规 | 0.06 | gpt-6.1-sol |
+| 40 | `pureai.ink` | $0.12 / $0.6 | Z-GPT-Team | 0.06 | gpt-6.1-sol |
+| 41 | `sub.callai.one` | $0.12 / $0.6 | gpt | 0.06 | gpt-6.1-sol |
+| 42 | `sub.pikaqiu.shop` | $0.12 / $0.6 | team | 0.06 | gpt-6.1-sol |
+| 43 | `sub.rkshadow.com` | $0.12 / $0.6 | PLUS不降智 | 0.06 | gpt-6.1-sol |
+| 44 | `supercodes.vip` | $0.12 / $0.6 | GPT Plus | 0.06 | gpt-6.1-sol |
+| 45 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.1-sol |
+| 46 | `11book.ai` | $0.13 / $0.65 | codex | 0.065 | gpt-6.1-sol |
+| 47 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.1-sol |
+| 48 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.1-sol |
+| 49 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.1-sol |
+| 50 | `ai.blue1.top` | $0.14 / $0.7 | Plus 优惠组（不能用就切） | 0.07 | gpt-6.1-sol |
 
 > 另有 226 站未列出。
 

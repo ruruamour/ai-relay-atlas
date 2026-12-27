@@ -1,6 +1,6 @@
 # gemini-flash
 
-> 167 站提供 · 正常价 128 站 · 名义中位价 **$1.08**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（60 站公开充值价） · 推算，未对账
+> 166 站提供 · 正常价 127 站 · 名义中位价 **$1.08**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（60 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,56 +68,56 @@
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `xinyue.mom` | $0.1125 / $0.5625 | Gemini | 0.15 | gemini-flash-latest |
-| 2 | `api.wopally.cn` | $0.12 / $1 | Gemini 官号｜0.3x | 0.4 | gemini-flash-latest |
-| 3 | `ai.qystart.top` | $0.15 / $0.75 | Gemini⛰️0.2 | 0.2 | gemini-flash-latest |
-| 4 | `ahao.online` | $0.1875 / $0.9375 | Gemini 反重力 | 0.25 | gemini-flash-latest |
-| 5 | `cfjwlpro.com` | $0.24 / $2 | gemini | 0.8 | gemini-flash-latest |
-| 6 | `aiapibank.com` | $0.2625 / $1.3125 | Gemini Ultra分组 | 0.35 | gemini-flash-latest |
-| 7 | `api.rcouyi.com` | $0.3 / $2.5 | default | 1 | gemini-flash-latest |
-| 8 | `new.984275579.xyz` | $0.3 / $1.5 | gemini （无缓存） | 0.4 | gemini-flash-latest |
-| 9 | `saletoken.org` | $0.3375 / $1.6875 | gemini-反重力 | 0.45 | gemini-flash-latest |
-| 10 | `api.vveai.com` | $0.45 / $3.75 | gemini | 1.5 | gemini-flash-latest |
-| 11 | `api.clawhud.com` | $0.75 / $3.75 | Gemini | 1 | gemini-flash-latest |
-| 12 | `xclaude.cn` | $0.75 / $3.75 | gemini按量计费 | 1 | gemini-flash-latest |
-| 13 | `momoai.asia` | $0.825 / $4.125 | Gemini余额分组 | 1.1 | gemini-flash-latest |
-| 14 | `aiapihub.cloud` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 15 | `aiyiwei.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 16 | `anyaigc.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 17 | `api-hub.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 18 | `api.aibh.site` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 19 | `api.aicso.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 20 | `api.antmoo.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 21 | `api.apiplus.org` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 22 | `api.bitidea.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 23 | `api.clai.click` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 24 | `api.cloudmist.cloud` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 25 | `api.gpt666claude.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 26 | `api.mumuverse.space` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 27 | `api.qingyuntop.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 28 | `api.token173.net` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 29 | `api.vectorengine.ai` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 30 | `api.winfull.cloud-ip.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 31 | `api.wlai.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 32 | `api.xueai.me` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 33 | `api.zhiyikeji.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 34 | `api.zhongzhuan.chat` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 35 | `api.zhongzhuan.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 36 | `api123.eu.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 37 | `apilink.shop` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 38 | `apixin.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 39 | `juapi.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 40 | `juhe.34ku.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 41 | `lemonapi.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 42 | `linxingran.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 43 | `minitoken.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 44 | `new.xhuoai.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 45 | `next.aigc2d.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 46 | `one.chatshare.one` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 47 | `qianfufu.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 48 | `ruishiglobal.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 49 | `s.qweapi.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
-| 50 | `solidapi.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 2 | `ai.qystart.top` | $0.15 / $0.75 | Gemini⛰️0.2 | 0.2 | gemini-flash-latest |
+| 3 | `ahao.online` | $0.1875 / $0.9375 | Gemini 反重力 | 0.25 | gemini-flash-latest |
+| 4 | `cfjwlpro.com` | $0.24 / $2 | gemini | 0.8 | gemini-flash-latest |
+| 5 | `aiapibank.com` | $0.2625 / $1.3125 | Gemini Ultra分组 | 0.35 | gemini-flash-latest |
+| 6 | `api.rcouyi.com` | $0.3 / $2.5 | default | 1 | gemini-flash-latest |
+| 7 | `new.984275579.xyz` | $0.3 / $1.5 | gemini （无缓存） | 0.4 | gemini-flash-latest |
+| 8 | `saletoken.org` | $0.3375 / $1.6875 | gemini-反重力 | 0.45 | gemini-flash-latest |
+| 9 | `api.vveai.com` | $0.45 / $3.75 | gemini | 1.5 | gemini-flash-latest |
+| 10 | `api.clawhud.com` | $0.75 / $3.75 | Gemini | 1 | gemini-flash-latest |
+| 11 | `xclaude.cn` | $0.75 / $3.75 | gemini按量计费 | 1 | gemini-flash-latest |
+| 12 | `momoai.asia` | $0.825 / $4.125 | Gemini余额分组 | 1.1 | gemini-flash-latest |
+| 13 | `aiapihub.cloud` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 14 | `aiyiwei.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 15 | `anyaigc.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 16 | `api-hub.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 17 | `api.aibh.site` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 18 | `api.aicso.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 19 | `api.antmoo.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 20 | `api.apiplus.org` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 21 | `api.bitidea.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 22 | `api.clai.click` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 23 | `api.cloudmist.cloud` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 24 | `api.gpt666claude.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 25 | `api.mumuverse.space` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 26 | `api.qingyuntop.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 27 | `api.token173.net` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 28 | `api.vectorengine.ai` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 29 | `api.winfull.cloud-ip.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 30 | `api.wlai.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 31 | `api.xueai.me` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 32 | `api.zhiyikeji.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 33 | `api.zhongzhuan.chat` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 34 | `api.zhongzhuan.vip` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 35 | `api123.eu.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 36 | `apilink.shop` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 37 | `apixin.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 38 | `juapi.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 39 | `juhe.34ku.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 40 | `lemonapi.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 41 | `linxingran.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 42 | `minitoken.top` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 43 | `new.xhuoai.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 44 | `next.aigc2d.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 45 | `one.chatshare.one` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 46 | `qianfufu.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 47 | `ruishiglobal.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 48 | `s.qweapi.com` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 49 | `solidapi.cc` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
+| 50 | `sparkapi.cn` | $1.08 / $9.018 | 官转gemini | 3.6 | gemini-flash-latest |
 
-> 另有 18 站未列出。
+> 另有 17 站未列出。
 
 > 39 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

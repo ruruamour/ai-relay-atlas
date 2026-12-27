@@ -107,16 +107,16 @@
 | 38 | `ai.websee.top` | $0.6 / $3 | ChatGPT Plus | 0.06 | gpt-6-astra |
 | 39 | `api.123uq.com` | $0.6 / $3 | plus狂欢 | 0.06 | gpt-6-astra |
 | 40 | `api.hualong.online` | $0.6 / $3 | GPT万亿补贴分组 | 0.06 | gpt-6-astra |
-| 41 | `api.wopally.cn` | $0.6 / $3 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6-astra |
-| 42 | `api.xag-api.com` | $0.6 / $3 | GPT PLUS组 | 0.06 | gpt-6-astra |
-| 43 | `hetune.top` | $0.6 / $3 | Codex-team | 0.06 | gpt-6-astra |
-| 44 | `kuafushe.cc` | $0.6 / $3 | GPT-王炸组 | 0.06 | gpt-6-astra |
-| 45 | `linfengx.xyz` | $0.6 / $3 | 常规 | 0.06 | gpt-6-astra |
-| 46 | `pureai.ink` | $0.6 / $3 | Z-GPT-Team | 0.06 | gpt-6-astra |
-| 47 | `sub.callai.one` | $0.6 / $3 | gpt | 0.06 | gpt-6-astra |
-| 48 | `sub.pikaqiu.shop` | $0.6 / $3 | team | 0.06 | gpt-6-astra |
-| 49 | `sub.yunhuai.sbs` | $0.6 / $3 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6-astra |
-| 50 | `supercodes.vip` | $0.6 / $3 | GPT Plus | 0.06 | gpt-6-astra |
+| 41 | `api.xag-api.com` | $0.6 / $3 | GPT PLUS组 | 0.06 | gpt-6-astra |
+| 42 | `hetune.top` | $0.6 / $3 | Codex-team | 0.06 | gpt-6-astra |
+| 43 | `kuafushe.cc` | $0.6 / $3 | GPT-王炸组 | 0.06 | gpt-6-astra |
+| 44 | `linfengx.xyz` | $0.6 / $3 | 常规 | 0.06 | gpt-6-astra |
+| 45 | `pureai.ink` | $0.6 / $3 | Z-GPT-Team | 0.06 | gpt-6-astra |
+| 46 | `sub.callai.one` | $0.6 / $3 | gpt | 0.06 | gpt-6-astra |
+| 47 | `sub.pikaqiu.shop` | $0.6 / $3 | team | 0.06 | gpt-6-astra |
+| 48 | `sub.yunhuai.sbs` | $0.6 / $3 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6-astra |
+| 49 | `supercodes.vip` | $0.6 / $3 | GPT Plus | 0.06 | gpt-6-astra |
+| 50 | `ttapi123.xyz` | $0.6 / $3 | Codex-降智组 | 0.06 | gpt-6-astra |
 
 > 另有 263 站未列出。
 

@@ -105,18 +105,18 @@
 | 36 | `aigw.store` | $0.3 / $1.5 | Claude Kiro (逆向) | 0.1 | claude-sonnet-4-6 |
 | 37 | `api.kcne.top` | $0.3 / $1.5 | Claude-Kiro (逆向) | 0.1 | claude-sonnet-4-6 |
 | 38 | `api.tokenfree.chat` | $0.3 / $1.5 | KIRO 高缓 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 39 | `emooo.cc` | $0.3 / $1.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 40 | `hetune.top` | $0.3 / $1.5 | Krio稳定 | 0.1 | claude-sonnet-4-6 |
-| 41 | `jinglin.cc` | $0.3 / $1.5 | cc kiro 90缓 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 42 | `llm-coding.space` | $0.3 / $1.5 | kiro (逆向) | 0.1 | claude-sonnet-4-6 |
-| 43 | `pureai.ink` | $0.3 / $1.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-sonnet-4-6 |
-| 44 | `redapi.vip` | $0.3 / $1.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-sonnet-4-6 |
-| 45 | `router.yy2img.ai` | $0.3 / $1.5 | 【文本模型】Claude · 按量 | 0.1 | claude-sonnet-4-6 |
-| 46 | `sub.sixoner.com` | $0.3 / $1.5 | kiro 高缓 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 47 | `sub2api.luchikey.com` | $0.3 / $1.5 | kiro反代普通 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 48 | `www.deponia.me` | $0.3 / $1.5 | Kiro90缓 (逆向) | 0.1 | claude-sonnet-4-6 |
-| 49 | `www.largechestnut.com` | $0.3 / $1.5 | claude-kiro (逆向) | 0.1 | claude-sonnet-4-6 |
-| 50 | `www.nmoon.cc` | $0.3 / $1.5 | kiro 华强北定制版 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 39 | `api.wopally.cn` | $0.3 / $1.5 | Claude-Kiro (逆向) | 0.1 | claude-sonnet-4-6 |
+| 40 | `emooo.cc` | $0.3 / $1.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 41 | `hetune.top` | $0.3 / $1.5 | Krio稳定 | 0.1 | claude-sonnet-4-6 |
+| 42 | `jinglin.cc` | $0.3 / $1.5 | cc kiro 90缓 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 43 | `llm-coding.space` | $0.3 / $1.5 | kiro (逆向) | 0.1 | claude-sonnet-4-6 |
+| 44 | `pureai.ink` | $0.3 / $1.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-sonnet-4-6 |
+| 45 | `redapi.vip` | $0.3 / $1.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-sonnet-4-6 |
+| 46 | `router.yy2img.ai` | $0.3 / $1.5 | 【文本模型】Claude · 按量 | 0.1 | claude-sonnet-4-6 |
+| 47 | `sub.sixoner.com` | $0.3 / $1.5 | kiro 高缓 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 48 | `sub2api.luchikey.com` | $0.3 / $1.5 | kiro反代普通 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 49 | `www.deponia.me` | $0.3 / $1.5 | Kiro90缓 (逆向) | 0.1 | claude-sonnet-4-6 |
+| 50 | `www.largechestnut.com` | $0.3 / $1.5 | claude-kiro (逆向) | 0.1 | claude-sonnet-4-6 |
 
 > 另有 356 站未列出。
 

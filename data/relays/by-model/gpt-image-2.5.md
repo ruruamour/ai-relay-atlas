@@ -1,6 +1,6 @@
 # gpt-image-2.5
 
-> 706 站提供 · 正常价 491 站 · 名义中位价 **$0.075**/次 · 实付中位价 **¥0.08**/次（393 站公开充值价） · 推算，未对账
+> 705 站提供 · 正常价 490 站 · 名义中位价 **$0.0755**/次 · 实付中位价 **¥0.08**/次（393 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -88,36 +88,36 @@
 | 19 | `worldcodes.online` | $0.02 | 生图专用 | 1 | gpt-image-2.5 |
 | 20 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.5 |
 | 21 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.5 |
-| 22 | `api.wopally.cn` | $0.03 | GPT 生图｜1x | 1 | gpt-image-2.5 |
-| 23 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5 |
-| 24 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2.5 |
-| 25 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5 |
-| 26 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5 |
-| 27 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5 |
-| 28 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5 |
-| 29 | `www.qilinapi.com` | $0.04 | default | 1 | gpt-image-2.5 |
-| 30 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5 |
-| 31 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5 |
-| 32 | `api.nornless.com` | $0.05 | ChatGPT-生图（超分4k）优先使用此分组 | 1 | gpt-image-2.5 |
-| 33 | `api.tyasai.com` | $0.05 | image 3分 | 1 | gpt-image-2.5 |
-| 34 | `⚠️www.hejuapi.com` | $0.05 | GPT-image-2 | 0.05 | gpt-image-2.5 |
-| 35 | `zilongai.cfd` | $0.05 | 生图对接 | 0.05 | gpt-image-2.5 |
-| 36 | `api.relaycore.cn` | $0.055 | 生图 | 0.055 | gpt-image-2.5 |
-| 37 | `99ai.club` | $0.06 | 图像与视频 | 1 | gpt-image-2.5 |
-| 38 | `api.9m8m.com` | $0.06 | GPT原生图片 | 1 | gpt-image-2.5 |
-| 39 | `api.jiguang.me` | $0.06 | 高性价比-生图 | 1 | gpt-image-2.5 |
-| 40 | `api.ylai.xyz` | $0.06 | 普通用户 | 0.2 | gpt-image-2.5 |
-| 41 | `create.99ai.club` | $0.06 | 图像与视频 | 1 | gpt-image-2.5 |
-| 42 | `nuoapi.net` | $0.06 | image | 1 | gpt-image-2.5 |
-| 43 | `chaselux.com` | $0.07 | 生图丨0.07x | 0.07 | gpt-image-2.5 |
-| 44 | `leverai.net` | $0.072 | ChatGPT Pro | 0.36 | gpt-image-2.5 |
-| 45 | `myai-gateway.kdns.fr` | $0.072 | GPT生图 | 1.44 | gpt-image-2.5 |
-| 46 | `api.schyler.top` | $0.08 | 1k-image2 | 0.8 | gpt-image-2.5 |
-| 47 | `api.zhiji.pro` | $0.08 | GPT-image-2-生图专用 | 1 | gpt-image-2.5 |
-| 48 | `hanhegufei.online` | $0.08 | codex生图 | 1 | gpt-image-2.5 |
-| 49 | `pureai.ink` | $0.08 | Generate Image-GPT | 1 | gpt-image-2.5 |
-| 50 | `uuapi.io` | $0.08 | gpt快速生图 | 1 | gpt-image-2.5 |
+| 22 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5 |
+| 23 | `www.lingzhan.top` | $0.03 | GPT生图 | 1 | gpt-image-2.5 |
+| 24 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5 |
+| 25 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5 |
+| 26 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5 |
+| 27 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5 |
+| 28 | `www.qilinapi.com` | $0.04 | default | 1 | gpt-image-2.5 |
+| 29 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5 |
+| 30 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5 |
+| 31 | `api.nornless.com` | $0.05 | ChatGPT-生图（超分4k）优先使用此分组 | 1 | gpt-image-2.5 |
+| 32 | `api.tyasai.com` | $0.05 | image 3分 | 1 | gpt-image-2.5 |
+| 33 | `⚠️www.hejuapi.com` | $0.05 | GPT-image-2 | 0.05 | gpt-image-2.5 |
+| 34 | `zilongai.cfd` | $0.05 | 生图对接 | 0.05 | gpt-image-2.5 |
+| 35 | `api.relaycore.cn` | $0.055 | 生图 | 0.055 | gpt-image-2.5 |
+| 36 | `99ai.club` | $0.06 | 图像与视频 | 1 | gpt-image-2.5 |
+| 37 | `api.9m8m.com` | $0.06 | GPT原生图片 | 1 | gpt-image-2.5 |
+| 38 | `api.jiguang.me` | $0.06 | 高性价比-生图 | 1 | gpt-image-2.5 |
+| 39 | `api.ylai.xyz` | $0.06 | 普通用户 | 0.2 | gpt-image-2.5 |
+| 40 | `create.99ai.club` | $0.06 | 图像与视频 | 1 | gpt-image-2.5 |
+| 41 | `nuoapi.net` | $0.06 | image | 1 | gpt-image-2.5 |
+| 42 | `chaselux.com` | $0.07 | 生图丨0.07x | 0.07 | gpt-image-2.5 |
+| 43 | `leverai.net` | $0.072 | ChatGPT Pro | 0.36 | gpt-image-2.5 |
+| 44 | `myai-gateway.kdns.fr` | $0.072 | GPT生图 | 1.44 | gpt-image-2.5 |
+| 45 | `api.schyler.top` | $0.08 | 1k-image2 | 0.8 | gpt-image-2.5 |
+| 46 | `api.zhiji.pro` | $0.08 | GPT-image-2-生图专用 | 1 | gpt-image-2.5 |
+| 47 | `hanhegufei.online` | $0.08 | codex生图 | 1 | gpt-image-2.5 |
+| 48 | `pureai.ink` | $0.08 | Generate Image-GPT | 1 | gpt-image-2.5 |
+| 49 | `uuapi.io` | $0.08 | gpt快速生图 | 1 | gpt-image-2.5 |
+| 50 | `api.tameac.com` | $0.1 | 生图（Adobe-gpt渠道）image-2.5可用 | 1 | gpt-image-2.5 |
 
-> 另有 48 站未列出。
+> 另有 47 站未列出。
 
 > 215 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -110,13 +110,13 @@
 | 41 | `api.bobrouter.com` | $0.5 / $2.5 | Anthropic Kiro (逆向) | 0.1 | claude-opus-4-8 |
 | 42 | `api.kcne.top` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-4-8 |
 | 43 | `api.tokenfree.chat` | $0.5 / $2.5 | KIRO 高缓 (逆向) | 0.1 | claude-opus-4-8 |
-| 44 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-4-8 |
-| 45 | `hetune.top` | $0.5 / $2.5 | Krio稳定 | 0.1 | claude-opus-4-8 |
-| 46 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-8 |
-| 47 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-8 |
-| 48 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-8 |
-| 49 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-4-8 |
-| 50 | `router.yy2img.ai` | $0.5 / $2.5 | 【文本模型】Claude · 按量 | 0.1 | claude-opus-4-8 |
+| 44 | `api.wopally.cn` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-4-8 |
+| 45 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-4-8 |
+| 46 | `hetune.top` | $0.5 / $2.5 | Krio稳定 | 0.1 | claude-opus-4-8 |
+| 47 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-8 |
+| 48 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-8 |
+| 49 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-8 |
+| 50 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-4-8 |
 
 > 另有 392 站未列出。
 

@@ -77,7 +77,7 @@
 | 8 | `www.qianweikeji.fun` | $0.25 / $1.5 | gpt低倍率 | 0.05 | gpt-5.6 |
 | 9 | `kukuai.ai` | $0.293263 / $1.75924 | 线路21 | 1 | gpt-5.6 |
 | 10 | `ai.entrylk.cn` | $0.3 / $1.8 | codex-超优惠 | 0.06 | gpt-5.6 |
-| 11 | `api.wopally.cn` | $0.3 / $1.8 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-5.6 |
+| 11 | `api.wopally.cn` | $0.3 / $1.8 | GPT （仅对话） | 0.06 | gpt-5.6 |
 | 12 | `api.xag-api.com` | $0.3 / $1.8 | GPT PLUS组 | 0.06 | gpt-5.6 |
 | 13 | `kuafushe.cc` | $0.3 / $1.8 | GPT-王炸组 | 0.06 | gpt-5.6 |
 | 14 | `linfengx.xyz` | $0.3 / $1.8 | 常规 | 0.06 | gpt-5.6 |

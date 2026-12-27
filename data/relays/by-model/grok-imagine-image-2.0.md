@@ -69,7 +69,7 @@
 |---|---|---|---|---|---|
 | 1 | `api.clawhud.com` | $0.004 | Nvidia | 0.1 | grok-imagine-image-2.0 |
 | 2 | `yzstudio.vip` | $0.006 | 正价grok heavy (官转) | 0.2 | grok- imagine-image-2.0 |
-| 3 | `api.wopally.cn` | $0.0072 | grok｜0.09x | 0.09 | grok-imagine-image-2.0 |
+| 3 | `api.wopally.cn` | $0.0072 | Grok 文本模型 | 0.09 | grok-imagine-image-2.0 |
 | 4 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image-2.0 |
 | 5 | `new.984275579.xyz` | $0.0075 | grok heavy | 0.15 | grok-imagine-image-2.0 |
 | 6 | `api.apikl.ai` | $0.009 | Grok-Heavy | 0.18 | grok-imagine-image-2.0 |

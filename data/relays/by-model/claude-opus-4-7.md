@@ -108,15 +108,15 @@
 | 39 | `aigw.store` | $0.5 / $2.5 | Claude Kiro (逆向) | 0.1 | claude-opus-4-7 |
 | 40 | `api.kcne.top` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-4-7 |
 | 41 | `api.tokenfree.chat` | $0.5 / $2.5 | KIRO 高缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 42 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 43 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 44 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-7 |
-| 45 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-7 |
-| 46 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-4-7 |
-| 47 | `router.yy2img.ai` | $0.5 / $2.5 | 【文本模型】Claude · 按量 | 0.1 | claude-opus-4-7 |
-| 48 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-7 |
-| 49 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-7 |
-| 50 | `www.deponia.me` | $0.5 / $2.5 | Kiro90缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 42 | `api.wopally.cn` | $0.5 / $2.5 | Claude-Kiro (逆向) | 0.1 | claude-opus-4-7 |
+| 43 | `emooo.cc` | $0.5 / $2.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 44 | `jinglin.cc` | $0.5 / $2.5 | cc kiro 90缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 45 | `llm-coding.space` | $0.5 / $2.5 | kiro (逆向) | 0.1 | claude-opus-4-7 |
+| 46 | `pureai.ink` | $0.5 / $2.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-opus-4-7 |
+| 47 | `redapi.vip` | $0.5 / $2.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-opus-4-7 |
+| 48 | `router.yy2img.ai` | $0.5 / $2.5 | 【文本模型】Claude · 按量 | 0.1 | claude-opus-4-7 |
+| 49 | `sub.sixoner.com` | $0.5 / $2.5 | kiro 高缓 (逆向) | 0.1 | claude-opus-4-7 |
+| 50 | `sub2api.luchikey.com` | $0.5 / $2.5 | kiro反代普通 (逆向) | 0.1 | claude-opus-4-7 |
 
 > 另有 373 站未列出。
 

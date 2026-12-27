@@ -90,20 +90,20 @@
 | 21 | `ai.entrylk.cn` | $0.12 / $0.6 | codex-超优惠 | 0.06 | gpt-6.2-sol |
 | 22 | `ai.websee.top` | $0.12 / $0.6 | ChatGPT Plus | 0.06 | gpt-6.2-sol |
 | 23 | `api.hualong.online` | $0.12 / $0.6 | GPT万亿补贴分组 | 0.06 | gpt-6.2-sol |
-| 24 | `api.wopally.cn` | $0.12 / $0.6 | GPT 官方反代｜0.06x（可生图） (官转) | 0.06 | gpt-6.2-sol |
-| 25 | `aus.aivra.lat` | $0.12 / $0.6 | Aivra X OpenAI Pro 25x | 0.06 | gpt-6.2-sol |
-| 26 | `sub.yunhuai.sbs` | $0.12 / $0.6 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6.2-sol |
-| 27 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.2-sol |
-| 28 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.2-sol |
-| 29 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.2-sol |
-| 30 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.2-sol |
-| 31 | `codecc.cc` | $0.14 / $0.7 | GPT万亿补贴 | 0.07 | gpt-6.2-sol |
-| 32 | `www.shitapi.cn` | $0.14 / $0.7 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6.2-sol |
-| 33 | `sheepapi.top` | $0.15 / $0.75 | gpt-混池 | 0.075 | gpt-6.2-sol |
-| 34 | `api.xiaojue.cloud` | $0.16 / $0.8 | 新gpt全模型不降智 | 0.08 | gpt-6.2-sol |
-| 35 | `nb.deepsb.com` | $0.16 / $0.8 | GPT-打野Pro | 0.08 | gpt-6.2-sol |
-| 36 | `router.yy2img.ai` | $0.16 / $0.8 | 【文本模型】GPT 速刷/拥挤分组 · 缓存85%+ · 首字约4～10秒 | 0.08 | gpt-6.2-sol |
-| 37 | `api.boluomiapi.cc` | $0.18 / $0.9 | A02-不降智焚决 | 0.09 | gpt-6.2-sol |
+| 24 | `aus.aivra.lat` | $0.12 / $0.6 | Aivra X OpenAI Pro 25x | 0.06 | gpt-6.2-sol |
+| 25 | `sub.yunhuai.sbs` | $0.12 / $0.6 | 不降智分组--禁止蒸馏破甲 | 0.06 | gpt-6.2-sol |
+| 26 | `ttapi123.xyz` | $0.12 / $0.6 | Codex-降智组 | 0.06 | gpt-6.2-sol |
+| 27 | `api.168box.xyz` | $0.13 / $0.65 | gpt | 0.065 | gpt-6.2-sol |
+| 28 | `api.tyasai.com` | $0.13 / $0.65 | GPT 稳定 | 0.065 | gpt-6.2-sol |
+| 29 | `ai.bayunzi.shop` | $0.14 / $0.7 | ChatGPT-Plus | 0.07 | gpt-6.2-sol |
+| 30 | `codecc.cc` | $0.14 / $0.7 | GPT万亿补贴 | 0.07 | gpt-6.2-sol |
+| 31 | `www.shitapi.cn` | $0.14 / $0.7 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-6.2-sol |
+| 32 | `sheepapi.top` | $0.15 / $0.75 | gpt-混池 | 0.075 | gpt-6.2-sol |
+| 33 | `api.xiaojue.cloud` | $0.16 / $0.8 | 新gpt全模型不降智 | 0.08 | gpt-6.2-sol |
+| 34 | `nb.deepsb.com` | $0.16 / $0.8 | GPT-打野Pro | 0.08 | gpt-6.2-sol |
+| 35 | `router.yy2img.ai` | $0.16 / $0.8 | 【文本模型】GPT 速刷/拥挤分组 · 缓存85%+ · 首字约4～10秒 | 0.08 | gpt-6.2-sol |
+| 36 | `api.boluomiapi.cc` | $0.18 / $0.9 | A02-不降智焚决 | 0.09 | gpt-6.2-sol |
+| 37 | `api.wopally.cn` | $0.18 / $0.9 | GPT 低价 | 0.09 | gpt-6.2-sol |
 | 38 | `loveapi.top` | $0.18 / $0.9 | Codex-Plus 稳定组 0.09x | 0.09 | gpt-6.2-sol |
 | 39 | `onliqiu.com` | $0.18 / $0.9 | GPT-S 使劲蹬 | 0.09 | gpt-6.2-sol |
 | 40 | `oranexa.top` | $0.18 / $0.9 | GPT不降智009 | 0.09 | gpt-6.2-sol |

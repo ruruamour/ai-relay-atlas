@@ -1647,7 +1647,7 @@ api.wlapi.top,,WL API,New-API,,,veridrop,,12,openai/claude,0,,200,4698,2026-11-1
 api.wluvyh.cloud,,Sober,Sub2API,0.2.23,,veridrop,,0,,1,,404,2161,2026-11-19,,,,
 api.wmxs.cloud,,WMXS API,New-API,v1.0.0-rc.47,7.3,veridrop,,11,openai/claude/deepseek/glm,0,,200,4120,2026-11-19,,,,
 api.wo-ai.cn,,蜗的AI,Sub2API,0.2.15,,veridrop,,0,,1,,200,1228,2026-11-19,,,,
-api.wopally.cn,,wopally,Sub2API,0.2.21,,veridrop,,83,openai/claude/gemini/grok/mimo/deepseek/glm/kimi/doubao/hunyuan/other,0,,200,1314,2026-11-19,,,,
+api.wopally.cn,,wopally,Sub2API,0.2.32-wopally-img4k012-20261226,,veridrop,,51,openai/claude/gemini/grok/deepseek/glm/kimi/other,0,,200,510,2026-12-27,,2026-12-27 复核 Issue #46：官网、/model-plaza、/help/ 与 /v1/models（401 API_KEY_REQUIRED）确认主域及接口主机为 api.wopally.cn；公开 Sub2API /api/v1/settings/public（0.2.32-wopally-img4k012-20261226）与 /api/v1/model-plaza（15 组 112 项配置）通过 scan.py 刷新采入 51 条唯一模型公开报价（7 项仅 intervals 分档生图跳过）；使用卡密兑换未公开固定人民币汇率故 topup_cny_per_usd 留空；Veridrop 外链直访返回 403 Cloudflare 拦截页未采入评分,0,Y
 api.wotos.pro,,元识tk,New-API/One-API,v1.0.0-rc.36,7.3,scan,,0,,0,,502,328,2026-11-19,,,,
 api.wqx1.xyz,,WQX API,Sub2API,0.2.23,,veridrop,,0,,1,,200,621,2026-11-19,,,,
 api.wuai.pet,,吾爱API,New-API,v1.0.0-rc.5,1,veridrop,59,70,openai/claude/gemini/deepseek/glm/kimi,0,,200,2194,2026-11-19,,,,
@@ -2843,6 +2843,7 @@ iai.iisbo.com,,小波 API,New-API,v1.0.0-rc.46-emptyretry.2,10,veridrop,96,331,o
 iaigc.fun,,筑基 AI,Sub2API,0.2.23,,scan,,0,,1,,200,9953,2026-11-19,,,,
 ican-gpt.com,www.ican-gpt.com,I CAN,Sub2API,0.2.23,,veridrop,,48,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,1,,200,1783,2026-11-19,,,,
 icode-xtu.ccwu.cc,,共飞 AI,Sub2API,0.2.23,,veridrop,,0,,0,,200,1736,2026-11-19,,,,
+icodeeasy.ai,api.icodeeasy.ai,I Code Easy (ICE),,,,veridrop,,0,,2,,200,1610,2026-12-27,,Issue #45 站方自荐；官网、/docs/（默认接入域名 https://api.icodeeasy.ai，备用 jp/us/sg）、/pricing/、/models/gpt-6-1-sol/ 与 api.icodeeasy.ai/v1/models（200，133 模型）确认主域为 icodeeasy.ai、调用主机为 api.icodeeasy.ai；旧域 icodeeasy.cc 跳转至主域并归并别名；公开 /api/public/model-pricing 为自定义人民币报价 JSON，非标准中转接口，本次未采集报价,0,Y
 icodex.hk,,iCodeX,Sub2API,0.2.23,,scan,,0,,0,,200,4384,2026-11-19,,,,
 icodex.pro,,iCodeX,Sub2API,0.2.23,,scan,,0,,0,,200,5039,2026-11-19,,,,
 icy777.cc.cd,,kupa API,Sub2API,0.2.18-kupa,,veridrop,,0,,0,,502,431,2026-11-19,,,,

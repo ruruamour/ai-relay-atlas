@@ -76,7 +76,7 @@
 | 7 | `api.168box.xyz` | $0.16 / $0.48 | grok | 0.08 | grok-4.7 |
 | 8 | `api.chi-yu-ai.com` | $0.16 / $0.96 | Grok-【分组】 | 0.08 | Grok 4.7 |
 | 9 | `aipixapi.art` | $0.17 / $0.51 | grok-heavy | 0.085 | grok-4.7 |
-| 10 | `api.wopally.cn` | $0.18 / $0.54 | grok｜0.09x | 0.09 | grok-4.7 |
+| 10 | `api.wopally.cn` | $0.18 / $0.54 | Grok 文本模型 | 0.09 | grok-4.7 |
 | 11 | `sub.bulita.net` | $0.18 / $0.54 | grok heavy | 0.09 | grok-4.7 |
 | 12 | `ai.nexfaro.com` | $0.2 / $0.6 | Grok | 0.1 | grok-4.7 |
 | 13 | `api.9m8m.com` | $0.2 / $0.6 | Grok heavy 分组 | 0.1 | grok-4.7 |

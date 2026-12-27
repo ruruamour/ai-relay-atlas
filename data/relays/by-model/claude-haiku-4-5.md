@@ -107,16 +107,16 @@
 | 38 | `aigw.store` | $0.1 / $0.5 | Claude Kiro (逆向) | 0.1 | claude-haiku-4-5 |
 | 39 | `api.kcne.top` | $0.1 / $0.5 | Claude-Kiro (逆向) | 0.1 | claude-haiku-4-5 |
 | 40 | `api.tokenfree.chat` | $0.1 / $0.5 | KIRO 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
-| 41 | `emooo.cc` | $0.1 / $0.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 42 | `hetune.top` | $0.1 / $0.5 | Krio稳定 | 0.1 | claude-haiku-4-5 |
-| 43 | `llm-coding.space` | $0.1 / $0.5 | kiro (逆向) | 0.1 | claude-haiku-4-5 |
-| 44 | `pureai.ink` | $0.1 / $0.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-haiku-4-5 |
-| 45 | `redapi.vip` | $0.1 / $0.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-haiku-4-5 |
-| 46 | `router.yy2img.ai` | $0.1 / $0.5 | 【文本模型】Claude · 按量 | 0.1 | claude-haiku-4-5 |
-| 47 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
-| 48 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
-| 49 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
-| 50 | `www.largechestnut.com` | $0.1 / $0.5 | claude-kiro (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 41 | `api.wopally.cn` | $0.1 / $0.5 | Claude-Kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 42 | `emooo.cc` | $0.1 / $0.5 | 【Claude】Kiro高智无缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
+| 43 | `hetune.top` | $0.1 / $0.5 | Krio稳定 | 0.1 | claude-haiku-4-5 |
+| 44 | `llm-coding.space` | $0.1 / $0.5 | kiro (逆向) | 0.1 | claude-haiku-4-5 |
+| 45 | `pureai.ink` | $0.1 / $0.5 | B-Kiro-Cache 90+ (逆向) | 0.1 | claude-haiku-4-5 |
+| 46 | `redapi.vip` | $0.1 / $0.5 | claude-kiro[高缓存] (逆向) | 0.1 | claude-haiku-4-5 |
+| 47 | `router.yy2img.ai` | $0.1 / $0.5 | 【文本模型】Claude · 按量 | 0.1 | claude-haiku-4-5 |
+| 48 | `sub.sixoner.com` | $0.1 / $0.5 | kiro 高缓 (逆向) | 0.1 | claude-haiku-4-5 |
+| 49 | `sub2api.luchikey.com` | $0.1 / $0.5 | kiro反代普通 (逆向) | 0.1 | claude-haiku-4-5 |
+| 50 | `www.deponia.me` | $0.1 / $0.5 | Kiro90缓 (逆向) | 0.1 | claude-haiku-4-5-20251001 |
 
 > 另有 334 站未列出。
 

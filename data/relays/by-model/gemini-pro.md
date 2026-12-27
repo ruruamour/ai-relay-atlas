@@ -1,6 +1,6 @@
 # gemini-pro
 
-> 171 站提供 · 正常价 131 站 · 名义中位价 **$4.4**/1M 输入 · 实付中位价 **¥4.4**/1M 输入（61 站公开充值价） · 推算，未对账
+> 170 站提供 · 正常价 130 站 · 名义中位价 **$4.4**/1M 输入 · 实付中位价 **¥4.4**/1M 输入（61 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -70,54 +70,54 @@
 | 1 | `xinyue.mom` | $0.3 / $1.8 | Gemini | 0.15 | gemini-pro-latest |
 | 2 | `ai.qystart.top` | $0.4 / $2.4 | Gemini⛰️0.2 | 0.2 | gemini-pro-latest |
 | 3 | `ahao.online` | $0.5 / $3 | Gemini 反重力 | 0.25 | gemini-pro-latest |
-| 4 | `api.wopally.cn` | $0.5 / $4 | Gemini 官号｜0.3x | 0.4 | gemini-pro-latest |
-| 5 | `aiapibank.com` | $0.7 / $4.2 | Gemini Ultra分组 | 0.35 | gemini-pro-latest |
-| 6 | `new.984275579.xyz` | $0.8 / $4.8 | gemini （无缓存） | 0.4 | gemini-pro-latest |
-| 7 | `saletoken.org` | $0.9 / $5.4 | gemini-反重力 | 0.45 | gemini-pro-latest |
-| 8 | `cfjwlpro.com` | $1 / $8 | gemini | 0.8 | gemini-pro-latest |
-| 9 | `api.rcouyi.com` | $1.25 / $10 | default | 1 | gemini-pro-latest |
-| 10 | `api.vveai.com` | $1.875 / $15 | gemini | 1.5 | gemini-pro-latest |
-| 11 | `api.clawhud.com` | $2 / $12 | Gemini | 1 | gemini-pro-latest |
-| 12 | `xclaude.cn` | $2 / $12 | gemini按量计费 | 1 | gemini-pro-latest |
-| 13 | `momoai.asia` | $2.2 / $13.2 | Gemini余额分组 | 1.1 | gemini-pro-latest |
-| 14 | `coultra.blueshirtmap.com` | $4 / $8 | - | - | gemini-pro |
-| 15 | `g.openai365.top` | $4 / $16 | default | 1 | gemini-pro |
-| 16 | `aiapihub.cloud` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 17 | `aiyiwei.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 18 | `anyaigc.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 19 | `api-hub.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 20 | `api.aibh.site` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 21 | `api.aicso.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 22 | `api.antmoo.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 23 | `api.apiplus.org` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 24 | `api.bitidea.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 25 | `api.clai.click` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 26 | `api.cloudmist.cloud` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 27 | `api.gpt666claude.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 28 | `api.mumuverse.space` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 29 | `api.qingyuntop.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 30 | `api.token173.net` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 31 | `api.vectorengine.ai` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 32 | `api.winfull.cloud-ip.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 33 | `api.wlai.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 34 | `api.xueai.me` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 35 | `api.zhiyikeji.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 36 | `api.zhongzhuan.chat` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 37 | `api.zhongzhuan.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 38 | `api123.eu.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 39 | `apilink.shop` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 40 | `apixin.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 41 | `juapi.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 42 | `juhe.34ku.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 43 | `lemonapi.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 44 | `linxingran.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 45 | `minitoken.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 46 | `new.xhuoai.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 47 | `next.aigc2d.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 48 | `one.chatshare.one` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 49 | `qianfufu.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
-| 50 | `ruishiglobal.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 4 | `aiapibank.com` | $0.7 / $4.2 | Gemini Ultra分组 | 0.35 | gemini-pro-latest |
+| 5 | `new.984275579.xyz` | $0.8 / $4.8 | gemini （无缓存） | 0.4 | gemini-pro-latest |
+| 6 | `saletoken.org` | $0.9 / $5.4 | gemini-反重力 | 0.45 | gemini-pro-latest |
+| 7 | `cfjwlpro.com` | $1 / $8 | gemini | 0.8 | gemini-pro-latest |
+| 8 | `api.rcouyi.com` | $1.25 / $10 | default | 1 | gemini-pro-latest |
+| 9 | `api.vveai.com` | $1.875 / $15 | gemini | 1.5 | gemini-pro-latest |
+| 10 | `api.clawhud.com` | $2 / $12 | Gemini | 1 | gemini-pro-latest |
+| 11 | `xclaude.cn` | $2 / $12 | gemini按量计费 | 1 | gemini-pro-latest |
+| 12 | `momoai.asia` | $2.2 / $13.2 | Gemini余额分组 | 1.1 | gemini-pro-latest |
+| 13 | `coultra.blueshirtmap.com` | $4 / $8 | - | - | gemini-pro |
+| 14 | `g.openai365.top` | $4 / $16 | default | 1 | gemini-pro |
+| 15 | `aiapihub.cloud` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 16 | `aiyiwei.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 17 | `anyaigc.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 18 | `api-hub.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 19 | `api.aibh.site` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 20 | `api.aicso.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 21 | `api.antmoo.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 22 | `api.apiplus.org` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 23 | `api.bitidea.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 24 | `api.clai.click` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 25 | `api.cloudmist.cloud` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 26 | `api.gpt666claude.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 27 | `api.mumuverse.space` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 28 | `api.qingyuntop.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 29 | `api.token173.net` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 30 | `api.vectorengine.ai` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 31 | `api.winfull.cloud-ip.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 32 | `api.wlai.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 33 | `api.xueai.me` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 34 | `api.zhiyikeji.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 35 | `api.zhongzhuan.chat` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 36 | `api.zhongzhuan.vip` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 37 | `api123.eu.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 38 | `apilink.shop` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 39 | `apixin.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 40 | `juapi.cc` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 41 | `juhe.34ku.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 42 | `lemonapi.cn` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 43 | `linxingran.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 44 | `minitoken.top` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 45 | `new.xhuoai.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 46 | `next.aigc2d.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 47 | `one.chatshare.one` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 48 | `qianfufu.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 49 | `ruishiglobal.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
+| 50 | `s.qweapi.com` | $4.5 / $36 | 官转gemini | 3.6 | gemini-pro-latest |
 
-> 另有 20 站未列出。
+> 另有 19 站未列出。
 
 > 40 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

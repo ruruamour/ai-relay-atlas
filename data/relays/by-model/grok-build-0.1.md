@@ -72,7 +72,7 @@
 | 3 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-build-0.1 |
 | 4 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-build-0.1 |
 | 5 | `api.socode.cc` | $0.08 / $0.16 | Grok-[Havry] | 0.08 | grok-build-0.1 |
-| 6 | `api.wopally.cn` | $0.09 / $0.18 | grok｜0.09x | 0.09 | grok-build-0.1 |
+| 6 | `api.wopally.cn` | $0.09 / $0.18 | Grok 文本模型 | 0.09 | grok-build-0.1 |
 | 7 | `newapi.relayport17.asia` | $0.09 / $0.18 | 不降智分组 | 0.09 | grok-build-0.1 |
 | 8 | `api.9m8m.com` | $0.1 / $0.2 | Grok heavy 分组 | 0.1 | grok-build-0.1 |
 | 9 | `api.robinsonai.shop` | $0.1 / $0.2 | Grok | 0.1 | grok-build-0.1 |

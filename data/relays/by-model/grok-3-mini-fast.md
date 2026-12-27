@@ -44,7 +44,7 @@
 | # | 站点 | 名义 $ 输入/输出 | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
 | 1 | `api.168box.xyz` | $0.048 / $0.32 | grok | 0.08 | grok-3-mini-fast |
-| 2 | `api.wopally.cn` | $0.054 / $0.36 | grok｜0.09x | 0.09 | grok-3-mini-fast |
+| 2 | `api.wopally.cn` | $0.054 / $0.36 | Grok 文本模型 | 0.09 | grok-3-mini-fast |
 | 3 | `sub.hotapi.top` | $0.084 / $0.56 | grok heavy | 0.14 | grok-3-mini-fast |
 | 4 | `api.lumenai.cc` | $0.09 / $0.6 | Grok 分组 | 0.15 | grok-3-mini-fast |
 | 5 | `chat.aiprox.net` | $0.09 / $0.6 | grok | 0.15 | grok-3-mini-fast |

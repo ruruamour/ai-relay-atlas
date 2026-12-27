@@ -72,7 +72,7 @@
 | 3 | `sub.vcnovb.cn` | $0.0625 / $0.125 | Grokk(下午会慢，老马不行) | 0.05 | grok-4.20-0309-non-reasoning |
 | 4 | `api.168box.xyz` | $0.1 / $0.2 | grok | 0.08 | grok-4.20-0309-non-reasoning |
 | 5 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry] | 0.08 | grok-4.20-0309-non-reasoning |
-| 6 | `api.wopally.cn` | $0.1125 / $0.225 | grok｜0.09x | 0.09 | grok-4.20-0309-non-reasoning |
+| 6 | `api.wopally.cn` | $0.1125 / $0.225 | Grok 文本模型 | 0.09 | grok-4.20-0309-non-reasoning |
 | 7 | `newapi.relayport17.asia` | $0.1125 / $0.225 | 不降智分组 | 0.09 | grok-4.20-0309-non-reasoning |
 | 8 | `api.9m8m.com` | $0.125 / $0.25 | Grok heavy 分组 | 0.1 | grok-4.20-0309-non-reasoning |
 | 9 | `salcara.top` | $0.1375 / $0.275 | grok | 0.11 | grok-4.20-0309-non-reasoning |

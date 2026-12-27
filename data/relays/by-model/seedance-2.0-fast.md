@@ -1,6 +1,6 @@
 # seedance-2.0-fast
 
-> 59 站提供 · 正常价 28 站 · 名义中位价 **$0.425**/次 · 实付中位价 **¥0.974**/次（24 站公开充值价） · 推算，未对账
+> 58 站提供 · 正常价 27 站 · 名义中位价 **$0.45**/次 · 实付中位价 **¥0.974**/次（24 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -39,9 +39,8 @@
 
 | # | 站点 | 名义 $ | 分组/渠道 | 倍率 | 原始模型名 |
 |---|---|---|---|---|---|
-| 1 | `api.wopally.cn` | $0.18 | Seedance视频 | 1 | seedance-2.0-fast |
-| 2 | `levelup.mom` | $0.3 | Seedance（可视频） | 1 | Seedance-2.0-Fast |
-| 3 | `api.zayuapi.com` | $0.45 | Media-视频生成① | 1 | seedance-2.0-fast |
-| 4 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/seedance-2.0-fast |
+| 1 | `levelup.mom` | $0.3 | Seedance（可视频） | 1 | Seedance-2.0-Fast |
+| 2 | `api.zayuapi.com` | $0.45 | Media-视频生成① | 1 | seedance-2.0-fast |
+| 3 | `clodex.xyz` | $0.495833 | CLODEX_VIDEO | 1 | clodex-video/seedance-2.0-fast |
 
 > 31 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

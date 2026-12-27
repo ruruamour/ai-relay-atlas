@@ -82,7 +82,7 @@
 | 13 | `api.168box.xyz` | $0.16 / $0.48 | grok | 0.08 | grok-4.5 |
 | 14 | `api.socode.cc` | $0.16 / $0.48 | Grok-[Havry] | 0.08 | grok-4.5 |
 | 15 | `aipixapi.art` | $0.17 / $0.51 | grok-heavy | 0.085 | grok-4.5 |
-| 16 | `api.wopally.cn` | $0.18 / $0.54 | grok｜0.09x | 0.09 | grok-4.5 |
+| 16 | `api.wopally.cn` | $0.18 / $0.54 | Grok 文本模型 | 0.09 | grok-4.5 |
 | 17 | `newapi.relayport17.asia` | $0.18 / $0.54 | 不降智分组 | 0.09 | grok-4.5 |
 | 18 | `sub.bulita.net` | $0.18 / $0.54 | grok heavy | 0.09 | grok-4.5 |
 | 19 | `api.9m8m.com` | $0.2 / $0.6 | Grok heavy 分组 | 0.1 | grok-4.5 |

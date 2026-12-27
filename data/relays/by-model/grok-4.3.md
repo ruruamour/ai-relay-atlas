@@ -73,7 +73,7 @@
 | 4 | `api.168box.xyz` | $0.1 / $0.2 | grok | 0.08 | grok-4.3 |
 | 5 | `api.socode.cc` | $0.1 / $0.2 | Grok-[Havry] | 0.08 | grok-4.3 |
 | 6 | `sub.vcnovb.cn` | $0.1 / $0.3 | Grokk(下午会慢，老马不行) | 0.05 | grok-4.3-high |
-| 7 | `api.wopally.cn` | $0.1125 / $0.225 | grok｜0.09x | 0.09 | grok-4.3 |
+| 7 | `api.wopally.cn` | $0.1125 / $0.225 | Grok 文本模型 | 0.09 | grok-4.3 |
 | 8 | `newapi.relayport17.asia` | $0.1125 / $0.225 | 不降智分组 | 0.09 | grok-4.3 |
 | 9 | `api.9m8m.com` | $0.125 / $0.25 | Grok heavy 分组 | 0.1 | grok-4.3 |
 | 10 | `kuai.dmxcode.com` | $0.125 / $0.25 | 按量-grok | 0.1 | grok-4.3 |

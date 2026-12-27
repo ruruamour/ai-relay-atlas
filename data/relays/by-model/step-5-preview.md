@@ -1,6 +1,6 @@
 # step-5-preview
 
-> 135 站提供 · 正常价 56 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（43 站公开充值价） · 推算，未对账
+> 134 站提供 · 正常价 55 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.5**/1M 输入（43 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -68,8 +68,7 @@
 | 8 | `wahaapi.top` | $0.84 / $2.4 | 国模-自营 | 0.12 | step-5-preview |
 | 9 | `6661886.xyz` | $1 / $2.7 | default | 1 | stepfun-ai/step-5-preview |
 | 10 | `api.xiaojue.cloud` | $1.05 / $3 | 国模 | 0.15 | step-5-preview |
-| 11 | `api.wopally.cn` | $1.26 / $3.6 | DeepSeek V4.1 Flash｜0.18x | 0.18 | step-5-preview |
-| 12 | `new.zwaca.ggff.net` | $2.1 / $6 | deeseek | 0.3 | step-5-preview |
-| 13 | `ai.xem8k5.top` | $4.9 / $14 | 国模 | 0.7 | step-5-preview |
+| 11 | `new.zwaca.ggff.net` | $2.1 / $6 | deeseek | 0.3 | step-5-preview |
+| 12 | `ai.xem8k5.top` | $4.9 / $14 | 国模 | 0.7 | step-5-preview |
 
 > 79 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

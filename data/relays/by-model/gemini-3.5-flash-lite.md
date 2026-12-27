@@ -1,6 +1,6 @@
 # gemini-3.5-flash-lite
 
-> 713 站提供 · 正常价 509 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（384 站公开充值价） · 推算，未对账
+> 712 站提供 · 正常价 508 站 · 名义中位价 **$0.25**/1M 输入 · 实付中位价 **¥0.405**/1M 输入（384 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -102,22 +102,22 @@
 | 33 | `aicat.api.sumnece.com` | $0.12 / $1 | ultra | 0.4 | gemini-3.5-flash-lite |
 | 34 | `api.aicatstudios.com` | $0.12 / $1 | gemini分组（无审核） | 0.4 | gemini-3.5-flash-lite |
 | 35 | `api.tohoqing.com` | $0.12 / $1 | gemini cli（支持所有客户端） (逆向) | 0.4 | gemini-3.5-flash-lite |
-| 36 | `api.wopally.cn` | $0.12 / $1 | Gemini 官号｜0.3x | 0.4 | gemini-3.5-flash-lite |
-| 37 | `cccode.pro` | $0.12 / $1 | 【反重力】gemini | 0.4 | gemini-3.5-flash-lite |
-| 38 | `codexpert.top` | $0.12 / $1 | Gemini分组（支持Gemini4！） | 0.4 | gemini-3.5-flash-lite |
-| 39 | `jingai.cc` | $0.12 / $1 | gemini全模型 | 0.4 | gemini-3.5-flash-lite |
-| 40 | `www.kk-vibe.top` | $0.12 / $1 | Gemini Ultra | 0.4 | gemini-3.5-flash-lite |
-| 41 | `www.ohmycodex.cn` | $0.129 / $1.075 | Gemini - Ultra | 0.43 | gemini-3.5-flash-lite |
-| 42 | `chaselux.com` | $0.15 / $1.25 | Gemini丨0.5x | 0.5 | gemini-3.5-flash-lite |
-| 43 | `fcodex.top` | $0.15 / $1.25 | Gemini | 0.5 | gemini-3.5-flash-lite |
-| 44 | `llmp.cc` | $0.15 / $1.25 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.5-flash-lite |
-| 45 | `uuapi.io` | $0.15 / $1.25 | Gemini-anti | 0.5 | gemini-3.5-flash-lite |
-| 46 | `api.aabao.ai` | $0.18 / $1.5 | Gemini直连-2 (官转) | 0.6 | gemini-3.5-flash-lite |
-| 47 | `api.hy88.my` | $0.18 / $1.5 | gemini_pro | 0.6 | gemini-3.5-flash-lite |
-| 48 | `codecc.cc` | $0.18 / $1.5 | Gemini | 0.6 | gemini-3.5-flash-lite |
-| 49 | `omniakey.com` | $0.255 / $2.125 | - | - | Gemini 3.5 Flash-Lite |
-| 50 | `ai.lazymo.qzz.io` | $0.27 / $1.62 | Gemini-pro-反重力 | 0.18 | gemini-3.5-flash-lite |
+| 36 | `cccode.pro` | $0.12 / $1 | 【反重力】gemini | 0.4 | gemini-3.5-flash-lite |
+| 37 | `codexpert.top` | $0.12 / $1 | Gemini分组（支持Gemini4！） | 0.4 | gemini-3.5-flash-lite |
+| 38 | `jingai.cc` | $0.12 / $1 | gemini全模型 | 0.4 | gemini-3.5-flash-lite |
+| 39 | `www.kk-vibe.top` | $0.12 / $1 | Gemini Ultra | 0.4 | gemini-3.5-flash-lite |
+| 40 | `www.ohmycodex.cn` | $0.129 / $1.075 | Gemini - Ultra | 0.43 | gemini-3.5-flash-lite |
+| 41 | `chaselux.com` | $0.15 / $1.25 | Gemini丨0.5x | 0.5 | gemini-3.5-flash-lite |
+| 42 | `fcodex.top` | $0.15 / $1.25 | Gemini | 0.5 | gemini-3.5-flash-lite |
+| 43 | `llmp.cc` | $0.15 / $1.25 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-3.5-flash-lite |
+| 44 | `uuapi.io` | $0.15 / $1.25 | Gemini-anti | 0.5 | gemini-3.5-flash-lite |
+| 45 | `api.aabao.ai` | $0.18 / $1.5 | Gemini直连-2 (官转) | 0.6 | gemini-3.5-flash-lite |
+| 46 | `api.hy88.my` | $0.18 / $1.5 | gemini_pro | 0.6 | gemini-3.5-flash-lite |
+| 47 | `codecc.cc` | $0.18 / $1.5 | Gemini | 0.6 | gemini-3.5-flash-lite |
+| 48 | `omniakey.com` | $0.255 / $2.125 | - | - | Gemini 3.5 Flash-Lite |
+| 49 | `ai.lazymo.qzz.io` | $0.27 / $1.62 | Gemini-pro-反重力 | 0.18 | gemini-3.5-flash-lite |
+| 50 | `api.77port.com` | $0.27 / $2.25 | Gemini | 0.9 | gemini-3.5-flash-lite |
 
-> 另有 75 站未列出。
+> 另有 74 站未列出。
 
 > 204 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # gemini-2.5-flash-lite
 
-> 625 站提供 · 正常价 498 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.15**/1M 输入（368 站公开充值价） · 推算，未对账
+> 624 站提供 · 正常价 497 站 · 名义中位价 **$0.1**/1M 输入 · 实付中位价 **¥0.15**/1M 输入（368 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -109,15 +109,15 @@
 | 40 | `aicat.api.sumnece.com` | $0.04 / $0.16 | ultra | 0.4 | gemini-2.5-flash-lite |
 | 41 | `api.aliuapi.top` | $0.04 / $0.16 | NL - Gemini - 反代无缓 | 0.4 | gemini-2.5-flash-lite |
 | 42 | `api.tohoqing.com` | $0.04 / $0.16 | gemini cli（支持所有客户端） (逆向) | 0.4 | gemini-2.5-flash-lite |
-| 43 | `api.wopally.cn` | $0.04 / $0.16 | Gemini 官号｜0.3x | 0.4 | gemini-2.5-flash-lite |
-| 44 | `cccode.pro` | $0.04 / $0.16 | 【反重力】gemini | 0.4 | gemini-2.5-flash-lite |
-| 45 | `kuai.dmxcode.com` | $0.04 / $0.16 | 按量-gemini-openai | 0.4 | gemini-2.5-flash-lite |
-| 46 | `sub.yancc.cloud` | $0.04 / $0.16 | Gemini | 0.4 | gemini-2.5-flash-lite |
-| 47 | `api.maixun.icu` | $0.043 / $0.172 | Gemini.Ultra | 0.43 | gemini-2.5-flash-lite |
-| 48 | `www.ohmycodex.cn` | $0.043 / $0.172 | Gemini - Ultra | 0.43 | gemini-2.5-flash-lite |
-| 49 | `fcodex.top` | $0.05 / $0.2 | Gemini | 0.5 | gemini-2.5-flash-lite |
-| 50 | `llmp.cc` | $0.05 / $0.2 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-2.5-flash-lite |
+| 43 | `cccode.pro` | $0.04 / $0.16 | 【反重力】gemini | 0.4 | gemini-2.5-flash-lite |
+| 44 | `kuai.dmxcode.com` | $0.04 / $0.16 | 按量-gemini-openai | 0.4 | gemini-2.5-flash-lite |
+| 45 | `sub.yancc.cloud` | $0.04 / $0.16 | Gemini | 0.4 | gemini-2.5-flash-lite |
+| 46 | `api.maixun.icu` | $0.043 / $0.172 | Gemini.Ultra | 0.43 | gemini-2.5-flash-lite |
+| 47 | `www.ohmycodex.cn` | $0.043 / $0.172 | Gemini - Ultra | 0.43 | gemini-2.5-flash-lite |
+| 48 | `fcodex.top` | $0.05 / $0.2 | Gemini | 0.5 | gemini-2.5-flash-lite |
+| 49 | `llmp.cc` | $0.05 / $0.2 | Gemini-Vertex 企业级 API 账号 (GCP) | 0.5 | gemini-2.5-flash-lite |
+| 50 | `api.bestai.chat` | $0.06 / $0.24 | Gemini | 0.6 | gemini-2.5-flash-lite |
 
-> 另有 80 站未列出。
+> 另有 79 站未列出。
 
 > 127 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

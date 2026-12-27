@@ -69,7 +69,7 @@
 |---|---|---|---|---|---|
 | 1 | `api.kcne.top` | $0.0036 | Grok | 0.04 | grok-imagine-image-quality |
 | 2 | `new.984275579.xyz` | $0.006 | grok heavy | 0.15 | grok-imagine-image-quality |
-| 3 | `api.wopally.cn` | $0.0063 | grok｜0.09x | 0.09 | grok-imagine-image-quality |
+| 3 | `api.wopally.cn` | $0.0063 | Grok 文本模型 | 0.09 | grok-imagine-image-quality |
 | 4 | `sub.hotapi.top` | $0.007 | grok heavy | 0.14 | grok-imagine-image-quality |
 | 5 | `codexauv.com` | $0.0075 | Grok | 0.15 | grok-imagine-image-quality |
 | 6 | `api.aabao.ai` | $0.008 | Grok官逆 | 0.4 | grok-imagine-image-quality |

@@ -69,7 +69,7 @@
 |---|---|---|---|---|---|
 | 1 | `bbapi.ainivox.cn` | $0.05 / $0.1 | Grok分组0.05 | 0.05 | grok-composer-2.5-fast |
 | 2 | `api.168box.xyz` | $0.08 / $0.16 | grok | 0.08 | grok-composer-2.5-fast |
-| 3 | `api.wopally.cn` | $0.09 / $0.18 | grok｜0.09x | 0.09 | grok-composer-2.5-fast |
+| 3 | `api.wopally.cn` | $0.09 / $0.18 | Grok 文本模型 | 0.09 | grok-composer-2.5-fast |
 | 4 | `api.9m8m.com` | $0.1 / $0.2 | Grok heavy 分组 | 0.1 | grok-composer-2.5-fast |
 | 5 | `huanvel.com` | $0.1 / $0.2 | grok | 0.1 | grok-composer-2.5-fast |
 | 6 | `salcara.top` | $0.11 / $0.22 | grok | 0.11 | grok-composer-2.5-fast |
