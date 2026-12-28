@@ -1,6 +1,6 @@
 # gpt-image-1.5
 
-> 517 站提供 · 正常价 280 站 · 名义中位价 **$4.8375**/1M 输入 · 实付中位价 **¥11.03**/1M 输入（217 站公开充值价） · 推算，未对账
+> 518 站提供 · 正常价 281 站 · 名义中位价 **$4.875**/1M 输入 · 实付中位价 **¥11.03**/1M 输入（218 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `platform.anyrouter.ai` | ¥5 | $5 / $32 | 1 | Azure4 (AZ) | gpt-image-1.5 |
 | 43 | `test-ssl.bltcy.ai` | ¥5 | $5 / $32 | 1 | default | gpt-image-1.5 |
 | 44 | `tokenflux.cloud` | ¥5 | $5 / $32 | 1 | default | gpt-image-1.5 |
-| 45 | `xinsuanai.com` | ¥5 | $5 / $32 | 1 | default | gpt-image-1.5 |
-| 46 | `zen-ai.top` | ¥5 | $5 / $10 | 1 | default | gpt-image-1.5 |
-| 47 | `ai.wxdbbs.cn` | ¥5.475 | $0.75 / $4.8 | 7.3 | GPT_plus | gpt-image-1.5 |
-| 48 | `to-relay.com` | ¥5.475 | $0.75 / $4.8 | 7.3 | GPT-PLUS VIP | gpt-image-1.5 |
-| 49 | `xrok.dev` | ¥5.5 | $5.5 / $35.2 | 1 | AZ-GPT | gpt-image-1.5 |
-| 50 | `ai.comfly.org` | ¥6 | $5 / $32 | 1.2 | svip | gpt-image-1.5 |
+| 45 | `tommyapi.com` | ¥5 | $5 / $32 | 1 | codexshim | gpt-image-1.5 |
+| 46 | `xinsuanai.com` | ¥5 | $5 / $32 | 1 | default | gpt-image-1.5 |
+| 47 | `zen-ai.top` | ¥5 | $5 / $10 | 1 | default | gpt-image-1.5 |
+| 48 | `ai.wxdbbs.cn` | ¥5.475 | $0.75 / $4.8 | 7.3 | GPT_plus | gpt-image-1.5 |
+| 49 | `to-relay.com` | ¥5.475 | $0.75 / $4.8 | 7.3 | GPT-PLUS VIP | gpt-image-1.5 |
+| 50 | `xrok.dev` | ¥5.5 | $5.5 / $35.2 | 1 | AZ-GPT | gpt-image-1.5 |
 
-> 另有 167 站未列出。
+> 另有 168 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

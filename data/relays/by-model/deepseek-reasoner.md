@@ -1,6 +1,6 @@
 # deepseek-reasoner
 
-> 139 站提供 · 正常价 75 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.8**/1M 输入（68 站公开充值价） · 推算，未对账
+> 140 站提供 · 正常价 76 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.8**/1M 输入（69 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -37,31 +37,31 @@
 | 25 | `dn.v1api.cc` | ¥3.2 | $3.2 / $12.8 | 1 | deepseek | deepseek-reasoner |
 | 26 | `opus.v1api.cc` | ¥3.2 | $4 / $16 | 0.8 | default | deepseek-reasoner |
 | 27 | `xh.v1api.cc` | ¥3.2 | $4 / $16 | 0.8 | default | deepseek-reasoner |
-| 28 | `api.laozhang.ai` | ¥3.5 | $0.5 / $2 | 7 | default | deepseek-reasoner |
-| 29 | `api.xhuoai.com` | ¥3.6 | $2.4 / $9.6 | 1.5 | deepseek | deepseek-reasoner |
-| 30 | `yun.v1api.cc` | ¥3.6 | $2.4 / $9.6 | 1.5 | deepseek | deepseek-reasoner |
-| 31 | `api.ai-gaochao.cn` | ¥3.65 | $0.5 / $1 | 7.3 | guo_chan | deepseek-reasoner |
-| 32 | `apius.shubiaobiao.cn` | ¥3.65 | $0.5 / $1 | 7.3 | guo_chan | deepseek-reasoner |
-| 33 | `tokencraft.net` | ¥3.685 | $0.55 / $0.55 | 6.7 | default | deepseek-reasoner |
-| 34 | `api.ocoolai.com` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
-| 35 | `ocool.cn` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
-| 36 | `one.ooo.cool` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
-| 37 | `cn.gptapi.asia` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
-| 38 | `freegpt.tech` | ¥3.85 | $3.85 / $3.85 | 1 | default | deepseek-reasoner |
-| 39 | `yutoapi.com` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
-| 40 | `ai.soruxgpt.com` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 41 | `api.aiskt.com` | ¥4 | $4 / $16 | 1 | azure1 (AZ) | deepseek-reasoner |
-| 42 | `api.eido.top` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 43 | `api.xi-ai.cn` | ¥4 | $4 / $16 | 1 | 国产模型 | deepseek-reasoner |
-| 44 | `api.zyai.online` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 45 | `i-sh.v1api.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 46 | `keypool.space` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 47 | `paw.v1chat.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 48 | `vg.v1api.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 49 | `xinsuanai.com` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
-| 50 | `api.voltai.one` | ¥4.015 | $0.55 / $2.1901 | 7.3 | default | deepseek-reasoner |
+| 28 | `tommyapi.com` | ¥3.48 | $3.48 / $10.44 | 1 | default | deepseek-reasoner |
+| 29 | `api.laozhang.ai` | ¥3.5 | $0.5 / $2 | 7 | default | deepseek-reasoner |
+| 30 | `api.xhuoai.com` | ¥3.6 | $2.4 / $9.6 | 1.5 | deepseek | deepseek-reasoner |
+| 31 | `yun.v1api.cc` | ¥3.6 | $2.4 / $9.6 | 1.5 | deepseek | deepseek-reasoner |
+| 32 | `api.ai-gaochao.cn` | ¥3.65 | $0.5 / $1 | 7.3 | guo_chan | deepseek-reasoner |
+| 33 | `apius.shubiaobiao.cn` | ¥3.65 | $0.5 / $1 | 7.3 | guo_chan | deepseek-reasoner |
+| 34 | `tokencraft.net` | ¥3.685 | $0.55 / $0.55 | 6.7 | default | deepseek-reasoner |
+| 35 | `api.ocoolai.com` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
+| 36 | `ocool.cn` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
+| 37 | `one.ooo.cool` | ¥3.8 | $3.8 / $15.2 | 1 | cn | deepseek-reasoner |
+| 38 | `cn.gptapi.asia` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
+| 39 | `freegpt.tech` | ¥3.85 | $3.85 / $3.85 | 1 | default | deepseek-reasoner |
+| 40 | `yutoapi.com` | ¥3.85 | $3.85 / $5.775 | 1 | enterprise (官转) | deepseek-reasoner |
+| 41 | `ai.soruxgpt.com` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 42 | `api.aiskt.com` | ¥4 | $4 / $16 | 1 | azure1 (AZ) | deepseek-reasoner |
+| 43 | `api.eido.top` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 44 | `api.xi-ai.cn` | ¥4 | $4 / $16 | 1 | 国产模型 | deepseek-reasoner |
+| 45 | `api.zyai.online` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 46 | `i-sh.v1api.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 47 | `keypool.space` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 48 | `paw.v1chat.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 49 | `vg.v1api.cc` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
+| 50 | `xinsuanai.com` | ¥4 | $4 / $16 | 1 | default | deepseek-reasoner |
 
-> 另有 18 站未列出。
+> 另有 19 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

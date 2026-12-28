@@ -1,6 +1,6 @@
 # qwen3.6-flash
 
-> 147 站提供 · 正常价 80 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.2**/1M 输入（71 站公开充值价） · 推算，未对账
+> 148 站提供 · 正常价 81 站 · 名义中位价 **$0.6**/1M 输入 · 实付中位价 **¥1.203**/1M 输入（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `cn.gptapi.asia` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
 | 44 | `yutoapi.com` | ¥1.4 | $1.4 / $8.4 | 1 | enterprise (官转) | qwen3.6-flash |
 | 45 | `linksapi.cn` | ¥1.44 | $1.79996 / $10.7998 | 0.8 | 阿里云国产大模型（Qwen） | qwen3.6-flash |
-| 46 | `yibuapi.com` | ¥1.44 | $0.96 / $5.76 | 1.5 | claude-code | qwen3.6-flash |
-| 47 | `hk.moleapi.com` | ¥1.7 | $0.25 / $1.5 | 6.8 | default | qwen3.6-flash |
-| 48 | `myapi.creitingameplays.com` | ¥1.779 | $0.24375 / $1.4625 | 7.3 | alibaba | qwen3.6-flash |
-| 49 | `www.yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
-| 50 | `yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
+| 46 | `tommyapi.com` | ¥1.44 | $1.44 / $8.64 | 1 | default | qwen3.6-flash |
+| 47 | `yibuapi.com` | ¥1.44 | $0.96 / $5.76 | 1.5 | claude-code | qwen3.6-flash |
+| 48 | `hk.moleapi.com` | ¥1.7 | $0.25 / $1.5 | 6.8 | default | qwen3.6-flash |
+| 49 | `myapi.creitingameplays.com` | ¥1.779 | $0.24375 / $1.4625 | 7.3 | alibaba | qwen3.6-flash |
+| 50 | `www.yibuapi.cn` | ¥1.8 | $1.2 / $7.2 | 1.5 | claude-code | qwen3.6-flash |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # jev-preview
 
-> 21 站提供 · 正常价 5 站 · 名义中位价 **$0.042**/1M 输入 · 实付中位价 **¥0.2268**/1M 输入（4 站公开充值价） · 推算，未对账
+> 22 站提供 · 正常价 6 站 · 名义中位价 **$0.042**/1M 输入 · 实付中位价 **¥0.168**/1M 输入（5 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,10 +10,11 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `api.everyapi.ai` | ¥0.07665 | $0.0105 / $0 | 7.3 | grp_M3K-NEhOUc | jev-preview |
-| 2 | `llmoxy.com` | ¥0.168 | $0.168 / $0 | 1 | Jev | jev-preview |
-| 3 | `www.rsiai.net` | ¥0.2856 | $0.042 / $0 | 6.8 | jev | jev-preview |
-| 4 | `api.zyai.online` | ¥0.294 | $0.294 / $0.294 | 1 | default | jev-preview |
+| 1 | `tommyapi.com` | ¥0.042 | $0.042 / $0 | 1 | default | jev-preview |
+| 2 | `api.everyapi.ai` | ¥0.07665 | $0.0105 / $0 | 7.3 | grp_M3K-NEhOUc | jev-preview |
+| 3 | `llmoxy.com` | ¥0.168 | $0.168 / $0 | 1 | Jev | jev-preview |
+| 4 | `www.rsiai.net` | ¥0.2856 | $0.042 / $0 | 6.8 | jev | jev-preview |
+| 5 | `api.zyai.online` | ¥0.294 | $0.294 / $0.294 | 1 | default | jev-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

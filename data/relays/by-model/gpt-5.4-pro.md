@@ -1,6 +1,6 @@
 # gpt-5.4-pro
 
-> 367 站提供 · 正常价 273 站 · 名义中位价 **$30**/1M 输入 · 实付中位价 **¥115.7**/1M 输入（242 站公开充值价） · 推算，未对账
+> 368 站提供 · 正常价 274 站 · 名义中位价 **$30**/1M 输入 · 实付中位价 **¥114.8**/1M 输入（243 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -56,12 +56,12 @@
 | 44 | `test.thinkai.tv` | ¥33.75 | $67.5 / $405 | 0.5 | default | gpt-5.4-pro |
 | 45 | `ai.comfly.org` | ¥36 | $30 / $180 | 1.2 | svip | gpt-5.4-pro |
 | 46 | `newapi.link` | ¥37.5 | $37.5 / $225 | 1 | default | gpt-5.4-pro |
-| 47 | `ai.t8star.org` | ¥40.5 | $30 / $180 | 1.35 | svip | gpt-5.4-pro |
-| 48 | `allrouter.cc` | ¥45 | $45 / $270 | 1 | gpt-azure-api (AZ) | gpt-5.4-pro |
-| 49 | `api.openai-labs.com` | ¥45 | $45 / $270 | 1 | OpenAIVIP | gpt-5.4-pro |
-| 50 | `beehears.com` | ¥45 | $45 / $270 | 1 | ✳️ GPT生图2 - AZ | gpt-5.4-pro |
+| 47 | `tommyapi.com` | ¥39 | $39 / $234 | 1 | default | gpt-5.4-pro |
+| 48 | `ai.t8star.org` | ¥40.5 | $30 / $180 | 1.35 | svip | gpt-5.4-pro |
+| 49 | `allrouter.cc` | ¥45 | $45 / $270 | 1 | gpt-azure-api (AZ) | gpt-5.4-pro |
+| 50 | `api.openai-labs.com` | ¥45 | $45 / $270 | 1 | OpenAIVIP | gpt-5.4-pro |
 
-> 另有 192 站未列出。
+> 另有 193 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

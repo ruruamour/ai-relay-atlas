@@ -1,6 +1,6 @@
 # glm-5
 
-> 421 站提供 · 正常价 324 站 · 名义中位价 **$1.51923**/1M 输入 · 实付中位价 **¥4.008**/1M 输入（252 站公开充值价） · 推算，未对账
+> 422 站提供 · 正常价 325 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥4**/1M 输入（253 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `feiniu-ai.xyz` | ¥1.08 | $1.08 / $3.44 | 1 | default | glm-5 |
 | 33 | `jiugx.com` | ¥1.1 | $1.1 / $3.52 | 1 | vip | z-ai/glm-5 |
 | 34 | `hk.moleapi.com` | ¥1.183 | $0.174 / $0.783 | 6.8 | relay | glm-5 |
-| 35 | `api.aliyunfuwu.top` | ¥1.26 | $1.26 / $3.96 | 1 | Mistral | zai-glm-5 |
-| 36 | `cheapapi.site` | ¥1.296 | $4.32 / $19.44 | 0.3 | lit_open | glm-5 |
-| 37 | `sub2api.wishtoapp.com` | ¥1.38 | $1.38 / $6.21 | 1 | GLM【官Key】 | glm-5 |
-| 38 | `qxy.jbbt.cc` | ¥1.4 | $1.4 / $4.4 | 1 | 国产模型 | glm-5 |
-| 39 | `gpt-api.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip | glm-5 |
-| 40 | `new.tianluo.ccwu.cc` | ¥1.6 | $1.6 / $7.2 | 1 | 国产-官KEY | glm-5 |
-| 41 | `newapi.zone` | ¥1.6 | $1.6 / $1.6 | 1 | glm | GLM-5 |
-| 42 | `tokenflowsolution.com` | ¥1.8 | $1.8 / $7.2 | 1 | 国模通用 | glm-5 |
-| 43 | `api-x.top` | ¥2 | $0.285714 / $1.28571 | 7 | default | glm-5 |
-| 44 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-5 |
-| 45 | `api.chatfire.cn` | ¥2 | $2 / $9 | 1 | cn | glm-5 |
-| 46 | `api.qiqiai.top` | ¥2 | $1 / $4.5 | 2 | 国产模型系列 | glm-5 |
-| 47 | `slb-v1.api.fan` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
-| 48 | `www.packyapi.com` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
-| 49 | `api.zcloudapi.com` | ¥2 | $0.273973 / $1.23288 | 7.3 | 国产模型 | glm-5 |
-| 50 | `airouter.dev` | ¥2.004 | $0.3 / $0.96 | 6.68 | default | z-ai/glm-5 |
+| 35 | `tommyapi.com` | ¥1.235 | $1.235 / $3.31499 | 1 | default | glm-5 |
+| 36 | `api.aliyunfuwu.top` | ¥1.26 | $1.26 / $3.96 | 1 | Mistral | zai-glm-5 |
+| 37 | `cheapapi.site` | ¥1.296 | $4.32 / $19.44 | 0.3 | lit_open | glm-5 |
+| 38 | `sub2api.wishtoapp.com` | ¥1.38 | $1.38 / $6.21 | 1 | GLM【官Key】 | glm-5 |
+| 39 | `qxy.jbbt.cc` | ¥1.4 | $1.4 / $4.4 | 1 | 国产模型 | glm-5 |
+| 40 | `gpt-api.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip | glm-5 |
+| 41 | `new.tianluo.ccwu.cc` | ¥1.6 | $1.6 / $7.2 | 1 | 国产-官KEY | glm-5 |
+| 42 | `newapi.zone` | ¥1.6 | $1.6 / $1.6 | 1 | glm | GLM-5 |
+| 43 | `tokenflowsolution.com` | ¥1.8 | $1.8 / $7.2 | 1 | 国模通用 | glm-5 |
+| 44 | `api-x.top` | ¥2 | $0.285714 / $1.28571 | 7 | default | glm-5 |
+| 45 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | glm-5 |
+| 46 | `api.chatfire.cn` | ¥2 | $2 / $9 | 1 | cn | glm-5 |
+| 47 | `api.qiqiai.top` | ¥2 | $1 / $4.5 | 2 | 国产模型系列 | glm-5 |
+| 48 | `slb-v1.api.fan` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
+| 49 | `www.packyapi.com` | ¥2 | $2 / $9 | 1 | bailian | glm-5 |
+| 50 | `api.zcloudapi.com` | ¥2 | $0.273973 / $1.23288 | 7.3 | 国产模型 | glm-5 |
 
-> 另有 202 站未列出。
+> 另有 203 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

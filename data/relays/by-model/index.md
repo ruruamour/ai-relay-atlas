@@ -1,56 +1,56 @@
 # 按模型榜单
 
-> 共 955 个模型（≥20 站提供）。中位价只统计正常价格；名义价单位 USD/1M 输入，实付价 = 名义价 × 站点充值价（元/1 美元额度）。推算，未对账。
+> 共 957 个模型（≥20 站提供）。中位价只统计正常价格；名义价单位 USD/1M 输入，实付价 = 名义价 × 站点充值价（元/1 美元额度）。推算，未对账。
 
 [OpenAI](#openai) · [Claude](#claude) · [Gemini](#gemini) · [Grok](#grok) · [MiMo](#mimo) · [DeepSeek](#deepseek) · [Qwen](#qwen) · [GLM](#glm) · [Kimi](#kimi) · [豆包](#doubao) · [MiniMax](#minimax) · [混元](#hunyuan) · [Llama](#llama) · [图像/视频/音频](#media) · [其他](#other)
 
 <a id="openai"></a>
-## OpenAI（161）
+## OpenAI（162）
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [gpt-5.6-sol](gpt-5.6-sol.md) | 2359 | $1.25 | ¥2.459 |
-| [gpt-5.6-terra](gpt-5.6-terra.md) | 2222 | $0.6 | ¥1 |
-| [gpt-6-astra](gpt-6-astra.md) | 2198 | $2.5 | ¥4.918 |
-| [gpt-6.1-sol](gpt-6.1-sol.md) | 2066 | $0.4 | ¥1 |
-| [gpt-6-sol](gpt-6-sol.md) | 2015 | $0.5 | ¥1 |
-| [gpt-image-2](gpt-image-2.md) | 1895 | $0.08/次 | ¥0.1/次 |
-| [gpt-5.6-luna](gpt-5.6-luna.md) | 1637 | $0.2 | ¥0.44 |
-| [gpt-5.5](gpt-5.5.md) | 1578 | $2 | ¥4.716 |
+| [gpt-5.6-sol](gpt-5.6-sol.md) | 2360 | $1.25 | ¥2.459 |
+| [gpt-5.6-terra](gpt-5.6-terra.md) | 2223 | $0.6 | ¥1 |
+| [gpt-6-astra](gpt-6-astra.md) | 2199 | $2.5 | ¥4.918 |
+| [gpt-6.1-sol](gpt-6.1-sol.md) | 2067 | $0.42 | ¥1 |
+| [gpt-6-sol](gpt-6-sol.md) | 2016 | $0.5 | ¥1 |
+| [gpt-image-2](gpt-image-2.md) | 1896 | $0.08/次 | ¥0.1/次 |
+| [gpt-5.6-luna](gpt-5.6-luna.md) | 1638 | $0.2 | ¥0.439 |
+| [gpt-5.5](gpt-5.5.md) | 1579 | $2 | ¥4.731 |
 | [gpt-image-2.5-flare](gpt-image-2.5-flare.md) | 1428 | $0.08/次 | ¥0.1/次 |
 | [gpt-image-2.5-sunburst](gpt-image-2.5-sunburst.md) | 1424 | $0.08/次 | ¥0.1/次 |
-| [gpt-6.1-terra](gpt-6.1-terra.md) | 1328 | $0.2 | ¥0.4107 |
-| [gpt-6-luna](gpt-6-luna.md) | 1276 | $0.075 | ¥0.2711 |
+| [gpt-6.1-terra](gpt-6.1-terra.md) | 1329 | $0.2 | ¥0.4156 |
+| [gpt-6-luna](gpt-6-luna.md) | 1277 | $0.075 | ¥0.2706 |
 | [codex-auto-review](codex-auto-review.md) | 1201 | $0.625 | ¥0.9 |
-| [gpt-6.2-sol](gpt-6.2-sol.md) | 1141 | $0.375 | ¥0.75 |
-| [gpt-6.2-astra](gpt-6.2-astra.md) | 1135 | $1.6 | ¥3 |
-| [gpt-5.4](gpt-5.4.md) | 1105 | $1.25 | ¥3.875 |
+| [gpt-6.2-sol](gpt-6.2-sol.md) | 1142 | $0.37535 | ¥0.75 |
+| [gpt-6.2-astra](gpt-6.2-astra.md) | 1136 | $1.6 | ¥3 |
+| [gpt-5.4](gpt-5.4.md) | 1106 | $1.25 | ¥3.75 |
 | [gpt-image-2.6-sunburst](gpt-image-2.6-sunburst.md) | 916 | $5 | ¥22.62 |
+| [gpt-5.4-mini](gpt-5.4-mini.md) | 912 | $0.608 | ¥0.9 |
 | [gpt-image-2.6-flare](gpt-image-2.6-flare.md) | 911 | $5 | ¥22.62 |
-| [gpt-5.4-mini](gpt-5.4-mini.md) | 911 | $0.604 | ¥0.9 |
 | [gpt-image-2.5](gpt-image-2.5.md) | 705 | $0.0755/次 | ¥0.08/次 |
 | [gpt-5.2](gpt-5.2.md) | 650 | $1.75 | ¥3.605 |
 | [gpt-5.3-codex](gpt-5.3-codex.md) | 552 | $1.75 | ¥7.286 |
-| [gpt-4o](gpt-4o.md) | 534 | $2.5 | ¥4.5 |
+| [gpt-4o](gpt-4o.md) | 535 | $2.5 | ¥4.5 |
 | [gpt-5.6](gpt-5.6.md) | 533 | $0.8 | ¥2.25 |
-| [gpt-image-1.5](gpt-image-1.5.md) | 517 | $4.8375 | ¥11.03 |
-| [gpt-4o-mini](gpt-4o-mini.md) | 515 | $0.15 | ¥0.3 |
-| [gpt-4.1](gpt-4.1.md) | 487 | $2 | ¥3.743 |
+| [gpt-image-1.5](gpt-image-1.5.md) | 518 | $4.875 | ¥11.03 |
+| [gpt-4o-mini](gpt-4o-mini.md) | 516 | $0.15 | ¥0.3 |
+| [gpt-4.1](gpt-4.1.md) | 488 | $2 | ¥3.65 |
 | [gpt-5](gpt-5.md) | 483 | $1.25 | ¥2.5 |
 | [gpt-5-mini](gpt-5-mini.md) | 478 | $0.25 | ¥0.625 |
 | [gpt-image-1](gpt-image-1.md) | 474 | $4.8375 | ¥10 |
-| [gpt-4.1-mini](gpt-4.1-mini.md) | 470 | $0.4 | ¥0.8 |
+| [gpt-4.1-mini](gpt-4.1-mini.md) | 471 | $0.4 | ¥0.8 |
 | [gpt-5.1](gpt-5.1.md) | 454 | $1.25 | ¥2.5 |
 | [gpt-5.3-codex-spark](gpt-5.3-codex-spark.md) | 449 | $0.875 | ¥1.356 |
 | [gpt-image-2.6](gpt-image-2.6.md) | 433 | $0.07/次 | ¥0.08009/次 |
-| [gpt-5.4-nano](gpt-5.4-nano.md) | 427 | $0.2 | ¥0.4 |
+| [gpt-5.4-nano](gpt-5.4-nano.md) | 428 | $0.2 | ¥0.4 |
 | [gpt-5-nano](gpt-5-nano.md) | 417 | $0.05 | ¥0.1 |
 | [text-embedding-3-small](text-embedding-3-small.md) | 403 | $0.02 | ¥0.042 |
 | [gpt-4.1-nano](gpt-4.1-nano.md) | 395 | $0.1 | ¥0.1913 |
 | [text-embedding-3-large](text-embedding-3-large.md) | 393 | $0.13 | ¥0.26 |
-| [gpt-5.4-pro](gpt-5.4-pro.md) | 367 | $30 | ¥115.7 |
-| [o4-mini](o4-mini.md) | 357 | $1.1 | ¥1.65 |
-| [o3](o3.md) | 357 | $2 | ¥3.6 |
+| [gpt-5.4-pro](gpt-5.4-pro.md) | 368 | $30 | ¥114.8 |
+| [o4-mini](o4-mini.md) | 358 | $1.1 | ¥1.65 |
+| [o3](o3.md) | 358 | $2 | ¥3.6 |
 | [text-embedding-ada-002](text-embedding-ada-002.md) | 355 | $0.1 | ¥0.18 |
 | [gpt-3.5-turbo](gpt-3.5-turbo.md) | 353 | $0.5 | ¥1 |
 | [o3-mini](o3-mini.md) | 349 | $1.1 | ¥1.65 |
@@ -59,11 +59,11 @@
 | [gpt-5.2-pro](gpt-5.2-pro.md) | 334 | $20.6296 | ¥90.87 |
 | [gpt-5.1-codex](gpt-5.1-codex.md) | 322 | $1.25 | ¥5.409 |
 | [gpt-5-pro](gpt-5-pro.md) | 314 | $15 | ¥64.93 |
+| [gpt-oss-120b](gpt-oss-120b.md) | 308 | $0.5 | ¥0.9713 |
 | [gpt-4-turbo](gpt-4-turbo.md) | 307 | $10 | ¥32.37 |
-| [gpt-oss-120b](gpt-oss-120b.md) | 307 | $0.5 | ¥0.9806 |
 | [gpt-5-chat](gpt-5-chat.md) | 302 | $1.25 | ¥5.409 |
 | [gpt-5.2-codex](gpt-5.2-codex.md) | 297 | $1.75 | ¥3.78 |
-| [gpt-5.5-pro](gpt-5.5-pro.md) | 288 | $75 | ¥160.7 |
+| [gpt-5.5-pro](gpt-5.5-pro.md) | 289 | $75 | ¥159.3 |
 | [gpt-5.1-chat](gpt-5.1-chat.md) | 271 | $1.25 | ¥5.411 |
 | [gpt-4o-mini-tts](gpt-4o-mini-tts.md) | 270 | $0.132/次 | ¥0.618/次 |
 | [gpt-6](gpt-6.md) | 268 | $1.55 | ¥4.5 |
@@ -75,7 +75,7 @@
 | [gpt-5.1-codex-max](gpt-5.1-codex-max.md) | 229 | $1.25 | ¥2.788 |
 | [gpt-5.5-openai-compact](gpt-5.5-openai-compact.md) | 213 | $1.5 | ¥3.45 |
 | [gpt-5-search-api](gpt-5-search-api.md) | 207 | $2.25 | ¥6.393 |
-| [o3-pro](o3-pro.md) | 205 | $20 | ¥40 |
+| [o3-pro](o3-pro.md) | 206 | $20 | ¥40 |
 | [gpt-5.3-chat](gpt-5.3-chat.md) | 197 | $1.75 | ¥3.85 |
 | [gpt-4o-realtime-preview](gpt-4o-realtime-preview.md) | 195 | $5 | ¥10 |
 | [whisper-1](whisper-1.md) | 195 | $30 | ¥48 |
@@ -84,7 +84,7 @@
 | [tts-1-hd](tts-1-hd.md) | 184 | $30 | ¥54.75 |
 | [gpt-4o-transcribe](gpt-4o-transcribe.md) | 183 | $2.5 | ¥7.5 |
 | [gpt-audio](gpt-audio.md) | 181 | $2.5 | ¥7.5 |
-| [gpt-chat](gpt-chat.md) | 175 | $1 | ¥5.016 |
+| [gpt-chat](gpt-chat.md) | 176 | $1 | ¥5.016 |
 | [gpt-4o-mini-transcribe](gpt-4o-mini-transcribe.md) | 172 | $1.5 | ¥2.5 |
 | [o1-pro](o1-pro.md) | 171 | $150 | ¥403.5 |
 | [gpt-4-turbo-preview](gpt-4-turbo-preview.md) | 170 | $10 | ¥15 |
@@ -146,7 +146,7 @@
 | [computer-use-preview](computer-use-preview.md) | 33 | $3 | ¥8.25 |
 | [sora-image](sora-image.md) | 30 | $0.05/次 | ¥0.05/次 |
 | [gpt-5.6-luna-openai-compact](gpt-5.6-luna-openai-compact.md) | 29 | $0.18 | ¥0.346 |
-| [gpt-6.3-astra](gpt-6.3-astra.md) | 28 | $0.64 | ¥2.4 |
+| [gpt-6.3-astra](gpt-6.3-astra.md) | 29 | $0.68 | ¥2.499 |
 | [codex-mini](codex-mini.md) | 28 | $2.25 | ¥3 |
 | [gpt-5.5-instant](gpt-5.5-instant.md) | 28 | $5 | ¥5.25 |
 | [whisper](whisper.md) | 27 | $0.5 | ¥3.65 |
@@ -157,9 +157,9 @@
 | [gpt-4-v](gpt-4-v.md) | 24 | $30 | ¥30 |
 | [gpts](gpts.md) | 24 | $1 | ¥1 |
 | [text-embedding-004](text-embedding-004.md) | 24 | $0.0035 | ¥0.014 |
+| [gpt-6-astra-pro](gpt-6-astra-pro.md) | 24 | $10 | ¥15.79 |
 | [gpt-image-2.5-flare-adobe](gpt-image-2.5-flare-adobe.md) | 24 | $0.16/次 | ¥0.17/次 |
 | [gpt-image-2.5-sunburst-adobe](gpt-image-2.5-sunburst-adobe.md) | 24 | $0.16/次 | ¥0.17/次 |
-| [gpt-6-astra-pro](gpt-6-astra-pro.md) | 23 | $10 | ¥18 |
 | [gpt-6.2-sol-pro](gpt-6.2-sol-pro.md) | 22 | $2.45 | ¥6 |
 | [gpt-oss-safeguard-20b](gpt-oss-safeguard-20b.md) | 22 | $0.115385 | ¥0.2555 |
 | [gpt-4-gizmo](gpt-4-gizmo.md) | 21 | $0.08/次 | ¥0.096/次 |
@@ -170,27 +170,28 @@
 | [gpt-6-astra-fast](gpt-6-astra-fast.md) | 20 | $10 | ¥22.5 |
 | [gpt-5.6-cyber](gpt-5.6-cyber.md) | 20 | $2.125 | - |
 | [gpt-image-2-exact](gpt-image-2-exact.md) | 20 | $2.875 | - |
+| [gpt-5.6-sol-pro](gpt-5.6-sol-pro.md) | 20 | $5 | ¥5.2 |
 
 <a id="claude"></a>
 ## Claude（35）
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [claude-opus-4-8](claude-opus-4-8.md) | 2148 | $2.5 | ¥5 |
-| [claude-opus-4-6](claude-opus-4-6.md) | 2110 | $2.5 | ¥5 |
-| [claude-opus-5](claude-opus-5.md) | 2094 | $2.5 | ¥4.662 |
-| [claude-opus-4-7](claude-opus-4-7.md) | 2080 | $2.5 | ¥5 |
-| [claude-sonnet-5](claude-sonnet-5.md) | 2076 | $1 | ¥2 |
-| [claude-sonnet-4-6](claude-sonnet-4-6.md) | 2051 | $1.6 | ¥3 |
-| [claude-fable-5](claude-fable-5.md) | 1988 | $8.5 | ¥13.39 |
-| [claude-opus-5-5](claude-opus-5-5.md) | 1948 | $2 | ¥3.767 |
-| [claude-haiku-4-5](claude-haiku-4-5.md) | 1825 | $0.6 | ¥1 |
-| [claude-sonnet-5-5](claude-sonnet-5-5.md) | 1752 | $1 | ¥2 |
-| [claude-fable-5-1](claude-fable-5-1.md) | 1750 | $8 | ¥13.57 |
-| [claude-haiku-5-5](claude-haiku-5-5.md) | 1338 | $0.09 | ¥0.1994 |
+| [claude-opus-4-8](claude-opus-4-8.md) | 2149 | $2.5 | ¥5 |
+| [claude-opus-4-6](claude-opus-4-6.md) | 2111 | $2.5 | ¥5 |
+| [claude-opus-5](claude-opus-5.md) | 2095 | $2.5 | ¥4.685 |
+| [claude-opus-4-7](claude-opus-4-7.md) | 2081 | $2.5 | ¥5 |
+| [claude-sonnet-5](claude-sonnet-5.md) | 2077 | $1.025 | ¥2 |
+| [claude-sonnet-4-6](claude-sonnet-4-6.md) | 2052 | $1.6 | ¥3 |
+| [claude-fable-5](claude-fable-5.md) | 1989 | $8.5 | ¥13.34 |
+| [claude-opus-5-5](claude-opus-5-5.md) | 1949 | $2 | ¥3.772 |
+| [claude-haiku-4-5](claude-haiku-4-5.md) | 1826 | $0.6 | ¥1 |
+| [claude-sonnet-5-5](claude-sonnet-5-5.md) | 1753 | $1 | ¥2 |
+| [claude-fable-5-1](claude-fable-5-1.md) | 1751 | $8.1 | ¥13.57 |
+| [claude-haiku-5-5](claude-haiku-5-5.md) | 1339 | $0.09 | ¥0.1971 |
 | [claude-opus-4-5](claude-opus-4-5.md) | 1326 | $4 | ¥5.901 |
 | [claude-sonnet-4-5](claude-sonnet-4-5.md) | 1315 | $2.4 | ¥3.177 |
-| [claude-fable-5-2](claude-fable-5-2.md) | 1202 | $8 | ¥12 |
+| [claude-fable-5-2](claude-fable-5-2.md) | 1203 | $8 | ¥12 |
 | [claude-opus-4-1](claude-opus-4-1.md) | 496 | $15 | ¥45 |
 | [claude-sonnet-4](claude-sonnet-4.md) | 495 | $3 | ¥4.352 |
 | [claude-opus-4](claude-opus-4.md) | 407 | $15 | ¥22.75 |
@@ -217,31 +218,31 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [gemini-3.8-flash](gemini-3.8-flash.md) | 1420 | $0.375 | ¥0.75 |
-| [gemini-4-argon](gemini-4-argon.md) | 1232 | $1.2 | ¥2 |
-| [gemini-3.1-pro-preview](gemini-3.1-pro-preview.md) | 1084 | $1.99705 | ¥3.532 |
-| [gemini-3.6-flash](gemini-3.6-flash.md) | 1039 | $0.75 | ¥1.5 |
-| [gemini-3.5-flash](gemini-3.5-flash.md) | 1032 | $1.275 | ¥2.126 |
-| [gemini-3.7-flash](gemini-3.7-flash.md) | 971 | $0.525 | ¥1.294 |
-| [gemini-3-flash-preview](gemini-3-flash-preview.md) | 899 | $0.5 | ¥0.7363 |
-| [gemini-2.5-flash](gemini-2.5-flash.md) | 867 | $0.28 | ¥0.382 |
-| [gemini-4-carbon](gemini-4-carbon.md) | 864 | $1.05884 | ¥3.28 |
+| [gemini-3.8-flash](gemini-3.8-flash.md) | 1421 | $0.375 | ¥0.75 |
+| [gemini-4-argon](gemini-4-argon.md) | 1233 | $1.2 | ¥2 |
+| [gemini-3.1-pro-preview](gemini-3.1-pro-preview.md) | 1085 | $2 | ¥3.516 |
+| [gemini-3.6-flash](gemini-3.6-flash.md) | 1040 | $0.75 | ¥1.5 |
+| [gemini-3.5-flash](gemini-3.5-flash.md) | 1033 | $1.275 | ¥2.113 |
+| [gemini-3.7-flash](gemini-3.7-flash.md) | 972 | $0.525 | ¥1.275 |
+| [gemini-3-flash-preview](gemini-3-flash-preview.md) | 900 | $0.5 | ¥0.73 |
+| [gemini-2.5-flash](gemini-2.5-flash.md) | 868 | $0.2807 | ¥0.39 |
+| [gemini-4-carbon](gemini-4-carbon.md) | 865 | $1.05884 | ¥3.36 |
 | [gemini-3.1-flash-image](gemini-3.1-flash-image.md) | 837 | $0.1333/次 | ¥0.1628/次 |
-| [gemini-3.1-flash-lite](gemini-3.1-flash-lite.md) | 834 | $0.2 | ¥0.2705 |
+| [gemini-3.1-flash-lite](gemini-3.1-flash-lite.md) | 835 | $0.2 | ¥0.2705 |
 | [gemini-3.1-flash-image-preview](gemini-3.1-flash-image-preview.md) | 831 | $0.12/次 | ¥0.1628/次 |
 | [gemini-3-pro-image-preview](gemini-3-pro-image-preview.md) | 825 | $0.16/次 | ¥0.25/次 |
-| [gemini-4-hydrogen](gemini-4-hydrogen.md) | 754 | $0.6 | ¥1.475 |
-| [gemini-3.5-flash-lite](gemini-3.5-flash-lite.md) | 713 | $0.25 | ¥0.405 |
-| [gemini-2.5-pro](gemini-2.5-pro.md) | 667 | $1.25 | ¥2.587 |
+| [gemini-4-hydrogen](gemini-4-hydrogen.md) | 755 | $0.6 | ¥1.475 |
+| [gemini-3.5-flash-lite](gemini-3.5-flash-lite.md) | 714 | $0.25 | ¥0.398 |
+| [gemini-2.5-pro](gemini-2.5-pro.md) | 668 | $1.25 | ¥2.55 |
 | [gemini-3-pro-image](gemini-3-pro-image.md) | 640 | $0.18/次 | ¥0.24/次 |
-| [gemini-2.5-flash-lite](gemini-2.5-flash-lite.md) | 624 | $0.1 | ¥0.15 |
-| [gemini-3-pro-preview](gemini-3-pro-preview.md) | 581 | $2 | ¥3.93 |
+| [gemini-2.5-flash-lite](gemini-2.5-flash-lite.md) | 625 | $0.1 | ¥0.15 |
+| [gemini-3-pro-preview](gemini-3-pro-preview.md) | 582 | $2 | ¥3.895 |
 | [gemini-2.5-flash-image](gemini-2.5-flash-image.md) | 563 | $0.08/次 | ¥0.1991/次 |
 | [gemini-nano-banana-2.1](gemini-nano-banana-2.1.md) | 552 | $0.1/次 | ¥0.12/次 |
-| [gemini-3-flash](gemini-3-flash.md) | 542 | $0.2 | ¥0.35 |
-| [gemini-3.1-flash-lite-preview](gemini-3.1-flash-lite-preview.md) | 516 | $0.25 | ¥0.5 |
+| [gemini-3-flash](gemini-3-flash.md) | 543 | $0.2 | ¥0.35 |
+| [gemini-3.1-flash-lite-preview](gemini-3.1-flash-lite-preview.md) | 517 | $0.25 | ¥0.5 |
 | [gemini-3.1-flash-lite-image](gemini-3.1-flash-lite-image.md) | 458 | $0.375 | ¥0.875 |
-| [gemini-3.1-pro](gemini-3.1-pro.md) | 425 | $1 | ¥2 |
+| [gemini-3.1-pro](gemini-3.1-pro.md) | 426 | $1 | ¥2 |
 | [nano-banana-pro](nano-banana-pro.md) | 263 | $0.15/次 | ¥0.2/次 |
 | [gemini-embedding-001](gemini-embedding-001.md) | 262 | $0.15 | ¥0.5355 |
 | [gemini-3.1-flash-tts-preview](gemini-3.1-flash-tts-preview.md) | 247 | $1.219 | ¥2.656 |
@@ -256,7 +257,7 @@
 | [gemini-flash](gemini-flash.md) | 166 | $1.08 | ¥1.5 |
 | [gemini-3.8-flash-tts](gemini-3.8-flash-tts.md) | 165 | $0.26471 | ¥1.328 |
 | [gemini-2.5-flash-image-preview](gemini-2.5-flash-image-preview.md) | 164 | $0.1/次 | ¥0.15/次 |
-| [gemini-4-neon](gemini-4-neon.md) | 150 | $1.5 | ¥2.818 |
+| [gemini-4-neon](gemini-4-neon.md) | 151 | $1.527 | ¥2.879 |
 | [gemini-2.5-flash-lite-preview-09](gemini-2.5-flash-lite-preview-09.md) | 122 | $0.6 | ¥0.3 |
 | [nano-banana-2.1](nano-banana-2.1.md) | 110 | $0.08/次 | ¥0.1212/次 |
 | [gemini-2.0-flash-lite](gemini-2.0-flash-lite.md) | 104 | $0.27 | ¥0.525 |
@@ -351,17 +352,17 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [grok-4.5](grok-4.5.md) | 1396 | $0.5 | ¥1 |
-| [grok-4.6](grok-4.6.md) | 1352 | $0.4 | ¥1 |
-| [grok-4.7](grok-4.7.md) | 1236 | $0.4 | ¥1.082 |
-| [grok-4.3](grok-4.3.md) | 545 | $0.6875 | ¥1.229 |
+| [grok-4.5](grok-4.5.md) | 1397 | $0.5 | ¥1 |
+| [grok-4.6](grok-4.6.md) | 1353 | $0.4 | ¥1 |
+| [grok-4.7](grok-4.7.md) | 1237 | $0.4 | ¥1.082 |
+| [grok-4.3](grok-4.3.md) | 546 | $0.6875 | ¥1.229 |
 | [grok-imagine-image](grok-imagine-image.md) | 487 | $0.06/次 | ¥0.09382/次 |
 | [grok-build-0.1](grok-build-0.1.md) | 424 | $0.3 | ¥0.7376 |
 | [grok-imagine-image-2.0](grok-imagine-image-2.0.md) | 413 | $0.06/次 | ¥0.08/次 |
 | [grok-imagine-video](grok-imagine-video.md) | 375 | $0.06/次 | ¥0.102/次 |
 | [grok-imagine-image-quality](grok-imagine-image-quality.md) | 336 | $0.05/次 | ¥0.1/次 |
 | [grok-imagine-video-1.5](grok-imagine-video-1.5.md) | 282 | $0.145/次 | ¥0.286/次 |
-| [grok-4.20](grok-4.20.md) | 280 | $1 | ¥2.744 |
+| [grok-4.20](grok-4.20.md) | 281 | $1 | ¥2.737 |
 | [grok-4.20-0309-non](grok-4.20-0309-non.md) | 267 | $0.6875 | ¥2.5 |
 | [grok-4](grok-4.md) | 243 | $1.9 | ¥3 |
 | [grok-4.20-multi-agent](grok-4.20-multi-agent.md) | 234 | $0.46125 | ¥2.502 |
@@ -377,7 +378,7 @@
 | [grok-4.1-fast-non](grok-4.1-fast-non.md) | 124 | $0.2 | ¥1.314 |
 | [grok-4-fast-non](grok-4-fast-non.md) | 122 | $0.2 | ¥1.138 |
 | [grok-imagine-video-1.5-lite](grok-imagine-video-1.5-lite.md) | 101 | $0.00617652/次 | ¥0.04131/次 |
-| [grok](grok.md) | 90 | $0.5 | ¥1 |
+| [grok](grok.md) | 91 | $0.5 | ¥1.05 |
 | [grok-build](grok-build.md) | 76 | $0.22 | ¥0.55 |
 | [grok-3-mini-fast](grok-3-mini-fast.md) | 67 | $0.3 | ¥2.1 |
 | [grok-4.1](grok-4.1.md) | 64 | $2 | ¥2.5 |
@@ -414,11 +415,11 @@
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
 | [mimo-v2.5-pro](mimo-v2.5-pro.md) | 438 | $0.81 | ¥2.4 |
-| [mimo-v2.6-pro](mimo-v2.6-pro.md) | 427 | $0.435 | ¥1.222 |
+| [mimo-v2.6-pro](mimo-v2.6-pro.md) | 428 | $0.435 | ¥1.232 |
 | [mimo-v2.5](mimo-v2.5.md) | 415 | $0.25 | ¥0.6 |
-| [mimo-v2.6-flash](mimo-v2.6-flash.md) | 380 | $0.1471 | ¥0.4592 |
+| [mimo-v2.6-flash](mimo-v2.6-flash.md) | 381 | $0.14855 | ¥0.4634 |
 | [mimo-v2-pro](mimo-v2-pro.md) | 92 | $3 | ¥6.721 |
-| [mimo-v2.6-pro-ultraspeed](mimo-v2.6-pro-ultraspeed.md) | 41 | $18 | ¥30 |
+| [mimo-v2.6-pro-ultraspeed](mimo-v2.6-pro-ultraspeed.md) | 42 | $24 | ¥30 |
 | [mimo-v2.5-tts-voicedesign](mimo-v2.5-tts-voicedesign.md) | 35 | $1.75 | ¥2.854 |
 | [mimo-v2.5-tts](mimo-v2.5-tts.md) | 32 | $0.4 | ¥0.5 |
 | [mimo-v2.5-tts-voiceclone](mimo-v2.5-tts-voiceclone.md) | 30 | $0.4 | ¥0.5 |
@@ -429,18 +430,18 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [deepseek-v4-pro](deepseek-v4-pro.md) | 1583 | $1.6438 | ¥3.6 |
-| [deepseek-v4.1-flash](deepseek-v4.1-flash.md) | 1534 | $0.3 | ¥0.7523 |
-| [deepseek-v4-flash](deepseek-v4-flash.md) | 1294 | $0.44 | ¥1 |
-| [deepseek-flash](deepseek-flash.md) | 426 | $0.445 | ¥1 |
-| [deepseek-v3.2](deepseek-v3.2.md) | 330 | $1.2 | ¥1.607 |
-| [deepseek-v4-flash-vision-exp](deepseek-v4-flash-vision-exp.md) | 294 | $0.44 | ¥1.2 |
+| [deepseek-v4-pro](deepseek-v4-pro.md) | 1584 | $1.64676 | ¥3.6 |
+| [deepseek-v4.1-flash](deepseek-v4.1-flash.md) | 1535 | $0.3 | ¥0.7523 |
+| [deepseek-v4-flash](deepseek-v4-flash.md) | 1295 | $0.44 | ¥1 |
+| [deepseek-flash](deepseek-flash.md) | 427 | $0.45 | ¥1 |
+| [deepseek-v3.2](deepseek-v3.2.md) | 331 | $1.2 | ¥1.607 |
+| [deepseek-v4-flash-vision-exp](deepseek-v4-flash-vision-exp.md) | 295 | $0.44 | ¥1.2 |
 | [deepseek-v3.1](deepseek-v3.1.md) | 265 | $1.8697 | ¥2.04 |
-| [deepseek-r1](deepseek-r1.md) | 236 | $2 | ¥3.625 |
+| [deepseek-r1](deepseek-r1.md) | 237 | $2 | ¥3.6 |
 | [deepseek-v3](deepseek-v3.md) | 228 | $2 | ¥1.937 |
-| [deepseek-chat](deepseek-chat.md) | 176 | $2 | ¥1.89 |
+| [deepseek-chat](deepseek-chat.md) | 177 | $2 | ¥1.89 |
 | [deepseek-v3.2-exp](deepseek-v3.2-exp.md) | 147 | $2 | ¥1.8 |
-| [deepseek-reasoner](deepseek-reasoner.md) | 139 | $2 | ¥3.8 |
+| [deepseek-reasoner](deepseek-reasoner.md) | 140 | $2 | ¥3.8 |
 | [deepseek-r1-distill-qwen-7b](deepseek-r1-distill-qwen-7b.md) | 96 | $0.5 | ¥0.6 |
 | [deepseek-r1-distill-qwen-32b](deepseek-r1-distill-qwen-32b.md) | 94 | $2 | ¥1.9 |
 | [deepseek-v4.1-flash-expires-on](deepseek-v4.1-flash-expires-on.md) | 88 | $0.24 | ¥0.7 |
@@ -464,33 +465,33 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [qwen3.8-max](qwen3.8-max.md) | 837 | $3.5 | ¥6.776 |
-| [qwen3.7-max](qwen3.7-max.md) | 642 | $3 | ¥9.48 |
-| [qwen3.8-flash](qwen3.8-flash.md) | 589 | $0.2245 | ¥0.6034 |
-| [qwen3.7-plus](qwen3.7-plus.md) | 480 | $0.8 | ¥2.207 |
-| [qwen3.6-plus](qwen3.6-plus.md) | 399 | $1 | ¥2.759 |
-| [qwen3.5-plus](qwen3.5-plus.md) | 341 | $0.571428 | ¥1.6 |
+| [qwen3.8-max](qwen3.8-max.md) | 838 | $3.505 | ¥6.781 |
+| [qwen3.7-max](qwen3.7-max.md) | 643 | $3 | ¥9.54 |
+| [qwen3.8-flash](qwen3.8-flash.md) | 590 | $0.225 | ¥0.6069 |
+| [qwen3.7-plus](qwen3.7-plus.md) | 481 | $0.8 | ¥2.207 |
+| [qwen3.6-plus](qwen3.6-plus.md) | 400 | $1 | ¥2.759 |
+| [qwen3.5-plus](qwen3.5-plus.md) | 342 | $0.571428 | ¥1.6 |
 | [qwen-plus](qwen-plus.md) | 235 | $0.657534 | ¥1.714 |
 | [qwen3.5-397b-a17b](qwen3.5-397b-a17b.md) | 226 | $0.63 | ¥2.508 |
 | [qwen3.8-27b](qwen3.8-27b.md) | 224 | $0.5625 | ¥3 |
 | [qwen-max](qwen-max.md) | 223 | $1.68 | ¥5.885 |
 | [qwen3-vl-plus](qwen3-vl-plus.md) | 214 | $0.2 | ¥1.002 |
-| [qwen3.6-35b-a3b](qwen3.6-35b-a3b.md) | 211 | $0.581484 | ¥2.163 |
+| [qwen3.6-35b-a3b](qwen3.6-35b-a3b.md) | 212 | $0.590625 | ¥2.161 |
 | [qwen3.5-122b-a10b](qwen3.5-122b-a10b.md) | 208 | $0.42 | ¥1.609 |
 | [qwen3.5-35b-a3b](qwen3.5-35b-a3b.md) | 208 | $0.271563 | ¥1 |
 | [qwen3.5-27b](qwen3.5-27b.md) | 203 | $0.33 | ¥1.254 |
 | [wan3.0-video](wan3.0-video.md) | 194 | $0.013/次 | ¥0.08694/次 |
 | [qwen3.6-27b](qwen3.6-27b.md) | 194 | $0.934038 | ¥3.657 |
-| [qwen3.5-flash](qwen3.5-flash.md) | 186 | $0.2 | ¥0.64 |
+| [qwen3.5-flash](qwen3.5-flash.md) | 187 | $0.2 | ¥0.62 |
 | [qwen-flash](qwen-flash.md) | 185 | $0.1125 | ¥0.2341 |
-| [qwen-image-2.0](qwen-image-2.0.md) | 177 | $0.052/次 | ¥0.1858/次 |
+| [qwen-image-2.0](qwen-image-2.0.md) | 178 | $0.052/次 | ¥0.1858/次 |
 | [qwq-32b](qwq-32b.md) | 176 | $1.4 | ¥8.126 |
 | [qwen-image-max](qwen-image-max.md) | 169 | $0.1275/次 | ¥0.455/次 |
 | [qwen3-max](qwen3-max.md) | 162 | $2.5 | ¥5.335 |
 | [qwen3-235b-a22b](qwen3-235b-a22b.md) | 161 | $1.4 | ¥2 |
 | [qwen3-32b](qwen3-32b.md) | 154 | $1.25 | ¥2 |
 | [wan2.6-i2v](wan2.6-i2v.md) | 153 | $0.157688/次 | ¥0.6329/次 |
-| [qwen3.6-flash](qwen3.6-flash.md) | 147 | $0.6 | ¥1.2 |
+| [qwen3.6-flash](qwen3.6-flash.md) | 148 | $0.6 | ¥1.203 |
 | [qwen3-30b-a3b](qwen3-30b-a3b.md) | 146 | $0.75 | ¥0.876 |
 | [qwen3-8b](qwen3-8b.md) | 142 | $0.5 | ¥0.657 |
 | [wan2.5-i2v-preview](wan2.5-i2v-preview.md) | 138 | $0.150521/次 | ¥0.6331/次 |
@@ -507,13 +508,13 @@
 | [qwen-image-3.0-pro](qwen-image-3.0-pro.md) | 119 | $0.00196472/次 | ¥0.0122/次 |
 | [qwen3-coder-480b-a35b-instruct](qwen3-coder-480b-a35b-instruct.md) | 119 | $6 | ¥12.39 |
 | [qwen3-vl-235b-a22b-instruct](qwen3-vl-235b-a22b-instruct.md) | 117 | $2 | ¥2 |
-| [qwen3-coder-flash](qwen3-coder-flash.md) | 116 | $1 | ¥1.978 |
+| [qwen3-coder-flash](qwen3-coder-flash.md) | 117 | $1 | ¥1.95 |
 | [qwen3-30b-a3b-instruct](qwen3-30b-a3b-instruct.md) | 116 | $0.75 | ¥0.6163 |
 | [qwen-image-3.0](qwen-image-3.0.md) | 115 | $0.00188237/次 | ¥0.0118/次 |
 | [qwen3.6-max-preview](qwen3.6-max-preview.md) | 114 | $9 | ¥9 |
+| [qwen4-max](qwen4-max.md) | 111 | $1.49868 | ¥7.9 |
 | [qwen3-next-80b-a3b](qwen3-next-80b-a3b.md) | 111 | $1 | ¥1.095 |
 | [qwen3-max-preview](qwen3-max-preview.md) | 111 | $6 | ¥8.68 |
-| [qwen4-max](qwen4-max.md) | 110 | $1.49736 | ¥7.9 |
 | [qwen3-vl-30b-a3b-instruct](qwen3-vl-30b-a3b-instruct.md) | 108 | $0.75 | ¥0.75 |
 | [qwen3-vl-8b-instruct](qwen3-vl-8b-instruct.md) | 107 | $0.5 | ¥0.5 |
 | [qwen-vl-max](qwen-vl-max.md) | 106 | $1.6 | ¥1.714 |
@@ -540,8 +541,8 @@
 | [qwen2.5-vl-72b-instruct](qwen2.5-vl-72b-instruct.md) | 72 | $12 | ¥14.4 |
 | [qwen2-vl-72b-instruct](qwen2-vl-72b-instruct.md) | 71 | $4.5 | ¥4.5 |
 | [qwen2.5-7b-instruct](qwen2.5-7b-instruct.md) | 69 | $0.5 | ¥0.5 |
+| [wan2.7-image](wan2.7-image.md) | 67 | $0.12/次 | ¥0.1986/次 |
 | [qwen-image-2.0-pro](qwen-image-2.0-pro.md) | 66 | $0.395/次 | ¥0.5/次 |
-| [wan2.7-image](wan2.7-image.md) | 66 | $0.12/次 | ¥0.1986/次 |
 | [qwq-72b-preview](qwq-72b-preview.md) | 61 | $1.4572 | ¥2 |
 | [qwen-mt-plus](qwen-mt-plus.md) | 55 | $1.8 | ¥3.654 |
 | [qwen2.5-32b-instruct](qwen2.5-32b-instruct.md) | 55 | $2 | ¥2 |
@@ -571,20 +572,20 @@
 | [qwen-coder-turbo](qwen-coder-turbo.md) | 36 | $1.71432 | ¥1.857 |
 | [qwen-math-turbo](qwen-math-turbo.md) | 36 | $1.65716 | ¥1.857 |
 | [qwen-vl-ocr](qwen-vl-ocr.md) | 36 | $1.3 | ¥2.524 |
+| [wan2.7-i2v](wan2.7-i2v.md) | 35 | $1.2 | ¥1.44 |
 | [qwen3-tts-flash](qwen3-tts-flash.md) | 35 | $29 | ¥52.88 |
 | [qwen1.5-110b-chat](qwen1.5-110b-chat.md) | 35 | $3.5 | ¥9.1 |
 | [qwen2-1.5b-instruct](qwen2-1.5b-instruct.md) | 35 | $1.04 | ¥2.857 |
 | [qwen2.5-vl-7b-instruct](qwen2.5-vl-7b-instruct.md) | 35 | $2 | ¥1.5 |
-| [wan2.7-i2v](wan2.7-i2v.md) | 34 | $1.2 | ¥1.32 |
 | [qwen2-57b-a14b-instruct](qwen2-57b-a14b-instruct.md) | 34 | $2 | ¥3.185 |
 | [qwen2.5-coder-7b-instruct](qwen2.5-coder-7b-instruct.md) | 34 | $1 | ¥1 |
 | [qwen3.5-9b](qwen3.5-9b.md) | 33 | $0.13 | ¥0.5525 |
 | [qwen-omni-turbo](qwen-omni-turbo.md) | 33 | $1.6 | ¥14.6 |
 | [qwen1.5-7b-chat](qwen1.5-7b-chat.md) | 33 | $1 | ¥2.857 |
+| [wan2.7-t2v](wan2.7-t2v.md) | 32 | $1.2 | ¥1.32 |
 | [qwen1.5-14b-chat](qwen1.5-14b-chat.md) | 32 | $2 | ¥2.857 |
 | [qwen1.5-32b-chat](qwen1.5-32b-chat.md) | 32 | $2.1 | ¥3.5 |
 | [qwen2.5-14b-instruct-1m](qwen2.5-14b-instruct-1m.md) | 32 | $1 | ¥1 |
-| [wan2.7-t2v](wan2.7-t2v.md) | 31 | $1.2 | ¥1.2 |
 | [qwen3-reranker-4b](qwen3-reranker-4b.md) | 31 | $0.14 | ¥0.196 |
 | [wan2.6-i2v-flash](wan2.6-i2v-flash.md) | 31 | $0.5/次 | ¥0.365/次 |
 | [qwen3.7-max-preview](qwen3.7-max-preview.md) | 29 | $9.6 | ¥10.49 |
@@ -631,12 +632,12 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [glm-5.3](glm-5.3.md) | 1320 | $1.6 | ¥4.4 |
-| [glm-5.3-flash](glm-5.3-flash.md) | 1267 | $0.176 | ¥0.4 |
-| [glm-5.2](glm-5.2.md) | 1206 | $2 | ¥4.8 |
-| [glm-5.1](glm-5.1.md) | 795 | $1.568 | ¥4.413 |
-| [glm-5](glm-5.md) | 421 | $1.51923 | ¥4.008 |
-| [glm-5.3-flashx](glm-5.3-flashx.md) | 383 | $0.5 | ¥0.9727 |
+| [glm-5.3](glm-5.3.md) | 1321 | $1.6 | ¥4.4 |
+| [glm-5.3-flash](glm-5.3-flash.md) | 1268 | $0.176 | ¥0.4 |
+| [glm-5.2](glm-5.2.md) | 1207 | $2 | ¥4.8 |
+| [glm-5.1](glm-5.1.md) | 796 | $1.564 | ¥4.389 |
+| [glm-5](glm-5.md) | 422 | $1.5 | ¥4 |
+| [glm-5.3-flashx](glm-5.3-flashx.md) | 384 | $0.5 | ¥1 |
 | [glm-4.7](glm-4.7.md) | 225 | $2.25 | ¥2.19 |
 | [glm-4.5-air](glm-4.5-air.md) | 215 | $0.12 | ¥0.6 |
 | [glm-4.5](glm-4.5.md) | 200 | $0.3663 | ¥1.779 |
@@ -648,7 +649,7 @@
 | [glm-5v-turbo](glm-5v-turbo.md) | 91 | $0.932 | ¥5.322 |
 | [glm-5-turbo](glm-5-turbo.md) | 90 | $1.2 | ¥4.25 |
 | [glm-4.7-flash](glm-4.7-flash.md) | 72 | $0.185875 | ¥0.606 |
-| [glm-5.3-prime](glm-5.3-prime.md) | 70 | $2.4 | ¥5.6 |
+| [glm-5.3-prime](glm-5.3-prime.md) | 71 | $2.6 | ¥5.6 |
 | [glm-4.6v](glm-4.6v.md) | 64 | $0.52 | ¥1.2 |
 | [glm-4.5-flash](glm-4.5-flash.md) | 59 | $0.052 | ¥0.2 |
 | [glm-3-turbo](glm-3-turbo.md) | 57 | $1.5 | ¥1.5 |
@@ -659,8 +660,8 @@
 | [glm-4v](glm-4v.md) | 39 | $9 | ¥22.27 |
 | [glm-5.2-fast-preview](glm-5.2-fast-preview.md) | 32 | $5.6 | ¥7.579 |
 | [glm-4-plus](glm-4-plus.md) | 28 | $6.84932 | ¥9 |
+| [glm-5.4](glm-5.4.md) | 24 | $1.2 | ¥3.264 |
 | [glm-4-9b](glm-4-9b.md) | 24 | $0.48 | ¥0.725 |
-| [glm-5.4](glm-5.4.md) | 23 | $1.2 | ¥2.88 |
 | [glm-4.1v-thinking-flash](glm-4.1v-thinking-flash.md) | 21 | $0.12 | ¥0.191 |
 | [glm-5.3-flashx-legal](glm-5.3-flashx-legal.md) | 21 | $0.29959 | ¥0.53 |
 | [glm-z1-flash](glm-z1-flash.md) | 20 | $0.2 | ¥0.2 |
@@ -672,18 +673,18 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [kimi-k3](kimi-k3.md) | 1411 | $4.2 | ¥10.43 |
-| [kimi-k3.1-pro](kimi-k3.1-pro.md) | 844 | $2 | ¥6.5 |
-| [kimi-k2.7-code](kimi-k2.7-code.md) | 770 | $1.69 | ¥3.467 |
-| [kimi-k2.6](kimi-k2.6.md) | 758 | $1.9398 | ¥3.9 |
+| [kimi-k3](kimi-k3.md) | 1412 | $4.1 | ¥10.41 |
+| [kimi-k3.1-pro](kimi-k3.1-pro.md) | 845 | $2 | ¥6.5 |
+| [kimi-k2.7-code](kimi-k2.7-code.md) | 771 | $1.69 | ¥3.484 |
+| [kimi-k2.6](kimi-k2.6.md) | 759 | $1.95 | ¥3.9 |
 | [kimi-k2.5](kimi-k2.5.md) | 444 | $1.862 | ¥3.2 |
-| [kimi-k3.1-pro-highspeed](kimi-k3.1-pro-highspeed.md) | 227 | $11.7 | ¥20.8 |
+| [kimi-k3.1-pro-highspeed](kimi-k3.1-pro-highspeed.md) | 228 | $12.35 | ¥21.45 |
+| [kimi-k2.7-code-highspeed](kimi-k2.7-code-highspeed.md) | 173 | $10.4 | ¥9.1 |
 | [kimi-k2](kimi-k2.md) | 172 | $4 | ¥3.942 |
-| [kimi-k2.7-code-highspeed](kimi-k2.7-code-highspeed.md) | 172 | $10.4 | ¥8.711 |
 | [kimi-k2-0711-preview](kimi-k2-0711-preview.md) | 159 | $0.3006 | ¥1.806 |
 | [kimi-k2.8](kimi-k2.8.md) | 126 | $0.52 | ¥0.9875 |
 | [kimi-k2-instruct](kimi-k2-instruct.md) | 114 | $4 | ¥4 |
-| [kimi-k2.8-preview](kimi-k2.8-preview.md) | 112 | $0.91 | ¥1.04 |
+| [kimi-k2.8-preview](kimi-k2.8-preview.md) | 113 | $0.926014 | ¥1.105 |
 | [kimi-k2.7](kimi-k2.7.md) | 90 | $0.794 | ¥2.5 |
 | [moonshot-v1](moonshot-v1.md) | 89 | $3.6 | ¥2 |
 | [kimi-k3.1](kimi-k3.1.md) | 87 | $2 | ¥3.65 |
@@ -694,14 +695,14 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [doubao-seedance-2-0](doubao-seedance-2-0.md) | 281 | $45.9 | ¥51.1 |
+| [doubao-seedance-2-0](doubao-seedance-2-0.md) | 282 | $45.9 | ¥51.1 |
 | [doubao-seed-2-1-pro](doubao-seed-2-1-pro.md) | 246 | $1.89 | ¥6 |
 | [doubao-seed-2-0-pro](doubao-seed-2-0-pro.md) | 244 | $1.8 | ¥3.2 |
-| [doubao-seedance-2-0-fast](doubao-seedance-2-0-fast.md) | 240 | $28 | ¥36.62 |
+| [doubao-seedance-2-0-fast](doubao-seedance-2-0-fast.md) | 241 | $28 | ¥36.62 |
 | [doubao-seed-2-0-lite](doubao-seed-2-0-lite.md) | 238 | $0.555 | ¥0.632 |
-| [doubao-seedance-2-5](doubao-seedance-2-5.md) | 230 | $64.375 | ¥75 |
-| [doubao-seedream-5-0](doubao-seedream-5-0.md) | 223 | $0.18/次 | ¥0.2/次 |
-| [doubao-seedance-2-0-mini](doubao-seedance-2-0-mini.md) | 216 | $18.75 | ¥21.85 |
+| [doubao-seedance-2-5](doubao-seedance-2-5.md) | 231 | $64.375 | ¥75 |
+| [doubao-seedream-5-0](doubao-seedream-5-0.md) | 224 | $0.18/次 | ¥0.2/次 |
+| [doubao-seedance-2-0-mini](doubao-seedance-2-0-mini.md) | 217 | $18.75 | ¥21.85 |
 | [doubao-seedream-5-0-pro](doubao-seedream-5-0-pro.md) | 213 | $0.0186/次 | ¥0.01529/次 |
 | [doubao-seedream-4-5](doubao-seedream-4-5.md) | 213 | $0.15/次 | ¥0.1881/次 |
 | [doubao-seed-2-0-mini](doubao-seed-2-0-mini.md) | 210 | $0.185 | ¥0.2 |
@@ -740,13 +741,13 @@
 | [seedream-5.5](seedream-5.5.md) | 20 | $0.1/次 | ¥0.1329/次 |
 
 <a id="minimax"></a>
-## MiniMax（24）
+## MiniMax（25）
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [minimax-m3](minimax-m3.md) | 817 | $0.525 | ¥1.303 |
+| [minimax-m3](minimax-m3.md) | 818 | $0.525 | ¥1.304 |
 | [minimax-m2.7](minimax-m2.7.md) | 556 | $0.525 | ¥1.659 |
-| [minimax-m3.1-flash](minimax-m3.1-flash.md) | 447 | $0.145145 | ¥0.4514 |
+| [minimax-m3.1-flash](minimax-m3.1-flash.md) | 448 | $0.14727 | ¥0.4514 |
 | [minimax-m2.5](minimax-m2.5.md) | 422 | $0.9 | ¥1.68 |
 | [minimax-h3](minimax-h3.md) | 333 | $0.1/次 | ¥0.18/次 |
 | [minimax-m2.7-highspeed](minimax-m2.7-highspeed.md) | 212 | $0.96 | ¥2.1 |
@@ -768,6 +769,7 @@
 | [minimax-m1](minimax-m1.md) | 31 | $1.06 | ¥4.607 |
 | [minimax-hailuo-2.3-fast](minimax-hailuo-2.3-fast.md) | 26 | $1.35/次 | ¥1.62/次 |
 | [minimax-m3.1-flash-preview](minimax-m3.1-flash-preview.md) | 22 | $1.17 | ¥1.241 |
+| [minimax-m4](minimax-m4.md) | 20 | $0.5 | ¥1.721 |
 
 <a id="hunyuan"></a>
 ## 混元（7）
@@ -776,8 +778,8 @@
 |---|---|---|---|
 | [hy4-preview](hy4-preview.md) | 325 | $0.834 | ¥2.343 |
 | [hy3](hy3.md) | 307 | $0.2 | ¥0.352 |
-| [hy4](hy4.md) | 204 | $0.54522 | ¥2.677 |
-| [hy4-flash](hy4-flash.md) | 75 | $0.084 | ¥0.5381 |
+| [hy4](hy4.md) | 205 | $0.55044 | ¥2.689 |
+| [hy4-flash](hy4-flash.md) | 76 | $0.084 | ¥0.5381 |
 | [hy3-preview](hy3-preview.md) | 38 | $0.151182 | ¥0.96 |
 | [hunyuan-a13b-instruct](hunyuan-a13b-instruct.md) | 25 | $0.49 | ¥1 |
 | [hunyuan-mt-7b](hunyuan-mt-7b.md) | 25 | $6 | ¥6.5 |
@@ -804,9 +806,9 @@
 | [llama-3.3-70b](llama-3.3-70b.md) | 62 | $0.03 | ¥0.025 |
 | [llama-3.1-8b-instruct](llama-3.1-8b-instruct.md) | 45 | $0.1 | ¥0.1805 |
 | [llama-3.1-70b-instruct](llama-3.1-70b-instruct.md) | 38 | $1.6 | ¥3.807 |
-| [llama-4-scout](llama-4-scout.md) | 36 | $0.387308 | ¥0.81 |
+| [llama-4-scout](llama-4-scout.md) | 37 | $0.384615 | ¥0.795 |
 | [llama-guard-4-12b](llama-guard-4-12b.md) | 32 | $0.276923 | ¥1.35 |
-| [llama-4-maverick](llama-4-maverick.md) | 28 | $0.603 | ¥1.46 |
+| [llama-4-maverick](llama-4-maverick.md) | 29 | $0.603 | ¥1.43 |
 | [llama-3.1-nemotron-safety-guard-8b-v3](llama-3.1-nemotron-safety-guard-8b-v3.md) | 25 | $0.4 | ¥0.5 |
 | [llama-34b](llama-34b.md) | 20 | $1 | ¥1.5 |
 
@@ -815,7 +817,7 @@
 
 | 模型 | 站点数 | 名义中位价 | 实付中位价 |
 |---|---|---|---|
-| [z-image-turbo](z-image-turbo.md) | 178 | $0.0472222/次 | ¥0.07523/次 |
+| [z-image-turbo](z-image-turbo.md) | 179 | $0.0472222/次 | ¥0.07523/次 |
 | [happyhorse-1.1-t2v](happyhorse-1.1-t2v.md) | 167 | $0.013/次 | ¥0.01039/次 |
 | [happyhorse-1.1-r2v](happyhorse-1.1-r2v.md) | 164 | $0.013/次 | ¥0.01023/次 |
 | [happyhorse-1.1-i2v](happyhorse-1.1-i2v.md) | 163 | $0.013/次 | ¥0.00991/次 |
@@ -939,17 +941,17 @@
 | [eleven-v4-turbo](eleven-v4-turbo.md) | 69 | $32.04 | ¥211.9 |
 | [text-moderation](text-moderation.md) | 66 | $0.2 | ¥0.6 |
 | [aigc-video-hailuo](aigc-video-hailuo.md) | 65 | $0.01188/次 | ¥0.07947/次 |
+| [jev](jev.md) | 65 | $0.105 | ¥0.294 |
 | [aigc-image-kling](aigc-image-kling.md) | 64 | $0.00162501/次 | ¥0.01087/次 |
-| [jev](jev.md) | 64 | $0.126 | ¥0.3003 |
 | [text-moderation-stable](text-moderation-stable.md) | 62 | $0.2 | ¥0.45 |
 | [text-ada-001](text-ada-001.md) | 60 | $0.4 | ¥0.8 |
 | [text-curie-001](text-curie-001.md) | 60 | $2 | ¥3.9 |
 | [text-babbage-001](text-babbage-001.md) | 59 | $0.5 | ¥1 |
 | [audio1.0](audio1.0.md) | 57 | $0.016/次 | ¥0.016/次 |
 | [k3](k3.md) | 56 | $3 | ¥6.9 |
+| [jev-1.13.0](jev-1.13.0.md) | 55 | $0.042 | ¥0.2411 |
 | [text-davinci-edit-001](text-davinci-edit-001.md) | 55 | $20 | ¥39 |
 | [muse-spark-1.3-contributor](muse-spark-1.3-contributor.md) | 55 | $0.205 | ¥0.402 |
-| [jev-1.13.0](jev-1.13.0.md) | 54 | $0.042 | ¥0.2466 |
 | [nemotron-3-ultra-550b-a55b](nemotron-3-ultra-550b-a55b.md) | 53 | $0.75 | ¥2.92 |
 | [step-3.5-flash](step-3.5-flash.md) | 52 | $0.35 | ¥0.7 |
 | [muse-spark-1.3](muse-spark-1.3.md) | 49 | $1.25 | ¥4.388 |
@@ -967,9 +969,9 @@
 | [dreamina-seedance-2-0-fast](dreamina-seedance-2-0-fast.md) | 39 | $5.6 | ¥40.88 |
 | [agnes-3.0-flash](agnes-3.0-flash.md) | 38 | $0.1125 | ¥1.095 |
 | [free](free.md) | 38 | $0.1425 | ¥0.2528 |
+| [jev-1.14.0](jev-1.14.0.md) | 37 | $0.042 | ¥0.2411 |
 | [space-bunny](space-bunny.md) | 37 | $0.15 | ¥0.8332 |
 | [muse-glimmer-30b](muse-glimmer-30b.md) | 37 | $0.375 | ¥2.095 |
-| [jev-1.14.0](jev-1.14.0.md) | 36 | $0.0462 | ¥0.2466 |
 | [omni-fast](omni-fast.md) | 36 | $0.9/次 | ¥0.8806/次 |
 | [muse-spark-1.2](muse-spark-1.2.md) | 36 | $1.25 | ¥5.75 |
 | [mistral](mistral.md) | 36 | $1.75 | ¥2 |
@@ -1015,13 +1017,13 @@
 | [ministral-3b](ministral-3b.md) | 26 | $0.1 | ¥0.5475 |
 | [lyria-3.5](lyria-3.5.md) | 26 | $0.45/次 | ¥0.657/次 |
 | [inkling](inkling.md) | 26 | $1.53846 | ¥9.265 |
+| [ling-3.1-flash](ling-3.1-flash.md) | 26 | $0.706576 | ¥1.66 |
 | [nai-diffusion-5-curated](nai-diffusion-5-curated.md) | 26 | $0.0925/次 | ¥0.0925/次 |
 | [ernie-speed](ernie-speed.md) | 26 | $0.9716 | ¥0.9716 |
 | [omni-fast-no-water](omni-fast-no-water.md) | 25 | $1.15/次 | ¥1.15/次 |
 | [agnes-image-2.0-flash](agnes-image-2.0-flash.md) | 25 | $0.035/次 | ¥0.035/次 |
 | [nemotron-3.5-super-vl](nemotron-3.5-super-vl.md) | 25 | $0.225 | ¥1.596 |
 | [big-pickle](big-pickle.md) | 25 | $6.25 | ¥7.671 |
-| [ling-3.1-flash](ling-3.1-flash.md) | 25 | $0.304268 | ¥0.8812 |
 | [ernie-4.0](ernie-4.0.md) | 25 | $33.144 | ¥35.32 |
 | [gemma-26b-a4b-it](gemma-26b-a4b-it.md) | 24 | $0.825 | ¥1.365 |
 | [embedding-v1](embedding-v1.md) | 24 | $0.5 | ¥0.674 |
@@ -1030,18 +1032,18 @@
 | [ising-calibration-1.5-31b](ising-calibration-1.5-31b.md) | 23 | $0.4 | ¥0.73 |
 | [gemma-2b-it](gemma-2b-it.md) | 23 | $2 | ¥2 |
 | [sonar](sonar.md) | 22 | $1 | ¥5.662 |
+| [jev-preview](jev-preview.md) | 22 | $0.042 | ¥0.168 |
 | [command-r7b-12](command-r7b-12.md) | 22 | $0.0375 | ¥0.2587 |
 | [riva-translate-4b-instruct-v2](riva-translate-4b-instruct-v2.md) | 22 | $0.4 | ¥0.73 |
 | [dbrx-instruct](dbrx-instruct.md) | 22 | $1 | ¥1 |
 | [ernie-tiny](ernie-tiny.md) | 22 | $0.283 | ¥0.531 |
 | [sonar-pro](sonar-pro.md) | 21 | $4.55 | ¥21.9 |
+| [mistral-medium-3-5](mistral-medium-3-5.md) | 21 | $1.5 | ¥10.72 |
 | [mistral-nemo](mistral-nemo.md) | 21 | $0.15 | ¥1.035 |
-| [jev-preview](jev-preview.md) | 21 | $0.042 | ¥0.2268 |
 | [tongyi-xiaomi-analysis-flash](tongyi-xiaomi-analysis-flash.md) | 21 | $0.25 | ¥0.19 |
 | [tongyi-xiaomi-analysis-pro](tongyi-xiaomi-analysis-pro.md) | 21 | $1.1 | ¥0.95 |
 | [nai-diffusion-4-5-curated](nai-diffusion-4-5-curated.md) | 21 | $0.02/次 | ¥0.02/次 |
 | [laguna-s-2.1:free](laguna-s-2.1_free.md) | 20 | $0.0000075 | ¥5.475e-05 |
-| [mistral-medium-3-5](mistral-medium-3-5.md) | 20 | $1.5 | ¥10.95 |
 | [laguna-xs-2.1:free](laguna-xs-2.1_free.md) | 20 | $0.0000075 | ¥5.475e-05 |
 | [ling-3.0-flash](ling-3.0-flash.md) | 20 | $0.0923077 | ¥0.1875 |
 | [jev-1.13](jev-1.13.md) | 20 | $0.063 | ¥0.2856 |

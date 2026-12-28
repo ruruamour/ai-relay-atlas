@@ -4339,6 +4339,7 @@ tokit.cc,direct.tokit.cc,Tokit,New-API,v1.0.0-rc.12,6.9,veridrop,,12,openai,2,,2
 tokit.online,,Tokit,New-API,,1,scan,,3,qwen,0,,200,7501,2026-11-19,,,,
 toknex.ai,toknex.me,toknex,Sub2API,0.2.23,,veridrop,,30,openai/claude/grok,3,,200,5631,2026-11-19,,,,
 tomjerryai.top,,Tom and Jerry API,Sub2API,0.2.23,,veridrop,,0,,1,,200,1642,2026-11-19,,,,
+tommyapi.com,,TommyAPI,New-API,v1.0.0-rc.8,1,directory,,166,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,0,,200,933,2026-12-28,,,0,Y
 tongapi.com,,通API,New-API/One-API,v1.0.0-rc.21,1,veridrop,,0,,1,,200,5458,2026-11-19,,,,
 tonkicapi.xyz,us.tonkicapi.xyz,TonkicAPI中转,New-API,v1.0.0-rc.40.3,1,veridrop,,11,openai/claude/grok,3,,200,7662,2026-11-19,,,,
 toolcode.cc,,ToolCode,Sub2API,0.2.23,,veridrop,,0,,0,,200,1404,2026-11-19,,,,

@@ -1,6 +1,6 @@
 # qwen3.5-flash
 
-> 186 站提供 · 正常价 138 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.64**/1M 输入（85 站公开充值价） · 推算，未对账
+> 187 站提供 · 正常价 139 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.62**/1M 输入（86 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `magic666.top` | ¥0.56 | $0.56 / $5.6 | 1 | 国产模型 | qwen3.5-flash |
 | 41 | `ccoo.ai` | ¥0.578 | $0.085 / $0.34 | 6.8 | Alibaba cloud 官方 (官转) | qwen3.5-flash |
 | 42 | `maisi-ai.com` | ¥0.584 | $0.08 / $0.4 | 7.3 | 国模分组 | qwen3.5-flash |
-| 43 | `poloai.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
-| 44 | `poloapi.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
-| 45 | `xinglianapi.com` | ¥0.7 | $0.7 / $2.8 | 1 | qwen | qwen3.5-flash |
-| 46 | `ai.tiantoken.com` | ¥0.73 | $0.1 / $1 | 7.3 | 鹏宇默认 | qwen3.5-flash |
-| 47 | `api.ai-gaochao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
-| 48 | `api.orcarouter.ai` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash |
-| 49 | `api.tacklekey.com` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
-| 50 | `apius.shubiaobiao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
+| 43 | `tommyapi.com` | ¥0.6 | $0.6 / $2.4 | 1 | default | qwen3.5-flash |
+| 44 | `poloai.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
+| 45 | `poloapi.top` | ¥0.64 | $0.64 / $6.4 | 1 | qwen千问 | qwen3.5-flash |
+| 46 | `xinglianapi.com` | ¥0.7 | $0.7 / $2.8 | 1 | qwen | qwen3.5-flash |
+| 47 | `ai.tiantoken.com` | ¥0.73 | $0.1 / $1 | 7.3 | 鹏宇默认 | qwen3.5-flash |
+| 48 | `api.ai-gaochao.cn` | ¥0.73 | $0.1 / $1 | 7.3 | guo_chan | qwen3.5-flash |
+| 49 | `api.orcarouter.ai` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash |
+| 50 | `api.tacklekey.com` | ¥0.73 | $0.1 / $0.4 | 7.3 | default | qwen/qwen3.5-flash-02-23 |
 
-> 另有 35 站未列出。
+> 另有 36 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

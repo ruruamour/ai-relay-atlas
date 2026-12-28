@@ -1,6 +1,6 @@
 # jev-1.14.0
 
-> 36 站提供 · 正常价 16 站 · 名义中位价 **$0.0462**/1M 输入 · 实付中位价 **¥0.2466**/1M 输入（16 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 17 站 · 名义中位价 **$0.042**/1M 输入 · 实付中位价 **¥0.2411**/1M 输入（17 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -11,20 +11,21 @@
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
 | 1 | `cgapi.top` | ¥0.042 | $0.042 / $0.042 | 1 | Jev-官key | jev-1.14.0 |
-| 2 | `zz.ai-wx.cn` | ¥0.042 | $0.042 / $0.042 | 1 | default | jev-1.14.0 |
-| 3 | `api.everyapi.ai` | ¥0.07665 | $0.0105 / $0 | 7.3 | grp_M3K-NEhOUc | jev-1.14.0 |
-| 4 | `slb-v1.api.fan` | ¥0.126 | $0.126 / $0 | 1 | typesafe-officially (官转) | jev-1.14.0 |
-| 5 | `zx1.deepwl.net` | ¥0.168 | $0.168 / $0 | 1 | Jev | jev-1.14.0 |
-| 6 | `www.plusapi.cn` | ¥0.2189 | $0.03276 / $0 | 6.68274 | jev-1 | jev-1.14.0 |
-| 7 | `www.anyapi.vip` | ¥0.2226 | $0.033264 / $0 | 6.69152 | jev-1 | jev-1.14.0 |
-| 8 | `aihuber.xyz` | ¥0.2411 | $0.036036 / $0 | 6.69152 | jev-1 | jev-1.14.0 |
-| 9 | `import.deepwl.net` | ¥0.252 | $0.252 / $0 | 1 | Jev | jev-1.14.0 |
-| 10 | `apicdn.xyc.ai` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.14.0 |
-| 11 | `apicdn.xycai.us` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.14.0 |
-| 12 | `www.packyapi.com` | ¥0.294 | $0.294 / $0 | 1 | typesafe-officially (官转) | jev-1.14.0 |
-| 13 | `apiniuma.com` | ¥0.3368 | $0.0504 / $0 | 6.68274 | jev-1 | jev-1.14.0 |
-| 14 | `www.nexotoken.net` | ¥0.3675 | $0.3675 / $0 | 1 | Jev | jev-1.14.0 |
-| 15 | `plusx.nyxos.shop` | ¥1.226 | $0.168 / $0 | 7.3 | Jev-1 | jev-1.14.0 |
-| 16 | `nxaiapp.com` | ¥1.502 | $0.2058 / $0 | 7.3 | jev | jev-1.14.0 |
+| 2 | `tommyapi.com` | ¥0.042 | $0.042 / $0 | 1 | default | jev-1.14.0 |
+| 3 | `zz.ai-wx.cn` | ¥0.042 | $0.042 / $0.042 | 1 | default | jev-1.14.0 |
+| 4 | `api.everyapi.ai` | ¥0.07665 | $0.0105 / $0 | 7.3 | grp_M3K-NEhOUc | jev-1.14.0 |
+| 5 | `slb-v1.api.fan` | ¥0.126 | $0.126 / $0 | 1 | typesafe-officially (官转) | jev-1.14.0 |
+| 6 | `zx1.deepwl.net` | ¥0.168 | $0.168 / $0 | 1 | Jev | jev-1.14.0 |
+| 7 | `www.plusapi.cn` | ¥0.2189 | $0.03276 / $0 | 6.68274 | jev-1 | jev-1.14.0 |
+| 8 | `www.anyapi.vip` | ¥0.2226 | $0.033264 / $0 | 6.69152 | jev-1 | jev-1.14.0 |
+| 9 | `aihuber.xyz` | ¥0.2411 | $0.036036 / $0 | 6.69152 | jev-1 | jev-1.14.0 |
+| 10 | `import.deepwl.net` | ¥0.252 | $0.252 / $0 | 1 | Jev | jev-1.14.0 |
+| 11 | `apicdn.xyc.ai` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.14.0 |
+| 12 | `apicdn.xycai.us` | ¥0.2898 | $0.042 / $0 | 6.9 | typesafe-ent | jev-1.14.0 |
+| 13 | `www.packyapi.com` | ¥0.294 | $0.294 / $0 | 1 | typesafe-officially (官转) | jev-1.14.0 |
+| 14 | `apiniuma.com` | ¥0.3368 | $0.0504 / $0 | 6.68274 | jev-1 | jev-1.14.0 |
+| 15 | `www.nexotoken.net` | ¥0.3675 | $0.3675 / $0 | 1 | Jev | jev-1.14.0 |
+| 16 | `plusx.nyxos.shop` | ¥1.226 | $0.168 / $0 | 7.3 | Jev-1 | jev-1.14.0 |
+| 17 | `nxaiapp.com` | ¥1.502 | $0.2058 / $0 | 7.3 | jev | jev-1.14.0 |
 
 > 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

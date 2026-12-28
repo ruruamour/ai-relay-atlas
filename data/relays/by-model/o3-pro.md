@@ -1,6 +1,6 @@
 # o3-pro
 
-> 205 站提供 · 正常价 121 站 · 名义中位价 **$20**/1M 输入 · 实付中位价 **¥40**/1M 输入（100 站公开充值价） · 推算，未对账
+> 206 站提供 · 正常价 122 站 · 名义中位价 **$20**/1M 输入 · 实付中位价 **¥40**/1M 输入（101 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `zen-ai.top` | ¥20 | $20 / $80 | 1 | default | o3-pro |
 | 38 | `ai.comfly.org` | ¥24 | $20 / $80 | 1.2 | default | o3-pro |
 | 39 | `api.34ku.com` | ¥26 | $26 / $104 | 1 | default | o3-pro |
-| 40 | `ai.t8star.org` | ¥27 | $20 / $80 | 1.35 | default | o3-pro |
-| 41 | `api.ocoolai.com` | ¥30 | $30 / $120 | 1 | default | o3-pro |
-| 42 | `api.xhuoai.com` | ¥30 | $20 / $80 | 1.5 | default | o3-pro |
-| 43 | `ocool.cn` | ¥30 | $30 / $120 | 1 | default | o3-pro |
-| 44 | `one.ooo.cool` | ¥30 | $30 / $120 | 1 | default | o3-pro |
-| 45 | `xrok.dev` | ¥30 | $30 / $120 | 1 | AZ-GPT-1.3 | o3-pro |
-| 46 | `yun.v1api.cc` | ¥30 | $20 / $80 | 1.5 | default | o3-pro |
-| 47 | `147ai.online` | ¥32 | $40 / $160 | 0.8 | default | o3-pro |
-| 48 | `new.gateway.icu` | ¥37.5 | $37.5 / $150 | 1 | az-L1 (AZ) | o3-pro-2025-06-10 |
-| 49 | `api.qiqiai.top` | ¥40 | $20 / $80 | 2 | default | o3-pro |
-| 50 | `api.xi-ai.cn` | ¥40 | $40 / $160 | 1 | 优惠模型 | o3-pro |
+| 40 | `tommyapi.com` | ¥26 | $26 / $104 | 1 | default | o3-pro |
+| 41 | `ai.t8star.org` | ¥27 | $20 / $80 | 1.35 | default | o3-pro |
+| 42 | `api.ocoolai.com` | ¥30 | $30 / $120 | 1 | default | o3-pro |
+| 43 | `api.xhuoai.com` | ¥30 | $20 / $80 | 1.5 | default | o3-pro |
+| 44 | `ocool.cn` | ¥30 | $30 / $120 | 1 | default | o3-pro |
+| 45 | `one.ooo.cool` | ¥30 | $30 / $120 | 1 | default | o3-pro |
+| 46 | `xrok.dev` | ¥30 | $30 / $120 | 1 | AZ-GPT-1.3 | o3-pro |
+| 47 | `yun.v1api.cc` | ¥30 | $20 / $80 | 1.5 | default | o3-pro |
+| 48 | `147ai.online` | ¥32 | $40 / $160 | 0.8 | default | o3-pro |
+| 49 | `new.gateway.icu` | ¥37.5 | $37.5 / $150 | 1 | az-L1 (AZ) | o3-pro-2025-06-10 |
+| 50 | `api.qiqiai.top` | ¥40 | $20 / $80 | 2 | default | o3-pro |
 
-> 另有 50 站未列出。
+> 另有 51 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

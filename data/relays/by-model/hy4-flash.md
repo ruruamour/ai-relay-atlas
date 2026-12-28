@@ -1,6 +1,6 @@
 # hy4-flash
 
-> 75 站提供 · 正常价 63 站 · 名义中位价 **$0.084**/1M 输入 · 实付中位价 **¥0.5381**/1M 输入（63 站公开充值价） · 推算，未对账
+> 76 站提供 · 正常价 64 站 · 名义中位价 **$0.084**/1M 输入 · 实付中位价 **¥0.5381**/1M 输入（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,17 +50,17 @@
 | 38 | `ai-api.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
 | 39 | `infai.cc` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
 | 40 | `sucloud.vip` | ¥0.5781 | $0.08645 / $0.347035 | 6.68752 | hunyuan-1 | hy4-flash |
-| 41 | `anyaigc.ai` | ¥0.6004 | $0.089775 / $0.360383 | 6.68752 | hunyuan-1 | hy4-flash |
-| 42 | `sheepaiplus.top` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
-| 43 | `xiguapi.icu` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
-| 44 | `api.88api.chat` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 45 | `lanbuff.app` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 46 | `open.clai.click` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
-| 47 | `api.videocaptioner.cn` | ¥0.7116 | $0.1064 / $0.42712 | 6.68752 | hunyuan-1 | hy4-flash |
-| 48 | `wodapis.com` | ¥0.7338 | $0.109725 / $0.440468 | 6.68752 | hunyuan-1 | hy4-flash |
-| 49 | `api.nixapi.com` | ¥0.7516 | $0.112385 / $0.451146 | 6.68752 | hunyuan-1 | hy4-flash |
-| 50 | `aiwuje.com` | ¥0.8894 | $0.133 / $0.5339 | 6.68752 | hunyuan-1 | hy4-flash |
+| 41 | `tommyapi.com` | ¥0.6 | $0.6 / $2.40858 | 1 | default | hy4-flash |
+| 42 | `anyaigc.ai` | ¥0.6004 | $0.089775 / $0.360383 | 6.68752 | hunyuan-1 | hy4-flash |
+| 43 | `sheepaiplus.top` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
+| 44 | `xiguapi.icu` | ¥0.6226 | $0.0931 / $0.37373 | 6.68752 | hunyuan-1 | hy4-flash |
+| 45 | `api.88api.chat` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 46 | `lanbuff.app` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 47 | `open.clai.click` | ¥0.6671 | $0.09975 / $0.400425 | 6.68752 | hunyuan-1 | hy4-flash |
+| 48 | `api.videocaptioner.cn` | ¥0.7116 | $0.1064 / $0.42712 | 6.68752 | hunyuan-1 | hy4-flash |
+| 49 | `wodapis.com` | ¥0.7338 | $0.109725 / $0.440468 | 6.68752 | hunyuan-1 | hy4-flash |
+| 50 | `api.nixapi.com` | ¥0.7516 | $0.112385 / $0.451146 | 6.68752 | hunyuan-1 | hy4-flash |
 
-> 另有 13 站未列出。
+> 另有 14 站未列出。
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

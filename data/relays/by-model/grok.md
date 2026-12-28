@@ -1,6 +1,6 @@
 # grok
 
-> 90 站提供 · 正常价 59 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（33 站公开充值价） · 推算，未对账
+> 91 站提供 · 正常价 60 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.05**/1M 输入（34 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -37,12 +37,13 @@
 | 25 | `apijing.com` | ¥2 | $2 / $6 | 1 | default | ~x-ai/grok-latest |
 | 26 | `xiaoqie.xyz` | ¥2 | $2 / $6 | 1 | OpenRouter官方线路 (官转) | ~x-ai/grok-latest |
 | 27 | `image.cjyyswq.com` | ¥2.19 | $0.3 / $0.9 | 7.3 | grok heavy满血（倍率区间：0.12-0.2） | grok-latest |
-| 28 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | x-ai/grok-latest |
-| 29 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-latest |
-| 30 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli (逆向) | grok-latest |
-| 31 | `or.mux.la` | ¥14.6 | $2 / $6 | 7.3 | default | ~x-ai/grok-latest |
-| 32 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok |
-| 33 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-latest |
+| 28 | `tommyapi.com` | ¥2.6 | $2.6 / $7.8 | 1 | default | grok-latest |
+| 29 | `hub.yzcld.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | Grok | x-ai/grok-latest |
+| 30 | `keypool.space` | ¥10 | $10 / $10 | 1 | vip | grok-latest |
+| 31 | `api.jiguang.online` | ¥14.6 | $2 / $6 | 7.3 | grok--cli (逆向) | grok-latest |
+| 32 | `or.mux.la` | ¥14.6 | $2 / $6 | 7.3 | default | ~x-ai/grok-latest |
+| 33 | `api.wapq.cn` | ¥18.25 | $2.5 / $1.5 | 7.3 | default | grok |
+| 34 | `xinsuanai.com` | ¥30 | $30 / $30 | 1 | vip | grok-latest |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

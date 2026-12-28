@@ -1,6 +1,6 @@
 # deepseek-r1
 
-> 236 站提供 · 正常价 145 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.625**/1M 输入（136 站公开充值价） · 推算，未对账
+> 237 站提供 · 正常价 146 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（137 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `token101.site` | ¥0.5 | $0.5 / $2.18 | 1 | cn_model | deepseek-ai/DeepSeek-R1 |
 | 11 | `xiaoqie.xyz` | ¥0.5 | $0.5 / $2.15 | 1 | OpenRouter官方线路 (官转) | deepseek/deepseek-r1-0528 |
 | 12 | `www.mrouter.com` | ¥0.572 | $0.572 / $2.288 | 1 | sp1 | deepseek-r1 |
-| 13 | `chrisapivip.com` | ¥0.7 | $0.7 / $2.8 | 1 | default | deepseek-ai/DeepSeek-R1 |
-| 14 | `new.gateway.icu` | ¥0.825 | $0.825 / $3.3 | 1 | default | net-deepseek-r1 |
-| 15 | `api.ocoolai.com` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
-| 16 | `ocool.cn` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
-| 17 | `one.ooo.cool` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
-| 18 | `api.chatfire.cn` | ¥1 | $1 / $4 | 1 | OpenSource | deepseek-r1 |
-| 19 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-r1-0528 |
-| 20 | `airouter.dev` | ¥1.002 | $0.15 / $0.654 | 6.68 | default | deepseek/deepseek-r1-0528 |
-| 21 | `ai.mowen.vip` | ¥1.337 | $0.2 / $0.85 | 6.68494 | default | DeepSeek-R1 |
-| 22 | `gptapi.app` | ¥1.35 | $1.35 / $5.4 | 1 | default | deepseek-r1-0528 |
-| 23 | `hboom.ai` | ¥1.4 | $0.205881 / $0.308822 | 6.8 | DeepSeek-Ali | deepseek-r1-250528 |
-| 24 | `hk.hbapis.com` | ¥1.4 | $0.205881 / $0.308822 | 6.8 | DeepSeek-Ali | deepseek-r1-250528 |
-| 25 | `go.sbgpt.site` | ¥1.6 | $1.6 / $6.4 | 1 | deepseek-0.4 | deepseek-r1 |
-| 26 | `kelaiapi.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip_ch | deepseek-r1 |
-| 27 | `zen-ai.top` | ¥1.6 | $1.6 / $6.4 | 1 | 开源 | deepseek-r1-0528 |
-| 28 | `ai.soruxgpt.com` | ¥1.65 | $1.65 / $6.6 | 1 | default | net-deepseek-r1 |
-| 29 | `api.hopeai.cc` | ¥1.65 | $1.65 / $1.65 | 1 | default | deepseek-r1 |
-| 30 | `api.zhengmi.org` | ¥1.825 | $0.25 / $1.09 | 7.3 | 国模分组 | deepseek-r1 |
-| 31 | `mgrouter.com` | ¥1.865 | $0.274285 / $1.09714 | 6.8 | DeepSeek-原厂标准版-4.8折 | deepseek-r1-250528 |
-| 32 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | deepseek-r1-250528 |
-| 33 | `api.qiqiai.top` | ¥2 | $1 / $4 | 2 | 国产模型系列 | deepseek-r1 |
-| 34 | `api.zyai.online` | ¥2 | $2 / $8 | 1 | mini | deepseek-r1 |
-| 35 | `kfcv50.link` | ¥2 | $2 / $8 | 1 | Domestic_act | deepseek-r1 |
-| 36 | `www.ggwk1.online` | ¥2 | $2 / $7.14 | 1 | 国产模型组 | deepseek-r1-0528 |
-| 37 | `deeptranx.apiqik.com` | ¥2.08 | $2.08 / $8.32 | 1 | default | deepseek-r1 |
-| 38 | `ai2.qiqiai.top` | ¥2.336 | $0.32 / $1.36 | 7.3 | azure (AZ) | deepseek-r1 |
-| 39 | `aifast.site` | ¥2.4 | $2.4 / $9.6 | 1 | 国产文本 | deepseek-r1 |
-| 40 | `big.sbgpt.site` | ¥2.4 | $2.4 / $9.6 | 1 | deepseek | deepseek-r1 |
-| 41 | `code.147ai.com` | ¥2.4 | $2.4 / $9.6 | 1 | openclaw龙虾 | deepseek-r1 |
-| 42 | `i-sh.v1api.cc` | ¥2.4 | $2.4 / $9.6 | 1 | china | deepseek-r1 |
-| 43 | `i.v1api.cc` | ¥2.4 | $2.4 / $9.6 | 1 | china | deepseek-r1 |
-| 44 | `newapi.link` | ¥2.4 | $2.4 / $9.6 | 1 | 国产模型 | deepseek-r1 |
-| 45 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn (官转) | deepseek-r1-0528 |
-| 46 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
-| 47 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
-| 48 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
-| 49 | `layso.ai` | ¥2.45 | $2.44965 / $9.79862 | 1 | Alibaba-1 | deepseek-r1 |
-| 50 | `mb.dmxapi.cn` | ¥2.7 | $0.54 / $2.16 | 5 | default | deepseek-r1-0528 |
+| 13 | `tommyapi.com` | ¥0.65 | $0.65 / $2.795 | 1 | default | deepseek-r1-0528 |
+| 14 | `chrisapivip.com` | ¥0.7 | $0.7 / $2.8 | 1 | default | deepseek-ai/DeepSeek-R1 |
+| 15 | `new.gateway.icu` | ¥0.825 | $0.825 / $3.3 | 1 | default | net-deepseek-r1 |
+| 16 | `api.ocoolai.com` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
+| 17 | `ocool.cn` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
+| 18 | `one.ooo.cool` | ¥0.9 | $0.9 / $3.6 | 1 | default | Ascend/DeepSeek-R1 |
+| 19 | `api.chatfire.cn` | ¥1 | $1 / $4 | 1 | OpenSource | deepseek-r1 |
+| 20 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-r1-0528 |
+| 21 | `airouter.dev` | ¥1.002 | $0.15 / $0.654 | 6.68 | default | deepseek/deepseek-r1-0528 |
+| 22 | `ai.mowen.vip` | ¥1.337 | $0.2 / $0.85 | 6.68494 | default | DeepSeek-R1 |
+| 23 | `gptapi.app` | ¥1.35 | $1.35 / $5.4 | 1 | default | deepseek-r1-0528 |
+| 24 | `hboom.ai` | ¥1.4 | $0.205881 / $0.308822 | 6.8 | DeepSeek-Ali | deepseek-r1-250528 |
+| 25 | `hk.hbapis.com` | ¥1.4 | $0.205881 / $0.308822 | 6.8 | DeepSeek-Ali | deepseek-r1-250528 |
+| 26 | `go.sbgpt.site` | ¥1.6 | $1.6 / $6.4 | 1 | deepseek-0.4 | deepseek-r1 |
+| 27 | `kelaiapi.cc` | ¥1.6 | $1.6 / $6.4 | 1 | vip_ch | deepseek-r1 |
+| 28 | `zen-ai.top` | ¥1.6 | $1.6 / $6.4 | 1 | 开源 | deepseek-r1-0528 |
+| 29 | `ai.soruxgpt.com` | ¥1.65 | $1.65 / $6.6 | 1 | default | net-deepseek-r1 |
+| 30 | `api.hopeai.cc` | ¥1.65 | $1.65 / $1.65 | 1 | default | deepseek-r1 |
+| 31 | `api.zhengmi.org` | ¥1.825 | $0.25 / $1.09 | 7.3 | 国模分组 | deepseek-r1 |
+| 32 | `mgrouter.com` | ¥1.865 | $0.274285 / $1.09714 | 6.8 | DeepSeek-原厂标准版-4.8折 | deepseek-r1-250528 |
+| 33 | `aidianwo.com` | ¥2 | $2 / $8 | 1 | default | deepseek-r1-250528 |
+| 34 | `api.qiqiai.top` | ¥2 | $1 / $4 | 2 | 国产模型系列 | deepseek-r1 |
+| 35 | `api.zyai.online` | ¥2 | $2 / $8 | 1 | mini | deepseek-r1 |
+| 36 | `kfcv50.link` | ¥2 | $2 / $8 | 1 | Domestic_act | deepseek-r1 |
+| 37 | `www.ggwk1.online` | ¥2 | $2 / $7.14 | 1 | 国产模型组 | deepseek-r1-0528 |
+| 38 | `deeptranx.apiqik.com` | ¥2.08 | $2.08 / $8.32 | 1 | default | deepseek-r1 |
+| 39 | `ai2.qiqiai.top` | ¥2.336 | $0.32 / $1.36 | 7.3 | azure (AZ) | deepseek-r1 |
+| 40 | `aifast.site` | ¥2.4 | $2.4 / $9.6 | 1 | 国产文本 | deepseek-r1 |
+| 41 | `big.sbgpt.site` | ¥2.4 | $2.4 / $9.6 | 1 | deepseek | deepseek-r1 |
+| 42 | `code.147ai.com` | ¥2.4 | $2.4 / $9.6 | 1 | openclaw龙虾 | deepseek-r1 |
+| 43 | `i-sh.v1api.cc` | ¥2.4 | $2.4 / $9.6 | 1 | china | deepseek-r1 |
+| 44 | `i.v1api.cc` | ¥2.4 | $2.4 / $9.6 | 1 | china | deepseek-r1 |
+| 45 | `newapi.link` | ¥2.4 | $2.4 / $9.6 | 1 | 国产模型 | deepseek-r1 |
+| 46 | `platform.anyrouter.ai` | ¥2.4 | $2.4 / $9.6 | 1 | official_cn (官转) | deepseek-r1-0528 |
+| 47 | `api.camel-hub.cn` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
+| 48 | `api.camel-hub.com` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
+| 49 | `api.kr777.top` | ¥2.4 | $3 / $12 | 0.8 | default | deepseek-r1-0528 |
+| 50 | `layso.ai` | ¥2.45 | $2.44965 / $9.79862 | 1 | Alibaba-1 | deepseek-r1 |
 
-> 另有 86 站未列出。
+> 另有 87 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

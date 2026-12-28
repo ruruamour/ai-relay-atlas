@@ -1,6 +1,6 @@
 # gpt-5.5-pro
 
-> 288 站提供 · 正常价 249 站 · 名义中位价 **$75**/1M 输入 · 实付中位价 **¥160.7**/1M 输入（172 站公开充值价） · 推算，未对账
+> 289 站提供 · 正常价 250 站 · 名义中位价 **$75**/1M 输入 · 实付中位价 **¥159.3**/1M 输入（173 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -25,43 +25,43 @@
 | 13 | `otoken.pro` | ¥30 | $30 / $180 | 1 | default | gpt-5.5-pro |
 | 14 | `xiaoqie.xyz` | ¥30 | $30 / $180 | 1 | OpenRouter官方线路 (官转) | openai/gpt-5.5-pro |
 | 15 | `newapi.link` | ¥37.5 | $37.5 / $225 | 1 | default | gpt-5.5-pro |
-| 16 | `aiapibase.top` | ¥41.25 | $41.25 / $247.5 | 1 | gpt-Azure (AZ) | gpt-5.5-pro |
-| 17 | `deepkey.top` | ¥54 | $54 / $324 | 1 | gpt-azure-18 (AZ) | gpt-5.5-pro |
-| 18 | `api.routeeasy.ai` | ¥60 | $60 / $360 | 1 | oai官转-2-1029 | gpt-5.5-pro |
-| 19 | `gpt777.top` | ¥60 | $60 / $360 | 1 | Azure (AZ) | gpt-5.5-pro |
-| 20 | `airouter.dev` | ¥60.12 | $9 / $54 | 6.68 | default | openai/gpt-5.5-pro |
-| 21 | `api.relaycat.top` | ¥66 | $66 / $396 | 1 | OAI image | gpt-5.5-pro |
-| 22 | `linksapi.cn` | ¥69 | $86.25 / $517.5 | 0.8 | GPT 企业级（极速响应） (官转) | gpt-5.5-pro |
-| 23 | `api.easyart.cc` | ¥75 | $75 / $450 | 1 | default | gpt-5.5-pro |
-| 24 | `code.taluna.ai` | ¥75 | $75 / $75 | 1 | codex | gpt-5.5-pro |
-| 25 | `la-api.vxvxvx.top` | ¥75 | $75 / $450 | 1 | oai官转 | gpt-5.5-pro |
-| 26 | `new.yihubang.top` | ¥75 | $75 / $450 | 1 | gpt plus | gpt-5.5-pro |
-| 27 | `xinsuanai.com` | ¥75 | $75 / $600 | 1 | default | gpt-5.5-pro-2026-04-23 |
-| 28 | `api.guaiyun.cc` | ¥84 | $84 / $504 | 1 | OpenAI官转 | gpt-5.5-pro |
-| 29 | `ucenter.beehears.com` | ¥84 | $84 / $504 | 1 | 🌏️ OpenAI 官转 | gpt-5.5-pro |
-| 30 | `kfcv50.link` | ¥89.4 | $89.4 / $536.4 | 1 | openai_positive_image_0910_298 | gpt-5.5-pro |
-| 31 | `api.bltcy.ai` | ¥90 | $90 / $540 | 1 | ssvip | gpt-5.5-pro |
-| 32 | `test-ssl.bltcy.ai` | ¥90 | $90 / $540 | 1 | ssvip | gpt-5.5-pro |
-| 33 | `api.34ku.com` | ¥97.5 | $97.5 / $585 | 1 | default | gpt-5.5-pro |
-| 34 | `mgrouter.com` | ¥102 | $15 / $90 | 6.8 | OpenAI-原厂标准版-5折 | gpt-5.5-pro |
-| 35 | `kelaiapi.cc` | ¥105 | $105 / $840 | 1 | vip_2_official (官转) | gpt-5.5-pro |
-| 36 | `wyh.apijing.com` | ¥105 | $105 / $630 | 1 | openrouter | gpt-5.5-pro |
-| 37 | `www.cybersol.net` | ¥108 | $54 / $324 | 2 | GPT Advance | gpt-5.5-pro |
-| 38 | `api.openlux.ai` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
-| 39 | `api.relayrouter.ai` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
-| 40 | `openlux.zhongzhuan.chat` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
-| 41 | `123ai.ai-wx.cn` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
-| 42 | `api.aiskt.com` | ¥120 | $120 / $720 | 1 | openai | gpt-5.5-pro |
-| 43 | `api.qiqiai.top` | ¥120 | $60 / $360 | 2 | Claude / OpenAI 官方 (官转) | gpt-5.5-pro |
-| 44 | `apilio.ai` | ¥120 | $120 / $720 | 1 | openai官-优质 | gpt-5.5-pro |
-| 45 | `duoyuanx.com` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
-| 46 | `minuapi.duoyuanx.net` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
-| 47 | `top.qingyuntop.top` | ¥120 | $120 / $720 | 1 | AZ渠道OpenAI | gpt-5.5-pro |
-| 48 | `wochirou.com` | ¥120 | $120 / $720 | 1 | openai_direct_mini | gpt-5.5-pro |
-| 49 | `zz.ai-wx.cn` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
-| 50 | `modelsell.com` | ¥122.4 | $18 / $108 | 6.8 | OpenAI | gpt-5.5-pro |
+| 16 | `tommyapi.com` | ¥39 | $39 / $234 | 1 | default | gpt-5.5-pro |
+| 17 | `aiapibase.top` | ¥41.25 | $41.25 / $247.5 | 1 | gpt-Azure (AZ) | gpt-5.5-pro |
+| 18 | `deepkey.top` | ¥54 | $54 / $324 | 1 | gpt-azure-18 (AZ) | gpt-5.5-pro |
+| 19 | `api.routeeasy.ai` | ¥60 | $60 / $360 | 1 | oai官转-2-1029 | gpt-5.5-pro |
+| 20 | `gpt777.top` | ¥60 | $60 / $360 | 1 | Azure (AZ) | gpt-5.5-pro |
+| 21 | `airouter.dev` | ¥60.12 | $9 / $54 | 6.68 | default | openai/gpt-5.5-pro |
+| 22 | `api.relaycat.top` | ¥66 | $66 / $396 | 1 | OAI image | gpt-5.5-pro |
+| 23 | `linksapi.cn` | ¥69 | $86.25 / $517.5 | 0.8 | GPT 企业级（极速响应） (官转) | gpt-5.5-pro |
+| 24 | `api.easyart.cc` | ¥75 | $75 / $450 | 1 | default | gpt-5.5-pro |
+| 25 | `code.taluna.ai` | ¥75 | $75 / $75 | 1 | codex | gpt-5.5-pro |
+| 26 | `la-api.vxvxvx.top` | ¥75 | $75 / $450 | 1 | oai官转 | gpt-5.5-pro |
+| 27 | `new.yihubang.top` | ¥75 | $75 / $450 | 1 | gpt plus | gpt-5.5-pro |
+| 28 | `xinsuanai.com` | ¥75 | $75 / $600 | 1 | default | gpt-5.5-pro-2026-04-23 |
+| 29 | `api.guaiyun.cc` | ¥84 | $84 / $504 | 1 | OpenAI官转 | gpt-5.5-pro |
+| 30 | `ucenter.beehears.com` | ¥84 | $84 / $504 | 1 | 🌏️ OpenAI 官转 | gpt-5.5-pro |
+| 31 | `kfcv50.link` | ¥89.4 | $89.4 / $536.4 | 1 | openai_positive_image_0910_298 | gpt-5.5-pro |
+| 32 | `api.bltcy.ai` | ¥90 | $90 / $540 | 1 | ssvip | gpt-5.5-pro |
+| 33 | `test-ssl.bltcy.ai` | ¥90 | $90 / $540 | 1 | ssvip | gpt-5.5-pro |
+| 34 | `api.34ku.com` | ¥97.5 | $97.5 / $585 | 1 | default | gpt-5.5-pro |
+| 35 | `mgrouter.com` | ¥102 | $15 / $90 | 6.8 | OpenAI-原厂标准版-5折 | gpt-5.5-pro |
+| 36 | `kelaiapi.cc` | ¥105 | $105 / $840 | 1 | vip_2_official (官转) | gpt-5.5-pro |
+| 37 | `wyh.apijing.com` | ¥105 | $105 / $630 | 1 | openrouter | gpt-5.5-pro |
+| 38 | `www.cybersol.net` | ¥108 | $54 / $324 | 2 | GPT Advance | gpt-5.5-pro |
+| 39 | `api.openlux.ai` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
+| 40 | `api.relayrouter.ai` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
+| 41 | `openlux.zhongzhuan.chat` | ¥118 | $17.6472 / $105.883 | 6.68752 | Openai-Gpt-1 | gpt-5.5-pro |
+| 42 | `123ai.ai-wx.cn` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
+| 43 | `api.aiskt.com` | ¥120 | $120 / $720 | 1 | openai | gpt-5.5-pro |
+| 44 | `api.qiqiai.top` | ¥120 | $60 / $360 | 2 | Claude / OpenAI 官方 (官转) | gpt-5.5-pro |
+| 45 | `apilio.ai` | ¥120 | $120 / $720 | 1 | openai官-优质 | gpt-5.5-pro |
+| 46 | `duoyuanx.com` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
+| 47 | `minuapi.duoyuanx.net` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
+| 48 | `top.qingyuntop.top` | ¥120 | $120 / $720 | 1 | AZ渠道OpenAI | gpt-5.5-pro |
+| 49 | `wochirou.com` | ¥120 | $120 / $720 | 1 | openai_direct_mini | gpt-5.5-pro |
+| 50 | `zz.ai-wx.cn` | ¥120 | $120 / $720 | 1 | GPT-纯官渠 (官转) | gpt-5.5-pro |
 
-> 另有 122 站未列出。
+> 另有 123 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
