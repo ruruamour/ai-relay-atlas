@@ -1,6 +1,6 @@
 # wan3.0-video
 
-> 193 站提供 · 正常价 103 站 · 名义中位价 **$0.013**/次 · 实付中位价 **¥0.08694**/次（99 站公开充值价） · 推算，未对账
+> 194 站提供 · 正常价 104 站 · 名义中位价 **$0.013**/次 · 实付中位价 **¥0.08694**/次（100 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,25 +43,25 @@
 | 31 | `infai.cc` | ¥0.05651 | $0.00845 | 6.68752 | Alibaba-video-1 | wan3.0-video |
 | 32 | `sucloud.vip` | ¥0.05651 | $0.00845 | 6.68752 | Alibaba-video-1 | wan3.0-video |
 | 33 | `nodapi.com` | ¥0.05739 | $0.00858 | 6.68934 | Alibaba-video-1 | wan3.0-video |
-| 34 | `anyaigc.ai` | ¥0.05868 | $0.008775 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 35 | `sheepaiplus.top` | ¥0.06086 | $0.0091 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 36 | `xiguapi.icu` | ¥0.06086 | $0.0091 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 37 | `fluxapi.top` | ¥0.06087 | $0.0091 | 6.68934 | Alibaba-video-1 | wan3.0-video |
-| 38 | `aihuber.xyz` | ¥0.0622 | $0.009295 | 6.69152 | Alibaba-video-1 | wan3.0-video |
-| 39 | `api.88api.chat` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 40 | `lanbuff.app` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 41 | `new.aigc2d.com` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 42 | `open.clai.click` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 43 | `oyy-ai.xyz` | ¥0.06522 | $0.00975 | 6.68934 | Alibaba-video-1 | wan3.0-video |
-| 44 | `api.videocaptioner.cn` | ¥0.06955 | $0.0104 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 45 | `wodapis.com` | ¥0.07172 | $0.010725 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 46 | `api.nixapi.com` | ¥0.07346 | $0.010985 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 47 | `api.levogat.com` | ¥0.08688 | $0.013 | 6.68274 | Alibaba-video-1 | wan3.0-video |
-| 48 | `apiniuma.com` | ¥0.08688 | $0.013 | 6.68274 | Alibaba-video-1 | wan3.0-video |
-| 49 | `aiwuje.com` | ¥0.08694 | $0.013 | 6.68752 | Alibaba-video-1 | wan3.0-video |
-| 50 | `api.cursorai.art` | ¥0.08694 | $0.013 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 34 | `www.anyapi.vip` | ¥0.05741 | $0.00858 | 6.69152 | Alibaba-video-1 | wan3.0-video |
+| 35 | `anyaigc.ai` | ¥0.05868 | $0.008775 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 36 | `sheepaiplus.top` | ¥0.06086 | $0.0091 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 37 | `xiguapi.icu` | ¥0.06086 | $0.0091 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 38 | `fluxapi.top` | ¥0.06087 | $0.0091 | 6.68934 | Alibaba-video-1 | wan3.0-video |
+| 39 | `aihuber.xyz` | ¥0.0622 | $0.009295 | 6.69152 | Alibaba-video-1 | wan3.0-video |
+| 40 | `api.88api.chat` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 41 | `lanbuff.app` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 42 | `new.aigc2d.com` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 43 | `open.clai.click` | ¥0.0652 | $0.00975 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 44 | `oyy-ai.xyz` | ¥0.06522 | $0.00975 | 6.68934 | Alibaba-video-1 | wan3.0-video |
+| 45 | `api.videocaptioner.cn` | ¥0.06955 | $0.0104 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 46 | `wodapis.com` | ¥0.07172 | $0.010725 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 47 | `api.nixapi.com` | ¥0.07346 | $0.010985 | 6.68752 | Alibaba-video-1 | wan3.0-video |
+| 48 | `api.levogat.com` | ¥0.08688 | $0.013 | 6.68274 | Alibaba-video-1 | wan3.0-video |
+| 49 | `apiniuma.com` | ¥0.08688 | $0.013 | 6.68274 | Alibaba-video-1 | wan3.0-video |
+| 50 | `aiwuje.com` | ¥0.08694 | $0.013 | 6.68752 | Alibaba-video-1 | wan3.0-video |
 
-> 另有 49 站未列出。
+> 另有 50 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

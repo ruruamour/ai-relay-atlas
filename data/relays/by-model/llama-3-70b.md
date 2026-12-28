@@ -1,6 +1,6 @@
 # llama-3-70b
 
-> 144 站提供 · 正常价 129 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥16.72**/1M 输入（77 站公开充值价） · 推算，未对账
+> 145 站提供 · 正常价 130 站 · 名义中位价 **$4**/1M 输入 · 实付中位价 **¥16.79**/1M 输入（78 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `infai.cc` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3-70b |
 | 44 | `sucloud.vip` | ¥17.39 | $2.6 / $5.2 | 6.68752 | Self-Deployed-2 | llama-3-70b |
 | 45 | `nodapi.com` | ¥17.66 | $2.64 / $5.28 | 6.68934 | Self-Deployed-2 | llama-3-70b |
-| 46 | `anyaigc.ai` | ¥18.06 | $2.7 / $5.4 | 6.68752 | Self-Deployed-2 | llama-3-70b |
-| 47 | `sheepaiplus.top` | ¥18.73 | $2.8 / $5.6 | 6.68752 | Self-Deployed-2 | llama-3-70b |
-| 48 | `xiguapi.icu` | ¥18.73 | $2.8 / $5.6 | 6.68752 | Self-Deployed-2 | llama-3-70b |
-| 49 | `fluxapi.top` | ¥18.73 | $2.8 / $5.6 | 6.68934 | Self-Deployed-2 | llama-3-70b |
-| 50 | `aihuber.xyz` | ¥19.14 | $2.86 / $5.72 | 6.69152 | Self-Deployed-2 | llama-3-70b |
+| 46 | `www.anyapi.vip` | ¥17.67 | $2.64 / $5.28 | 6.69152 | Self-Deployed-2 | llama-3-70b |
+| 47 | `anyaigc.ai` | ¥18.06 | $2.7 / $5.4 | 6.68752 | Self-Deployed-2 | llama-3-70b |
+| 48 | `sheepaiplus.top` | ¥18.73 | $2.8 / $5.6 | 6.68752 | Self-Deployed-2 | llama-3-70b |
+| 49 | `xiguapi.icu` | ¥18.73 | $2.8 / $5.6 | 6.68752 | Self-Deployed-2 | llama-3-70b |
+| 50 | `fluxapi.top` | ¥18.73 | $2.8 / $5.6 | 6.68934 | Self-Deployed-2 | llama-3-70b |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

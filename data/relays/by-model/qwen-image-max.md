@@ -1,6 +1,6 @@
 # qwen-image-max
 
-> 168 站提供 · 正常价 141 站 · 名义中位价 **$0.13**/次 · 实付中位价 **¥0.4557**/次（88 站公开充值价） · 推算，未对账
+> 169 站提供 · 正常价 142 站 · 名义中位价 **$0.1275**/次 · 实付中位价 **¥0.455**/次（89 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `infai.cc` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 | 39 | `sucloud.vip` | ¥0.4238 | $0.063375 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 | 40 | `nodapi.com` | ¥0.4305 | $0.06435 | 6.68934 | Alibaba-image-1 | qwen-image-max |
-| 41 | `layso.ai` | ¥0.4387 | $0.43875 | 1 | Alibaba-image-1 | qwen-image-max |
-| 42 | `anyaigc.ai` | ¥0.4401 | $0.0658125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 43 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
-| 44 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
-| 45 | `sheepaiplus.top` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 46 | `xiguapi.icu` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 47 | `fluxapi.top` | ¥0.4565 | $0.06825 | 6.68934 | Alibaba-image-1 | qwen-image-max |
-| 48 | `aihuber.xyz` | ¥0.4665 | $0.0697125 | 6.69152 | Alibaba-image-1 | qwen-image-max |
-| 49 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
-| 50 | `lanbuff.app` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 41 | `www.anyapi.vip` | ¥0.4306 | $0.06435 | 6.69152 | Alibaba-image-1 | qwen-image-max |
+| 42 | `layso.ai` | ¥0.4387 | $0.43875 | 1 | Alibaba-image-1 | qwen-image-max |
+| 43 | `anyaigc.ai` | ¥0.4401 | $0.0658125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 44 | `api.ifopen.ai` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
+| 45 | `api2.aigcbest.top` | ¥0.455 | $0.13 | 3.5 | 通用大模型 | qwen-image-max |
+| 46 | `sheepaiplus.top` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 47 | `xiguapi.icu` | ¥0.4564 | $0.06825 | 6.68752 | Alibaba-image-1 | qwen-image-max |
+| 48 | `fluxapi.top` | ¥0.4565 | $0.06825 | 6.68934 | Alibaba-image-1 | qwen-image-max |
+| 49 | `aihuber.xyz` | ¥0.4665 | $0.0697125 | 6.69152 | Alibaba-image-1 | qwen-image-max |
+| 50 | `api.88api.chat` | ¥0.489 | $0.073125 | 6.68752 | Alibaba-image-1 | qwen-image-max |
 
-> 另有 38 站未列出。
+> 另有 39 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

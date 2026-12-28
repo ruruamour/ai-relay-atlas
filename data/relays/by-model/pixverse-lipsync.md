@@ -1,6 +1,6 @@
 # pixverse-lipsync
 
-> 118 站提供 · 正常价 117 站 · 名义中位价 **$0.00226534**/次 · 实付中位价 **¥0.009296**/次（65 站公开充值价） · 推算，未对账
+> 119 站提供 · 正常价 118 站 · 名义中位价 **$0.00221385**/次 · 实付中位价 **¥0.009196**/次（66 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `infai.cc` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
 | 31 | `sucloud.vip` | ¥0.008952 | $0.00133861 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
 | 32 | `nodapi.com` | ¥0.009092 | $0.0013592 | 6.68934 | Pix-CN-1 | pixverse-lipsync |
-| 33 | `anyaigc.ai` | ¥0.009296 | $0.0013901 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 34 | `sheepaiplus.top` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 35 | `xiguapi.icu` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 36 | `fluxapi.top` | ¥0.009643 | $0.00144158 | 6.68934 | Pix-CN-1 | pixverse-lipsync |
-| 37 | `aihuber.xyz` | ¥0.009853 | $0.00147247 | 6.69152 | Pix-CN-1 | pixverse-lipsync |
-| 38 | `api.88api.chat` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 39 | `lanbuff.app` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 40 | `new.aigc2d.com` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 41 | `open.clai.click` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 42 | `oyy-ai.xyz` | ¥0.01033 | $0.00154455 | 6.68934 | Pix-CN-1 | pixverse-lipsync |
-| 43 | `api.videocaptioner.cn` | ¥0.01102 | $0.00164752 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 44 | `wodapis.com` | ¥0.01136 | $0.00169901 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 45 | `api.nixapi.com` | ¥0.01164 | $0.00174019 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 46 | `api.levogat.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-lipsync |
-| 47 | `apiniuma.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-lipsync |
-| 48 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 49 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
-| 50 | `api.echoflowai.cc` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 33 | `www.anyapi.vip` | ¥0.009095 | $0.0013592 | 6.69152 | Pix-CN-1 | pixverse-lipsync |
+| 34 | `anyaigc.ai` | ¥0.009296 | $0.0013901 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 35 | `sheepaiplus.top` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 36 | `xiguapi.icu` | ¥0.009641 | $0.00144158 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 37 | `fluxapi.top` | ¥0.009643 | $0.00144158 | 6.68934 | Pix-CN-1 | pixverse-lipsync |
+| 38 | `aihuber.xyz` | ¥0.009853 | $0.00147247 | 6.69152 | Pix-CN-1 | pixverse-lipsync |
+| 39 | `api.88api.chat` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 40 | `lanbuff.app` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 41 | `new.aigc2d.com` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 42 | `open.clai.click` | ¥0.01033 | $0.00154455 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 43 | `oyy-ai.xyz` | ¥0.01033 | $0.00154455 | 6.68934 | Pix-CN-1 | pixverse-lipsync |
+| 44 | `api.videocaptioner.cn` | ¥0.01102 | $0.00164752 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 45 | `wodapis.com` | ¥0.01136 | $0.00169901 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 46 | `api.nixapi.com` | ¥0.01164 | $0.00174019 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 47 | `api.levogat.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-lipsync |
+| 48 | `apiniuma.com` | ¥0.01376 | $0.0020594 | 6.68274 | Pix-CN-1 | pixverse-lipsync |
+| 49 | `aiwuje.com` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
+| 50 | `api.cursorai.art` | ¥0.01377 | $0.0020594 | 6.68752 | Pix-CN-1 | pixverse-lipsync |
 
-> 另有 15 站未列出。
+> 另有 16 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

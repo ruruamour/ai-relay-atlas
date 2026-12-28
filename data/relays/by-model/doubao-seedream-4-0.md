@@ -1,6 +1,6 @@
 # doubao-seedream-4-0
 
-> 206 站提供 · 正常价 171 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1505**/次（117 站公开充值价） · 推算，未对账
+> 207 站提供 · 正常价 172 站 · 名义中位价 **$0.14**/次 · 实付中位价 **¥0.1502**/次（118 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -55,13 +55,13 @@
 | 43 | `infai.cc` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
 | 44 | `sucloud.vip` | ¥0.1304 | $0.0195 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
 | 45 | `nodapi.com` | ¥0.1324 | $0.0198 | 6.68934 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 46 | `anyaigc.ai` | ¥0.1354 | $0.02025 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
-| 47 | `api.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
-| 48 | `apijing.com` | ¥0.14 | $0.14 | 1 | 生图模型 | doubao-seedream-4-0-250828 |
-| 49 | `apilio.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
-| 50 | `test-ssl.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
+| 46 | `www.anyapi.vip` | ¥0.1325 | $0.0198 | 6.69152 | Volcengine-1 | doubao-seedream-4-0-250828 |
+| 47 | `anyaigc.ai` | ¥0.1354 | $0.02025 | 6.68752 | Doubao-1 | doubao-seedream-4-0-250828 |
+| 48 | `api.bltcy.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
+| 49 | `apijing.com` | ¥0.14 | $0.14 | 1 | 生图模型 | doubao-seedream-4-0-250828 |
+| 50 | `apilio.ai` | ¥0.14 | $0.14 | 1 | default | doubao-seedream-4-0-250828 |
 
-> 另有 67 站未列出。
+> 另有 68 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

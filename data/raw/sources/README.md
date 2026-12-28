@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2026-12-28 每日候选（PR #47）与 Issue #31/#35 复核](batches/2026-12-28/README.md) | [每日候选队列增量 1 域](daily-candidates.jsonl) + Issue #31/#35 | [2 条队列记录](batches/2026-12-28/directory-review.jsonl) · [1 条 Issue 暂缓记录](batches/2026-12-28/directory-review-issues.jsonl) | 站点主表 +1，别名 +2，报价 +283 条，候选索引 +1（Issue #31/#35 维持 `hold`） |
 | [2026-12-27 每日候选（PR #44）与 Issue #45/#46 核验](batches/2026-12-27/README.md) | [每日候选队列增量 1 条](daily-candidates.jsonl) + Issue #45/#46 | [2 条 Issue 记录](batches/2026-12-27/directory-review-issues.jsonl) | 站点主表 +1，别名 +2，报价 -32 条（`api.wopally.cn` 刷新），候选索引 +1（Issue #35/#31 维持 `hold`） |
 | [2026-12-26 每日候选（PR #41）与 Issue #42/#43 核验](batches/2026-12-26/README.md) | [每日候选队列增量 1 域](daily-candidates.jsonl) + Issue #42/#43 | [1 条队列记录](batches/2026-12-26/directory-review.jsonl) · [2 条 Issue 记录](batches/2026-12-26/directory-review-issues.jsonl) | 站点主表 +2，报价 +850 条，候选索引 +1（Issue #35/#31 维持 `hold`） |
 | [2026-12-24 每日候选（PR #39）核验](batches/2026-12-24/README.md) | [每日候选队列增量 3 域](daily-candidates.jsonl) | [3 条队列记录](batches/2026-12-24/directory-review.jsonl) | 站点主表 +2，别名 +2，报价 +183 条 |

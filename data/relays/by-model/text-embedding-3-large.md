@@ -1,6 +1,6 @@
 # text-embedding-3-large
 
-> 392 站提供 · 正常价 291 站 · 名义中位价 **$0.13**/1M 输入 · 实付中位价 **¥0.26**/1M 输入（279 站公开充值价） · 推算，未对账
+> 393 站提供 · 正常价 292 站 · 名义中位价 **$0.13**/1M 输入 · 实付中位价 **¥0.26**/1M 输入（280 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,35 +33,35 @@
 | 21 | `ai-api.cc` | ¥0.04973 | $0.007436 / $0.007436 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
 | 22 | `sucloud.vip` | ¥0.04973 | $0.007436 / $0.007436 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
 | 23 | `nodapi.com` | ¥0.05051 | $0.0075504 / $0.0075504 | 6.68934 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 24 | `anyaigc.ai` | ¥0.05164 | $0.007722 / $0.007722 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 25 | `chrisapivip.com` | ¥0.052 | $0.052 / $0.052 | 1 | default | text-embedding-3-large |
-| 26 | `sheepaiplus.top` | ¥0.05355 | $0.008008 / $0.008008 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 27 | `xiguapi.icu` | ¥0.05355 | $0.008008 / $0.008008 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 28 | `fluxapi.top` | ¥0.05357 | $0.008008 / $0.008008 | 6.68934 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 29 | `aihuber.xyz` | ¥0.05473 | $0.0081796 / $0.0081796 | 6.69152 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 30 | `api.88api.chat` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 31 | `lanbuff.app` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 32 | `new.aigc2d.com` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 33 | `open.clai.click` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 34 | `oyy-ai.xyz` | ¥0.05739 | $0.00858 / $0.00858 | 6.68934 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 35 | `api.ocoolai.com` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
-| 36 | `ocool.cn` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
-| 37 | `one.ooo.cool` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
-| 38 | `infai.cc` | ¥0.06044 | $0.0090376 / $0.0090376 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 39 | `api.videocaptioner.cn` | ¥0.0612 | $0.009152 / $0.009152 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 40 | `big.sbgpt.site` | ¥0.0624 | $0.0624 / $0.0624 | 1 | az-0.4 (AZ) | text-embedding-3-large |
-| 41 | `go.sbgpt.site` | ¥0.0624 | $0.0624 / $0.0624 | 1 | 无审核az-0.4倍率 | text-embedding-3-large |
-| 42 | `wodapis.com` | ¥0.06312 | $0.009438 / $0.009438 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 43 | `api.nixapi.com` | ¥0.06465 | $0.0096668 / $0.0096668 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
-| 44 | `api.luoqianyi.qzz.io` | ¥0.065 | $0.13 / $0 | 0.5 | default | openai/text-embedding-3-large |
-| 45 | `api.xingnian.vip` | ¥0.065 | $0.065 / $0.0928571 | 1 | default | text-embedding-3-large |
-| 46 | `kfcv50.link` | ¥0.065 | $0.065 / $0.065 | 1 | az_act05 | text-embedding-3-large |
-| 47 | `linkapi.ai` | ¥0.065 | $0.065 / $0 | 1 | azureopenai (AZ) | text-embedding-3-large |
-| 48 | `newapi.prorisehub.com` | ¥0.065 | $0.065 / $0 | 1 | Embedding & Reranker | text-embedding-3-large |
-| 49 | `proaiapi.tech` | ¥0.0676 | $0.0676 / $0.0676 | 1 | default | text-embedding-3-large |
-| 50 | `api.levogat.com` | ¥0.07645 | $0.01144 / $0.01144 | 6.68274 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 24 | `www.anyapi.vip` | ¥0.05052 | $0.0075504 / $0.0075504 | 6.69152 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 25 | `anyaigc.ai` | ¥0.05164 | $0.007722 / $0.007722 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 26 | `chrisapivip.com` | ¥0.052 | $0.052 / $0.052 | 1 | default | text-embedding-3-large |
+| 27 | `sheepaiplus.top` | ¥0.05355 | $0.008008 / $0.008008 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 28 | `xiguapi.icu` | ¥0.05355 | $0.008008 / $0.008008 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 29 | `fluxapi.top` | ¥0.05357 | $0.008008 / $0.008008 | 6.68934 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 30 | `aihuber.xyz` | ¥0.05473 | $0.0081796 / $0.0081796 | 6.69152 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 31 | `api.88api.chat` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 32 | `lanbuff.app` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 33 | `new.aigc2d.com` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 34 | `open.clai.click` | ¥0.05738 | $0.00858 / $0.00858 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 35 | `oyy-ai.xyz` | ¥0.05739 | $0.00858 / $0.00858 | 6.68934 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 36 | `api.ocoolai.com` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
+| 37 | `ocool.cn` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
+| 38 | `one.ooo.cool` | ¥0.06 | $0.06 / $0.06 | 1 | default | text-embedding-3-large |
+| 39 | `infai.cc` | ¥0.06044 | $0.0090376 / $0.0090376 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 40 | `api.videocaptioner.cn` | ¥0.0612 | $0.009152 / $0.009152 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 41 | `big.sbgpt.site` | ¥0.0624 | $0.0624 / $0.0624 | 1 | az-0.4 (AZ) | text-embedding-3-large |
+| 42 | `go.sbgpt.site` | ¥0.0624 | $0.0624 / $0.0624 | 1 | 无审核az-0.4倍率 | text-embedding-3-large |
+| 43 | `wodapis.com` | ¥0.06312 | $0.009438 / $0.009438 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 44 | `api.nixapi.com` | ¥0.06465 | $0.0096668 / $0.0096668 | 6.68752 | Azure-Gpt-1 (AZ) | text-embedding-3-large |
+| 45 | `api.luoqianyi.qzz.io` | ¥0.065 | $0.13 / $0 | 0.5 | default | openai/text-embedding-3-large |
+| 46 | `api.xingnian.vip` | ¥0.065 | $0.065 / $0.0928571 | 1 | default | text-embedding-3-large |
+| 47 | `kfcv50.link` | ¥0.065 | $0.065 / $0.065 | 1 | az_act05 | text-embedding-3-large |
+| 48 | `linkapi.ai` | ¥0.065 | $0.065 / $0 | 1 | azureopenai (AZ) | text-embedding-3-large |
+| 49 | `newapi.prorisehub.com` | ¥0.065 | $0.065 / $0 | 1 | Embedding & Reranker | text-embedding-3-large |
+| 50 | `proaiapi.tech` | ¥0.0676 | $0.0676 / $0.0676 | 1 | default | text-embedding-3-large |
 
-> 另有 229 站未列出。
+> 另有 230 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

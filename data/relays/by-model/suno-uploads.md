@@ -1,6 +1,6 @@
 # suno-uploads
 
-> 127 站提供 · 正常价 124 站 · 名义中位价 **$0.00448533**/次 · 实付中位价 **¥0.006961**/次（72 站公开充值价） · 推算，未对账
+> 128 站提供 · 正常价 125 站 · 名义中位价 **$0.00161766**/次 · 实付中位价 **¥0.006886**/次（73 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `infai.cc` | ¥0.006393 | $0.00095589 | 6.68752 | Suno-1 | suno_uploads |
 | 31 | `sucloud.vip` | ¥0.006393 | $0.00095589 | 6.68752 | Suno-1 | suno_uploads |
 | 32 | `nodapi.com` | ¥0.006493 | $0.000970596 | 6.68934 | Suno-1 | suno_uploads |
-| 33 | `anyaigc.ai` | ¥0.006638 | $0.000992655 | 6.68752 | Suno-1 | suno_uploads |
-| 34 | `sheepaiplus.top` | ¥0.006884 | $0.00102942 | 6.68752 | Suno-1 | suno_uploads |
-| 35 | `xiguapi.icu` | ¥0.006884 | $0.00102942 | 6.68752 | Suno-1 | suno_uploads |
-| 36 | `fluxapi.top` | ¥0.006886 | $0.00102942 | 6.68934 | Suno-1 | suno_uploads |
-| 37 | `aihuber.xyz` | ¥0.007036 | $0.00105148 | 6.69152 | Suno-1 | suno_uploads |
-| 38 | `api.88api.chat` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
-| 39 | `lanbuff.app` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
-| 40 | `new.aigc2d.com` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
-| 41 | `open.clai.click` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
-| 42 | `oyy-ai.xyz` | ¥0.007378 | $0.00110295 | 6.68934 | Suno-1 | suno_uploads |
-| 43 | `api.videocaptioner.cn` | ¥0.007868 | $0.00117648 | 6.68752 | Suno-1 | suno_uploads |
-| 44 | `wodapis.com` | ¥0.008114 | $0.00121324 | 6.68752 | Suno-1 | suno_uploads |
-| 45 | `api.nixapi.com` | ¥0.00831 | $0.00124266 | 6.68752 | Suno-1 | suno_uploads |
-| 46 | `api.levogat.com` | ¥0.009828 | $0.0014706 | 6.68274 | Suno-1 | suno_uploads |
-| 47 | `apiniuma.com` | ¥0.009828 | $0.0014706 | 6.68274 | Suno-1 | suno_uploads |
-| 48 | `aiwuje.com` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 49 | `api.cursorai.art` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
-| 50 | `api.echoflowai.cc` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 33 | `www.anyapi.vip` | ¥0.006495 | $0.000970596 | 6.69152 | Suno-1 | suno_uploads |
+| 34 | `anyaigc.ai` | ¥0.006638 | $0.000992655 | 6.68752 | Suno-1 | suno_uploads |
+| 35 | `sheepaiplus.top` | ¥0.006884 | $0.00102942 | 6.68752 | Suno-1 | suno_uploads |
+| 36 | `xiguapi.icu` | ¥0.006884 | $0.00102942 | 6.68752 | Suno-1 | suno_uploads |
+| 37 | `fluxapi.top` | ¥0.006886 | $0.00102942 | 6.68934 | Suno-1 | suno_uploads |
+| 38 | `aihuber.xyz` | ¥0.007036 | $0.00105148 | 6.69152 | Suno-1 | suno_uploads |
+| 39 | `api.88api.chat` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
+| 40 | `lanbuff.app` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
+| 41 | `new.aigc2d.com` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
+| 42 | `open.clai.click` | ¥0.007376 | $0.00110295 | 6.68752 | Suno-1 | suno_uploads |
+| 43 | `oyy-ai.xyz` | ¥0.007378 | $0.00110295 | 6.68934 | Suno-1 | suno_uploads |
+| 44 | `api.videocaptioner.cn` | ¥0.007868 | $0.00117648 | 6.68752 | Suno-1 | suno_uploads |
+| 45 | `wodapis.com` | ¥0.008114 | $0.00121324 | 6.68752 | Suno-1 | suno_uploads |
+| 46 | `api.nixapi.com` | ¥0.00831 | $0.00124266 | 6.68752 | Suno-1 | suno_uploads |
+| 47 | `api.levogat.com` | ¥0.009828 | $0.0014706 | 6.68274 | Suno-1 | suno_uploads |
+| 48 | `apiniuma.com` | ¥0.009828 | $0.0014706 | 6.68274 | Suno-1 | suno_uploads |
+| 49 | `aiwuje.com` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
+| 50 | `api.cursorai.art` | ¥0.009835 | $0.0014706 | 6.68752 | Suno-1 | suno_uploads |
 
-> 另有 22 站未列出。
+> 另有 23 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

@@ -1,6 +1,6 @@
 # doubao-seed-1-6
 
-> 170 站提供 · 正常价 149 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（97 站公开充值价） · 推算，未对账
+> 171 站提供 · 正常价 150 站 · 名义中位价 **$0.49**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（98 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `infai.cc` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
 | 43 | `sucloud.vip` | ¥0.7824 | $0.117 / $1.17 | 6.68752 | Doubao-2 | doubao-seed-1-6-250615 |
 | 44 | `nodapi.com` | ¥0.7947 | $0.1188 / $1.188 | 6.68934 | Doubao-2 | doubao-seed-1-6-250615 |
-| 45 | `api.apiyi.com` | ¥0.798 | $0.114 / $0.285 | 7 | default | doubao-seed-1-6-251015 |
-| 46 | `api.eido.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 47 | `dn.v1api.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 48 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-6-250615 |
-| 49 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
-| 50 | `proaiapi.tech` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 45 | `www.anyapi.vip` | ¥0.795 | $0.1188 / $1.188 | 6.69152 | Volcengine-2 | doubao-seed-1-6-250615 |
+| 46 | `api.apiyi.com` | ¥0.798 | $0.114 / $0.285 | 7 | default | doubao-seed-1-6-251015 |
+| 47 | `api.eido.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 48 | `dn.v1api.cc` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
+| 49 | `kfcv50.link` | ¥0.8 | $0.8 / $8 | 1 | Domestic | doubao-seed-1-6-250615 |
+| 50 | `pay.magic666.top` | ¥0.8 | $0.8 / $8 | 1 | default | doubao-seed-1-6-250615 |
 
-> 另有 47 站未列出。
+> 另有 48 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

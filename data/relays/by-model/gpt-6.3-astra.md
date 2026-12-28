@@ -1,6 +1,6 @@
 # gpt-6.3-astra
 
-> 27 站提供 · 正常价 16 站 · 名义中位价 **$0.68**/1M 输入 · 实付中位价 **¥1.6**/1M 输入（10 站公开充值价） · 推算，未对账
+> 28 站提供 · 正常价 17 站 · 名义中位价 **$0.64**/1M 输入 · 实付中位价 **¥2.4**/1M 输入（11 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -16,10 +16,11 @@
 | 4 | `api.linktoagi.com` | ¥0.8 | $0.8 / $4 | 1 | Codex \| Sale号池 | gpt-6.3-astra |
 | 5 | `venustoria.com` | ¥0.8 | $0.8 / $4 | 1 | gpt-team-pro | gpt-6.3-astra |
 | 6 | `www.cscxigua.com` | ¥2.4 | $0.352992 / $1.76496 | 6.8 | low-balance | ol/gpt-6.3-astra |
-| 7 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
-| 8 | `aihuber.xyz` | ¥2.815 | $0.420649 / $2.10324 | 6.69152 | Codex-Gpt-1 | gpt-6.3-astra |
-| 9 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |
-| 10 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
+| 7 | `www.anyapi.vip` | ¥2.598 | $0.388291 / $1.94146 | 6.69152 | Codex-Gpt-1 | gpt-6.3-astra |
+| 8 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
+| 9 | `aihuber.xyz` | ¥2.815 | $0.420649 / $2.10324 | 6.69152 | Codex-Gpt-1 | gpt-6.3-astra |
+| 10 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |
+| 11 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

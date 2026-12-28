@@ -1,6 +1,6 @@
 # doubao-seed-2-0-code-preview
 
-> 186 站提供 · 正常价 151 站 · 名义中位价 **$0.792**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（97 站公开充值价） · 推算，未对账
+> 187 站提供 · 正常价 152 站 · 名义中位价 **$0.792**/1M 输入 · 实付中位价 **¥3.19**/1M 输入（98 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -58,10 +58,10 @@
 | 46 | `infai.cc` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 47 | `sucloud.vip` | ¥3.13 | $0.468 / $2.34 | 6.68752 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
 | 48 | `nodapi.com` | ¥3.179 | $0.4752 / $2.376 | 6.68934 | Doubao-2 | doubao-seed-2-0-code-preview-260215 |
-| 49 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
-| 50 | `proaiapi.tech` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
+| 49 | `www.anyapi.vip` | ¥3.18 | $0.4752 / $2.376 | 6.69152 | Volcengine-2 | doubao-seed-2-0-code-preview-260215 |
+| 50 | `api.easyart.cc` | ¥3.2 | $3.2 / $16 | 1 | default | doubao-seed-2-0-code-preview-260215 |
 
-> 另有 47 站未列出。
+> 另有 48 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

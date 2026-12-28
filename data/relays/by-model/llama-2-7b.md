@@ -1,6 +1,6 @@
 # llama-2-7b
 
-> 139 站提供 · 正常价 124 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.557**/1M 输入（72 站公开充值价） · 推算，未对账
+> 140 站提供 · 正常价 125 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥8.688**/1M 输入（73 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -51,17 +51,17 @@
 | 39 | `infai.cc` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-2-7b |
 | 40 | `sucloud.vip` | ¥8.694 | $1.3 / $1.3 | 6.68752 | Self-Deployed-2 | llama-2-7b |
 | 41 | `nodapi.com` | ¥8.83 | $1.32 / $1.32 | 6.68934 | Self-Deployed-2 | llama-2-7b |
-| 42 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 43 | `sheepaiplus.top` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 44 | `xiguapi.icu` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 45 | `fluxapi.top` | ¥9.365 | $1.4 / $1.4 | 6.68934 | Self-Deployed-2 | llama-2-7b |
-| 46 | `aihuber.xyz` | ¥9.569 | $1.43 / $1.43 | 6.69152 | Self-Deployed-2 | llama-2-7b |
-| 47 | `api.88api.chat` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 48 | `lanbuff.app` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 49 | `new.aigc2d.com` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
-| 50 | `open.clai.click` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 42 | `www.anyapi.vip` | ¥8.833 | $1.32 / $1.32 | 6.69152 | Self-Deployed-2 | llama-2-7b |
+| 43 | `anyaigc.ai` | ¥9.028 | $1.35 / $1.35 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 44 | `sheepaiplus.top` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 45 | `xiguapi.icu` | ¥9.363 | $1.4 / $1.4 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 46 | `fluxapi.top` | ¥9.365 | $1.4 / $1.4 | 6.68934 | Self-Deployed-2 | llama-2-7b |
+| 47 | `aihuber.xyz` | ¥9.569 | $1.43 / $1.43 | 6.69152 | Self-Deployed-2 | llama-2-7b |
+| 48 | `api.88api.chat` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 49 | `lanbuff.app` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
+| 50 | `new.aigc2d.com` | ¥10.03 | $1.5 / $1.5 | 6.68752 | Self-Deployed-2 | llama-2-7b |
 
-> 另有 22 站未列出。
+> 另有 23 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

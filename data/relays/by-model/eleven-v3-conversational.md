@@ -1,6 +1,6 @@
 # eleven-v3-conversational
 
-> 68 站提供 · 正常价 67 站 · 名义中位价 **$32.4**/1M 输入 · 实付中位价 **¥210.3**/1M 输入（66 站公开充值价） · 推算，未对账
+> 69 站提供 · 正常价 68 站 · 名义中位价 **$32.04**/1M 输入 · 实付中位价 **¥211.9**/1M 输入（67 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -44,24 +44,24 @@
 | 32 | `infai.cc` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_v3_conversational |
 | 33 | `sucloud.vip` | ¥208.7 | $31.2 / $31.2 | 6.68752 | Eleven-1 | eleven_v3_conversational |
 | 34 | `nodapi.com` | ¥211.9 | $31.68 / $31.68 | 6.68934 | Eleven-1 | eleven_v3_conversational |
-| 35 | `anyaigc.ai` | ¥216.7 | $32.4 / $32.4 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 36 | `sheepaiplus.top` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 37 | `xiguapi.icu` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 38 | `fluxapi.top` | ¥224.8 | $33.6 / $33.6 | 6.68934 | Eleven-1 | eleven_v3_conversational |
-| 39 | `aihuber.xyz` | ¥229.7 | $34.32 / $34.32 | 6.69152 | Eleven-1 | eleven_v3_conversational |
-| 40 | `api.88api.chat` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 41 | `lanbuff.app` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 42 | `new.aigc2d.com` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 43 | `open.clai.click` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 44 | `oyy-ai.xyz` | ¥240.8 | $36 / $36 | 6.68934 | Eleven-1 | eleven_v3_conversational |
-| 45 | `api.videocaptioner.cn` | ¥256.8 | $38.4 / $38.4 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 46 | `wodapis.com` | ¥264.8 | $39.6 / $39.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 47 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_v3_conversational |
-| 48 | `zx1.deepwl.net` | ¥268 | $268 / $268 | 1 | default | eleven_v3_conversational |
-| 49 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_v3_conversational |
-| 50 | `api.levogat.com` | ¥320.8 | $48 / $48 | 6.68274 | Eleven-1 | eleven_v3_conversational |
+| 35 | `www.anyapi.vip` | ¥212 | $31.68 / $31.68 | 6.69152 | Eleven-1 | eleven_v3_conversational |
+| 36 | `anyaigc.ai` | ¥216.7 | $32.4 / $32.4 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 37 | `sheepaiplus.top` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 38 | `xiguapi.icu` | ¥224.7 | $33.6 / $33.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 39 | `fluxapi.top` | ¥224.8 | $33.6 / $33.6 | 6.68934 | Eleven-1 | eleven_v3_conversational |
+| 40 | `aihuber.xyz` | ¥229.7 | $34.32 / $34.32 | 6.69152 | Eleven-1 | eleven_v3_conversational |
+| 41 | `api.88api.chat` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 42 | `lanbuff.app` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 43 | `new.aigc2d.com` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 44 | `open.clai.click` | ¥240.8 | $36 / $36 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 45 | `oyy-ai.xyz` | ¥240.8 | $36 / $36 | 6.68934 | Eleven-1 | eleven_v3_conversational |
+| 46 | `api.videocaptioner.cn` | ¥256.8 | $38.4 / $38.4 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 47 | `wodapis.com` | ¥264.8 | $39.6 / $39.6 | 6.68752 | Eleven-1 | eleven_v3_conversational |
+| 48 | `import.deepwl.net` | ¥268 | $268 / $268 | 1 | elevenlabs-tts | eleven_v3_conversational |
+| 49 | `zx1.deepwl.net` | ¥268 | $268 / $268 | 1 | default | eleven_v3_conversational |
+| 50 | `api.nixapi.com` | ¥271.2 | $40.56 / $40.56 | 6.68752 | Eleven-1 | eleven_v3_conversational |
 
-> 另有 16 站未列出。
+> 另有 17 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

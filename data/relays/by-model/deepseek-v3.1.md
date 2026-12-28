@@ -1,6 +1,6 @@
 # deepseek-v3.1
 
-> 264 站提供 · 正常价 226 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥2.135**/1M 输入（166 站公开充值价） · 推算，未对账
+> 265 站提供 · 正常价 228 站 · 名义中位价 **$1.8697**/1M 输入 · 实付中位价 **¥2.04**/1M 输入（168 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -10,58 +10,58 @@
 
 | # | 站点 | 实付 ¥ | 名义 $ 输入/输出 | 充值 ¥/$ | 分组/渠道 | 原始模型名 |
 |---|---|---|---|---|---|---|
-| 1 | `layso.ai` | ¥0.1449 | $0.14495 / $0.43485 | 1 | DeepSeek-1 | deepseek-v3.1 |
-| 2 | `api.qiqiai.top` | ¥0.28 | $0.14 / $0.42 | 2 | 国产模型系列 | deepseek-v3.1 |
-| 3 | `newapi.prorisehub.com` | ¥0.28 | $0.28 / $0.84 | 1 | 海外国产编程模 | deepseek-v3.1 |
-| 4 | `tokengo.ai` | ¥0.29 | $0.29 / $0.88 | 1 | default | deepseek-v3.1 |
-| 5 | `botcf.com` | ¥0.336 | $0.336 / $1.008 | 1 | 🐋deepseek-mix | deepseek-v3.1 |
-| 6 | `xn--15q04w3tg4kio0a.com` | ¥0.336 | $0.336 / $1.008 | 1 | 🐋deepseek-mix | deepseek-v3.1 |
-| 7 | `chrisapivip.com` | ¥0.4 | $0.4 / $1.6 | 1 | default | deepseek-ai/DeepSeek-V3.1 |
-| 8 | `www.ggwk1.online` | ¥0.5 | $0.5 / $2 | 1 | 国产模型组 | deepseek-ai/DeepSeek-V3.1 |
-| 9 | `api.aiskt.com` | ¥0.56 | $0.56 / $1.68 | 1 | azure1 (AZ) | deepseek-v3.1 |
-| 10 | `e.fishxcode.com` | ¥0.5714 | $0.571429 / $1.71429 | 1 | default | deepseek-v3.1 |
-| 11 | `www.mrouter.com` | ¥0.572 | $0.572 / $1.716 | 1 | sp1 | Deepseek-v3.1 |
-| 12 | `api.xi-ai.cn` | ¥0.574 | $0.574 / $1.721 | 1 | 国产模型 | deepseek-v3-1 |
-| 13 | `ai.38yun.cn` | ¥0.588 | $0.588 / $1.764 | 1 | 官方全系稳定渠道 (官转) | deepseek-v3.1 |
-| 14 | `api.openai-labs.com` | ¥0.6 | $0.6 / $2.4 | 1 | gcBusiness | deepseek-v3-1-250821 |
-| 15 | `ai.mowen.vip` | ¥0.6351 | $0.095 / $0.355 | 6.68494 | default | DeepSeek-V3.1 |
-| 16 | `api.hopeai.cc` | ¥0.81 | $0.81 / $0.81 | 1 | default | deepseek-v3.1 |
-| 17 | `api.zhengmi.org` | ¥0.9855 | $0.135 / $0.5 | 7.3 | 国模分组 | deepseek-v3.1 |
-| 18 | `api.chatfire.cn` | ¥1 | $1 / $3 | 1 | OpenSource | deepseek-v3.1 |
-| 19 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.1 |
-| 20 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | default | deepseek-ai/DeepSeek-V3.1 |
-| 21 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | az-L1 (AZ) | deepseek-v3.1 |
-| 22 | `api.openlux.ai` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 23 | `api.relayrouter.ai` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 24 | `openlux.zhongzhuan.chat` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 25 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | deepseek-v3.1 |
-| 26 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | deepseek-v3.1 |
-| 27 | `oneapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | CN_discount | deepseek-v3.1 |
-| 28 | `4zapi.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 29 | `aiopus.top` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 30 | `aipipe.site` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 31 | `api.anthropicricardo.club` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 32 | `api.modelyard.cc` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 33 | `api.tidewhisper-ai.xyz` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 34 | `apistudio.vip` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 35 | `dawnnode.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 36 | `tiantoken.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 37 | `token.kkdmx.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 38 | `www.vectronode.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 39 | `www.xiaoruiera.top` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 40 | `ai.kalehui.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
-| 41 | `gzxbykj.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
-| 42 | `vortexapi.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
-| 43 | `yunwu.org` | ¥1.303 | $0.194813 / $0.584438 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 44 | `api.antmoo.cc` | ¥1.338 | $0.200031 / $0.600093 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 45 | `v2.cloudmist.cloud` | ¥1.338 | $0.200031 / $0.600093 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 46 | `api.tokengo.com` | ¥1.387 | $0.19 / $0.71 | 7.3 | default | deepseek/deepseek-v3.1 |
-| 47 | `apiclaw.cn` | ¥1.408 | $0.210467 / $0.631402 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 48 | `newapi.xueai.me` | ¥1.408 | $0.210467 / $0.631402 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
-| 49 | `www.cscxigua.com` | ¥1.419 | $0.208728 / $0.626184 | 6.8 | low-balance | ol/deepseek-v3-1 |
-| 50 | `ciyuan.today` | ¥1.454 | $0.217425 / $0.652275 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 1 | `new.yunai.link` | ¥0.084 | $0.084 / $0.126 | 1 | azure03-0 (AZ) | deepseek-v3.1 |
+| 2 | `layso.ai` | ¥0.1449 | $0.14495 / $0.43485 | 1 | DeepSeek-1 | deepseek-v3.1 |
+| 3 | `api.qiqiai.top` | ¥0.28 | $0.14 / $0.42 | 2 | 国产模型系列 | deepseek-v3.1 |
+| 4 | `newapi.prorisehub.com` | ¥0.28 | $0.28 / $0.84 | 1 | 海外国产编程模 | deepseek-v3.1 |
+| 5 | `tokengo.ai` | ¥0.29 | $0.29 / $0.88 | 1 | default | deepseek-v3.1 |
+| 6 | `botcf.com` | ¥0.336 | $0.336 / $1.008 | 1 | 🐋deepseek-mix | deepseek-v3.1 |
+| 7 | `xn--15q04w3tg4kio0a.com` | ¥0.336 | $0.336 / $1.008 | 1 | 🐋deepseek-mix | deepseek-v3.1 |
+| 8 | `chrisapivip.com` | ¥0.4 | $0.4 / $1.6 | 1 | default | deepseek-ai/DeepSeek-V3.1 |
+| 9 | `www.ggwk1.online` | ¥0.5 | $0.5 / $2 | 1 | 国产模型组 | deepseek-ai/DeepSeek-V3.1 |
+| 10 | `api.aiskt.com` | ¥0.56 | $0.56 / $1.68 | 1 | azure1 (AZ) | deepseek-v3.1 |
+| 11 | `e.fishxcode.com` | ¥0.5714 | $0.571429 / $1.71429 | 1 | default | deepseek-v3.1 |
+| 12 | `www.mrouter.com` | ¥0.572 | $0.572 / $1.716 | 1 | sp1 | Deepseek-v3.1 |
+| 13 | `api.xi-ai.cn` | ¥0.574 | $0.574 / $1.721 | 1 | 国产模型 | deepseek-v3-1 |
+| 14 | `ai.38yun.cn` | ¥0.588 | $0.588 / $1.764 | 1 | 官方全系稳定渠道 (官转) | deepseek-v3.1 |
+| 15 | `api.openai-labs.com` | ¥0.6 | $0.6 / $2.4 | 1 | gcBusiness | deepseek-v3-1-250821 |
+| 16 | `ai.mowen.vip` | ¥0.6351 | $0.095 / $0.355 | 6.68494 | default | DeepSeek-V3.1 |
+| 17 | `api.hopeai.cc` | ¥0.81 | $0.81 / $0.81 | 1 | default | deepseek-v3.1 |
+| 18 | `api.zhengmi.org` | ¥0.9855 | $0.135 / $0.5 | 7.3 | 国模分组 | deepseek-v3.1 |
+| 19 | `api.chatfire.cn` | ¥1 | $1 / $3 | 1 | OpenSource | deepseek-v3.1 |
+| 20 | `api.wamwuai.com` | ¥1 | $1 / $4 | 1 | deep直连 (官转) | deepseek-v3.1 |
+| 21 | `gpt-api.cc` | ¥1 | $1 / $4 | 1 | default | deepseek-ai/DeepSeek-V3.1 |
+| 22 | `new.gateway.icu` | ¥1 | $1 / $4 | 1 | az-L1 (AZ) | deepseek-v3.1 |
+| 23 | `api.openlux.ai` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 24 | `api.relayrouter.ai` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 25 | `openlux.zhongzhuan.chat` | ¥1.163 | $0.17394 / $0.52182 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 26 | `goapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | deepseek-v3.1 |
+| 27 | `gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | cn_official (官转) | deepseek-v3.1 |
+| 28 | `oneapi.gptnb.ai` | ¥1.2 | $1.2 / $4.8 | 1 | CN_discount | deepseek-v3.1 |
+| 29 | `4zapi.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 30 | `aiopus.top` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 31 | `aipipe.site` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 32 | `api.anthropicricardo.club` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 33 | `api.modelyard.cc` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 34 | `api.tidewhisper-ai.xyz` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 35 | `apistudio.vip` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 36 | `dawnnode.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 37 | `tiantoken.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 38 | `token.kkdmx.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 39 | `www.vectronode.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 40 | `www.xiaoruiera.top` | ¥1.28 | $0.191334 / $0.574002 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 41 | `ai.kalehui.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
+| 42 | `gzxbykj.com` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
+| 43 | `vortexapi.cn` | ¥1.28 | $0.191334 / $0.574002 | 6.68934 | Self-Deployed-1 | deepseek-v3-1 |
+| 44 | `yunwu.org` | ¥1.303 | $0.194813 / $0.584438 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 45 | `api.antmoo.cc` | ¥1.338 | $0.200031 / $0.600093 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 46 | `v2.cloudmist.cloud` | ¥1.338 | $0.200031 / $0.600093 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 47 | `api.tokengo.com` | ¥1.387 | $0.19 / $0.71 | 7.3 | default | deepseek/deepseek-v3.1 |
+| 48 | `apiclaw.cn` | ¥1.408 | $0.210467 / $0.631402 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 49 | `newapi.xueai.me` | ¥1.408 | $0.210467 / $0.631402 | 6.68752 | Self-Deployed-1 | deepseek-v3-1 |
+| 50 | `www.cscxigua.com` | ¥1.419 | $0.208728 / $0.626184 | 6.8 | low-balance | ol/deepseek-v3-1 |
 
-> 另有 116 站未列出。
+> 另有 118 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
@@ -120,4 +120,4 @@
 
 > 另有 10 站未列出。
 
-> 38 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 37 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

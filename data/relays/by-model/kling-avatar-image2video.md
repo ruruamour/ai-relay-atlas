@@ -1,6 +1,6 @@
 # kling-avatar-image2video
 
-> 73 站提供 · 正常价 71 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.0117**/次（71 站公开充值价） · 推算，未对账
+> 74 站提供 · 正常价 72 站 · 名义中位价 **$0.00175001**/次 · 实付中位价 **¥0.0117**/次（72 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -43,24 +43,24 @@
 | 31 | `infai.cc` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-avatar-image2video |
 | 32 | `sucloud.vip` | ¥0.01087 | $0.00162501 | 6.68752 | Kling-2 | kling-avatar-image2video |
 | 33 | `nodapi.com` | ¥0.01104 | $0.00165001 | 6.68934 | Kling-2 | kling-avatar-image2video |
-| 34 | `anyaigc.ai` | ¥0.01129 | $0.00168751 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 35 | `sheepaiplus.top` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 36 | `xiguapi.icu` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 37 | `fluxapi.top` | ¥0.01171 | $0.00175001 | 6.68934 | Kling-2 | kling-avatar-image2video |
-| 38 | `aihuber.xyz` | ¥0.01196 | $0.00178751 | 6.69152 | Kling-2 | kling-avatar-image2video |
-| 39 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 40 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 41 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 42 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-avatar-image2video |
-| 43 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 44 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 45 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 46 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-avatar-image2video |
-| 47 | `apiniuma.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-avatar-image2video |
-| 48 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 49 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-avatar-image2video |
-| 50 | `api.echoflowai.cc` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 34 | `www.anyapi.vip` | ¥0.01104 | $0.00165001 | 6.69152 | Kling-2 | kling-avatar-image2video |
+| 35 | `anyaigc.ai` | ¥0.01129 | $0.00168751 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 36 | `sheepaiplus.top` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 37 | `xiguapi.icu` | ¥0.0117 | $0.00175001 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 38 | `fluxapi.top` | ¥0.01171 | $0.00175001 | 6.68934 | Kling-2 | kling-avatar-image2video |
+| 39 | `aihuber.xyz` | ¥0.01196 | $0.00178751 | 6.69152 | Kling-2 | kling-avatar-image2video |
+| 40 | `api.88api.chat` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 41 | `lanbuff.app` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 42 | `new.aigc2d.com` | ¥0.01254 | $0.00187502 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 43 | `oyy-ai.xyz` | ¥0.01254 | $0.00187502 | 6.68934 | Kling-2 | kling-avatar-image2video |
+| 44 | `api.videocaptioner.cn` | ¥0.01338 | $0.00200002 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 45 | `wodapis.com` | ¥0.01379 | $0.00206252 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 46 | `api.nixapi.com` | ¥0.01413 | $0.00211252 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 47 | `api.levogat.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-avatar-image2video |
+| 48 | `apiniuma.com` | ¥0.01671 | $0.00250002 | 6.68274 | Kling-2 | kling-avatar-image2video |
+| 49 | `aiwuje.com` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-avatar-image2video |
+| 50 | `api.cursorai.art` | ¥0.01672 | $0.00250002 | 6.68752 | Kling-2 | kling-avatar-image2video |
 
-> 另有 21 站未列出。
+> 另有 22 站未列出。
 
 > 2 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

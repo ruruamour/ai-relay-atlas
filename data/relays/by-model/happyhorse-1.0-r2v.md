@@ -1,6 +1,6 @@
 # happyhorse-1.0-r2v
 
-> 150 站提供 · 正常价 130 站 · 名义中位价 **$0.014**/次 · 实付中位价 **¥0.009589**/次（78 站公开充值价） · 推算，未对账
+> 151 站提供 · 正常价 131 站 · 名义中位价 **$0.014**/次 · 实付中位价 **¥0.009589**/次（79 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `infai.cc` | ¥0.00831 | $0.00124266 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
 | 31 | `sucloud.vip` | ¥0.00831 | $0.00124266 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
 | 32 | `nodapi.com` | ¥0.00844 | $0.00126177 | 6.68934 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 33 | `anyaigc.ai` | ¥0.00863 | $0.00129045 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 34 | `sheepaiplus.top` | ¥0.00895 | $0.00133825 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 35 | `xiguapi.icu` | ¥0.00895 | $0.00133825 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 36 | `fluxapi.top` | ¥0.008952 | $0.00133825 | 6.68934 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 37 | `aihuber.xyz` | ¥0.009147 | $0.00136692 | 6.69152 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 38 | `api.88api.chat` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 39 | `lanbuff.app` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 40 | `new.aigc2d.com` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 41 | `open.clai.click` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 42 | `oyy-ai.xyz` | ¥0.009591 | $0.00143384 | 6.68934 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 43 | `api.videocaptioner.cn` | ¥0.01023 | $0.00152942 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 44 | `wodapis.com` | ¥0.01055 | $0.00157722 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 45 | `api.nixapi.com` | ¥0.0108 | $0.00161545 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 46 | `api.levogat.com` | ¥0.01278 | $0.00191178 | 6.68274 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 47 | `apiniuma.com` | ¥0.01278 | $0.00191178 | 6.68274 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 48 | `aiwuje.com` | ¥0.01279 | $0.00191178 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 49 | `api.cursorai.art` | ¥0.01279 | $0.00191178 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
-| 50 | `api.echoflowai.cc` | ¥0.01279 | $0.00191178 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 33 | `www.anyapi.vip` | ¥0.008443 | $0.00126177 | 6.69152 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 34 | `anyaigc.ai` | ¥0.00863 | $0.00129045 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 35 | `sheepaiplus.top` | ¥0.00895 | $0.00133825 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 36 | `xiguapi.icu` | ¥0.00895 | $0.00133825 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 37 | `fluxapi.top` | ¥0.008952 | $0.00133825 | 6.68934 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 38 | `aihuber.xyz` | ¥0.009147 | $0.00136692 | 6.69152 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 39 | `api.88api.chat` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 40 | `lanbuff.app` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 41 | `new.aigc2d.com` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 42 | `open.clai.click` | ¥0.009589 | $0.00143384 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 43 | `oyy-ai.xyz` | ¥0.009591 | $0.00143384 | 6.68934 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 44 | `api.videocaptioner.cn` | ¥0.01023 | $0.00152942 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 45 | `wodapis.com` | ¥0.01055 | $0.00157722 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 46 | `api.nixapi.com` | ¥0.0108 | $0.00161545 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 47 | `api.levogat.com` | ¥0.01278 | $0.00191178 | 6.68274 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 48 | `apiniuma.com` | ¥0.01278 | $0.00191178 | 6.68274 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 49 | `aiwuje.com` | ¥0.01279 | $0.00191178 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
+| 50 | `api.cursorai.art` | ¥0.01279 | $0.00191178 | 6.68752 | Alibaba-video-1 | happyhorse-1.0-r2v |
 
-> 另有 28 站未列出。
+> 另有 29 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

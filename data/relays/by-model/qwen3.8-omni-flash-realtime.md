@@ -1,6 +1,6 @@
 # qwen3.8-omni-flash-realtime
 
-> 74 站提供 · 正常价 62 站 · 名义中位价 **$0.33143**/次 · 实付中位价 **¥2.217**/次（62 站公开充值价） · 推算，未对账
+> 75 站提供 · 正常价 63 站 · 名义中位价 **$0.33396**/次 · 实付中位价 **¥2.234**/次（63 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,25 +42,25 @@
 | 30 | `ai-api.cc` | ¥2.2 | $0.3289 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 31 | `sucloud.vip` | ¥2.2 | $0.3289 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 | 32 | `nodapi.com` | ¥2.234 | $0.33396 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 33 | `anyaigc.ai` | ¥2.284 | $0.34155 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 34 | `sheepaiplus.top` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 35 | `xiguapi.icu` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 36 | `fluxapi.top` | ¥2.369 | $0.3542 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 37 | `aihuber.xyz` | ¥2.421 | $0.36179 | 6.69152 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 38 | `api.88api.chat` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 39 | `lanbuff.app` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 40 | `new.aigc2d.com` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 41 | `open.clai.click` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 42 | `oyy-ai.xyz` | ¥2.539 | $0.3795 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 43 | `api.videocaptioner.cn` | ¥2.707 | $0.4048 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 44 | `wodapis.com` | ¥2.792 | $0.41745 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 45 | `api.nixapi.com` | ¥2.859 | $0.42757 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 46 | `api.levogat.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 47 | `apiniuma.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 48 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 49 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
-| 50 | `api.echoflowai.cc` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 33 | `www.anyapi.vip` | ¥2.235 | $0.33396 | 6.69152 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 34 | `anyaigc.ai` | ¥2.284 | $0.34155 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 35 | `sheepaiplus.top` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 36 | `xiguapi.icu` | ¥2.369 | $0.3542 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 37 | `fluxapi.top` | ¥2.369 | $0.3542 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 38 | `aihuber.xyz` | ¥2.421 | $0.36179 | 6.69152 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 39 | `api.88api.chat` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 40 | `lanbuff.app` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 41 | `new.aigc2d.com` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 42 | `open.clai.click` | ¥2.538 | $0.3795 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 43 | `oyy-ai.xyz` | ¥2.539 | $0.3795 | 6.68934 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 44 | `api.videocaptioner.cn` | ¥2.707 | $0.4048 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 45 | `wodapis.com` | ¥2.792 | $0.41745 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 46 | `api.nixapi.com` | ¥2.859 | $0.42757 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 47 | `api.levogat.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 48 | `apiniuma.com` | ¥3.381 | $0.506 | 6.68274 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 49 | `aiwuje.com` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
+| 50 | `api.cursorai.art` | ¥3.384 | $0.506 | 6.68752 | Alibaba-3 | qwen3.8-omni-flash-realtime |
 
-> 另有 12 站未列出。
+> 另有 13 站未列出。
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

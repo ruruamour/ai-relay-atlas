@@ -1,6 +1,6 @@
 # qwen-image-2.0
 
-> 176 站提供 · 正常价 155 站 · 名义中位价 **$0.052**/次 · 实付中位价 **¥0.1879**/次（100 站公开充值价） · 推算，未对账
+> 177 站提供 · 正常价 156 站 · 名义中位价 **$0.052**/次 · 实付中位价 **¥0.1858**/次（101 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `sucloud.vip` | ¥0.1662 | $0.0248531 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 | 39 | `synthapi.asia` | ¥0.1679 | $0.023 | 7.3 | 视频模型聚合 | qwen-image-2.0 |
 | 40 | `nodapi.com` | ¥0.1688 | $0.0252355 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 41 | `layso.ai` | ¥0.1721 | $0.17206 | 1 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 42 | `anyaigc.ai` | ¥0.1726 | $0.025809 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 43 | `sheepaiplus.top` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 44 | `xiguapi.icu` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 45 | `fluxapi.top` | ¥0.179 | $0.0267649 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 46 | `api.ifopen.ai` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
-| 47 | `api.wanapis.com` | ¥0.182 | $0.182 | 1 | default | qwen-image-2.0 |
-| 48 | `api2.aigcbest.top` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
-| 49 | `aihuber.xyz` | ¥0.1829 | $0.0273385 | 6.69152 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
-| 50 | `open.cherryin.ai` | ¥0.1858 | $0.0273973 | 6.78 | default | qwen/qwen-image-2.0 |
+| 41 | `www.anyapi.vip` | ¥0.1689 | $0.0252355 | 6.69152 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 42 | `layso.ai` | ¥0.1721 | $0.17206 | 1 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 43 | `anyaigc.ai` | ¥0.1726 | $0.025809 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 44 | `sheepaiplus.top` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 45 | `xiguapi.icu` | ¥0.179 | $0.0267649 | 6.68752 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 46 | `fluxapi.top` | ¥0.179 | $0.0267649 | 6.68934 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
+| 47 | `api.ifopen.ai` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
+| 48 | `api.wanapis.com` | ¥0.182 | $0.182 | 1 | default | qwen-image-2.0 |
+| 49 | `api2.aigcbest.top` | ¥0.182 | $0.052 | 3.5 | 通用大模型 | qwen-image-2.0 |
+| 50 | `aihuber.xyz` | ¥0.1829 | $0.0273385 | 6.69152 | Alibaba-image-1 | qwen-image-2.0-2026-03-03 |
 
-> 另有 50 站未列出。
+> 另有 51 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

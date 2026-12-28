@@ -1,6 +1,6 @@
 # wan2.5-i2v-preview
 
-> 137 站提供 · 正常价 122 站 · 名义中位价 **$0.150521**/次 · 实付中位价 **¥0.64**/次（70 站公开充值价） · 推算，未对账
+> 138 站提供 · 正常价 123 站 · 名义中位价 **$0.150521**/次 · 实付中位价 **¥0.6331**/次（71 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `ai-api.cc` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 | 34 | `sucloud.vip` | ¥0.6231 | $0.0931795 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 | 35 | `nodapi.com` | ¥0.6329 | $0.094613 | 6.68934 | Alibaba-1 | wan2.5-i2v-preview |
-| 36 | `anyaigc.ai` | ¥0.6471 | $0.0967633 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 37 | `sheepaiplus.top` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 38 | `xiguapi.icu` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 39 | `fluxapi.top` | ¥0.6713 | $0.100347 | 6.68934 | Alibaba-1 | wan2.5-i2v-preview |
-| 40 | `aihuber.xyz` | ¥0.6859 | $0.102497 | 6.69152 | Alibaba-1 | wan2.5-i2v-preview |
-| 41 | `api.88api.chat` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 42 | `infai.cc` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 43 | `lanbuff.app` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 44 | `new.aigc2d.com` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 45 | `open.clai.click` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 46 | `oyy-ai.xyz` | ¥0.7192 | $0.107515 | 6.68934 | Alibaba-1 | wan2.5-i2v-preview |
-| 47 | `api.videocaptioner.cn` | ¥0.7669 | $0.114682 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 48 | `wodapis.com` | ¥0.7909 | $0.118266 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 49 | `api.nixapi.com` | ¥0.8101 | $0.121133 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
-| 50 | `api.levogat.com` | ¥0.958 | $0.143353 | 6.68274 | Alibaba-1 | wan2.5-i2v-preview |
+| 36 | `www.anyapi.vip` | ¥0.6331 | $0.094613 | 6.69152 | Alibaba-1 | wan2.5-i2v-preview |
+| 37 | `anyaigc.ai` | ¥0.6471 | $0.0967633 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 38 | `sheepaiplus.top` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 39 | `xiguapi.icu` | ¥0.6711 | $0.100347 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 40 | `fluxapi.top` | ¥0.6713 | $0.100347 | 6.68934 | Alibaba-1 | wan2.5-i2v-preview |
+| 41 | `aihuber.xyz` | ¥0.6859 | $0.102497 | 6.69152 | Alibaba-1 | wan2.5-i2v-preview |
+| 42 | `api.88api.chat` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 43 | `infai.cc` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 44 | `lanbuff.app` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 45 | `new.aigc2d.com` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 46 | `open.clai.click` | ¥0.719 | $0.107515 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 47 | `oyy-ai.xyz` | ¥0.7192 | $0.107515 | 6.68934 | Alibaba-1 | wan2.5-i2v-preview |
+| 48 | `api.videocaptioner.cn` | ¥0.7669 | $0.114682 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 49 | `wodapis.com` | ¥0.7909 | $0.118266 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
+| 50 | `api.nixapi.com` | ¥0.8101 | $0.121133 | 6.68752 | Alibaba-1 | wan2.5-i2v-preview |
 
-> 另有 20 站未列出。
+> 另有 21 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

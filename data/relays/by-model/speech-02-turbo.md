@@ -1,6 +1,6 @@
 # speech-02-turbo
 
-> 149 站提供 · 正常价 129 站 · 名义中位价 **$0.015**/次 · 实付中位价 **¥0.0118**/次（77 站公开充值价） · 推算，未对账
+> 150 站提供 · 正常价 130 站 · 名义中位价 **$0.0133824**/次 · 实付中位价 **¥0.0118**/次（78 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,26 +42,26 @@
 | 30 | `infai.cc` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-02-turbo |
 | 31 | `sucloud.vip` | ¥0.01023 | $0.00152942 | 6.68752 | Hailuo-1 | speech-02-turbo |
 | 32 | `nodapi.com` | ¥0.01039 | $0.00155295 | 6.68934 | Hailuo-1 | speech-02-turbo |
-| 33 | `anyaigc.ai` | ¥0.01062 | $0.00158825 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 34 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 35 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 36 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Hailuo-1 | speech-02-turbo |
-| 37 | `aihuber.xyz` | ¥0.01126 | $0.00168237 | 6.69152 | Hailuo-1 | speech-02-turbo |
-| 38 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 39 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 40 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 41 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 42 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | speech-02-turbo |
-| 43 | `api.camel-hub.com` | ¥0.012 | $0.015 | 0.8 | default | speech-02-turbo |
-| 44 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 45 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 46 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 47 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-02-turbo |
-| 48 | `apiniuma.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-02-turbo |
-| 49 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-turbo |
-| 50 | `api.cursorai.art` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 33 | `www.anyapi.vip` | ¥0.01039 | $0.00155295 | 6.69152 | Hailuo-1 | speech-02-turbo |
+| 34 | `anyaigc.ai` | ¥0.01062 | $0.00158825 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 35 | `sheepaiplus.top` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 36 | `xiguapi.icu` | ¥0.01101 | $0.00164707 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 37 | `fluxapi.top` | ¥0.01102 | $0.00164707 | 6.68934 | Hailuo-1 | speech-02-turbo |
+| 38 | `aihuber.xyz` | ¥0.01126 | $0.00168237 | 6.69152 | Hailuo-1 | speech-02-turbo |
+| 39 | `api.88api.chat` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 40 | `lanbuff.app` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 41 | `new.aigc2d.com` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 42 | `open.clai.click` | ¥0.0118 | $0.00176472 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 43 | `oyy-ai.xyz` | ¥0.0118 | $0.00176472 | 6.68934 | Hailuo-1 | speech-02-turbo |
+| 44 | `api.camel-hub.com` | ¥0.012 | $0.015 | 0.8 | default | speech-02-turbo |
+| 45 | `api.videocaptioner.cn` | ¥0.01259 | $0.00188237 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 46 | `wodapis.com` | ¥0.01298 | $0.00194119 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 47 | `api.nixapi.com` | ¥0.0133 | $0.00198825 | 6.68752 | Hailuo-1 | speech-02-turbo |
+| 48 | `api.levogat.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-02-turbo |
+| 49 | `apiniuma.com` | ¥0.01572 | $0.00235296 | 6.68274 | Hailuo-1 | speech-02-turbo |
+| 50 | `aiwuje.com` | ¥0.01574 | $0.00235296 | 6.68752 | Hailuo-1 | speech-02-turbo |
 
-> 另有 27 站未列出。
+> 另有 28 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

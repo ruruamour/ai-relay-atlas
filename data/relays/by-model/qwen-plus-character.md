@@ -1,6 +1,6 @@
 # qwen-plus-character
 
-> 126 站提供 · 正常价 126 站 · 名义中位价 **$0.55**/1M 输入 · 实付中位价 **¥2.098**/1M 输入（74 站公开充值价） · 推算，未对账
+> 127 站提供 · 正常价 127 站 · 名义中位价 **$0.55**/1M 输入 · 实付中位价 **¥2.107**/1M 输入（75 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `ai-api.cc` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
 | 41 | `sucloud.vip` | ¥2.173 | $0.325 / $0.91 | 6.68752 | Alibaba-1 | qwen-plus-character |
 | 42 | `nodapi.com` | ¥2.207 | $0.33 / $0.924 | 6.68934 | Alibaba-1 | qwen-plus-character |
-| 43 | `anyaigc.ai` | ¥2.257 | $0.3375 / $0.945 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 44 | `sheepaiplus.top` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 45 | `xiguapi.icu` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 46 | `fluxapi.top` | ¥2.341 | $0.35 / $0.98 | 6.68934 | Alibaba-1 | qwen-plus-character |
-| 47 | `aihuber.xyz` | ¥2.392 | $0.3575 / $1.001 | 6.69152 | Alibaba-1 | qwen-plus-character |
-| 48 | `api.88api.chat` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 49 | `infai.cc` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
-| 50 | `lanbuff.app` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 43 | `www.anyapi.vip` | ¥2.208 | $0.33 / $0.924 | 6.69152 | Alibaba-1 | qwen-plus-character |
+| 44 | `anyaigc.ai` | ¥2.257 | $0.3375 / $0.945 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 45 | `sheepaiplus.top` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 46 | `xiguapi.icu` | ¥2.341 | $0.35 / $0.98 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 47 | `fluxapi.top` | ¥2.341 | $0.35 / $0.98 | 6.68934 | Alibaba-1 | qwen-plus-character |
+| 48 | `aihuber.xyz` | ¥2.392 | $0.3575 / $1.001 | 6.69152 | Alibaba-1 | qwen-plus-character |
+| 49 | `api.88api.chat` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
+| 50 | `infai.cc` | ¥2.508 | $0.375 / $1.05 | 6.68752 | Alibaba-1 | qwen-plus-character |
 
-> 另有 24 站未列出。
+> 另有 25 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

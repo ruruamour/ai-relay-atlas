@@ -1,6 +1,6 @@
 # doubao-seedream-5-0
 
-> 222 站提供 · 正常价 192 站 · 名义中位价 **$0.18**/次 · 实付中位价 **¥0.2**/次（138 站公开充值价） · 推算，未对账
+> 223 站提供 · 正常价 193 站 · 名义中位价 **$0.18**/次 · 实付中位价 **¥0.2**/次（139 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `infai.cc` | ¥0.1434 | $0.02145 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
 | 39 | `sucloud.vip` | ¥0.1434 | $0.02145 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
 | 40 | `nodapi.com` | ¥0.1457 | $0.02178 | 6.68934 | Doubao-1 | doubao-seedream-5-0-260128 |
-| 41 | `anyaigc.ai` | ¥0.149 | $0.022275 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
-| 42 | `api.bltcy.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
-| 43 | `apijing.com` | ¥0.15 | $0.15 | 1 | 生图模型 | doubao-seedream-5-0-260128 |
-| 44 | `apilio.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
-| 45 | `test-ssl.bltcy.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
-| 46 | `sheepaiplus.top` | ¥0.1545 | $0.0231 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
-| 47 | `xiguapi.icu` | ¥0.1545 | $0.0231 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
-| 48 | `fluxapi.top` | ¥0.1545 | $0.0231 | 6.68934 | Doubao-1 | doubao-seedream-5-0-260128 |
-| 49 | `aihuber.xyz` | ¥0.1579 | $0.023595 | 6.69152 | Volcengine-1 | doubao-seedream-5-0-260128 |
-| 50 | `api.88api.chat` | ¥0.1655 | $0.02475 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
+| 41 | `www.anyapi.vip` | ¥0.1457 | $0.02178 | 6.69152 | Volcengine-1 | doubao-seedream-5-0-260128 |
+| 42 | `anyaigc.ai` | ¥0.149 | $0.022275 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
+| 43 | `api.bltcy.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
+| 44 | `apijing.com` | ¥0.15 | $0.15 | 1 | 生图模型 | doubao-seedream-5-0-260128 |
+| 45 | `apilio.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
+| 46 | `test-ssl.bltcy.ai` | ¥0.15 | $0.15 | 1 | default | doubao-seedream-5-0-260128 |
+| 47 | `sheepaiplus.top` | ¥0.1545 | $0.0231 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
+| 48 | `xiguapi.icu` | ¥0.1545 | $0.0231 | 6.68752 | Doubao-1 | doubao-seedream-5-0-260128 |
+| 49 | `fluxapi.top` | ¥0.1545 | $0.0231 | 6.68934 | Doubao-1 | doubao-seedream-5-0-260128 |
+| 50 | `aihuber.xyz` | ¥0.1579 | $0.023595 | 6.69152 | Volcengine-1 | doubao-seedream-5-0-260128 |
 
-> 另有 88 站未列出。
+> 另有 89 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 
