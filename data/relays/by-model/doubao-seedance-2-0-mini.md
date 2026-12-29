@@ -1,6 +1,6 @@
 # doubao-seedance-2-0-mini
 
-> 217 站提供 · 正常价 59 站 · 名义中位价 **$18.75**/1M 输入 · 实付中位价 **¥21.85**/1M 输入（58 站公开充值价） · 推算，未对账
+> 218 站提供 · 正常价 60 站 · 名义中位价 **$18.575**/1M 输入 · 实付中位价 **¥21.85**/1M 输入（59 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -50,18 +50,18 @@
 | 38 | `zx1.deepwl.net` | ¥23 | $23 / $23 | 1 | SD视频-2 | doubao-seedance-2-0-mini |
 | 39 | `jiugx.com` | ¥25.3 | $25.3 / $25.3 | 1 | vip | doubao-seedance-2-0-mini-260615 |
 | 40 | `api.laozhang.ai` | ¥27.6 | $3.9422 / $3.9422 | 7 | SeeDance2 | doubao-seedance-2-0-mini-260615 |
-| 41 | `api.apiyi.com` | ¥28.98 | $4.14 / $4.14 | 7 | SD2Mini | doubao-seedance-2-0-mini-260615 |
-| 42 | `api.relaypool.cam` | ¥29.25 | $29.25 / $29.25 | 1 | seedance-mini分组 | doubao-seedance-2-0-mini-260615 |
-| 43 | `tokenworldapi.com` | ¥34.5 | $34.5 / $34.5 | 1 | seedance-官key | doubao-seedance-2-0-mini-260615 |
-| 44 | `direct-api.cangyuansuanli.cn` | ¥36.75 | $36.75 / $36.75 | 1 | VIDEO-Seedance官转 | doubao-seedance-2-0-mini-260615 |
-| 45 | `m78.newapi.botcf.com` | ¥40.86 | $5.59659 / $5.59659 | 7.3 | 🎞️SeedDance-Fast-Mini-视频-BOTCF03(国内满血渠道) | doubao-seedance-2-0-mini-260615 |
-| 46 | `api.bjhuiqu.net` | ¥44.25 | $44.25 / $44.25 | 1 | 5.1-SD-官方5.9折720&1080 (官转) | doubao-seedance-2-0-mini-260615 |
-| 47 | `video.ctmoai.com` | ¥48.75 | $48.75 / $48.75 | 1 | seedance-官转 | doubao-seedance-2-0-mini-260615 |
-| 48 | `codeyy.top` | ¥50.37 | $6.9 / $6.9 | 7.3 | xiaocao | doubao-seedance-2-0-mini-260615 |
-| 49 | `deepkey.top` | ¥52.5 | $52.5 / $52.5 | 1 | seedance-off | doubao-seedance-2-0-mini-260615 |
-| 50 | `rockapi.ai` | ¥52.5 | $52.5 / $52.5 | 1 | 0.7x | doubao-seedance-2-0-mini-260615 |
+| 41 | `openai-next.com` | ¥28.75 | $5.75 / $5.75 | 5 | default | doubao-seedance-2-0-mini-260615 |
+| 42 | `api.apiyi.com` | ¥28.98 | $4.14 / $4.14 | 7 | SD2Mini | doubao-seedance-2-0-mini-260615 |
+| 43 | `api.relaypool.cam` | ¥29.25 | $29.25 / $29.25 | 1 | seedance-mini分组 | doubao-seedance-2-0-mini-260615 |
+| 44 | `tokenworldapi.com` | ¥34.5 | $34.5 / $34.5 | 1 | seedance-官key | doubao-seedance-2-0-mini-260615 |
+| 45 | `direct-api.cangyuansuanli.cn` | ¥36.75 | $36.75 / $36.75 | 1 | VIDEO-Seedance官转 | doubao-seedance-2-0-mini-260615 |
+| 46 | `m78.newapi.botcf.com` | ¥40.86 | $5.59659 / $5.59659 | 7.3 | 🎞️SeedDance-Fast-Mini-视频-BOTCF03(国内满血渠道) | doubao-seedance-2-0-mini-260615 |
+| 47 | `api.bjhuiqu.net` | ¥44.25 | $44.25 / $44.25 | 1 | 5.1-SD-官方5.9折720&1080 (官转) | doubao-seedance-2-0-mini-260615 |
+| 48 | `video.ctmoai.com` | ¥48.75 | $48.75 / $48.75 | 1 | seedance-官转 | doubao-seedance-2-0-mini-260615 |
+| 49 | `codeyy.top` | ¥50.37 | $6.9 / $6.9 | 7.3 | xiaocao | doubao-seedance-2-0-mini-260615 |
+| 50 | `deepkey.top` | ¥52.5 | $52.5 / $52.5 | 1 | seedance-off | doubao-seedance-2-0-mini-260615 |
 
-> 另有 8 站未列出。
+> 另有 9 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

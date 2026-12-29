@@ -1,6 +1,6 @@
 # qwen-vl-plus
 
-> 46 站提供 · 正常价 34 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥1.714**/1M 输入（25 站公开充值价） · 推算，未对账
+> 47 站提供 · 正常价 35 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥1.714**/1M 输入（26 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -34,7 +34,8 @@
 | 22 | `hy88.my` | ¥3.504 | $0.48 / $2.4 | 7.3 | qwen | qwen-vl-plus-2025-08-15 |
 | 23 | `codeyy.top` | ¥5.84 | $0.8 / $2 | 7.3 | default | qwen-vl-plus |
 | 24 | `newapi.jianxiaozhi.chat` | ¥5.84 | $0.8 / $2 | 7.3 | default | qwen-vl-plus-latest |
-| 25 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-plus |
+| 25 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-vl-plus |
+| 26 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-plus |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

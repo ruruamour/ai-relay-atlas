@@ -1,6 +1,6 @@
 # gemini-2.5-flash-preview
 
-> 69 站提供 · 正常价 55 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.475**/1M 输入（52 站公开充值价） · 推算，未对账
+> 70 站提供 · 正常价 56 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.5**/1M 输入（53 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,23 +45,23 @@
 | 33 | `gpt-api.cc` | ¥0.6 | $0.6 / $2.4 | 1 | default | gemini-2.5-flash-preview-04-17 |
 | 34 | `test-ssl.bltcy.ai` | ¥0.6 | $0.6 / $5 | 1 | gemini优质 | gemini-2.5-flash-preview-05-20 |
 | 35 | `ai.comfly.org` | ¥0.72 | $0.6 / $5 | 1.2 | gemini优质 | gemini-2.5-flash-preview-05-20 |
-| 36 | `ai.t8star.org` | ¥0.81 | $0.6 / $5 | 1.35 | gemini优质 | gemini-2.5-flash-preview-05-20 |
-| 37 | `api.xhuoai.com` | ¥0.9 | $0.6 / $4.9998 | 1.5 | gemini2 | gemini-2.5-flash-preview-04-17 |
-| 38 | `cn.gptapi.asia` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gemini-2.5-flash-preview-04-17 |
-| 39 | `www.cybersol.net` | ¥1.05 | $0.525 / $4.375 | 2 | Gemini Premium | gemini-2.5-flash-preview-05-20 |
-| 40 | `yutoapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gemini-2.5-flash-preview-04-17 |
-| 41 | `gemini.ysaikeji.cn` | ¥1.095 | $0.15 / $3.5 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
-| 42 | `hk.apitoken.ai` | ¥1.095 | $0.15 / $0.6 | 7.3 | bi | gemini-2.5-flash-preview-05-20 |
-| 43 | `sogoodsmart.online` | ¥1.095 | $0.15 / $3.5 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
-| 44 | `api.annyun.cn` | ¥2 | $2 / $46.6667 | 1 | default | gemini-2.5-flash-preview-04-17 |
-| 45 | `api.apib.ai` | ¥2.1 | $0.3 / $2.4999 | 7 | - | gemini-2.5-flash-preview-04-17 |
-| 46 | `api.bianxie.ai` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
-| 47 | `api.bianxieai.com` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
-| 48 | `api.xistree.hk` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
-| 49 | `api.ysaikeji.cn` | ¥2.19 | $0.3 / $1.2 | 7.3 | default | gemini-2.5-flash-preview-05-20 |
-| 50 | `i-sh.v1api.cc` | ¥2.4 | $2.4 / $19.9992 | 1 | other | gemini-2.5-flash-preview-04-17 |
+| 36 | `openai-next.com` | ¥0.75 | $0.15 / $1.2 | 5 | default | gemini-2.5-flash-preview-05-20-thinking |
+| 37 | `ai.t8star.org` | ¥0.81 | $0.6 / $5 | 1.35 | gemini优质 | gemini-2.5-flash-preview-05-20 |
+| 38 | `api.xhuoai.com` | ¥0.9 | $0.6 / $4.9998 | 1.5 | gemini2 | gemini-2.5-flash-preview-04-17 |
+| 39 | `cn.gptapi.asia` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gemini-2.5-flash-preview-04-17 |
+| 40 | `www.cybersol.net` | ¥1.05 | $0.525 / $4.375 | 2 | Gemini Premium | gemini-2.5-flash-preview-05-20 |
+| 41 | `yutoapi.com` | ¥1.05 | $1.05 / $4.2 | 1 | enterprise (官转) | gemini-2.5-flash-preview-04-17 |
+| 42 | `gemini.ysaikeji.cn` | ¥1.095 | $0.15 / $3.5 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
+| 43 | `hk.apitoken.ai` | ¥1.095 | $0.15 / $0.6 | 7.3 | bi | gemini-2.5-flash-preview-05-20 |
+| 44 | `sogoodsmart.online` | ¥1.095 | $0.15 / $3.5 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
+| 45 | `api.annyun.cn` | ¥2 | $2 / $46.6667 | 1 | default | gemini-2.5-flash-preview-04-17 |
+| 46 | `api.apib.ai` | ¥2.1 | $0.3 / $2.4999 | 7 | - | gemini-2.5-flash-preview-04-17 |
+| 47 | `api.bianxie.ai` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
+| 48 | `api.bianxieai.com` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
+| 49 | `api.xistree.hk` | ¥2.19 | $0.3 / $2.4999 | 7.3 | default | gemini-2.5-flash-preview-04-17 |
+| 50 | `api.ysaikeji.cn` | ¥2.19 | $0.3 / $1.2 | 7.3 | default | gemini-2.5-flash-preview-05-20 |
 
-> 另有 2 站未列出。
+> 另有 3 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

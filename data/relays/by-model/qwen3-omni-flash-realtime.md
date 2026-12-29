@@ -1,6 +1,6 @@
 # qwen3-omni-flash-realtime
 
-> 23 站提供 · 正常价 10 站 · 名义中位价 **$2.24288**/1M 输入 · 实付中位价 **¥3.338**/1M 输入（10 站公开充值价） · 推算，未对账
+> 24 站提供 · 正常价 11 站 · 名义中位价 **$2.28576**/1M 输入 · 实付中位价 **¥3.476**/1M 输入（11 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -17,8 +17,9 @@
 | 5 | `rockapi.ai` | ¥3.199 | $3.199 / $12.691 | 1 | 0.7x | qwen3-omni-flash-realtime |
 | 6 | `ai.mowen.vip` | ¥3.476 | $0.52 / $1.99 | 6.68494 | default | qwen3-omni-flash-realtime-2025-09-15 |
 | 7 | `hy88.my` | ¥8.76 | $1.2 / $4.8 | 7.3 | qwen | qwen3-omni-flash-realtime |
-| 8 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-omni-flash-realtime |
-| 9 | `codeyy.top` | ¥16.06 | $2.2 / $18.9 | 7.3 | default | qwen3-omni-flash-realtime |
-| 10 | `modelsell.com` | ¥24.37 | $3.584 / $7.168 | 6.8 | Alibaba | qwen3-omni-flash-realtime |
+| 8 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen3-omni-flash-realtime |
+| 9 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-omni-flash-realtime |
+| 10 | `codeyy.top` | ¥16.06 | $2.2 / $18.9 | 7.3 | default | qwen3-omni-flash-realtime |
+| 11 | `modelsell.com` | ¥24.37 | $3.584 / $7.168 | 6.8 | Alibaba | qwen3-omni-flash-realtime |
 
 > 13 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

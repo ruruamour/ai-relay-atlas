@@ -1,6 +1,6 @@
 # deepseek-reasoner
 
-> 140 站提供 · 正常价 76 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.8**/1M 输入（69 站公开充值价） · 推算，未对账
+> 141 站提供 · 正常价 76 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.8**/1M 输入（69 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -75,4 +75,4 @@
 | 6 | `api.okinto.com` | $1.1 / $1.1 | deepseek-官转 | 2 | deepseek-reasoner |
 | 7 | `api.zhiyikeji.cn` | $4 / $16 | default | 1 | deepseek-reasoner |
 
-> 64 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 65 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

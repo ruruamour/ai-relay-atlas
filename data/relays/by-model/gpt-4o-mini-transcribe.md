@@ -1,6 +1,6 @@
 # gpt-4o-mini-transcribe
 
-> 172 站提供 · 正常价 80 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.5**/1M 输入（61 站公开充值价） · 推算，未对账
+> 173 站提供 · 正常价 81 站 · 名义中位价 **$1.5**/1M 输入 · 实付中位价 **¥2.516**/1M 输入（62 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -54,14 +54,14 @@
 | 42 | `api.hoxkai.top` | ¥5 | $5 / $20 | 1 | openai-az (AZ) | gpt-4o-mini-transcribe |
 | 43 | `i-sh.v1api.cc` | ¥6 | $6 / $24 | 1 | gpt官 | gpt-4o-mini-transcribe |
 | 44 | `i.v1api.cc` | ¥6 | $6 / $24 | 1 | gpt官 | gpt-4o-mini-transcribe |
-| 45 | `getgoapi.com` | ¥7.2 | $1 / $4 | 7.2 | default | gpt-4o-mini-transcribe |
-| 46 | `ai2.qiqiai.top` | ¥7.3 | $1 / $4 | 7.3 | azure (AZ) | gpt-4o-mini-transcribe-2025-12-15 |
-| 47 | `cn.gptapi.asia` | ¥8.82 | $8.82 / $35.28 | 1 | enterprise (官转) | gpt-4o-mini-transcribe |
-| 48 | `yutoapi.com` | ¥8.82 | $8.82 / $35.28 | 1 | enterprise (官转) | gpt-4o-mini-transcribe |
-| 49 | `api.bianxie.ai` | ¥9.125 | $1.25 / $5 | 7.3 | default | gpt-4o-mini-transcribe |
-| 50 | `api.bianxieai.com` | ¥9.125 | $1.25 / $5 | 7.3 | default | gpt-4o-mini-transcribe |
+| 45 | `openai-next.com` | ¥6.25 | $1.25 / $5 | 5 | default | gpt-4o-mini-transcribe |
+| 46 | `getgoapi.com` | ¥7.2 | $1 / $4 | 7.2 | default | gpt-4o-mini-transcribe |
+| 47 | `ai2.qiqiai.top` | ¥7.3 | $1 / $4 | 7.3 | azure (AZ) | gpt-4o-mini-transcribe-2025-12-15 |
+| 48 | `cn.gptapi.asia` | ¥8.82 | $8.82 / $35.28 | 1 | enterprise (官转) | gpt-4o-mini-transcribe |
+| 49 | `yutoapi.com` | ¥8.82 | $8.82 / $35.28 | 1 | enterprise (官转) | gpt-4o-mini-transcribe |
+| 50 | `api.bianxie.ai` | ¥9.125 | $1.25 / $5 | 7.3 | default | gpt-4o-mini-transcribe |
 
-> 另有 11 站未列出。
+> 另有 12 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

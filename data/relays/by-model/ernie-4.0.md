@@ -1,6 +1,6 @@
 # ernie-4.0
 
-> 25 站提供 · 正常价 19 站 · 名义中位价 **$33.144**/1M 输入 · 实付中位价 **¥35.32**/1M 输入（10 站公开充值价） · 推算，未对账
+> 26 站提供 · 正常价 20 站 · 名义中位价 **$33.144**/1M 输入 · 实付中位价 **¥37.5**/1M 输入（11 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -16,10 +16,11 @@
 | 4 | `keypool.space` | ¥33.14 | $33.144 / $33.144 | 1 | default | ERNIE-4.0-8K |
 | 5 | `xinsuanai.com` | ¥33.14 | $33.144 / $33.144 | 1 | default | ERNIE-4.0-8K |
 | 6 | `mb.dmxapi.cn` | ¥37.5 | $7.5 / $22.5 | 5 | default | ERNIE-4.0-8K |
-| 7 | `api.qhhengxin.top` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
-| 8 | `kubernetes-test-api.apiqik.online` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
-| 9 | `newapi.ailingnan.top` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
-| 10 | `nbapi.net` | ¥242 | $33.144 / $33.144 | 7.3 | default | ERNIE-4.0-8K |
+| 7 | `openai-next.com` | ¥85.2 | $17.04 / $51.12 | 5 | default | ERNIE-4.0-8K |
+| 8 | `api.qhhengxin.top` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
+| 9 | `kubernetes-test-api.apiqik.online` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
+| 10 | `newapi.ailingnan.top` | ¥120 | $16.4384 / $16.4384 | 7.3 | default | ERNIE-4.0-8K |
+| 11 | `nbapi.net` | ¥242 | $33.144 / $33.144 | 7.3 | default | ERNIE-4.0-8K |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

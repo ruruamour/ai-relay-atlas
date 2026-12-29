@@ -1,6 +1,6 @@
 # qwen-max-longcontext
 
-> 49 站提供 · 正常价 22 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥2.286**/1M 输入（22 站公开充值价） · 推算，未对账
+> 50 站提供 · 正常价 23 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥2.857**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -31,6 +31,7 @@
 | 19 | `api2.aigcbest.top` | ¥36.4 | $10.4 / $10.4 | 3.5 | 通用大模型 | qwen-max-longcontext |
 | 20 | `api.pezayo.com` | ¥41.71 | $5.7142 / $17.1428 | 7.3 | default | qwen-max-longcontext |
 | 21 | `api.aiskt.com` | ¥48 | $48 / $1152 | 1 | default | qwen-max-longcontext |
-| 22 | `api.eido.top` | ¥150 | $150 / $150 | 1 | default | qwen-max-longcontext |
+| 22 | `openai-next.com` | ¥50 | $10 / $10 | 5 | default | qwen-max-longcontext |
+| 23 | `api.eido.top` | ¥150 | $150 / $150 | 1 | default | qwen-max-longcontext |
 
 > 27 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

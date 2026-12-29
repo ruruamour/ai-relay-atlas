@@ -1,6 +1,6 @@
 # minimax-m4
 
-> 20 站提供 · 正常价 17 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1.721**/1M 输入（13 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 18 站 · 名义中位价 **$0.625**/1M 输入 · 实付中位价 **¥1.903**/1M 输入（14 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -21,8 +21,9 @@
 | 9 | `www.anyapi.vip` | ¥2.12 | $0.3168 / $1.2276 | 6.69152 | Self-Deployed-1 | MiniMax-M4 |
 | 10 | `aihuber.xyz` | ¥2.297 | $0.3432 / $1.3299 | 6.69152 | Self-Deployed-1 | MiniMax-M4 |
 | 11 | `apiniuma.com` | ¥3.208 | $0.48 / $1.86 | 6.68274 | Self-Deployed-1 | MiniMax-M4 |
-| 12 | `tommyapi.com` | ¥6 | $6 / $24 | 1 | default | minimax-m4 |
-| 13 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | minimax-m4 |
+| 12 | `openai-next.com` | ¥5.75 | $1.15 / $4.6 | 5 | China_model | minimax-m4 |
+| 13 | `tommyapi.com` | ¥6 | $6 / $24 | 1 | default | minimax-m4 |
+| 14 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | minimax-m4 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

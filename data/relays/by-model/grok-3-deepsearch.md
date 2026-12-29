@@ -1,6 +1,6 @@
 # grok-3-deepsearch
 
-> 44 站提供 · 正常价 28 站 · 名义中位价 **$2.2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（27 站公开充值价） · 推算，未对账
+> 45 站提供 · 正常价 29 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.6**/1M 输入（28 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -13,30 +13,31 @@
 | 1 | `newapi.link` | ¥1 | $1 / $1 | 1 | default | grok-3-deepsearch |
 | 2 | `big.sbgpt.site` | ¥1.2 | $1.2 / $1.2 | 1 | openai逆向 | grok-3-deepsearch |
 | 3 | `learn-ai.top` | ¥1.2 | $1.2 / $6 | 1 | grok-高质量逆向 | grok-3-deepsearch |
-| 4 | `go.sbgpt.site` | ¥1.4 | $1.4 / $1.4 | 1 | openai逆向 | grok-3-deepsearch |
-| 5 | `aizex.top` | ¥2 | $2 / $2 | 1 | default | grok-3-deepsearch |
-| 6 | `keypool.space` | ¥2 | $2 / $10 | 1 | default | grok-3-deepsearch |
-| 7 | `xinsuanai.com` | ¥2 | $2 / $10 | 1 | default | grok-3-deepsearch |
-| 8 | `api.34ku.com` | ¥2.6 | $2.6 / $13 | 1 | default | grok-3-deepsearch |
-| 9 | `api.eido.top` | ¥3 | $3 / $15 | 1 | default | grok-3-deepsearch |
-| 10 | `kfcv50.link` | ¥3 | $3 / $15 | 1 | default | grok-3-deepsearch |
-| 11 | `n.lconai.com` | ¥3 | $3 / $15 | 1 | B1 | grok-3-deepsearch |
-| 12 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | grok-3-deepsearch |
-| 13 | `i-sh.v1api.cc` | ¥3.6 | $3.6 / $10.8 | 1 | deepseek | grok-3-deepsearch |
-| 14 | `i.v1api.cc` | ¥3.6 | $3.6 / $10.8 | 1 | china | grok-3-deepsearch |
-| 15 | `8s.hk` | ¥4 | $4 / $20 | 1 | 全模型自动 | grok-3-deepsearch |
-| 16 | `gpt-api.soruxgpt.com` | ¥4.8 | $2.4 / $6 | 2 | default | grok-3-deepsearch |
-| 17 | `webapi.xjai.cc` | ¥6 | $2 / $2 | 3 | vip | grok-3-deepsearch |
-| 18 | `api.ifopen.ai` | ¥7 | $2 / $10 | 3.5 | default | grok-3-deepsearch |
-| 19 | `api2.aigcbest.top` | ¥7 | $2 / $10 | 3.5 | default | grok-3-deepsearch |
-| 20 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-deepsearch |
-| 21 | `api.bianxieai.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-deepsearch |
-| 22 | `api.uiuihao.com` | ¥9.57 | $3 / $15 | 3.19 | default | grok-3-deepsearch |
-| 23 | `sg.uiuiapi.com` | ¥9.57 | $3 / $15 | 3.19 | default | grok-3-deepsearch |
-| 24 | `ai.nodeloc.com` | ¥14.6 | $2 / $10 | 7.3 | default | grok-3-deepsearch |
-| 25 | `api.mountainsea.ai` | ¥40.2 | $6 / $18 | 6.7 | default | grok-3-deepsearch |
-| 26 | `api.xistree.hk` | ¥43.8 | $6 / $18 | 7.3 | default | grok-3-deepsearch |
-| 27 | `clawx.newbotai.cn` | ¥109.5 | $15 / $75 | 7.3 | default | grok-3-deepsearch |
+| 4 | `openai-next.com` | ¥1.25 | $0.25 / $1.25 | 5 | Reverse (逆向) | grok-3-deepsearch |
+| 5 | `go.sbgpt.site` | ¥1.4 | $1.4 / $1.4 | 1 | openai逆向 | grok-3-deepsearch |
+| 6 | `aizex.top` | ¥2 | $2 / $2 | 1 | default | grok-3-deepsearch |
+| 7 | `keypool.space` | ¥2 | $2 / $10 | 1 | default | grok-3-deepsearch |
+| 8 | `xinsuanai.com` | ¥2 | $2 / $10 | 1 | default | grok-3-deepsearch |
+| 9 | `api.34ku.com` | ¥2.6 | $2.6 / $13 | 1 | default | grok-3-deepsearch |
+| 10 | `api.eido.top` | ¥3 | $3 / $15 | 1 | default | grok-3-deepsearch |
+| 11 | `kfcv50.link` | ¥3 | $3 / $15 | 1 | default | grok-3-deepsearch |
+| 12 | `n.lconai.com` | ¥3 | $3 / $15 | 1 | B1 | grok-3-deepsearch |
+| 13 | `opus.v1api.cc` | ¥3.2 | $4 / $20 | 0.8 | default | grok-3-deepsearch |
+| 14 | `i-sh.v1api.cc` | ¥3.6 | $3.6 / $10.8 | 1 | deepseek | grok-3-deepsearch |
+| 15 | `i.v1api.cc` | ¥3.6 | $3.6 / $10.8 | 1 | china | grok-3-deepsearch |
+| 16 | `8s.hk` | ¥4 | $4 / $20 | 1 | 全模型自动 | grok-3-deepsearch |
+| 17 | `gpt-api.soruxgpt.com` | ¥4.8 | $2.4 / $6 | 2 | default | grok-3-deepsearch |
+| 18 | `webapi.xjai.cc` | ¥6 | $2 / $2 | 3 | vip | grok-3-deepsearch |
+| 19 | `api.ifopen.ai` | ¥7 | $2 / $10 | 3.5 | default | grok-3-deepsearch |
+| 20 | `api2.aigcbest.top` | ¥7 | $2 / $10 | 3.5 | default | grok-3-deepsearch |
+| 21 | `api.bianxie.ai` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-deepsearch |
+| 22 | `api.bianxieai.com` | ¥9.125 | $1.25 / $2.5 | 7.3 | default | grok-3-deepsearch |
+| 23 | `api.uiuihao.com` | ¥9.57 | $3 / $15 | 3.19 | default | grok-3-deepsearch |
+| 24 | `sg.uiuiapi.com` | ¥9.57 | $3 / $15 | 3.19 | default | grok-3-deepsearch |
+| 25 | `ai.nodeloc.com` | ¥14.6 | $2 / $10 | 7.3 | default | grok-3-deepsearch |
+| 26 | `api.mountainsea.ai` | ¥40.2 | $6 / $18 | 6.7 | default | grok-3-deepsearch |
+| 27 | `api.xistree.hk` | ¥43.8 | $6 / $18 | 7.3 | default | grok-3-deepsearch |
+| 28 | `clawx.newbotai.cn` | ¥109.5 | $15 / $75 | 7.3 | default | grok-3-deepsearch |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

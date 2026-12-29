@@ -1,6 +1,6 @@
 # qwen3-coder-480b-a35b-instruct
 
-> 119 站提供 · 正常价 79 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥12.39**/1M 输入（24 站公开充值价） · 推算，未对账
+> 120 站提供 · 正常价 80 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥12**/1M 输入（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -19,21 +19,22 @@
 | 7 | `new.foxi-api.cn` | ¥6 | $6 / $24 | 1 | default | qwen3-coder-480b-a35b-instruct |
 | 8 | `layso.ai` | ¥6.338 | $6.3375 / $31.6875 | 1 | Alibaba-1 | qwen3-coder-480b-a35b-instruct |
 | 9 | `tokensmind.ai` | ¥9.417 | $1.29 / $5.15 | 7.3 | default | qwen3-coder-480b-a35b-instruct |
-| 10 | `ai.mowen.vip` | ¥10.03 | $1.5 / $7.5 | 6.68494 | default | Qwen3-Coder-480B-A35B-Instruct |
-| 11 | `open-test.xiaojingai.com` | ¥10.95 | $1.5 / $6 | 7.3 | codex2 | qwen3-coder-480b-a35b-instruct |
-| 12 | `gpt777.top` | ¥12 | $12 / $48 | 1 | opensource | qwen3-coder-480b-a35b-instruct |
-| 13 | `ai.nodeloc.com` | ¥12.78 | $1.75 / $7 | 7.3 | default | qwen3-coder-480b-a35b-instruct |
-| 14 | `api.ifopen.ai` | ¥14 | $4 / $16 | 3.5 | default | Qwen/Qwen3-Coder-480B-A35B-Instruct |
-| 15 | `api2.aigcbest.top` | ¥14 | $4 / $16 | 3.5 | default | Qwen/Qwen3-Coder-480B-A35B-Instruct |
-| 16 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-coder-480b-a35b-instruct |
-| 17 | `hy88.my` | ¥15.33 | $2.1 / $4.2 | 7.3 | qwen | qwen3-coder-480b-a35b-instruct |
-| 18 | `api.hopeai.cc` | ¥20 | $20 / $20 | 1 | default | qwen3-coder-480b-a35b-instruct |
-| 19 | `rockapi.ai` | ¥21 | $21 / $210 | 1 | 0.7x | qwen3-coder-480b-a35b-instruct |
-| 20 | `api.aiskt.com` | ¥30 | $30 / $300 | 1 | default | qwen3-coder-480b-a35b-instruct |
-| 21 | `ai.38yun.cn` | ¥31.5 | $31.5 / $315 | 1 | 官方全系稳定渠道 (官转) | qwen3-coder-480b-a35b-instruct |
-| 22 | `codeyy.top` | ¥43.8 | $6 / $24 | 7.3 | default | qwen3-coder-480b-a35b-instruct |
-| 23 | `cn.gptapi.asia` | ¥210 | $210 / $2100 | 1 | enterprise (官转) | qwen3-coder-480b-a35b-instruct |
-| 24 | `yutoapi.com` | ¥210 | $210 / $2100 | 1 | enterprise (官转) | qwen3-coder-480b-a35b-instruct |
+| 10 | `openai-next.com` | ¥10 | $2 / $8 | 5 | default | qwen3-coder-480b-a35b-instruct |
+| 11 | `ai.mowen.vip` | ¥10.03 | $1.5 / $7.5 | 6.68494 | default | Qwen3-Coder-480B-A35B-Instruct |
+| 12 | `open-test.xiaojingai.com` | ¥10.95 | $1.5 / $6 | 7.3 | codex2 | qwen3-coder-480b-a35b-instruct |
+| 13 | `gpt777.top` | ¥12 | $12 / $48 | 1 | opensource | qwen3-coder-480b-a35b-instruct |
+| 14 | `ai.nodeloc.com` | ¥12.78 | $1.75 / $7 | 7.3 | default | qwen3-coder-480b-a35b-instruct |
+| 15 | `api.ifopen.ai` | ¥14 | $4 / $16 | 3.5 | default | Qwen/Qwen3-Coder-480B-A35B-Instruct |
+| 16 | `api2.aigcbest.top` | ¥14 | $4 / $16 | 3.5 | default | Qwen/Qwen3-Coder-480B-A35B-Instruct |
+| 17 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-coder-480b-a35b-instruct |
+| 18 | `hy88.my` | ¥15.33 | $2.1 / $4.2 | 7.3 | qwen | qwen3-coder-480b-a35b-instruct |
+| 19 | `api.hopeai.cc` | ¥20 | $20 / $20 | 1 | default | qwen3-coder-480b-a35b-instruct |
+| 20 | `rockapi.ai` | ¥21 | $21 / $210 | 1 | 0.7x | qwen3-coder-480b-a35b-instruct |
+| 21 | `api.aiskt.com` | ¥30 | $30 / $300 | 1 | default | qwen3-coder-480b-a35b-instruct |
+| 22 | `ai.38yun.cn` | ¥31.5 | $31.5 / $315 | 1 | 官方全系稳定渠道 (官转) | qwen3-coder-480b-a35b-instruct |
+| 23 | `codeyy.top` | ¥43.8 | $6 / $24 | 7.3 | default | qwen3-coder-480b-a35b-instruct |
+| 24 | `cn.gptapi.asia` | ¥210 | $210 / $2100 | 1 | enterprise (官转) | qwen3-coder-480b-a35b-instruct |
+| 25 | `yutoapi.com` | ¥210 | $210 / $2100 | 1 | enterprise (官转) | qwen3-coder-480b-a35b-instruct |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

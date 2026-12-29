@@ -1,6 +1,6 @@
 # qwen3-omni-flash
 
-> 37 站提供 · 正常价 17 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥4.2**/1M 输入（17 站公开充值价） · 推算，未对账
+> 38 站提供 · 正常价 18 站 · 名义中位价 **$1.9**/1M 输入 · 实付中位价 **¥4.6**/1M 输入（18 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,12 +20,13 @@
 | 8 | `wzw.pp.ua` | ¥3.81 | $3.81 / $15.11 | 1 | default | qwen3-omni-flash |
 | 9 | `api.apiyi.com` | ¥4.2 | $0.6 / $6 | 7 | default | qwen3-omni-flash |
 | 10 | `elysiver.h-e.top` | ¥5 | $1 / $1 | 5 | unattended-jungling | fm/qwen3-omni-flash(fingerprint≈k09) |
-| 11 | `gpt777.top` | ¥12.64 | $12.64 / $10.2384 | 1 | opensource | qwen3-omni-flash |
-| 12 | `codeyy.top` | ¥13.14 | $1.8 / $15.8 | 7.3 | default | qwen3-omni-flash |
-| 13 | `api.laozhang.ai` | ¥14 | $2 / $20 | 7 | default | qwen3-omni-flash |
-| 14 | `api.ifopen.ai` | ¥14.38 | $4.108 / $3.32748 | 3.5 | 通用大模型 | qwen3-omni-flash |
-| 15 | `api2.aigcbest.top` | ¥14.38 | $4.108 / $3.32748 | 3.5 | 通用大模型 | qwen3-omni-flash |
-| 16 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-omni-flash |
-| 17 | `hk.moleapi.com` | ¥24.37 | $3.584 / $7.168 | 6.8 | default | qwen3-omni-flash |
+| 11 | `openai-next.com` | ¥9 | $1.8 / $6.8994 | 5 | default | qwen3-omni-flash |
+| 12 | `gpt777.top` | ¥12.64 | $12.64 / $10.2384 | 1 | opensource | qwen3-omni-flash |
+| 13 | `codeyy.top` | ¥13.14 | $1.8 / $15.8 | 7.3 | default | qwen3-omni-flash |
+| 14 | `api.laozhang.ai` | ¥14 | $2 / $20 | 7 | default | qwen3-omni-flash |
+| 15 | `api.ifopen.ai` | ¥14.38 | $4.108 / $3.32748 | 3.5 | 通用大模型 | qwen3-omni-flash |
+| 16 | `api2.aigcbest.top` | ¥14.38 | $4.108 / $3.32748 | 3.5 | 通用大模型 | qwen3-omni-flash |
+| 17 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-omni-flash |
+| 18 | `hk.moleapi.com` | ¥24.37 | $3.584 / $7.168 | 6.8 | default | qwen3-omni-flash |
 
 > 20 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

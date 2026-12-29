@@ -1,6 +1,6 @@
 # qwen3-max-preview
 
-> 111 站提供 · 正常价 84 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥8.68**/1M 输入（30 站公开充值价） · 推算，未对账
+> 112 站提供 · 正常价 85 站 · 名义中位价 **$6**/1M 输入 · 实付中位价 **¥9.36**/1M 输入（31 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -36,10 +36,11 @@
 | 24 | `ai.38yun.cn` | ¥15.75 | $15.75 / $63 | 1 | 官方全系稳定渠道 (官转) | qwen3-max-preview |
 | 25 | `api.34ku.com` | ¥19.5 | $19.5 / $78 | 1 | default | qwen3-max-preview |
 | 26 | `ai.tiantoken.com` | ¥28.47 | $3.9 / $15.6 | 7.3 | 鹏宇国内模型1 | qwen3-max-preview |
-| 27 | `codeyy.top` | ¥43.8 | $6 / $24 | 7.3 | default | qwen3-max-preview |
-| 28 | `hy88.my` | ¥43.8 | $6 / $24 | 7.3 | qwen | qwen3-max-preview |
-| 29 | `cn.gptapi.asia` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
-| 30 | `yutoapi.com` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
+| 27 | `openai-next.com` | ¥40 | $8 / $32 | 5 | default | qwen3-max-preview |
+| 28 | `codeyy.top` | ¥43.8 | $6 / $24 | 7.3 | default | qwen3-max-preview |
+| 29 | `hy88.my` | ¥43.8 | $6 / $24 | 7.3 | qwen | qwen3-max-preview |
+| 30 | `cn.gptapi.asia` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
+| 31 | `yutoapi.com` | ¥105 | $105 / $420 | 1 | enterprise (官转) | qwen3-max-preview |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

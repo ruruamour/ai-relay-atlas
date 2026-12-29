@@ -1,6 +1,6 @@
 # gemini-2.0-flash-lite-preview
 
-> 33 站提供 · 正常价 24 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.15**/1M 输入（20 站公开充值价） · 推算，未对账
+> 34 站提供 · 正常价 24 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.15**/1M 输入（20 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -40,4 +40,4 @@
 | 3 | `g.openai365.top` | $1.26 / $5.04 | default | 1 | gemini-2.0-flash-lite-preview |
 | 4 | `chat-api4.087654.xyz` | $2.8 / $11.2 | default | 2 | gemini-2.0-flash-lite-preview |
 
-> 9 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 10 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

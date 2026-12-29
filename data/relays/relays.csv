@@ -3062,6 +3062,7 @@ liangrekui.cloud,,草莓啵啵奶,New-API/One-API,v0.0.0,7.3,scan,,0,,1,,200,411
 liangxinapi.top,www.liangxinapi.top,良心 API,New-API,v1.0.0-rc.51-liangxin.8,1,veridrop,80,283,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/other,1,,200,1227,2026-11-19,,,,
 lianjieai.top,,连接AI,Sub2API,0.2.21,,veridrop,,36,openai/claude/gemini/deepseek/glm/kimi,0,,200,1558,2026-11-19,,,,
 lietio.com,,Lietio API,New-API/One-API,v1.0.0-rc.51-c9c6da278-ccswitch.retry.ti,1,veridrop,,0,,4,,200,1166,2026-11-19,,,,
+lifeup.top,api.lifeup.top,Life Up —— 拥抱未来·无限进步,New-API,dev-d71d30d3fdc8,,directory,,0,,0,,200,104,2026-12-29,,PR #51 每日候选；官网、/v1/models（401）与公开 /api/status（server_address=https://lifeup.top，api_info 指向 https://api.lifeup.top/v1）确认主域为 lifeup.top、调用主机为 api.lifeup.top；公开 /api/pricing 56 项 token 模型全部采用 tiered_expr 且 model_ratio 占位 37.5，且充值汇率待确认，本次未采集报价,0,Y
 lightingtheword.com,,Lighting,New-API,,7.3,veridrop,64,67,openai/claude/gemini/deepseek/qwen/glm/kimi/doubao/minimax,0,,200,842,2026-11-19,,,,
 liliapi.siphot.com,,LiliAI,New-API,v0.0.0,1,veridrop,,78,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan/other,0,,200,817,2026-11-19,,,,
 limiao.net,,哩喵中转栈,Sub2API,0.2.15,,veridrop,,0,,1,,200,956,2026-11-19,,,,
@@ -3291,6 +3292,7 @@ monolith.ws,,Monolith,New-API/One-API,v1.0.0-rc.46,7.3,veridrop,,0,,1,,200,2812,
 monotoo.shop,www.monotoo.com,MONOTOO,New-API,v0.0.0,7.3,veridrop,89,23,openai/claude/gemini/deepseek/glm/kimi,4,,200,3244,2026-11-19,,,,
 month.gptch.cloud,,ArtWorkers,New-API/One-API,,1,scan,,0,,1,,200,4205,2026-11-19,,,,
 moon.nervers.com,,moon,New-API/One-API,main-7bb0804ad,1,scan,,0,,1,,200,1591,2026-11-19,,,,
+moyunai.net,,魔云 MOYUN AI,New-API,v1.0.0-rc.53,7.2,directory,,0,,0,,200,411,2026-12-29,,Issue #53 站方提交；官网、/gpt-pojia.html、/v1/models（401）与公开 /api/status（server_address=https://moyunai.net，quota_display_type=CNY，price=7.2）确认主域与调用主机均为 moyunai.net；公开 /api/pricing 68 项全部采用 tiered_expr 且 63 项占位 37.5，本次未采集报价,0,Y
 moyusub.xyz,,摸鱼API,Sub2API,2.22.0,,veridrop,,0,,1,,200,3938,2026-11-19,,,,
 moyuu.cc,long.moyuu.cc,Moyuu,New-API,20261114-retention-60d-r1,1,veridrop,96,70,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax,5,,200,2671,2026-11-19,,,,
 mp4api.com,,MP4API,Sub2API,0.2.23,,veridrop,,0,,1,,200,4387,2026-11-19,,,,
@@ -3611,6 +3613,7 @@ open.mixsoai.com,,MixSo Ai Open Platform,New-API/One-API,,6.8,veridrop,,0,,0,,20
 open.selart.cc,,赛艺API,New-API,,1,veridrop,,833,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/minimax/other,0,,200,4405,2026-11-19,,,,
 open.xiaojingai.com,open-direct.xiaojingai.com,Whale API,New-API,v1.0.0-rc.47,1,veridrop,,185,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/media/other,2,,200,921,2026-11-19,,,,
 opena.live,,OpenAgent,Sub2API,0.2.19-user496,,veridrop,,0,,2,,200,3910,2026-11-19,,,,
+openai-next.com,api.openai-next.com,Vectrust,New-API,v36.3.3,5,veridrop,,457,openai/claude/gemini/grok/deepseek/qwen/glm/kimi/doubao/minimax/llama/media/other,3,,200,159,2026-12-29,,PR #51 每日候选；官网明确控制台/API 主站为 openai-next.com，默认按量通道为 api.openai-next.com（us.api.openai-next.com 为美国节点，draw.openai-next.com 为独立按次站点不合并）；已采入公开 /api/pricing 457 项模型报价与汇率 5,0,Y
 openai.aipaiai.cn,,MYGPT,New-API,v0.0.0,7.3,scan,,6,openai,0,,200,6460,2026-11-19,,,,
 openai.chatnewai.com,,Qiny API,New-API,v1.0.0-rc.4,7.3,veridrop,83,93,openai/claude/gemini/deepseek/glm/kimi,0,,200,2246,2026-11-19,,,,
 openai.newbotai.cn,,,New-API,v0.13.1-patch.1,7.3,veridrop,,81,claude/gemini/grok/deepseek/glm,0,,200,1486,2026-11-19,,,,

@@ -4,7 +4,7 @@
 
 > ⚠️ 这是公开信息目录，不是推荐榜或购买入口。站点状态、模型目录和价格会变化；价格为推算值，未对账。
 
-当前主表有 **5253** 个去重中转站（首页 HTTP 200：4664），4348 个别名/镜像，277128 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
+当前主表有 **5256** 个去重中转站（首页 HTTP 200：4667），4351 个别名/镜像，277585 条站 × 模型报价。完整字段见 [relays.csv](../data/relays/relays.csv)、[aliases.csv](../data/relays/aliases.csv) 和 [relay-models.csv](../data/relays/relay-models.csv)。
 
 <a id="top-100-sites"></a>
 ## 综合名单 · 前 100 站
@@ -70,49 +70,49 @@
 | 55 | `yuli.host` | 玉玉API_接口 | New-API | 469 | OCGXMD | - | - | 200 | 1432ms |
 | 56 | `poloai.top` | PoloAPI | New-API | 465 | OCGXD | 1 | 98 | 200 | 1858ms |
 | 57 | `poloapi.top` | PoloAPI | New-API | 461 | OCGXD | 1 | 88 | 200 | 5254ms |
-| 58 | `xiaoqie.xyz` | 跑路API.com | New-API | 456 | OCGXMD | 1 | - | 200 | 1719ms |
-| 59 | `api.tacklekey.com` | TackleKey | New-API | 455 | OCGXMD | 7.3 | - | 200 | 2356ms |
-| 60 | `gptnb.ai` | GPTNB API | New-API | 446 | OCGXMD | 1 | - | 200 | 5542ms |
-| 61 | `goapi.gptnb.ai` | GPTNB GOAPI | New-API | 438 | OCGXMD | 1 | - | 200 | 2353ms |
-| 62 | `newapi.prorisehub.com` | Pro API | New-API | 436 | OCGXMD | 1 | 86 | 200 | 4016ms |
-| 63 | `www.dayueai.fun` | 如愿AI | New-API | 436 | OCGXMD | 1 | - | 200 | 1811ms |
-| 64 | `api.xty.app` | AiCore API | New-API | 432 | OCGXMD | 0.8 | - | 200 | 1293ms |
-| 65 | `ai.soruxgpt.com` | SoruxGPT | New-API | 431 | OCGXD | 1 | - | 200 | 815ms |
-| 66 | `max.openai365.top` | 美团团 API | New-API | 422 | OCGXMD | 7.3 | 77 | 200 | 1450ms |
-| 67 | `naapi.cc` | 鈉 API \| ナトリウム API | New-API | 422 | OCGXMD | 1 | - | 200 | 25310ms |
-| 68 | `api.aiskt.com` | AiSKT API | New-API | 421 | OCGXD | 1 | - | 200 | 1119ms |
-| 69 | `api.bianxie.ai` | 便携AI聚合API | New-API | 421 | OCGXMD | 7.3 | - | 200 | 3946ms |
-| 70 | `api.bianxieai.com` | 便携AI聚合API | New-API | 421 | OCGXMD | 7.3 | - | 200 | 8526ms |
-| 71 | `oneapi.gptnb.ai` | GPTNB ONEAPI | New-API | 417 | OCGXMD | 1 | - | 200 | 3937ms |
-| 72 | `or.mux.la` | - | New-API | 414 | OCGXMD | 7.3 | - | 200 | 4389ms |
-| 73 | `new.yihubang.top` | 小护 | New-API | 408 | OCXMD | 1 | - | 200 | 6222ms |
-| 74 | `zen-ai.top` | ZEN-AI | New-API | 404 | OCGXMD | 1 | - | 200 | 4690ms |
-| 75 | `vip.zen-ai.top` | VIP | New-API | 397 | OCGXMD | - | - | 200 | 2100ms |
-| 76 | `webapi.xjai.cc` | - | New-API | 390 | OCGXD | 3 | - | 200 | 1609ms |
-| 77 | `api.luoqianyi.qzz.io` | 迁忆 | New-API | 389 | OCGXMD | 0.5 | - | 200 | 4357ms |
-| 78 | `ai.chuyel.top` | 初叶🍂Furry API | New-API | 388 | OCGXMD | 7.3 | - | 200 | 1383ms |
-| 79 | `api.ocoolai.com` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 3400ms |
-| 80 | `azapi.com.cn` | AIGC Token | New-API | 380 | OCGXD | 1 | - | 200 | 730ms |
-| 81 | `ocool.cn` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 3400ms |
-| 82 | `one.ooo.cool` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 4970ms |
-| 83 | `anyaigc.com` | AnyAIGC - API中转站 | New-API | 378 | OCGXMD | - | 100 | 200 | 2721ms |
-| 84 | `api.winfull.cloud-ip.cc` | 伝富AI | New-API | 378 | OCGXMD | - | 100 | 200 | 2971ms |
-| 85 | `api.qingyuntop.top` | 青云聚合API | New-API | 378 | OCGXMD | - | 96 | 200 | 1867ms |
-| 86 | `api.zhongzhuan.chat` | COGNIS AI PTE. LTD | New-API | 378 | OCGXMD | - | 95 | 200 | 4160ms |
-| 87 | `vipapi.online` | 流星API | New-API | 378 | OCGXMD | - | 95 | 200 | 1414ms |
-| 88 | `yunwu.ai` | 云雾 API | New-API | 378 | OCGXMD | - | 90 | 200 | 3203ms |
-| 89 | `aiapihub.cloud` | 智联API | New-API | 378 | OCGXMD | - | - | 200 | 6430ms |
-| 90 | `aiyiwei.vip` | 聚合api | New-API | 378 | OCGXMD | - | - | 200 | 4108ms |
-| 91 | `api-hub.vip` | 云柏 API | New-API | 378 | OCGXMD | - | - | 200 | 2971ms |
-| 92 | `api.aibh.site` | 空氧API-可以继续使用 | New-API | 378 | OCGXMD | - | - | 200 | 4493ms |
-| 93 | `api.aicso.top` | 灵汐API | New-API | 378 | OCGXMD | - | - | 200 | 1410ms |
-| 94 | `api.apiplus.org` | 云雾 API | New-API | 378 | OCGXMD | - | - | 200 | 1428ms |
-| 95 | `api.bitidea.cn` | 小小思路API | New-API | 378 | OCGXMD | - | - | 200 | 3729ms |
-| 96 | `api.clai.click` | CLAI API | New-API | 378 | OCGXMD | - | - | 200 | 3617ms |
-| 97 | `api.cloudmist.cloud` | 云岚API | New-API | 378 | OCGXMD | - | - | 200 | 3451ms |
-| 98 | `api.mumuverse.space` | MuMuのAPI | New-API | 378 | OCGXMD | - | - | 200 | 5386ms |
-| 99 | `api.wlai.vip` | 云雾 API | New-API | 378 | OCGXMD | - | - | 200 | 6458ms |
-| 100 | `api.xueai.me` | XUEAI | New-API | 378 | OCGXMD | - | - | 200 | 4346ms |
+| 58 | `openai-next.com` | Vectrust | New-API | 457 | OCGXD | 5 | - | 200 | 159ms |
+| 59 | `xiaoqie.xyz` | 跑路API.com | New-API | 456 | OCGXMD | 1 | - | 200 | 1719ms |
+| 60 | `api.tacklekey.com` | TackleKey | New-API | 455 | OCGXMD | 7.3 | - | 200 | 2356ms |
+| 61 | `gptnb.ai` | GPTNB API | New-API | 446 | OCGXMD | 1 | - | 200 | 5542ms |
+| 62 | `goapi.gptnb.ai` | GPTNB GOAPI | New-API | 438 | OCGXMD | 1 | - | 200 | 2353ms |
+| 63 | `newapi.prorisehub.com` | Pro API | New-API | 436 | OCGXMD | 1 | 86 | 200 | 4016ms |
+| 64 | `www.dayueai.fun` | 如愿AI | New-API | 436 | OCGXMD | 1 | - | 200 | 1811ms |
+| 65 | `api.xty.app` | AiCore API | New-API | 432 | OCGXMD | 0.8 | - | 200 | 1293ms |
+| 66 | `ai.soruxgpt.com` | SoruxGPT | New-API | 431 | OCGXD | 1 | - | 200 | 815ms |
+| 67 | `max.openai365.top` | 美团团 API | New-API | 422 | OCGXMD | 7.3 | 77 | 200 | 1450ms |
+| 68 | `naapi.cc` | 鈉 API \| ナトリウム API | New-API | 422 | OCGXMD | 1 | - | 200 | 25310ms |
+| 69 | `api.aiskt.com` | AiSKT API | New-API | 421 | OCGXD | 1 | - | 200 | 1119ms |
+| 70 | `api.bianxie.ai` | 便携AI聚合API | New-API | 421 | OCGXMD | 7.3 | - | 200 | 3946ms |
+| 71 | `api.bianxieai.com` | 便携AI聚合API | New-API | 421 | OCGXMD | 7.3 | - | 200 | 8526ms |
+| 72 | `oneapi.gptnb.ai` | GPTNB ONEAPI | New-API | 417 | OCGXMD | 1 | - | 200 | 3937ms |
+| 73 | `or.mux.la` | - | New-API | 414 | OCGXMD | 7.3 | - | 200 | 4389ms |
+| 74 | `new.yihubang.top` | 小护 | New-API | 408 | OCXMD | 1 | - | 200 | 6222ms |
+| 75 | `zen-ai.top` | ZEN-AI | New-API | 404 | OCGXMD | 1 | - | 200 | 4690ms |
+| 76 | `vip.zen-ai.top` | VIP | New-API | 397 | OCGXMD | - | - | 200 | 2100ms |
+| 77 | `webapi.xjai.cc` | - | New-API | 390 | OCGXD | 3 | - | 200 | 1609ms |
+| 78 | `api.luoqianyi.qzz.io` | 迁忆 | New-API | 389 | OCGXMD | 0.5 | - | 200 | 4357ms |
+| 79 | `ai.chuyel.top` | 初叶🍂Furry API | New-API | 388 | OCGXMD | 7.3 | - | 200 | 1383ms |
+| 80 | `api.ocoolai.com` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 3400ms |
+| 81 | `azapi.com.cn` | AIGC Token | New-API | 380 | OCGXD | 1 | - | 200 | 730ms |
+| 82 | `ocool.cn` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 3400ms |
+| 83 | `one.ooo.cool` | ocoolAI | New-API | 380 | OCGXD | 1 | - | 200 | 4970ms |
+| 84 | `anyaigc.com` | AnyAIGC - API中转站 | New-API | 378 | OCGXMD | - | 100 | 200 | 2721ms |
+| 85 | `api.winfull.cloud-ip.cc` | 伝富AI | New-API | 378 | OCGXMD | - | 100 | 200 | 2971ms |
+| 86 | `api.qingyuntop.top` | 青云聚合API | New-API | 378 | OCGXMD | - | 96 | 200 | 1867ms |
+| 87 | `api.zhongzhuan.chat` | COGNIS AI PTE. LTD | New-API | 378 | OCGXMD | - | 95 | 200 | 4160ms |
+| 88 | `vipapi.online` | 流星API | New-API | 378 | OCGXMD | - | 95 | 200 | 1414ms |
+| 89 | `yunwu.ai` | 云雾 API | New-API | 378 | OCGXMD | - | 90 | 200 | 3203ms |
+| 90 | `aiapihub.cloud` | 智联API | New-API | 378 | OCGXMD | - | - | 200 | 6430ms |
+| 91 | `aiyiwei.vip` | 聚合api | New-API | 378 | OCGXMD | - | - | 200 | 4108ms |
+| 92 | `api-hub.vip` | 云柏 API | New-API | 378 | OCGXMD | - | - | 200 | 2971ms |
+| 93 | `api.aibh.site` | 空氧API-可以继续使用 | New-API | 378 | OCGXMD | - | - | 200 | 4493ms |
+| 94 | `api.aicso.top` | 灵汐API | New-API | 378 | OCGXMD | - | - | 200 | 1410ms |
+| 95 | `api.apiplus.org` | 云雾 API | New-API | 378 | OCGXMD | - | - | 200 | 1428ms |
+| 96 | `api.bitidea.cn` | 小小思路API | New-API | 378 | OCGXMD | - | - | 200 | 3729ms |
+| 97 | `api.clai.click` | CLAI API | New-API | 378 | OCGXMD | - | - | 200 | 3617ms |
+| 98 | `api.cloudmist.cloud` | 云岚API | New-API | 378 | OCGXMD | - | - | 200 | 3451ms |
+| 99 | `api.mumuverse.space` | MuMuのAPI | New-API | 378 | OCGXMD | - | - | 200 | 5386ms |
+| 100 | `api.wlai.vip` | 云雾 API | New-API | 378 | OCGXMD | - | - | 200 | 6458ms |
 
 覆盖缩写为 O=OpenAI、C=Claude、G=Gemini、X=Grok、M=MiMo、D=DeepSeek。充值 ¥/$ 是站点公开的“多少元买 1 美元额度”；实付价约为名义价 × 充值价。
 带标注站点共 8 个，说明见 [annotations.csv](../data/relays/annotations.csv) 与 [数据说明](../data/README.md#标注annotationscsv)。完整主表仍以 [relays.csv](../data/relays/relays.csv) 为准。
@@ -124,21 +124,21 @@
 
 | 家族 | 基础模型数 | 覆盖站点 | 覆盖最广的模型 |
 |---|---|---|---|
-| OpenAI | 1720 | 2666 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
-| Claude | 1097 | 2408 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
-| Gemini | 1635 | 1976 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
-| Grok | 329 | 1747 | [grok-4.5](../data/relays/by-model/grok-4.5.md) · [grok-4.6](../data/relays/by-model/grok-4.6.md) · [grok-4.7](../data/relays/by-model/grok-4.7.md) |
+| OpenAI | 1721 | 2667 | [gpt-5.6-sol](../data/relays/by-model/gpt-5.6-sol.md) · [gpt-5.6-terra](../data/relays/by-model/gpt-5.6-terra.md) · [gpt-6-astra](../data/relays/by-model/gpt-6-astra.md) |
+| Claude | 1097 | 2409 | [claude-opus-4-8](../data/relays/by-model/claude-opus-4-8.md) · [claude-opus-4-6](../data/relays/by-model/claude-opus-4-6.md) · [claude-opus-5](../data/relays/by-model/claude-opus-5.md) |
+| Gemini | 1635 | 1977 | [gemini-3.8-flash](../data/relays/by-model/gemini-3.8-flash.md) · [gemini-4-argon](../data/relays/by-model/gemini-4-argon.md) · [gemini-3.1-pro-preview](../data/relays/by-model/gemini-3.1-pro-preview.md) |
+| Grok | 329 | 1748 | [grok-4.5](../data/relays/by-model/grok-4.5.md) · [grok-4.6](../data/relays/by-model/grok-4.6.md) · [grok-4.7](../data/relays/by-model/grok-4.7.md) |
 | MiMo | 40 | 698 | [mimo-v2.5-pro](../data/relays/by-model/mimo-v2.5-pro.md) · [mimo-v2.6-pro](../data/relays/by-model/mimo-v2.6-pro.md) · [mimo-v2.5](../data/relays/by-model/mimo-v2.5.md) |
-| DeepSeek | 348 | 1974 | [deepseek-v4-pro](../data/relays/by-model/deepseek-v4-pro.md) · [deepseek-v4.1-flash](../data/relays/by-model/deepseek-v4.1-flash.md) · [deepseek-v4-flash](../data/relays/by-model/deepseek-v4-flash.md) |
-| Qwen | 688 | 1175 | [qwen3.8-max](../data/relays/by-model/qwen3.8-max.md) · [qwen3.7-max](../data/relays/by-model/qwen3.7-max.md) · [qwen3.8-flash](../data/relays/by-model/qwen3.8-flash.md) |
-| GLM | 240 | 1683 | [glm-5.3](../data/relays/by-model/glm-5.3.md) · [glm-5.3-flash](../data/relays/by-model/glm-5.3-flash.md) · [glm-5.2](../data/relays/by-model/glm-5.2.md) |
-| Kimi | 124 | 1598 | [kimi-k3](../data/relays/by-model/kimi-k3.md) · [kimi-k3.1-pro](../data/relays/by-model/kimi-k3.1-pro.md) · [kimi-k2.7-code](../data/relays/by-model/kimi-k2.7-code.md) |
-| 豆包 | 1037 | 787 | [doubao-seedance-2-0](../data/relays/by-model/doubao-seedance-2-0.md) · [doubao-seed-2-1-pro](../data/relays/by-model/doubao-seed-2-1-pro.md) · [doubao-seed-2-0-pro](../data/relays/by-model/doubao-seed-2-0-pro.md) |
-| MiniMax | 364 | 1176 | [minimax-m3](../data/relays/by-model/minimax-m3.md) · [minimax-m2.7](../data/relays/by-model/minimax-m2.7.md) · [minimax-m3.1-flash](../data/relays/by-model/minimax-m3.1-flash.md) |
+| DeepSeek | 348 | 1975 | [deepseek-v4-pro](../data/relays/by-model/deepseek-v4-pro.md) · [deepseek-v4.1-flash](../data/relays/by-model/deepseek-v4.1-flash.md) · [deepseek-v4-flash](../data/relays/by-model/deepseek-v4-flash.md) |
+| Qwen | 689 | 1176 | [qwen3.8-max](../data/relays/by-model/qwen3.8-max.md) · [qwen3.7-max](../data/relays/by-model/qwen3.7-max.md) · [qwen3.8-flash](../data/relays/by-model/qwen3.8-flash.md) |
+| GLM | 241 | 1684 | [glm-5.3](../data/relays/by-model/glm-5.3.md) · [glm-5.3-flash](../data/relays/by-model/glm-5.3-flash.md) · [glm-5.2](../data/relays/by-model/glm-5.2.md) |
+| Kimi | 124 | 1599 | [kimi-k3](../data/relays/by-model/kimi-k3.md) · [kimi-k3.1-pro](../data/relays/by-model/kimi-k3.1-pro.md) · [kimi-k2.7-code](../data/relays/by-model/kimi-k2.7-code.md) |
+| 豆包 | 1037 | 788 | [doubao-seedance-2-0](../data/relays/by-model/doubao-seedance-2-0.md) · [doubao-seed-2-1-pro](../data/relays/by-model/doubao-seed-2-1-pro.md) · [doubao-seed-2-0-pro](../data/relays/by-model/doubao-seed-2-0-pro.md) |
+| MiniMax | 364 | 1177 | [minimax-m3](../data/relays/by-model/minimax-m3.md) · [minimax-m2.7](../data/relays/by-model/minimax-m2.7.md) · [minimax-m3.1-flash](../data/relays/by-model/minimax-m3.1-flash.md) |
 | 混元 | 69 | 514 | [hy4-preview](../data/relays/by-model/hy4-preview.md) · [hy3](../data/relays/by-model/hy3.md) · [hy4](../data/relays/by-model/hy4.md) |
-| Llama | 123 | 254 | [llama-3.2-90b-vision-instruct](../data/relays/by-model/llama-3.2-90b-vision-instruct.md) · [llama-3.2-11b-vision-instruct](../data/relays/by-model/llama-3.2-11b-vision-instruct.md) · [llama-3.2-3b-instruct](../data/relays/by-model/llama-3.2-3b-instruct.md) |
-| 图像/视频/音频 | 1147 | 501 | [z-image-turbo](../data/relays/by-model/z-image-turbo.md) · [happyhorse-1.1-t2v](../data/relays/by-model/happyhorse-1.1-t2v.md) · [happyhorse-1.1-r2v](../data/relays/by-model/happyhorse-1.1-r2v.md) |
-| 其他 | 5324 | 1229 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
+| Llama | 123 | 255 | [llama-3.2-90b-vision-instruct](../data/relays/by-model/llama-3.2-90b-vision-instruct.md) · [llama-3.2-11b-vision-instruct](../data/relays/by-model/llama-3.2-11b-vision-instruct.md) · [llama-3.2-3b-instruct](../data/relays/by-model/llama-3.2-3b-instruct.md) |
+| 图像/视频/音频 | 1150 | 502 | [z-image-turbo](../data/relays/by-model/z-image-turbo.md) · [happyhorse-1.1-t2v](../data/relays/by-model/happyhorse-1.1-t2v.md) · [happyhorse-1.1-r2v](../data/relays/by-model/happyhorse-1.1-r2v.md) |
+| 其他 | 5335 | 1230 | [step-5-preview](../data/relays/by-model/step-5-preview.md) · [muse-video](../data/relays/by-model/muse-video.md) · [bge-reranker-v2-m3](../data/relays/by-model/bge-reranker-v2-m3.md) |
 
 全部 957 个榜单的入口是 [data/relays/by-model/index.md](../data/relays/by-model/index.md)。榜单中的中位价只用于比较，不代表结算价。
 
@@ -170,14 +170,14 @@
 <a id="suspicious-clues"></a>
 ## 价格异常复核线索（待人工核实）
 
-自动比价共检出 **157** 个站点存在 ≥2 个旗舰模型挂牌价低于全网中位价 10% 的情况（完整列表见 [suspicious.csv](../data/relays/suspicious.csv)）。这仅是价格线索，不构成掺水结论，未自动写入人工标注。下表列出得分前 10 项：
+自动比价共检出 **158** 个站点存在 ≥2 个旗舰模型挂牌价低于全网中位价 10% 的情况（完整列表见 [suspicious.csv](../data/relays/suspicious.csv)）。这仅是价格线索，不构成掺水结论，未自动写入人工标注。下表列出得分前 10 项：
 
 | 站点 | 分数 | 命中数 | 最低占比 | 样例 |
 |---|---|---|---|---|
-| `ai.hebox.net` | 29.5 | 20 | 0.0% | gemini-4-argon $0.0000075 vs 中位 $1.2（0.00%） \| glm-5 $0.00001 vs 中位 $1.4（0.00%） \| kimi-k3 $0.00003 vs 中位 $4（0.00%） |
+| `ai.hebox.net` | 29.5 | 20 | 0.0% | gemini-4-argon $0.0000075 vs 中位 $1.2（0.00%） \| glm-5 $0.00001 vs 中位 $1.39（0.00%） \| kimi-k3 $0.00003 vs 中位 $4（0.00%） |
 | `api520.pro` | 22.5 | 15 | 0.06% | deepseek-v4-pro $0.0009108 vs 中位 $1.575（0.06%） \| gpt-5.6-terra $0.0004312 vs 中位 $0.575（0.07%） \| claude-opus-5-5 $0.001 |
 | `api522.pro` | 22.5 | 15 | 0.06% | deepseek-v4-pro $0.0009108 vs 中位 $1.575（0.06%） \| gpt-5.6-terra $0.0004312 vs 中位 $0.575（0.07%） \| claude-opus-5-5 $0.001 |
-| `kukuai.ai` | 21.0 | 21 | 1.15% | glm-5.2 $0.022932 vs 中位 $2（1.15%） \| kimi-k3 $0.102245 vs 中位 $4（2.56%） \| glm-5.3 $0.042685 vs 中位 $1.6（2.67%） |
+| `kukuai.ai` | 20.0 | 20 | 1.15% | glm-5.2 $0.022932 vs 中位 $2（1.15%） \| kimi-k3 $0.102245 vs 中位 $4（2.56%） \| glm-5.3 $0.042685 vs 中位 $1.6（2.67%） |
 | `byesu.com` | 17.0 | 17 | 1.25% | claude-opus-4-5 $0.05 vs 中位 $4（1.25%） \| claude-sonnet-5 $0.02 vs 中位 $1（2.00%） \| claude-sonnet-5-5 $0.02 vs 中位 $1（2.00% |
 | `pianyitoken.gay` | 15.0 | 15 | 2.05% | claude-opus-5-5 $0.0410959 vs 中位 $2（2.05%） \| claude-opus-4-6 $0.0513699 vs 中位 $2.5（2.05%） \| claude-opus-4-7 $0.0513699 |
 | `api.fengying.xin` | 15.0 | 15 | 3.48% | gpt-5.6-terra $0.02 vs 中位 $0.575（3.48%） \| gpt-5.6-sol $0.05 vs 中位 $1.25（4.00%） \| gpt-6-astra $0.1 vs 中位 $2.5（4.00%） |

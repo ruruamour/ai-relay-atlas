@@ -1,6 +1,6 @@
 # qwen-vl-max
 
-> 106 站提供 · 正常价 91 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥1.714**/1M 输入（37 站公开充值价） · 推算，未对账
+> 107 站提供 · 正常价 92 站 · 名义中位价 **$1.6**/1M 输入 · 实付中位价 **¥1.714**/1M 输入（38 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -45,8 +45,9 @@
 | 33 | `hy88.my` | ¥7.008 | $0.96 / $2.4 | 7.3 | qwen | qwen-vl-max |
 | 34 | `ai.nodeloc.com` | ¥7.3 | $1 / $8 | 7.3 | default | qwen-vl-max |
 | 35 | `ai.tiantoken.com` | ¥7.592 | $1.04 / $2.6 | 7.3 | 鹏宇国内模型1 | qwen-vl-max |
-| 36 | `codeyy.top` | ¥11.68 | $1.6 / $4 | 7.3 | default | qwen-vl-max |
-| 37 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-max |
+| 36 | `openai-next.com` | ¥10 | $2 / $6 | 5 | default | qwen-vl-max |
+| 37 | `codeyy.top` | ¥11.68 | $1.6 / $4 | 7.3 | default | qwen-vl-max |
+| 38 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-max |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

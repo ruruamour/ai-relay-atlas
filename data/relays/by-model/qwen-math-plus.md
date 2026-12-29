@@ -1,6 +1,6 @@
 # qwen-math-plus
 
-> 37 站提供 · 正常价 23 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（23 站公开充值价） · 推算，未对账
+> 38 站提供 · 正常价 24 站 · 名义中位价 **$2.00002**/1M 输入 · 实付中位价 **¥3.2**/1M 输入（24 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,8 +30,9 @@
 | 18 | `yutoapi.com` | ¥4.06 | $4.06 / $12.18 | 1 | enterprise (官转) | qwen-math-plus |
 | 19 | `www.hohoapi.com` | ¥6.24 | $2.08 / $6.24 | 3 | qwen | qwen-math-plus |
 | 20 | `hy88.my` | ¥12.51 | $1.71432 / $17.1432 | 7.3 | qwen | qwen-math-plus-latest |
-| 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-math-plus |
-| 22 | `wrduai.com` | ¥14.6 | $2 / $6 | 7.3 | 官转 | qwen-math-plus |
-| 23 | `codeyy.top` | ¥29.2 | $4 / $12 | 7.3 | default | qwen-math-plus |
+| 21 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-math-plus |
+| 22 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-math-plus |
+| 23 | `wrduai.com` | ¥14.6 | $2 / $6 | 7.3 | 官转 | qwen-math-plus |
+| 24 | `codeyy.top` | ¥29.2 | $4 / $12 | 7.3 | default | qwen-math-plus |
 
 > 14 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

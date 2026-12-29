@@ -1,6 +1,6 @@
 # gpt-6.3-astra
 
-> 29 站提供 · 正常价 18 站 · 名义中位价 **$0.68**/1M 输入 · 实付中位价 **¥2.499**/1M 输入（12 站公开充值价） · 推算，未对账
+> 30 站提供 · 正常价 19 站 · 名义中位价 **$0.72**/1M 输入 · 实付中位价 **¥2.598**/1M 输入（13 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,8 +20,9 @@
 | 8 | `impact-relay.com` | ¥2.68 | $0.4 / $2 | 6.6997 | default | gpt-6.3-astra |
 | 9 | `aihuber.xyz` | ¥2.815 | $0.420649 / $2.10324 | 6.69152 | Codex-Gpt-1 | gpt-6.3-astra |
 | 10 | `brocod.ing` | ¥3.652 | $0.500284 / $2.38114 | 7.3 | default | gpt-6.3-astra |
-| 11 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
-| 12 | `tommyapi.com` | ¥8 | $8 / $40 | 1 | default | gpt-6.3-astra |
+| 11 | `openai-next.com` | ¥4 | $0.8 / $4 | 5 | Codex_Standard | gpt-6.3-astra |
+| 12 | `⚠️a6api.cc` | ¥6.77 | $1 / $1 | 6.77 | default | gpt-6.3-astra |
+| 13 | `tommyapi.com` | ¥8 | $8 / $40 | 1 | default | gpt-6.3-astra |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

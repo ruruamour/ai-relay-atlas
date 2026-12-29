@@ -1,6 +1,6 @@
 # glm-4-airx
 
-> 155 站提供 · 正常价 99 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2063**/1M 输入（96 站公开充值价） · 推算，未对账
+> 156 站提供 · 正常价 100 站 · 名义中位价 **$0.0318**/1M 输入 · 实付中位价 **¥0.2**/1M 输入（97 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -52,16 +52,16 @@
 | 40 | `new.aigc2d.com` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
 | 41 | `open.clai.click` | ¥0.1595 | $0.02385 / $0.0954 | 6.68752 | Self-Deployed-1 | glm-4-airx |
 | 42 | `oyy-ai.xyz` | ¥0.1595 | $0.02385 / $0.0954 | 6.68934 | Self-Deployed-1 | glm-4-airx |
-| 43 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 44 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 45 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 46 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-airx |
-| 47 | `api.xgapi.top` | ¥0.2 | $0.2 / $0.6 | 1 | default | glm-4-airx |
-| 48 | `proaiapi.tech` | ¥0.2 | $0.2 / $1.2 | 1 | default | glm-4-airx |
-| 49 | `api.levogat.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
-| 50 | `apiniuma.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
+| 43 | `openai-next.com` | ¥0.1675 | $0.0335 / $0.01675 | 5 | Reverse (逆向) | glm-4-airx |
+| 44 | `infai.cc` | ¥0.168 | $0.025122 / $0.100488 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 45 | `api.videocaptioner.cn` | ¥0.1701 | $0.02544 / $0.10176 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 46 | `wodapis.com` | ¥0.1754 | $0.026235 / $0.10494 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 47 | `api.nixapi.com` | ¥0.1797 | $0.026871 / $0.107484 | 6.68752 | Self-Deployed-1 | glm-4-airx |
+| 48 | `api.xgapi.top` | ¥0.2 | $0.2 / $0.6 | 1 | default | glm-4-airx |
+| 49 | `proaiapi.tech` | ¥0.2 | $0.2 / $1.2 | 1 | default | glm-4-airx |
+| 50 | `api.levogat.com` | ¥0.2125 | $0.0318 / $0.1272 | 6.68274 | Self-Deployed-1 | glm-4-airx |
 
-> 另有 46 站未列出。
+> 另有 47 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

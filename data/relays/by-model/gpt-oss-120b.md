@@ -1,6 +1,6 @@
 # gpt-oss-120b
 
-> 308 站提供 · 正常价 237 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.9713**/1M 输入（179 站公开充值价） · 推算，未对账
+> 309 站提供 · 正常价 238 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥0.9638**/1M 输入（180 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -20,48 +20,48 @@
 | 8 | `linapi.net` | ¥0.1 | $0.1 / $0.4 | 1 | default | gpt-oss-120b |
 | 9 | `ioll.pp.ua` | ¥0.108 | $0.036 / $0.14 | 3 | nvidia专区 | gpt-oss-120b |
 | 10 | `api.aliyunfuwu.top` | ¥0.135 | $0.135 / $0.54 | 1 | Groq | openai/gpt-oss-120b |
-| 11 | `llmai.freebird2913.tech` | ¥0.15 | $0.5 / $0.2 | 0.3 | Antigravity逆向 | gpt-oss-120b-medium |
-| 12 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | openai/gpt-oss-120b |
-| 13 | `api.qiqiai.top` | ¥0.175 | $0.0875 / $0.1875 | 2 | 国产模型系列 | gpt-oss-120b |
-| 14 | `rockapi.ai` | ¥0.175 | $0.175 / $0.483 | 1 | 0.7x | gpt-oss-120b |
-| 15 | `api.zhengmi.org` | ¥0.1825 | $0.025 / $0.025 | 7.3 | 国模分组 | gpt-oss-120b |
-| 16 | `ai.191800.xyz` | ¥0.219 | $0.03 / $0.17 | 7.3 | default | openai/gpt-oss-120b |
-| 17 | `or.mux.la` | ¥0.219 | $0.03 / $0.17 | 7.3 | default | openai/gpt-oss-120b |
-| 18 | `new.gateway.icu` | ¥0.22 | $0.22 / $0.88 | 1 | az-L0 (AZ) | gpt-oss-120b |
-| 19 | `ai2.qiqiai.top` | ¥0.2336 | $0.032 / $0.128 | 7.3 | azure (AZ) | gpt-oss-120b |
-| 20 | `jqh3vzff.dataeyes.ai` | ¥0.2628 | $0.036 / $0.2 | 7.3 | default | gpt-oss-120b-medium |
-| 21 | `cnapi.kksj.org` | ¥0.27 | $0.27 / $2.2491 | 1 | default | gpt-oss-120b |
-| 22 | `api.tokenrouter.com` | ¥0.273 | $0.039 / $0.18 | 7 | default | openai/gpt-oss-120b |
-| 23 | `proaiapi.tech` | ¥0.273 | $0.273 / $1.365 | 1 | default | gpt-oss-120b |
-| 24 | `admin.cygnenoir.space` | ¥0.292 | $0.04 / $0.16 | 7.3 | default | gpt-oss-120b |
-| 25 | `api.xi-ai.cn` | ¥0.3 | $0.3 / $1.2 | 1 | 优惠模型 | openai/gpt-oss-120b |
-| 26 | `llm.kagu.one` | ¥0.365 | $0.05 / $0.25 | 7.3 | 大杂烩 | gpt-oss-120b |
-| 27 | `api.furryforum.com` | ¥0.375 | $0.375 / $1.5 | 1 | Azure-GPT 稳定 (AZ) | gpt-oss-120b |
-| 28 | `jyzl.apihy.com` | ¥0.3854 | $0.0528 / $0.439824 | 7.3 | default | gpt-oss-120b |
-| 29 | `api.bltcy.ai` | ¥0.4 | $0.4 / $1.6 | 1 | default | gpt-oss-120b |
-| 30 | `apilio.ai` | ¥0.4 | $0.4 / $1.6 | 1 | svip | gpt-oss-120b |
-| 31 | `test-ssl.bltcy.ai` | ¥0.4 | $0.4 / $1.6 | 1 | default | gpt-oss-120b |
-| 32 | `api.openai-labs.com` | ¥0.45 | $0.45 / $3.7485 | 1 | geminicli | gpt-oss-120b |
-| 33 | `learn-ai.top` | ¥0.45 | $0.45 / $3.75003 | 1 | openai | gpt-oss-120b |
-| 34 | `ai.comfly.org` | ¥0.48 | $0.4 / $1.6 | 1.2 | svip | gpt-oss-120b |
-| 35 | `api.luoqianyi.qzz.io` | ¥0.5 | $1 / $1 | 0.5 | default | openai/gpt-oss-120b |
-| 36 | `mb.dmxapi.cn` | ¥0.5 | $0.1 / $0.5 | 5 | default | gpt-oss-120b |
-| 37 | `newapi.link` | ¥0.5 | $0.5 / $0.5 | 1 | default | openai/gpt-oss-120b |
-| 38 | `api.34ku.com` | ¥0.52 | $0.52 / $2.08 | 1 | default | gpt-oss-120b |
-| 39 | `api.appintheloop.com` | ¥0.5256 | $0.072 / $0.28 | 7.3 | gpt-azure-stable-m(East US) (AZ) | gpt-oss-120b |
-| 40 | `proxy1.7725.pp.ua` | ¥0.5256 | $0.072 / $0.28 | 7.3 | default | gpt-oss-120b |
-| 41 | `big.sbgpt.site` | ¥0.528 | $0.528 / $1.056 | 1 | az-0.4 (AZ) | gpt-oss-120b |
-| 42 | `go.sbgpt.site` | ¥0.528 | $0.528 / $1.056 | 1 | 无审核az-0.38 | gpt-oss-120b |
-| 43 | `ai.t8star.org` | ¥0.54 | $0.4 / $1.6 | 1.35 | svip | gpt-oss-120b |
-| 44 | `wrduai.com` | ¥0.5475 | $0.075 / $0.3 | 7.3 | 官转 | gpt-oss-120b |
-| 45 | `api.zyai.online` | ¥0.55 | $0.55 / $2.2 | 1 | mini | gpt-oss-120b |
-| 46 | `gpt777.top` | ¥0.6 | $0.6 / $4.998 | 1 | Azure (AZ) | gpt-oss-120b |
-| 47 | `botcf.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🔓openai-openweight-mix | gpt-oss-120b |
-| 48 | `xn--15q04w3tg4kio0a.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🔓openai-openweight-mix | gpt-oss-120b |
-| 49 | `api.camel-hub.com` | ¥0.66 | $0.825 / $3.3 | 0.8 | default | gpt-oss-120b |
-| 50 | `platform.anyrouter.ai` | ¥0.66 | $0.66 / $2.64 | 1 | official_cn (官转) | gpt-oss-120b |
+| 11 | `openai-next.com` | ¥0.1375 | $0.0275 / $0.11 | 5 | Reverse (逆向) | gpt-oss-120b |
+| 12 | `llmai.freebird2913.tech` | ¥0.15 | $0.5 / $0.2 | 0.3 | Antigravity逆向 | gpt-oss-120b-medium |
+| 13 | `xiaoqie.xyz` | ¥0.15 | $0.15 / $0.6 | 1 | OpenRouter官方线路 (官转) | openai/gpt-oss-120b |
+| 14 | `api.qiqiai.top` | ¥0.175 | $0.0875 / $0.1875 | 2 | 国产模型系列 | gpt-oss-120b |
+| 15 | `rockapi.ai` | ¥0.175 | $0.175 / $0.483 | 1 | 0.7x | gpt-oss-120b |
+| 16 | `api.zhengmi.org` | ¥0.1825 | $0.025 / $0.025 | 7.3 | 国模分组 | gpt-oss-120b |
+| 17 | `ai.191800.xyz` | ¥0.219 | $0.03 / $0.17 | 7.3 | default | openai/gpt-oss-120b |
+| 18 | `or.mux.la` | ¥0.219 | $0.03 / $0.17 | 7.3 | default | openai/gpt-oss-120b |
+| 19 | `new.gateway.icu` | ¥0.22 | $0.22 / $0.88 | 1 | az-L0 (AZ) | gpt-oss-120b |
+| 20 | `ai2.qiqiai.top` | ¥0.2336 | $0.032 / $0.128 | 7.3 | azure (AZ) | gpt-oss-120b |
+| 21 | `jqh3vzff.dataeyes.ai` | ¥0.2628 | $0.036 / $0.2 | 7.3 | default | gpt-oss-120b-medium |
+| 22 | `cnapi.kksj.org` | ¥0.27 | $0.27 / $2.2491 | 1 | default | gpt-oss-120b |
+| 23 | `api.tokenrouter.com` | ¥0.273 | $0.039 / $0.18 | 7 | default | openai/gpt-oss-120b |
+| 24 | `proaiapi.tech` | ¥0.273 | $0.273 / $1.365 | 1 | default | gpt-oss-120b |
+| 25 | `admin.cygnenoir.space` | ¥0.292 | $0.04 / $0.16 | 7.3 | default | gpt-oss-120b |
+| 26 | `api.xi-ai.cn` | ¥0.3 | $0.3 / $1.2 | 1 | 优惠模型 | openai/gpt-oss-120b |
+| 27 | `llm.kagu.one` | ¥0.365 | $0.05 / $0.25 | 7.3 | 大杂烩 | gpt-oss-120b |
+| 28 | `api.furryforum.com` | ¥0.375 | $0.375 / $1.5 | 1 | Azure-GPT 稳定 (AZ) | gpt-oss-120b |
+| 29 | `jyzl.apihy.com` | ¥0.3854 | $0.0528 / $0.439824 | 7.3 | default | gpt-oss-120b |
+| 30 | `api.bltcy.ai` | ¥0.4 | $0.4 / $1.6 | 1 | default | gpt-oss-120b |
+| 31 | `apilio.ai` | ¥0.4 | $0.4 / $1.6 | 1 | svip | gpt-oss-120b |
+| 32 | `test-ssl.bltcy.ai` | ¥0.4 | $0.4 / $1.6 | 1 | default | gpt-oss-120b |
+| 33 | `api.openai-labs.com` | ¥0.45 | $0.45 / $3.7485 | 1 | geminicli | gpt-oss-120b |
+| 34 | `learn-ai.top` | ¥0.45 | $0.45 / $3.75003 | 1 | openai | gpt-oss-120b |
+| 35 | `ai.comfly.org` | ¥0.48 | $0.4 / $1.6 | 1.2 | svip | gpt-oss-120b |
+| 36 | `api.luoqianyi.qzz.io` | ¥0.5 | $1 / $1 | 0.5 | default | openai/gpt-oss-120b |
+| 37 | `mb.dmxapi.cn` | ¥0.5 | $0.1 / $0.5 | 5 | default | gpt-oss-120b |
+| 38 | `newapi.link` | ¥0.5 | $0.5 / $0.5 | 1 | default | openai/gpt-oss-120b |
+| 39 | `api.34ku.com` | ¥0.52 | $0.52 / $2.08 | 1 | default | gpt-oss-120b |
+| 40 | `api.appintheloop.com` | ¥0.5256 | $0.072 / $0.28 | 7.3 | gpt-azure-stable-m(East US) (AZ) | gpt-oss-120b |
+| 41 | `proxy1.7725.pp.ua` | ¥0.5256 | $0.072 / $0.28 | 7.3 | default | gpt-oss-120b |
+| 42 | `big.sbgpt.site` | ¥0.528 | $0.528 / $1.056 | 1 | az-0.4 (AZ) | gpt-oss-120b |
+| 43 | `go.sbgpt.site` | ¥0.528 | $0.528 / $1.056 | 1 | 无审核az-0.38 | gpt-oss-120b |
+| 44 | `ai.t8star.org` | ¥0.54 | $0.4 / $1.6 | 1.35 | svip | gpt-oss-120b |
+| 45 | `wrduai.com` | ¥0.5475 | $0.075 / $0.3 | 7.3 | 官转 | gpt-oss-120b |
+| 46 | `api.zyai.online` | ¥0.55 | $0.55 / $2.2 | 1 | mini | gpt-oss-120b |
+| 47 | `gpt777.top` | ¥0.6 | $0.6 / $4.998 | 1 | Azure (AZ) | gpt-oss-120b |
+| 48 | `botcf.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🔓openai-openweight-mix | gpt-oss-120b |
+| 49 | `xn--15q04w3tg4kio0a.com` | ¥0.603 | $0.603 / $2.412 | 1 | 🔓openai-openweight-mix | gpt-oss-120b |
+| 50 | `api.camel-hub.com` | ¥0.66 | $0.825 / $3.3 | 0.8 | default | gpt-oss-120b |
 
-> 另有 129 站未列出。
+> 另有 130 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

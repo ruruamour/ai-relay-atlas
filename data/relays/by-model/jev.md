@@ -1,6 +1,6 @@
 # jev
 
-> 65 站提供 · 正常价 30 站 · 名义中位价 **$0.105**/1M 输入 · 实付中位价 **¥0.294**/1M 输入（21 站公开充值价） · 推算，未对账
+> 66 站提供 · 正常价 31 站 · 名义中位价 **$0.098**/1M 输入 · 实付中位价 **¥0.3003**/1M 输入（22 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -24,13 +24,14 @@
 | 12 | `maas.afirstsoft.com` | ¥0.3066 | $0.042 / $0.042 | 7.3 | default | jev-latest |
 | 13 | `apimaster.ai` | ¥0.3087 | $0.0441 / $0 | 7 | default | jev-latest |
 | 14 | `yibuapi.com` | ¥0.3969 | $0.2646 / $0 | 1.5 | default | jev-latest |
-| 15 | `zzapi.maolaoapi.com` | ¥0.515 | $0.5 / $0 | 1.03 | 383 | typesafe/jev |
-| 16 | `api.new.bi` | ¥0.5881 | $0.5881 / $0 | 1 | default | jev-latest |
-| 17 | `tako.shiroha.tech` | ¥0.6132 | $0.084 / $0 | 7.3 | mini | jev-latest |
-| 18 | `api.aimodelserver.com` | ¥1.432 | $0.21 / $0.21 | 6.82 | typesafe | jev-latest |
-| 19 | `nxaiapp.com` | ¥1.502 | $0.2058 / $0 | 7.3 | jev | jev-latest |
-| 20 | `jqh3vzff.dataeyes.ai` | ¥7.3 | $1 / $1 | 7.3 | default | jev-latest |
-| 21 | `test.yibuapi.com` | ¥30 | $20 / $20 | 1.5 | default | jev-latest |
+| 15 | `openai-next.com` | ¥0.49 | $0.098 / $0 | 5 | default | jev-latest |
+| 16 | `zzapi.maolaoapi.com` | ¥0.515 | $0.5 / $0 | 1.03 | 383 | typesafe/jev |
+| 17 | `api.new.bi` | ¥0.5881 | $0.5881 / $0 | 1 | default | jev-latest |
+| 18 | `tako.shiroha.tech` | ¥0.6132 | $0.084 / $0 | 7.3 | mini | jev-latest |
+| 19 | `api.aimodelserver.com` | ¥1.432 | $0.21 / $0.21 | 6.82 | typesafe | jev-latest |
+| 20 | `nxaiapp.com` | ¥1.502 | $0.2058 / $0 | 7.3 | jev | jev-latest |
+| 21 | `jqh3vzff.dataeyes.ai` | ¥7.3 | $1 / $1 | 7.3 | default | jev-latest |
+| 22 | `test.yibuapi.com` | ¥30 | $20 / $20 | 1.5 | default | jev-latest |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

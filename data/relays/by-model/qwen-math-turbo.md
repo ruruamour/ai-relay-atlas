@@ -1,6 +1,6 @@
 # qwen-math-turbo
 
-> 36 站提供 · 正常价 22 站 · 名义中位价 **$1.65716**/1M 输入 · 实付中位价 **¥1.857**/1M 输入（22 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 23 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥2**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,7 +30,8 @@
 | 18 | `www.hohoapi.com` | ¥3.12 | $1.04 / $3.12 | 3 | qwen | qwen-math-turbo |
 | 19 | `wrduai.com` | ¥7.3 | $1 / $3 | 7.3 | 官转 | qwen-math-turbo |
 | 20 | `hy88.my` | ¥8.76 | $1.2 / $3.6 | 7.3 | qwen | qwen-math-turbo |
-| 21 | `codeyy.top` | ¥14.6 | $2 / $6 | 7.3 | default | qwen-math-turbo |
-| 22 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-math-turbo |
+| 21 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-math-turbo |
+| 22 | `codeyy.top` | ¥14.6 | $2 / $6 | 7.3 | default | qwen-math-turbo |
+| 23 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-math-turbo |
 
 > 14 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

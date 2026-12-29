@@ -1,6 +1,6 @@
 # qwen3-235b-a22b-instruct
 
-> 122 站提供 · 正常价 98 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥2**/1M 输入（43 站公开充值价） · 推算，未对账
+> 123 站提供 · 正常价 99 站 · 名义中位价 **$2**/1M 输入 · 实付中位价 **¥2.05**/1M 输入（44 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -47,12 +47,13 @@
 | 35 | `fs.dmxapi.cn` | ¥8.03 | $1.1 / $4.4 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
 | 36 | `hy88.my` | ¥8.76 | $1.2 / $4.8 | 7.3 | qwen | qwen3-235b-a22b-instruct-2507 |
 | 37 | `ai.tiantoken.com` | ¥9.49 | $1.3 / $5.2 | 7.3 | 鹏宇国内模型1 | qwen3-235b-a22b-instruct-2507 |
-| 38 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
-| 39 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
-| 40 | `1sapi.com` | ¥14.6 | $2 / $8 | 7.3 | 国产全模型 | qwen3-235b-a22b-instruct-2507 |
-| 41 | `api.xistree.hk` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
-| 42 | `codeyy.top` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
-| 43 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-235b-a22b-instruct-2507 |
+| 38 | `openai-next.com` | ¥10 | $2 / $8 | 5 | default | qwen3-235b-a22b-instruct-2507 |
+| 39 | `cn.gptapi.asia` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
+| 40 | `yutoapi.com` | ¥14 | $14 / $56 | 1 | enterprise (官转) | qwen3-235b-a22b-instruct-2507 |
+| 41 | `1sapi.com` | ¥14.6 | $2 / $8 | 7.3 | 国产全模型 | qwen3-235b-a22b-instruct-2507 |
+| 42 | `api.xistree.hk` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
+| 43 | `codeyy.top` | ¥14.6 | $2 / $8 | 7.3 | default | qwen3-235b-a22b-instruct-2507 |
+| 44 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-235b-a22b-instruct-2507 |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

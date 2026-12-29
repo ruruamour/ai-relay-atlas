@@ -1,6 +1,6 @@
 # qwen-coder-plus
 
-> 37 站提供 · 正常价 23 站 · 名义中位价 **$1.82**/1M 输入 · 实付中位价 **¥2.8**/1M 输入（23 站公开充值价） · 推算，未对账
+> 38 站提供 · 正常价 24 站 · 名义中位价 **$1.91**/1M 输入 · 实付中位价 **¥2.8**/1M 输入（24 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,9 +29,10 @@
 | 17 | `www.hohoapi.com` | ¥5.46 | $1.82 / $3.64 | 3 | qwen | qwen-coder-plus |
 | 18 | `hy88.my` | ¥12.51 | $1.71432 / $1.71432 | 7.3 | qwen | qwen-coder-plus-latest |
 | 19 | `wrduai.com` | ¥12.78 | $1.75 / $3.5 | 7.3 | 官转 | qwen-coder-plus |
-| 20 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-coder-plus |
-| 21 | `cn.gptapi.asia` | ¥20.02 | $20.02 / $40.04 | 1 | enterprise (官转) | qwen-coder-plus |
-| 22 | `yutoapi.com` | ¥20.02 | $20.02 / $40.04 | 1 | enterprise (官转) | qwen-coder-plus |
-| 23 | `codeyy.top` | ¥25.55 | $3.5 / $7 | 7.3 | default | qwen-coder-plus |
+| 20 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-coder-plus |
+| 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-coder-plus |
+| 22 | `cn.gptapi.asia` | ¥20.02 | $20.02 / $40.04 | 1 | enterprise (官转) | qwen-coder-plus |
+| 23 | `yutoapi.com` | ¥20.02 | $20.02 / $40.04 | 1 | enterprise (官转) | qwen-coder-plus |
+| 24 | `codeyy.top` | ¥25.55 | $3.5 / $7 | 7.3 | default | qwen-coder-plus |
 
 > 14 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

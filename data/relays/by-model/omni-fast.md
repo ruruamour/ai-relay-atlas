@@ -1,6 +1,6 @@
 # omni-fast
 
-> 36 站提供 · 正常价 29 站 · 名义中位价 **$0.9**/次 · 实付中位价 **¥0.8806**/次（24 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 30 站 · 名义中位价 **$0.88056**/次 · 实付中位价 **¥0.9**/次（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,11 +29,12 @@
 | 17 | `api.ciyuanshen.top` | ¥1 | $1 | 1 | 视频生成 | omni-fast |
 | 18 | `123ai.ai-wx.cn` | ¥1.5 | $1.5 | 1 | default | omni-fast |
 | 19 | `api.zq4i.com` | ¥1.662 | $1.6624 | 1 | 视频渠道 | omni-fast |
-| 20 | `tu.988236.xyz` | ¥3.431 | $0.47 | 7.3 | omni和veo系列视频 | omni-fast |
-| 21 | `pcore.ai` | ¥6.72 | $1 | 6.72 | video | omni-fast |
-| 22 | `image.cjyyswq.com` | ¥7.008 | $0.96 | 7.3 | default | omni-fast |
-| 23 | `1sapi.com` | ¥7.3 | $1 | 7.3 | veo-逆向 | omni-fast |
-| 24 | `superxihe.com` | ¥8.468 | $1.16 | 7.3 | video | omni-fast |
+| 20 | `openai-next.com` | ¥1.85 | $0.37 | 5 | default | omni-fast |
+| 21 | `tu.988236.xyz` | ¥3.431 | $0.47 | 7.3 | omni和veo系列视频 | omni-fast |
+| 22 | `pcore.ai` | ¥6.72 | $1 | 6.72 | video | omni-fast |
+| 23 | `image.cjyyswq.com` | ¥7.008 | $0.96 | 7.3 | default | omni-fast |
+| 24 | `1sapi.com` | ¥7.3 | $1 | 7.3 | veo-逆向 | omni-fast |
+| 25 | `superxihe.com` | ¥8.468 | $1.16 | 7.3 | video | omni-fast |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

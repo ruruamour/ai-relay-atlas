@@ -1,6 +1,6 @@
 # doubao-seed-evolving
 
-> 96 站提供 · 正常价 77 站 · 名义中位价 **$9**/1M 输入 · 实付中位价 **¥7.526**/1M 输入（22 站公开充值价） · 推算，未对账
+> 97 站提供 · 正常价 78 站 · 名义中位价 **$9**/1M 输入 · 实付中位价 **¥6.9**/1M 输入（23 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -21,17 +21,18 @@
 | 9 | `api.new.bi` | ¥6 | $6 / $30 | 1 | default | doubao-seed-evolving |
 | 10 | `kfcv50.link` | ¥6 | $6 / $30 | 1 | Domestic | doubao-seed-evolving |
 | 11 | `hk.moleapi.com` | ¥6.052 | $0.89 / $4.5 | 6.8 | default | doubao-seed-evolving |
-| 12 | `new.foxi-api.cn` | ¥9 | $9 / $45 | 1 | 纯AZ | doubao-seed-evolving |
-| 13 | `api.34ku.com` | ¥15.6 | $15.6 / $78 | 1 | default | doubao-seed-evolving |
-| 14 | `xckjj.com` | ¥18.75 | $18.75 / $18.75 | 1 | 国模 | Doubao-Seed-Evolving |
-| 15 | `api.ifopen.ai` | ¥21 | $6 / $30 | 3.5 | default | doubao-seed-evolving |
-| 16 | `api2.aigcbest.top` | ¥21 | $6 / $30 | 3.5 | default | doubao-seed-evolving |
-| 17 | `ai.tiantoken.com` | ¥28.47 | $3.9 / $19.5 | 7.3 | 鹏宇国内模型1 | doubao-seed-evolving |
-| 18 | `dawnstudioai.com` | ¥30.66 | $4.2 / $21 | 7.3 | 豆包 | doubao-seed-evolving |
-| 19 | `api.chatshare.one` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
-| 20 | `api.tiantoken.com` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
-| 21 | `tidewhisper-ai.xyz` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
-| 22 | `token.34ku.com` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
+| 12 | `openai-next.com` | ¥6.9 | $1.38 / $6.9 | 5 | China_model | doubao-seed-evolving |
+| 13 | `new.foxi-api.cn` | ¥9 | $9 / $45 | 1 | 纯AZ | doubao-seed-evolving |
+| 14 | `api.34ku.com` | ¥15.6 | $15.6 / $78 | 1 | default | doubao-seed-evolving |
+| 15 | `xckjj.com` | ¥18.75 | $18.75 / $18.75 | 1 | 国模 | Doubao-Seed-Evolving |
+| 16 | `api.ifopen.ai` | ¥21 | $6 / $30 | 3.5 | default | doubao-seed-evolving |
+| 17 | `api2.aigcbest.top` | ¥21 | $6 / $30 | 3.5 | default | doubao-seed-evolving |
+| 18 | `ai.tiantoken.com` | ¥28.47 | $3.9 / $19.5 | 7.3 | 鹏宇国内模型1 | doubao-seed-evolving |
+| 19 | `dawnstudioai.com` | ¥30.66 | $4.2 / $21 | 7.3 | 豆包 | doubao-seed-evolving |
+| 20 | `api.chatshare.one` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
+| 21 | `api.tiantoken.com` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
+| 22 | `tidewhisper-ai.xyz` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
+| 23 | `token.34ku.com` | ¥43.8 | $6 / $30 | 7.3 | 特供-default | doubao-seed-evolving |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

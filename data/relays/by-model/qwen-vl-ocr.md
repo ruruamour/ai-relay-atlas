@@ -1,6 +1,6 @@
 # qwen-vl-ocr
 
-> 36 站提供 · 正常价 24 站 · 名义中位价 **$1.3**/1M 输入 · 实付中位价 **¥2.524**/1M 输入（24 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 25 站 · 名义中位价 **$1.3**/1M 输入 · 实付中位价 **¥2.857**/1M 输入（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -33,6 +33,7 @@
 | 21 | `api.apiyi.com` | ¥5.04 | $0.72 / $0.72 | 7 | default | qwen-vl-ocr |
 | 22 | `www.hohoapi.com` | ¥7.8 | $2.6 / $6.5 | 3 | qwen | qwen-vl-ocr |
 | 23 | `hy88.my` | ¥12.51 | $1.71432 / $1.71432 | 7.3 | qwen | qwen-vl-ocr-latest |
-| 24 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-ocr |
+| 24 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-vl-ocr |
+| 25 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-vl-ocr |
 
 > 12 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

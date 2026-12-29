@@ -1,6 +1,6 @@
 # gpt-3.5-turbo
 
-> 353 站提供 · 正常价 325 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（247 站公开充值价） · 推算，未对账
+> 354 站提供 · 正常价 326 站 · 名义中位价 **$0.5**/1M 输入 · 实付中位价 **¥1**/1M 输入（248 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -29,39 +29,39 @@
 | 17 | `i.v1api.cc` | ¥0.3 | $0.3 / $0.9 | 1 | deepseek | gpt-3.5-turbo |
 | 18 | `pro.gemai.cc` | ¥0.35 | $0.35 / $0.7 | 1 | Azure All (AZ) | gpt-3.5-turbo |
 | 19 | `rockapi.ai` | ¥0.35 | $0.35 / $1.05 | 1 | 0.7x | gpt-3.5-turbo |
-| 20 | `api.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
-| 21 | `api.camel-hub.com` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
-| 22 | `api.rinko.ai` | ¥0.4 | $0.4 / $1.2 | 1 | 怀旧分组 | gpt-3.5-turbo-0125 |
-| 23 | `api.xty.app` | ¥0.4 | $0.5 / $1.5 | 0.8 | default | gpt-3.5-turbo-0125 |
-| 24 | `apilio.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
-| 25 | `kfcv50.link` | ¥0.4 | $0.4 / $1.2 | 1 | pure_az | gpt-3.5-turbo |
-| 26 | `opus.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
-| 27 | `test-ssl.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
-| 28 | `xh.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
-| 29 | `ai.soruxgpt.com` | ¥0.45 | $0.45 / $0.9 | 1 | azure-low (AZ) | gpt-3.5-turbo-0125 |
-| 30 | `cnapi.kksj.org` | ¥0.45 | $0.45 / $0.9 | 1 | default | gpt-3.5-turbo |
-| 31 | `ai.comfly.org` | ¥0.48 | $0.4 / $0.8 | 1.2 | vip | gpt-3.5-turbo |
-| 32 | `123api.co` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
-| 33 | `aizzz.vip` | ¥0.5 | $1.25 / $0.125 | 0.4 | default | gpt-3.5-turbo |
-| 34 | `api.bblabu.hk` | ¥0.5 | $0.5 / $1.5 | 1 | OpenAI | gpt-3.5-turbo-0125 |
-| 35 | `api.chatgptid.net` | ¥0.5 | $1 / $2 | 0.5 | default | gpt-3.5-turbo |
-| 36 | `api.eido.top` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
-| 37 | `api.hopeai.cc` | ¥0.5 | $0.5 / $1 | 1 | default | gpt-3.5-turbo-0125 |
-| 38 | `api.manai8.xyz` | ¥0.5 | $0.5 / $1 | 1 | 生图专用 | gpt-3.5-turbo |
-| 39 | `api.routeeasy.ai` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
-| 40 | `api.wanapis.com` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
-| 41 | `api.yourapi.cn` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
-| 42 | `api.yuboar.com` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
-| 43 | `deepkey.top` | ¥0.5 | $0.5 / $1.5 | 1 | gpt-azure (AZ) | gpt-3.5-turbo |
-| 44 | `dn.v1api.cc` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
-| 45 | `goapi.gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
-| 46 | `gptimgaz.aiearth.dev` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
-| 47 | `gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
-| 48 | `kuaipao.ai` | ¥0.5 | $1.25 / $0.125 | 0.4 | default | gpt-3.5-turbo |
-| 49 | `new.yihubang.top` | ¥0.5 | $0.5 / $1.5 | 1 | GPT 中转 | gpt-3.5-turbo |
-| 50 | `newapi.tu-zi.com` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
+| 20 | `openai-next.com` | ¥0.375 | $0.075 / $0.1 | 5 | Reverse (逆向) | gpt-3.5-turbo-16k |
+| 21 | `api.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
+| 22 | `api.camel-hub.com` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
+| 23 | `api.rinko.ai` | ¥0.4 | $0.4 / $1.2 | 1 | 怀旧分组 | gpt-3.5-turbo-0125 |
+| 24 | `api.xty.app` | ¥0.4 | $0.5 / $1.5 | 0.8 | default | gpt-3.5-turbo-0125 |
+| 25 | `apilio.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
+| 26 | `kfcv50.link` | ¥0.4 | $0.4 / $1.2 | 1 | pure_az | gpt-3.5-turbo |
+| 27 | `opus.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
+| 28 | `test-ssl.bltcy.ai` | ¥0.4 | $0.4 / $0.8 | 1 | vip | gpt-3.5-turbo |
+| 29 | `xh.v1api.cc` | ¥0.4 | $0.5 / $1 | 0.8 | default | gpt-3.5-turbo |
+| 30 | `ai.soruxgpt.com` | ¥0.45 | $0.45 / $0.9 | 1 | azure-low (AZ) | gpt-3.5-turbo-0125 |
+| 31 | `cnapi.kksj.org` | ¥0.45 | $0.45 / $0.9 | 1 | default | gpt-3.5-turbo |
+| 32 | `ai.comfly.org` | ¥0.48 | $0.4 / $0.8 | 1.2 | vip | gpt-3.5-turbo |
+| 33 | `123api.co` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
+| 34 | `aizzz.vip` | ¥0.5 | $1.25 / $0.125 | 0.4 | default | gpt-3.5-turbo |
+| 35 | `api.bblabu.hk` | ¥0.5 | $0.5 / $1.5 | 1 | OpenAI | gpt-3.5-turbo-0125 |
+| 36 | `api.chatgptid.net` | ¥0.5 | $1 / $2 | 0.5 | default | gpt-3.5-turbo |
+| 37 | `api.eido.top` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
+| 38 | `api.hopeai.cc` | ¥0.5 | $0.5 / $1 | 1 | default | gpt-3.5-turbo-0125 |
+| 39 | `api.manai8.xyz` | ¥0.5 | $0.5 / $1 | 1 | 生图专用 | gpt-3.5-turbo |
+| 40 | `api.routeeasy.ai` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
+| 41 | `api.wanapis.com` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
+| 42 | `api.yourapi.cn` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo-0125 |
+| 43 | `api.yuboar.com` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
+| 44 | `deepkey.top` | ¥0.5 | $0.5 / $1.5 | 1 | gpt-azure (AZ) | gpt-3.5-turbo |
+| 45 | `dn.v1api.cc` | ¥0.5 | $0.5 / $1.5 | 1 | default | gpt-3.5-turbo |
+| 46 | `goapi.gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
+| 47 | `gptimgaz.aiearth.dev` | ¥0.5 | $0.5 / $1.5 | 1 | AzureOpenAI (AZ) | gpt-3.5-turbo |
+| 48 | `gptnb.ai` | ¥0.5 | $0.5 / $1.5 | 1 | Azure (AZ) | gpt-3.5-turbo |
+| 49 | `kuaipao.ai` | ¥0.5 | $1.25 / $0.125 | 0.4 | default | gpt-3.5-turbo |
+| 50 | `new.yihubang.top` | ¥0.5 | $0.5 / $1.5 | 1 | GPT 中转 | gpt-3.5-turbo |
 
-> 另有 197 站未列出。
+> 另有 198 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

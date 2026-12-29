@@ -1,6 +1,6 @@
 # qwen3-next-80b-a3b
 
-> 111 站提供 · 正常价 86 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.095**/1M 输入（33 站公开充值价） · 推算，未对账
+> 112 站提供 · 正常价 87 站 · 名义中位价 **$1**/1M 输入 · 实付中位价 **¥1.147**/1M 输入（34 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -42,7 +42,8 @@
 | 30 | `yutoapi.com` | ¥7 | $7 / $70 | 1 | enterprise (官转) | qwen3-next-80b-a3b-thinking |
 | 31 | `ai.nodeloc.com` | ¥7.3 | $1 / $4 | 7.3 | default | qwen3-next-80b-a3b-thinking |
 | 32 | `hy88.my` | ¥8.76 | $1.2 / $12 | 7.3 | qwen | qwen3-next-80b-a3b-thinking |
-| 33 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-next-80b-a3b-thinking |
+| 33 | `openai-next.com` | ¥10 | $2 / $10 | 5 | default | qwen3-next-80b-a3b-thinking |
+| 34 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-next-80b-a3b-thinking |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

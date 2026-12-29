@@ -1,6 +1,6 @@
 # qwen3-vl-flash
 
-> 99 站提供 · 正常价 78 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.1586**/1M 输入（24 站公开充值价） · 推算，未对账
+> 100 站提供 · 正常价 79 站 · 名义中位价 **$0.15**/1M 输入 · 实付中位价 **¥0.1671**/1M 输入（25 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,10 +30,11 @@
 | 18 | `n.lconai.com` | ¥0.6 | $0.6 / $6 | 1 | A2 | qwen3-vl-flash |
 | 19 | `hy88.my` | ¥0.6132 | $0.084 / $0.84 | 7.3 | qwen | qwen3-vl-flash |
 | 20 | `ai.tiantoken.com` | ¥0.7117 | $0.0975 / $0.975 | 7.3 | 鹏宇国内模型1 | qwen3-vl-flash |
-| 21 | `cn.gptapi.asia` | ¥0.98 | $0.98 / $10.5056 | 1 | enterprise (官转) | qwen3-vl-flash |
-| 22 | `yutoapi.com` | ¥0.98 | $0.98 / $10.5056 | 1 | enterprise (官转) | qwen3-vl-flash |
-| 23 | `codeyy.top` | ¥1.095 | $0.15 / $1.5 | 7.3 | default | qwen3-vl-flash |
-| 24 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-vl-flash |
+| 21 | `openai-next.com` | ¥0.75 | $0.15 / $1.5 | 5 | default | qwen3-vl-flash |
+| 22 | `cn.gptapi.asia` | ¥0.98 | $0.98 / $10.5056 | 1 | enterprise (官转) | qwen3-vl-flash |
+| 23 | `yutoapi.com` | ¥0.98 | $0.98 / $10.5056 | 1 | enterprise (官转) | qwen3-vl-flash |
+| 24 | `codeyy.top` | ¥1.095 | $0.15 / $1.5 | 7.3 | default | qwen3-vl-flash |
+| 25 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen3-vl-flash |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

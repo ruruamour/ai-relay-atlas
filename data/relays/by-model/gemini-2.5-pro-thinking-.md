@@ -1,6 +1,6 @@
 # gemini-2.5-pro-thinking-*
 
-> 60 站提供 · 正常价 55 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥3.4**/1M 输入（53 站公开充值价） · 推算，未对账
+> 61 站提供 · 正常价 56 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥3.513**/1M 输入（54 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -49,19 +49,19 @@
 | 37 | `147ai.com` | ¥5 | $5 / $40 | 1 | gemini* | gemini-2.5-pro-thinking-* |
 | 38 | `api.147ai.cn` | ¥5 | $5 / $40 | 1 | gemini | gemini-2.5-pro-thinking-* |
 | 39 | `api.hoxkai.top` | ¥5 | $5 / $40 | 1 | gemini-svip | gemini-2.5-pro-thinking-* |
-| 40 | `api.4xapi.com` | ¥6.388 | $0.875 / $7 | 7.3 | gemini-官转 | gemini-2.5-pro-thinking-* |
-| 41 | `ai2.qiqiai.top` | ¥6.844 | $0.9375 / $7.5 | 7.3 | gemini画图 | gemini-2.5-pro-thinking-* |
-| 42 | `api.apib.ai` | ¥8.75 | $1.25 / $10 | 7 | - | gemini-2.5-pro-thinking-* |
-| 43 | `api.apipro.ai` | ¥8.75 | $1.25 / $10 | 7 | vertex (GCP) | gemini-2.5-pro-thinking-* |
-| 44 | `console.qqqrouter.ai` | ¥8.75 | $1.25 / $10 | 7 | Gemini_纯官方 (官转) | gemini-2.5-pro-thinking-* |
-| 45 | `api.xistree.hk` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
-| 46 | `gemini.ysaikeji.cn` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
-| 47 | `hk.apitoken.ai` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
-| 48 | `vip.yinli.one` | ¥13.69 | $1.875 / $15 | 7.3 | Gemini-低价-90%稳定性 | gemini-2.5-pro-thinking-* |
-| 49 | `yinli.one` | ¥13.69 | $1.875 / $15 | 7.3 | Gemini-低价-90%稳定性 | gemini-2.5-pro-thinking-* |
-| 50 | `yinli.pro` | ¥18.25 | $2.5 / $20 | 7.3 | default | gemini-2.5-pro-thinking-* |
+| 40 | `openai-next.com` | ¥6.25 | $1.25 / $10 | 5 | default | gemini-2.5-pro-thinking-* |
+| 41 | `api.4xapi.com` | ¥6.388 | $0.875 / $7 | 7.3 | gemini-官转 | gemini-2.5-pro-thinking-* |
+| 42 | `ai2.qiqiai.top` | ¥6.844 | $0.9375 / $7.5 | 7.3 | gemini画图 | gemini-2.5-pro-thinking-* |
+| 43 | `api.apib.ai` | ¥8.75 | $1.25 / $10 | 7 | - | gemini-2.5-pro-thinking-* |
+| 44 | `api.apipro.ai` | ¥8.75 | $1.25 / $10 | 7 | vertex (GCP) | gemini-2.5-pro-thinking-* |
+| 45 | `console.qqqrouter.ai` | ¥8.75 | $1.25 / $10 | 7 | Gemini_纯官方 (官转) | gemini-2.5-pro-thinking-* |
+| 46 | `api.xistree.hk` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
+| 47 | `gemini.ysaikeji.cn` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
+| 48 | `hk.apitoken.ai` | ¥9.125 | $1.25 / $10 | 7.3 | default | gemini-2.5-pro-thinking-* |
+| 49 | `vip.yinli.one` | ¥13.69 | $1.875 / $15 | 7.3 | Gemini-低价-90%稳定性 | gemini-2.5-pro-thinking-* |
+| 50 | `yinli.one` | ¥13.69 | $1.875 / $15 | 7.3 | Gemini-低价-90%稳定性 | gemini-2.5-pro-thinking-* |
 
-> 另有 3 站未列出。
+> 另有 4 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

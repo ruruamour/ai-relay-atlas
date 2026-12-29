@@ -1,6 +1,6 @@
 # gpt-4o
 
-> 535 站提供 · 正常价 423 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.5**/1M 输入（377 站公开充值价） · 推算，未对账
+> 536 站提供 · 正常价 424 站 · 名义中位价 **$2.5**/1M 输入 · 实付中位价 **¥4.375**/1M 输入（378 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -22,46 +22,46 @@
 | 10 | `yinziapi.top` | ¥0.5 | $0.5 / $2 | 1 | codex-全模型官key-支持fast | gpt-4o |
 | 11 | `ai-one.vip` | ¥0.625 | $1.25 / $5 | 0.5 | default | gpt-4o |
 | 12 | `menghuan.si` | ¥0.625 | $0.625 / $2.5 | 1 | GPT 官k | gpt-4o |
-| 13 | `yunwu.live` | ¥0.75 | $0.75 / $3 | 1 | gemini-only-schema | gpt-4o |
-| 14 | `api.antmoo.cc` | ¥0.846 | $0.1265 / $0.506 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 15 | `v2.cloudmist.cloud` | ¥0.846 | $0.1265 / $0.506 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 16 | `cdn.yorhamc.com` | ¥0.875 | $0.875 / $3.5 | 1 | default | gpt-4o |
-| 17 | `monking.ai` | ¥0.875 | $0.875 / $3.5 | 1 | codex-Pro | gpt-4o |
-| 18 | `apiclaw.cn` | ¥0.8901 | $0.1331 / $0.5324 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 19 | `newapi.xueai.me` | ¥0.8901 | $0.1331 / $0.5324 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 20 | `www.cscxigua.com` | ¥0.8976 | $0.132 / $0.528 | 6.8 | low-balance | ol/gpt-4o |
-| 21 | `api.aihub8.top` | ¥0.9 | $0.9 / $3.6 | 1 | 【GPT】官key渠道 | gpt-4o |
-| 22 | `ciyuan.today` | ¥0.9195 | $0.1375 / $0.55 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 23 | `makerend.com` | ¥0.9195 | $0.1375 / $0.55 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 24 | `gptapi.top` | ¥0.9198 | $0.1375 / $0.55 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 25 | `moliapi.com` | ¥0.9269 | $0.1386 / $0.5544 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 26 | `llmhub.me` | ¥0.95 | $0.95 / $4.75 | 1 | default | gpt-4o |
-| 27 | `www.plusapi.cn` | ¥0.9556 | $0.143 / $0.572 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 28 | `ai-api.cc` | ¥0.9563 | $0.143 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 29 | `sucloud.vip` | ¥0.9563 | $0.143 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 30 | `nodapi.com` | ¥0.9713 | $0.1452 / $0.5808 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 31 | `www.anyapi.vip` | ¥0.9716 | $0.1452 / $0.5808 | 6.69152 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 32 | `anyaigc.ai` | ¥0.9931 | $0.1485 / $0.594 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 33 | `api.tccxy.top` | ¥1 | $1 / $4 | 1 | [对接]GPT官Key | gpt-4o |
-| 34 | `chrisapivip.com` | ¥1 | $1 / $4 | 1 | default | gpt-4o |
-| 35 | `www.daleai.shop` | ¥1 | $1 / $4 | 1 | default | gpt-4o |
-| 36 | `sheepaiplus.top` | ¥1.03 | $0.154 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 37 | `xiguapi.icu` | ¥1.03 | $0.154 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 38 | `fluxapi.top` | ¥1.03 | $0.154 / $0.616 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 39 | `aihuber.xyz` | ¥1.053 | $0.1573 / $0.6292 | 6.69152 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 40 | `api.88api.chat` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 41 | `lanbuff.app` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 42 | `new.aigc2d.com` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 43 | `open.clai.click` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 44 | `oyy-ai.xyz` | ¥1.104 | $0.165 / $0.66 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 45 | `infai.cc` | ¥1.162 | $0.1738 / $0.6952 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 46 | `api.videocaptioner.cn` | ¥1.177 | $0.176 / $0.704 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 47 | `big.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-0.4 (AZ) | gpt-4o |
-| 48 | `go.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-3 (AZ) | gpt-4o |
-| 49 | `wodapis.com` | ¥1.214 | $0.1815 / $0.726 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
-| 50 | `api.nixapi.com` | ¥1.243 | $0.1859 / $0.7436 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 13 | `openai-next.com` | ¥0.625 | $0.125 / $0.5 | 5 | Reverse (逆向) | gpt-4o-2024-05-13 |
+| 14 | `yunwu.live` | ¥0.75 | $0.75 / $3 | 1 | gemini-only-schema | gpt-4o |
+| 15 | `api.antmoo.cc` | ¥0.846 | $0.1265 / $0.506 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 16 | `v2.cloudmist.cloud` | ¥0.846 | $0.1265 / $0.506 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 17 | `cdn.yorhamc.com` | ¥0.875 | $0.875 / $3.5 | 1 | default | gpt-4o |
+| 18 | `monking.ai` | ¥0.875 | $0.875 / $3.5 | 1 | codex-Pro | gpt-4o |
+| 19 | `apiclaw.cn` | ¥0.8901 | $0.1331 / $0.5324 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 20 | `newapi.xueai.me` | ¥0.8901 | $0.1331 / $0.5324 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 21 | `www.cscxigua.com` | ¥0.8976 | $0.132 / $0.528 | 6.8 | low-balance | ol/gpt-4o |
+| 22 | `api.aihub8.top` | ¥0.9 | $0.9 / $3.6 | 1 | 【GPT】官key渠道 | gpt-4o |
+| 23 | `ciyuan.today` | ¥0.9195 | $0.1375 / $0.55 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 24 | `makerend.com` | ¥0.9195 | $0.1375 / $0.55 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 25 | `gptapi.top` | ¥0.9198 | $0.1375 / $0.55 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 26 | `moliapi.com` | ¥0.9269 | $0.1386 / $0.5544 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 27 | `llmhub.me` | ¥0.95 | $0.95 / $4.75 | 1 | default | gpt-4o |
+| 28 | `www.plusapi.cn` | ¥0.9556 | $0.143 / $0.572 | 6.68274 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 29 | `ai-api.cc` | ¥0.9563 | $0.143 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 30 | `sucloud.vip` | ¥0.9563 | $0.143 / $0.572 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 31 | `nodapi.com` | ¥0.9713 | $0.1452 / $0.5808 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 32 | `www.anyapi.vip` | ¥0.9716 | $0.1452 / $0.5808 | 6.69152 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 33 | `anyaigc.ai` | ¥0.9931 | $0.1485 / $0.594 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 34 | `api.tccxy.top` | ¥1 | $1 / $4 | 1 | [对接]GPT官Key | gpt-4o |
+| 35 | `chrisapivip.com` | ¥1 | $1 / $4 | 1 | default | gpt-4o |
+| 36 | `www.daleai.shop` | ¥1 | $1 / $4 | 1 | default | gpt-4o |
+| 37 | `sheepaiplus.top` | ¥1.03 | $0.154 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 38 | `xiguapi.icu` | ¥1.03 | $0.154 / $0.616 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 39 | `fluxapi.top` | ¥1.03 | $0.154 / $0.616 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 40 | `aihuber.xyz` | ¥1.053 | $0.1573 / $0.6292 | 6.69152 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 41 | `api.88api.chat` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 42 | `lanbuff.app` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 43 | `new.aigc2d.com` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 44 | `open.clai.click` | ¥1.103 | $0.165 / $0.66 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 45 | `oyy-ai.xyz` | ¥1.104 | $0.165 / $0.66 | 6.68934 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 46 | `infai.cc` | ¥1.162 | $0.1738 / $0.6952 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 47 | `api.videocaptioner.cn` | ¥1.177 | $0.176 / $0.704 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
+| 48 | `big.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-0.4 (AZ) | gpt-4o |
+| 49 | `go.sbgpt.site` | ¥1.2 | $1.2 / $4.8 | 1 | az-3 (AZ) | gpt-4o |
+| 50 | `wodapis.com` | ¥1.214 | $0.1815 / $0.726 | 6.68752 | Azure-Gpt-1 (AZ) | gpt-4o |
 
-> 另有 327 站未列出。
+> 另有 328 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

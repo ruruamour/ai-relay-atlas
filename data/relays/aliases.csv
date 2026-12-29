@@ -3046,6 +3046,9 @@ api.open.xiaojingai.com,open.xiaojingai.com,same-host,scan
 open-direct.xiaojingai.com,open.xiaojingai.com,mirror,scan
 mail.opena.live,opena.live,mirror,scan
 www.opena.live,opena.live,same-host,scan
+api.openai-next.com,openai-next.com,same-host,veridrop
+us.api.openai-next.com,openai-next.com,same-host,directory
+www.openai-next.com,openai-next.com,same-host,directory
 openaihz.sharkmagic.top,openai.sharkmagic.top,mirror,scan
 www.openai945.cn,openai945.cn,same-host,scan
 direct.junliai.org,openapi.junliai.org,mirror,scan

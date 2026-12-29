@@ -1,6 +1,6 @@
 # omni-fast-no-water
 
-> 25 站提供 · 正常价 23 站 · 名义中位价 **$1.15**/次 · 实付中位价 **¥1.15**/次（18 站公开充值价） · 推算，未对账
+> 26 站提供 · 正常价 24 站 · 名义中位价 **$1.125**/次 · 实付中位价 **¥1.2**/次（19 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,11 +23,12 @@
 | 11 | `api.ciyuanshen.top` | ¥1.2 | $1.2 | 1 | 视频生成 | omni-fast-no-water |
 | 12 | `tian-shu.org` | ¥1.215 | $1.215 | 1 | 视频专用 | omni-fast-no-water |
 | 13 | `api.zq4i.com` | ¥1.81 | $1.81 | 1 | 视频渠道 | omni-fast-no-water |
-| 14 | `tu.988236.xyz` | ¥4.234 | $0.58 | 7.3 | omni和veo系列视频 | omni-fast-no-water |
-| 15 | `1sapi.com` | ¥7.3 | $1 | 7.3 | veo-逆向 | omni-fast-no-water |
-| 16 | `pcore.ai` | ¥8.064 | $1.2 | 6.72 | video | omni-fast-no-water |
-| 17 | `image.cjyyswq.com` | ¥8.395 | $1.15 | 7.3 | 视频模型分组 | omni-fast-no-water |
-| 18 | `superxihe.com` | ¥9.563 | $1.31 | 7.3 | video | omni-fast-no-water |
+| 14 | `openai-next.com` | ¥2.35 | $0.47 | 5 | default | omni-fast-no-water |
+| 15 | `tu.988236.xyz` | ¥4.234 | $0.58 | 7.3 | omni和veo系列视频 | omni-fast-no-water |
+| 16 | `1sapi.com` | ¥7.3 | $1 | 7.3 | veo-逆向 | omni-fast-no-water |
+| 17 | `pcore.ai` | ¥8.064 | $1.2 | 6.72 | video | omni-fast-no-water |
+| 18 | `image.cjyyswq.com` | ¥8.395 | $1.15 | 7.3 | 视频模型分组 | omni-fast-no-water |
+| 19 | `superxihe.com` | ¥9.563 | $1.31 | 7.3 | video | omni-fast-no-water |
 
 ## 名义价（未公开充值价，按 $ 排序）
 

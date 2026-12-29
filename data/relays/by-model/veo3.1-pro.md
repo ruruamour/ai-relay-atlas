@@ -1,6 +1,6 @@
 # veo3.1-pro
 
-> 35 站提供 · 正常价 28 站 · 名义中位价 **$4.775**/次 · 实付中位价 **¥5.7**/次（28 站公开充值价） · 推算，未对账
+> 36 站提供 · 正常价 29 站 · 名义中位价 **$4.55**/次 · 实付中位价 **¥5.4**/次（29 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -23,20 +23,21 @@
 | 11 | `api.annyun.cn` | ¥5 | $5 | 1 | default | veo3.1-pro |
 | 12 | `api.hopeai.cc` | ¥5 | $5 | 1 | default | veo3.1-pro |
 | 13 | `api.nekoapi.com` | ¥5 | $2.5 | 2 | default | veo3.1-pro |
-| 14 | `token.ithinkai.cn` | ¥5.4 | $5.4 | 1 | default | veo3.1-pro |
-| 15 | `api.132999.xyz` | ¥6 | $3 | 2 | svip | veo3.1-pro |
-| 16 | `api.bltcy.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
-| 17 | `apilio.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
-| 18 | `test-ssl.bltcy.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
-| 19 | `www.ggwk1.online` | ¥7 | $7 | 1 | AI视频 | veo3.1-pro |
-| 20 | `api.duckcoding.ai` | ¥8 | $8 | 1 | default | veo3.1-pro |
-| 21 | `ai.comfly.org` | ¥8.4 | $7 | 1.2 | veo&grok-备用1 | veo3.1-pro |
-| 22 | `ai.t8star.org` | ¥9.45 | $7 | 1.35 | veo&grok-备用1 | veo3.1-pro |
-| 23 | `kfcv50.link` | ¥10 | $10 | 1 | default | veo3.1-pro |
-| 24 | `www.dayueai.fun` | ¥11 | $11 | 1 | vip | veo3.1-pro |
-| 25 | `api.llms.best` | ¥21.6 | $3 | 7.2 | default | veo3.1-pro |
-| 26 | `api.xistree.hk` | ¥25.55 | $3.5 | 7.3 | default | veo3.1-pro |
-| 27 | `nbapi.net` | ¥25.55 | $3.5 | 7.3 | default | veo3.1-pro |
-| 28 | `api.ysaikeji.cn` | ¥219 | $30 | 7.3 | Gpt官转(3倍消耗) | veo3.1-pro |
+| 14 | `openai-next.com` | ¥5 | $1 | 5 | default | veo3.1-pro |
+| 15 | `token.ithinkai.cn` | ¥5.4 | $5.4 | 1 | default | veo3.1-pro |
+| 16 | `api.132999.xyz` | ¥6 | $3 | 2 | svip | veo3.1-pro |
+| 17 | `api.bltcy.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
+| 18 | `apilio.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
+| 19 | `test-ssl.bltcy.ai` | ¥7 | $7 | 1 | veo&grok-备用1 | veo3.1-pro |
+| 20 | `www.ggwk1.online` | ¥7 | $7 | 1 | AI视频 | veo3.1-pro |
+| 21 | `api.duckcoding.ai` | ¥8 | $8 | 1 | default | veo3.1-pro |
+| 22 | `ai.comfly.org` | ¥8.4 | $7 | 1.2 | veo&grok-备用1 | veo3.1-pro |
+| 23 | `ai.t8star.org` | ¥9.45 | $7 | 1.35 | veo&grok-备用1 | veo3.1-pro |
+| 24 | `kfcv50.link` | ¥10 | $10 | 1 | default | veo3.1-pro |
+| 25 | `www.dayueai.fun` | ¥11 | $11 | 1 | vip | veo3.1-pro |
+| 26 | `api.llms.best` | ¥21.6 | $3 | 7.2 | default | veo3.1-pro |
+| 27 | `api.xistree.hk` | ¥25.55 | $3.5 | 7.3 | default | veo3.1-pro |
+| 28 | `nbapi.net` | ¥25.55 | $3.5 | 7.3 | default | veo3.1-pro |
+| 29 | `api.ysaikeji.cn` | ¥219 | $30 | 7.3 | Gpt官转(3倍消耗) | veo3.1-pro |
 
 > 7 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

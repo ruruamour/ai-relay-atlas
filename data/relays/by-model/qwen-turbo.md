@@ -1,6 +1,6 @@
 # qwen-turbo
 
-> 132 站提供 · 正常价 117 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.3342**/1M 输入（63 站公开充值价） · 推算，未对账
+> 133 站提供 · 正常价 118 站 · 名义中位价 **$0.3**/1M 输入 · 实付中位价 **¥0.3471**/1M 输入（64 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -53,15 +53,15 @@
 | 41 | `api.kr777.top` | ¥0.9 | $1.125 / $2.25 | 0.8 | OFC | qwen-turbo |
 | 42 | `runapi.co` | ¥0.945 | $0.14 / $0.28 | 6.75 | default | qwen-turbo |
 | 43 | `hy88.my` | ¥1.314 | $0.18 / $1.8 | 7.3 | qwen | qwen-turbo |
-| 44 | `api.eido.top` | ¥1.714 | $1.7144 / $1.7144 | 1 | default | qwen-turbo |
-| 45 | `www.dayueai.fun` | ¥1.714 | $1.7144 / $1.7144 | 1 | vip | qwen-turbo |
-| 46 | `hk.moleapi.com` | ¥2.04 | $0.3 / $3 | 6.8 | default | qwen-turbo |
-| 47 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
-| 48 | `yutoapi.com` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
-| 49 | `ai.nodeloc.com` | ¥2.19 | $0.3 / $0.6 | 7.3 | default | qwen-turbo |
-| 50 | `codeyy.top` | ¥2.19 | $0.3 / $0.6 | 7.3 | default | qwen-turbo |
+| 44 | `openai-next.com` | ¥1.35 | $0.27 / $0.81 | 5 | default | qwen-turbo |
+| 45 | `api.eido.top` | ¥1.714 | $1.7144 / $1.7144 | 1 | default | qwen-turbo |
+| 46 | `www.dayueai.fun` | ¥1.714 | $1.7144 / $1.7144 | 1 | vip | qwen-turbo |
+| 47 | `hk.moleapi.com` | ¥2.04 | $0.3 / $3 | 6.8 | default | qwen-turbo |
+| 48 | `cn.gptapi.asia` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
+| 49 | `yutoapi.com` | ¥2.1 | $2.1 / $4.2 | 1 | enterprise (官转) | qwen-turbo-0919 |
+| 50 | `ai.nodeloc.com` | ¥2.19 | $0.3 / $0.6 | 7.3 | default | qwen-turbo |
 
-> 另有 13 站未列出。
+> 另有 14 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

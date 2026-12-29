@@ -1,6 +1,6 @@
 # qwen-coder-turbo
 
-> 36 站提供 · 正常价 20 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥1.857**/1M 输入（20 站公开充值价） · 推算，未对账
+> 37 站提供 · 正常价 21 站 · 名义中位价 **$1.71432**/1M 输入 · 实付中位价 **¥2**/1M 输入（21 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -28,7 +28,8 @@
 | 16 | `hy88.my` | ¥8.76 | $1.2 / $3.6 | 7.3 | qwen | qwen-coder-turbo |
 | 17 | `cn.gptapi.asia` | ¥14 | $14 / $42 | 1 | enterprise (官转) | qwen-coder-turbo-0919 |
 | 18 | `yutoapi.com` | ¥14 | $14 / $42 | 1 | enterprise (官转) | qwen-coder-turbo-0919 |
-| 19 | `codeyy.top` | ¥14.6 | $2 / $6 | 7.3 | default | qwen-coder-turbo |
-| 20 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-coder-turbo |
+| 19 | `openai-next.com` | ¥14.29 | $2.8572 / $2.8572 | 5 | default | qwen-coder-turbo |
+| 20 | `codeyy.top` | ¥14.6 | $2 / $6 | 7.3 | default | qwen-coder-turbo |
+| 21 | `supertoken.pro` | ¥14.6 | $2 / $2 | 7.3 | 千问 | qwen-coder-turbo |
 
 > 16 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -1,6 +1,6 @@
 # qwen3-coder-plus
 
-> 136 站提供 · 正常价 54 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥6.685**/1M 输入（51 站公开充值价） · 推算，未对账
+> 137 站提供 · 正常价 55 站 · 名义中位价 **$3**/1M 输入 · 实付中位价 **¥6.992**/1M 输入（52 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -59,9 +59,9 @@
 | 47 | `hy88.my` | ¥26.28 | $3.6 / $14.4 | 7.3 | qwen | qwen3-coder-plus |
 | 48 | `codeyy.top` | ¥29.2 | $4 / $16 | 7.3 | default | qwen3-coder-plus |
 | 49 | `one.zhihuiapi.top` | ¥43.8 | $6 / $24 | 7.3 | qwen3 | qwen3-coder-plus-2025-07-22 |
-| 50 | `cn.gptapi.asia` | ¥140 | $140 / $1400 | 1 | enterprise (官转) | qwen3-coder-plus |
+| 50 | `openai-next.com` | ¥100 | $20 / $200 | 5 | default | qwen3-coder-plus |
 
-> 另有 1 站未列出。
+> 另有 2 站未列出。
 
 ## 名义价（未公开充值价，按 $ 排序）
 

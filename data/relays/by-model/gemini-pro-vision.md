@@ -1,6 +1,6 @@
 # gemini-pro-vision
 
-> 20 站提供 · 正常价 14 站 · 名义中位价 **$3.875**/1M 输入 · 实付中位价 **¥4**/1M 输入（12 站公开充值价） · 推算，未对账
+> 21 站提供 · 正常价 14 站 · 名义中位价 **$3.875**/1M 输入 · 实付中位价 **¥4**/1M 输入（12 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -30,4 +30,4 @@
 | 1 | `g.openai365.top` | $6 / $24 | default | 1 | gemini-pro-vision |
 | 2 | `coultra.blueshirtmap.com` | $8 / $32 | - | - | gemini-pro-vision |
 
-> 6 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
+> 7 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
