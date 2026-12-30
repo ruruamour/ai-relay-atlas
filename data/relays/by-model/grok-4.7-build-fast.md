@@ -1,6 +1,6 @@
 # grok-4.7-build-fast
 
-> 217 站提供 · 正常价 119 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（49 站公开充值价） · 推算，未对账
+> 218 站提供 · 正常价 120 站 · 名义中位价 **$0.8**/1M 输入 · 实付中位价 **¥0.8**/1M 输入（49 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -105,16 +105,16 @@
 | 39 | `llmp.cc` | $0.8 / $2.4 | SuperGrok 0.2倍率 | 0.2 | grok-4.7-build-fast |
 | 40 | `redapi.vip` | $0.8 / $2.4 | grok ultra | 0.2 | grok-4.7-build-fast |
 | 41 | `sub.pikaqiu.shop` | $0.8 / $2.4 | grok订阅 | 0.2 | grok-4.7-build-fast |
-| 42 | `www.kk-vibe.top` | $0.8 / $2.4 | grok Ultra | 0.2 | grok-4.7-build-fast |
-| 43 | `www.xmapi.cc` | $0.8 / $2.4 | Grok Ultra | 0.2 | grok-4.7-build-fast |
-| 44 | `xmarch.xyz` | $0.88 / $2.64 | GROK heavy | 0.22 | grok-4.7-build-fast |
-| 45 | `aodo.ai` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
-| 46 | `business.starway.lol` | $1 / $3 | Grok-Business-Ultra池 | 0.25 | grok-4.7-build-fast |
-| 47 | `cuicuimianhua.top` | $1 / $3 | Grok Super | 0.25 | grok-4.7-build-fast |
-| 48 | `ebondai.com` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
-| 49 | `gptzzz.ai` | $1 / $3 | grok heavy | 0.25 | grok-4.7-build-fast |
-| 50 | `wanfaai.com` | $1 / $3 | grok | 0.25 | grok-4.7-build-fast |
+| 42 | `tokenlynk.online` | $0.8 / $2.4 | grok-反重力 | 0.2 | grok-4.7-build-fast |
+| 43 | `www.kk-vibe.top` | $0.8 / $2.4 | grok Ultra | 0.2 | grok-4.7-build-fast |
+| 44 | `www.xmapi.cc` | $0.8 / $2.4 | Grok Ultra | 0.2 | grok-4.7-build-fast |
+| 45 | `xmarch.xyz` | $0.88 / $2.64 | GROK heavy | 0.22 | grok-4.7-build-fast |
+| 46 | `aodo.ai` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
+| 47 | `business.starway.lol` | $1 / $3 | Grok-Business-Ultra池 | 0.25 | grok-4.7-build-fast |
+| 48 | `cuicuimianhua.top` | $1 / $3 | Grok Super | 0.25 | grok-4.7-build-fast |
+| 49 | `ebondai.com` | $1 / $3 | Grok Ultra | 0.25 | grok-4.7-build-fast |
+| 50 | `gptzzz.ai` | $1 / $3 | grok heavy | 0.25 | grok-4.7-build-fast |
 
-> 另有 20 站未列出。
+> 另有 21 站未列出。
 
 > 98 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

@@ -3690,7 +3690,7 @@ philia093.qzz.io,,Cyrene API,New-API,v1.0.0-rc.49,7.3,veridrop,,28,mimo/deepseek
 pianyitoken.com,www.pianyitoken.com,PianyiToken,New-API,v1.0.0-rc.47,7.3,scan,,147,openai/claude/gemini/grok/mimo/deepseek/glm/minimax/llama/other,1,,200,7248,2026-11-19,,,,
 pianyitoken.gay,www.pianyitoken.gay,便宜 Token,New-API,v0.0.0-upstream-09109ec3,7.3,veridrop,,105,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/other,3,,410,6021,2026-11-19,,,,
 pickleportapi.com,,川行 PicklePort,Sub2API,0.2.25,,directory,,0,,0,,200,359,2026-12-23,,Issue #38 运营方静态资料提交；官网（pickleportapi.com 200，TLS 校验通过；www/api 子域 TLS 异常）、/pricing（200，公开 HTML 价目表列 21 款 Claude/GPT/Gemini 模型，按人民币元/百万 token 计价）、/help（200）、/v1/models（401）与公开 Sub2API /api/v1/settings/public（0.2.25，site_name=川行，model_plaza_enabled=false）确认服务与主域；无公开机器可读报价接口且提交方仅申请静态登记，本次未采集报价,0,Y
-picode.ai,api.picode.ai,PiCode AI,,,,directory,,0,,1,,200,546,2026-12-16,,API中转站；官网（canonical=https://picode.ai/；pingcode.ai 同站并指向该规范域）、/llms.txt、/docs、/pricing（列示 Claude/GPT/Gemini 多厂商模型）与 api.picode.ai/v1/models（401 鉴权）确认主域为 picode.ai、调用主机为 api.picode.ai；无标准公开报价 JSON 接口，本次未采集报价,0,Y
+picode.ai,api.picode.ai,PiCode AI,,,,directory,,0,,1,,200,847,2026-12-30,,API中转站；官网（canonical=https://picode.ai/；pingcode.ai 同站并指向该规范域）、/llms.txt、/docs、/pricing（列示 Claude/GPT/Gemini 29 项模型，__NUXT_DATA__ 均采用 tiered_expr 且 model_ratio=37.5）与 api.picode.ai/v1/models（401 鉴权）确认主域为 picode.ai、调用主机为 api.picode.ai；无标准公开报价 JSON 接口（/api/status 等返回 405/502），本次未采集报价,0,Y
 pigapi.top,,PIG Api,Sub2API,0.2.19,,veridrop,,0,,0,,200,6797,2026-11-19,,,,
 pigcode.ai,,PIGCode,Sub2API,0.2.23,,veridrop,,57,openai/claude/gemini/grok/deepseek/glm/kimi/minimax,0,,200,1238,2026-11-19,,,,
 pikachu.choccy.space,,Pikachu AI中转站,Sub2API,0.2.16,,scan,,0,,0,,200,7175,2026-11-19,,,,
@@ -4307,6 +4307,7 @@ tokenking.cc.cd,,Token King,New-API,v1.0.0-rc.21,1,veridrop,,66,openai/claude/ge
 tokenlab.pro,,TokenLab,Sub2API,0.2.21,,scan,,66,openai/claude/deepseek,0,,200,7324,2026-11-19,,,,
 tokenlab.sh,,TokenLab,,,,browser,,0,,0,,200,1196,2026-11-19,,首页实核：按量计费，页面有模型价格（浏览器打开确认，无公开价格/状态接口）,,
 tokenlab.vip,www.tokenlab.vip,Token Lab,New-API,v1.0.0-rc.47,7.3,scan,,47,openai/claude/gemini/grok/mimo/deepseek/glm/minimax/hunyuan/other,1,,200,1441,2026-11-19,,,,
+tokenlynk.online,,飞梁API,Sub2API,0.2.25,,directory,,60,openai/claude/gemini/grok/deepseek/qwen/glm/kimi,2,,200,831,2026-12-30,,飞梁API；Sub2API 0.2.25（/api/v1/settings/public、/api/v1/model-plaza 及自定义 /api/pricing）；站方服务条款与地区说明明确不面向中国大陆境内用户提供服务（主站部署于日本东京）；topup_cny_per_usd 待核,0,Y
 tokenmarket.cheap,origin.tokenmarket.cheap,TokenMarket,New-API,,1,veridrop,,107,openai/claude/gemini/grok/mimo/deepseek/glm/kimi/doubao/minimax/other,2,,200,3850,2026-11-19,,,,
 tokenn.online,blog.tokenn.online,TokennOnline,New-API,20261017-150932-gb43d8cf1fa93,1,veridrop,,19,openai,2,,200,1013,2026-11-19,,,,
 tokenn.site,,Tokenn.Site,New-API,20261104-065751-g8fb8c0256a6e,,veridrop,,50,openai/claude/deepseek,0,,200,680,2026-11-19,,,,

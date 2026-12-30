@@ -1,6 +1,6 @@
 # gpt-6.1-terra
 
-> 1330 站提供 · 正常价 550 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4178**/1M 输入（378 站公开充值价） · 推算，未对账
+> 1331 站提供 · 正常价 551 站 · 名义中位价 **$0.2**/1M 输入 · 实付中位价 **¥0.4178**/1M 输入（378 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -112,12 +112,12 @@
 | 43 | `hahacode.com` | $0.1 / $0.5 | gpt-不稳定 | 0.1 | gpt-6.1-terra |
 | 44 | `jd14l2.auto-code.net` | $0.1 / $0.5 | 自营plus | 0.1 | gpt-6.1-terra |
 | 45 | `tk666ai.com` | $0.1 / $0.5 | ChatGPT-Pro-Plus混合池 | 0.1 | gpt-6.1-terra |
-| 46 | `xhyapi.com` | $0.1 / $0.5 | gpt-降智池 | 0.1 | gpt-6.1-terra |
-| 47 | `api.kcne.top` | $0.11 / $0.55 | GPT-Plus组 | 0.11 | gpt-6.1-terra |
-| 48 | `sub.hotapi.top` | $0.11 / $0.55 | gpt | 0.11 | gpt-6.1-terra |
-| 49 | `api.chiyi.cc` | $0.12 / $0.6 | default | 0.12 | gpt-6.1-terra |
-| 50 | `api.luciferai.cc` | $0.12 / $0.6 | GPT不降智 | 0.12 | gpt-6.1-terra |
+| 46 | `tokenlynk.online` | $0.1 / $0.5 | GPT-不降智(无luna) | 0.1 | gpt-6.1-terra |
+| 47 | `xhyapi.com` | $0.1 / $0.5 | gpt-降智池 | 0.1 | gpt-6.1-terra |
+| 48 | `api.kcne.top` | $0.11 / $0.55 | GPT-Plus组 | 0.11 | gpt-6.1-terra |
+| 49 | `sub.hotapi.top` | $0.11 / $0.55 | gpt | 0.11 | gpt-6.1-terra |
+| 50 | `api.chiyi.cc` | $0.12 / $0.6 | default | 0.12 | gpt-6.1-terra |
 
-> 另有 122 站未列出。
+> 另有 123 站未列出。
 
 > 780 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

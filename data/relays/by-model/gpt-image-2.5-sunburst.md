@@ -1,6 +1,6 @@
 # gpt-image-2.5-sunburst
 
-> 1425 站提供 · 正常价 794 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（630 站公开充值价） · 推算，未对账
+> 1426 站提供 · 正常价 795 站 · 名义中位价 **$0.08**/次 · 实付中位价 **¥0.1**/次（630 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -100,24 +100,24 @@
 | 31 | `mfttai.com` | $0.024 | GPT | 0.3 | gpt-image-2.5-sunburst |
 | 32 | `api.lumenai.cc` | $0.025 | 生图专用 (1k 2k 4k 超分) | 0.025 | gpt-image-2.5-sunburst |
 | 33 | `www.shitapi.cn` | $0.028 | GPT-PLUS[0.05~0.15动态调整] | 0.07 | gpt-image-2.5-sunburst |
-| 34 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2.5-sunburst |
-| 35 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2.5-sunburst |
-| 36 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.5-sunburst |
-| 37 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5-sunburst |
-| 38 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.5-sunburst |
-| 39 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5-sunburst |
-| 40 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2.5-sunburst |
-| 41 | `zcbbzzz.online` | $0.03 | GTP 生图专用 | 1 | gpt-image-2.5-sunburst |
-| 42 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5-sunburst |
-| 43 | `quick-pivot.com` | $0.0375 | OpenAI | 0.15 | gpt-image-2.5-sunburst |
-| 44 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5-sunburst |
-| 45 | `api.20020723.xyz` | $0.04 | 图像生成分组 | 1 | gpt-image-2.5-sunburst |
-| 46 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5-sunburst |
-| 47 | `api.linkcode.site` | $0.0402 | GPT-生图专用分组 | 0.3 | gpt-image-2.5-sunburst |
-| 48 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5-sunburst |
-| 49 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5-sunburst |
-| 50 | `aistudio.heigh.vip` | $0.05 | default | 1 | gpt-image-2.5-sunburst |
+| 34 | `tokenlynk.online` | $0.029 | 生图工作区-按张 | 1 | gpt-image-2.5-sunburst |
+| 35 | `api.dreamaitoken.cloud` | $0.03 | 生图（超分） | 1 | gpt-image-2.5-sunburst |
+| 36 | `api.jiguang.me` | $0.03 | 高性价比-生图 | 1 | gpt-image-2.5-sunburst |
+| 37 | `api.relaylink.cloud` | $0.03 | image | 1 | gpt-image-2.5-sunburst |
+| 38 | `salcara.top` | $0.03 | 生图image | 1 | gpt-image-2.5-sunburst |
+| 39 | `www.kk-vibe.top` | $0.03 | 无限画布 -- gpt 1K 模型 | 1 | gpt-image-2.5-sunburst |
+| 40 | `www.yydsapi.uno` | $0.03 | GPT生图【超分】 | 1 | gpt-image-2.5-sunburst |
+| 41 | `yesapi.online` | $0.03 | 生图Image | 1 | gpt-image-2.5-sunburst |
+| 42 | `zcbbzzz.online` | $0.03 | GTP 生图专用 | 1 | gpt-image-2.5-sunburst |
+| 43 | `mofa.love.gd` | $0.03015 | GPT-不降智 | 0.15 | gpt-image-2.5-sunburst |
+| 44 | `quick-pivot.com` | $0.0375 | OpenAI | 0.15 | gpt-image-2.5-sunburst |
+| 45 | `api-hub.asia` | $0.04 | 生图-超分 | 1 | gpt-image-2.5-sunburst |
+| 46 | `api.20020723.xyz` | $0.04 | 图像生成分组 | 1 | gpt-image-2.5-sunburst |
+| 47 | `nextpro.top` | $0.04 | GPT IMAGE（逆向超分） | 1 | gpt-image-2.5-sunburst |
+| 48 | `api.linkcode.site` | $0.0402 | GPT-生图专用分组 | 0.3 | gpt-image-2.5-sunburst |
+| 49 | `code.aicodeme.cn` | $0.0404 | 生图分组-4分一张 | 1.01 | gpt-image-2.5-sunburst |
+| 50 | `88token.net` | $0.05 | T001 image2.5 超分《生图》 | 1 | gpt-image-2.5-sunburst |
 
-> 另有 114 站未列出。
+> 另有 115 站未列出。
 
 > 631 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
