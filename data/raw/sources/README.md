@@ -6,6 +6,7 @@
 
 | 批次 | 抓取清单 | 收录依据 | 变化 |
 |---|---|---|---|
+| [2027-01-01 Issue #61（llapi.org 灵链云）与待审 #31/#35/#48/#52/#55/#59 核验](batches/2027-01-01/README.md) | Issue #61 | [1 条 Issue 记录](batches/2027-01-01/directory-review-issues.jsonl) | 站点主表 +1（`n_models=0`），别名 +1，候选索引 +1（既有 `hold` Issue #31/#35/#48/#52/#55/#59 维持原判） |
 | [2026-12-30 Issue #58/#54/#55/#59 与待审 #31/#35/#48/#52 核验](batches/2026-12-30/README.md) | Issue #58/#54/#55/#59 | [4 条 Issue 记录](batches/2026-12-30/directory-review-issues.jsonl) | 站点主表 +1，别名 +2，报价 +60 条，候选索引 +2（`picode.ai` 已在库内刷新；Issue #55/#59 记 `hold`） |
 | [2026-12-29 每日候选（PR #51）与 Issue #53/#48/#52/#31/#35 核验](batches/2026-12-29/README.md) | [每日候选队列增量 2 域](daily-candidates.jsonl) + Issue #53/#48/#52/#31/#35 | [2 条队列记录](batches/2026-12-29/directory-review.jsonl) · [3 条 Issue 记录](batches/2026-12-29/directory-review-issues.jsonl) | 站点主表 +3，别名 +3，报价 +457 条，候选索引 +1（Issue #48/#52/#31/#35 记/维持 `hold`） |
 | [2026-12-28 每日候选（PR #47）与 Issue #49/#48/#31/#35 核验](batches/2026-12-28/README.md) | [每日候选队列增量 1 域](daily-candidates.jsonl) + Issue #49/#48/#31/#35 | [2 条队列记录](batches/2026-12-28/directory-review.jsonl) · [3 条 Issue 记录](batches/2026-12-28/directory-review-issues.jsonl) | 站点主表 +2，别名 +2，报价 +449 条，候选索引 +3（Issue #48/#31/#35 记/维持 `hold`） |

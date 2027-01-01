@@ -3096,6 +3096,7 @@ linxingran.top,,星然API,New-API,20261119-154554,,veridrop,,378,openai/claude/g
 liublog123com.com,,小电ai,Sub2API,0.2.21,,veridrop,,0,,1,,200,4326,2026-11-19,,,,
 liutest.yicaro.com,,WC CODEX,Sub2API,0.2.17,,scan,,0,,0,,,,2026-11-19,,,,
 liye.nervers.com,,LY,New-API,main-7bb0804ad,1,scan,,17,claude,1,,200,5089,2026-11-19,,,,
+llapi.org,,灵链云API,Sub2API,2.32.2.1,1,directory,,0,,1,,200,807,2027-01-01,,Issue #61 站方提交；官网（canonical=https://llapi.org/，www.llapi.org 同站）、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（v2.32.2.1，site_name=灵链云API，api_base_url=https://llapi.org）确认规范主域与调用主机均为 llapi.org；公开价格页说明按充值额度 1:1 显示为美元（topup_cny_per_usd=1）并提供多档月度订阅；/api/v1/model-plaza 未启用（404），guide.llapi.org/api/pricing 为自定义部分快照 JSON（7 模型），本次未采集报价,0,Y
 llm-all.pro,www.llm-all.pro,LLM-ALL API（内部站点）,New-API,v1.0.0-rc.47.plus.13,1,veridrop,96,94,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/minimax/hunyuan,1,B016,200,1212,2026-11-19,,泛解析，已去掉 1 个扫描生成的子域,,
 llm-api.aigw2.cn,,流明 API,New-API,,1,veridrop,,23,openai/claude/gemini/grok/deepseek,0,,200,3002,2026-11-19,,,,
 llm-api.net,,.,New-API,20261119-152033,6.68752,veridrop,,323,openai/claude/gemini/grok/mimo/deepseek/qwen/glm/kimi/doubao/minimax/hunyuan/llama/media/other,1,B004,200,1440,2026-11-19,,,,
