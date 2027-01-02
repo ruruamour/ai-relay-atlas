@@ -2457,6 +2457,7 @@ dmit.yyrouter.cc,yyrouter.cc,YYRouter,Sub2API,0.2.21-private.3,,veridrop,,99,ope
 dmxapi.xyz,,极客AI,Sub2API,0.1.183,,scan,,0,,0,,200,1950,2026-11-19,,,,
 dn.v1api.cc,,V2-API,New-API,v0.12.15-v1,1,scan,,268,openai/claude/gemini/grok/deepseek/qwen/doubao/other,5,,200,64,2026-11-19,,,,
 docode.cc,,DoCode,New-API/One-API,,,veridrop,,0,,3,,200,5241,2026-11-19,,,,
+dodocode.top,,DODO Code,Sub2API,0.2.34,,directory,,15,deepseek/qwen/glm/kimi,0,,200,2310,2027-01-02,,Issue #62 运营方提交；官网、/tools/api-example（调用入口 https://dodocode.top/v1）、/v1/models（401 API_KEY_REQUIRED）与公开 Sub2API /api/v1/settings/public（v0.2.34，api_base_url=https://dodocode.top/）确认规范主域与调用主机均为 dodocode.top；已采入 /api/v1/model-plaza 企业专用组（DD029，rate_multiplier=0.3）15 条按 Token 计价模型报价，topup_cny_per_usd 待核,0,Y
 dogapi.shop,api.dogapi.shop,Dog API,New-API,v1.0.0-rc.20,1,scan,,9,openai/claude/gemini,2,,200,2518,2026-11-19,,,,
 dollar.ruiyumaas.com,,$Mohui.AI,New-API,v1.0.0-rc.49,7.3,veridrop,66,176,openai/claude/gemini/kimi/doubao/minimax/other,0,,200,1581,2026-11-19,,,,
 dolorous.asia,,DolorousAPI,Sub2API,0.2.4-operator.4,,veridrop,,0,,0,,530,4472,2026-11-19,,,,

@@ -6,7 +6,7 @@ kukuai.ai,20.0,20,1.15,glm-5.2 $0.022932 vs 中位 $2（1.15%） | kimi-k3 $0.10
 byesu.com,17.0,17,1.25,claude-opus-4-5 $0.05 vs 中位 $4（1.25%） | claude-sonnet-5 $0.02 vs 中位 $1（2.00%） | claude-sonnet-5-5 $0.02 vs 中位 $1（2.00%）
 pianyitoken.gay,15.0,15,2.05,claude-opus-5-5 $0.0410959 vs 中位 $2（2.05%） | claude-opus-4-6 $0.0513699 vs 中位 $2.5（2.05%） | claude-opus-4-7 $0.0513699 vs 中位 $2.5（2.05%）
 api.fengying.xin,15.0,15,3.52,gpt-5.6-terra $0.02 vs 中位 $0.56875（3.52%） | gpt-5.6-sol $0.05 vs 中位 $1.25（4.00%） | gpt-6-astra $0.1 vs 中位 $2.5（4.00%）
-api.ikhdev.xyz,14.0,11,0.3,glm-5.2 $0.006 vs 中位 $2（0.30%） | kimi-k3 $0.014 vs 中位 $4（0.35%） | glm-5.3 $0.012 vs 中位 $1.6（0.75%）
+api.ikhdev.xyz,14.0,11,0.3,glm-5.2 $0.006 vs 中位 $2（0.30%） | kimi-k3 $0.014 vs 中位 $4（0.35%） | glm-5.3-prime $0.018 vs 中位 $2.6（0.69%）
 sub.geiliapi.com,14.0,14,2.25,gpt-5.6-luna $0.0045 vs 中位 $0.2（2.25%） | gpt-6-luna $0.00225 vs 中位 $0.07（3.21%） | claude-opus-4-5 $0.2 vs 中位 $4（5.00%）
 ainzy.net,14.0,14,3.2,gpt-5.6-sol $0.04 vs 中位 $1.25（3.20%） | gpt-5.6-terra $0.02 vs 中位 $0.56875（3.52%） | claude-sonnet-5 $0.04 vs 中位 $1（4.00%）
 staging-sub.geiliapi.com,14.0,14,4.61,kimi-k3 $0.184254 vs 中位 $4（4.61%） | claude-opus-4-5 $0.2 vs 中位 $4（5.00%） | deepseek-v4-pro $0.0825 vs 中位 $1.575（5.24%）

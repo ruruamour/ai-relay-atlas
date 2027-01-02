@@ -1,6 +1,6 @@
 # qwen3.8-27b
 
-> 225 站提供 · 正常价 156 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥3**/1M 输入（143 站公开充值价） · 推算，未对账
+> 226 站提供 · 正常价 157 站 · 名义中位价 **$0.5625**/1M 输入 · 实付中位价 **¥3**/1M 输入（143 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -73,12 +73,13 @@
 | 4 | `pro.fan142.top` | $0.4 / $3 | coding api | 1 | Qwen/Qwen3.8-27B |
 | 5 | `tuzkiapi.tuzki.online` | $0.73 / $2.9 | 国模兜底 | 0.1 | qwen3.8-27b |
 | 6 | `token.54421666.xyz` | $0.75 / $3 | Qwen | 0.25 | qwen3.8-27b |
-| 7 | `crs.comalot.nyc.mn` | $1 / $1 | 消融 | 1 | Qwen/Qwen3.8-27B |
-| 8 | `rapidapi.cc` | $1.095 / $4.35 | 国模二组（官key） | 0.15 | qwen3.8-27b |
-| 9 | `oapi.shop` | $1.2 / $4.8 | 国模/非GPT模型汇总 | 0.4 | Qwen/Qwen3.8-27B |
-| 10 | `nodeai.cc` | $1.5 / $6 | Qwen | 0.5 | Qwen3.8-27B |
-| 11 | `xclaude.cn` | $3 / $12 | 按量计费-claude | 1 | qwen3.8-27b |
-| 12 | `ccmaxshop.de5.net` | $9 / $36 | OpenAI-国模 | 3 | qwen3.8-27b |
-| 13 | `openai.sharkmagic.top` | $108 / $364.5 | tier_3 | 0.9 | [hm]u\|qwen3.8-27b |
+| 7 | `dodocode.top` | $0.9 / $3.6 | DD029-国模官key（企业专用） (官转) | 0.3 | qwen3.8-27b |
+| 8 | `crs.comalot.nyc.mn` | $1 / $1 | 消融 | 1 | Qwen/Qwen3.8-27B |
+| 9 | `rapidapi.cc` | $1.095 / $4.35 | 国模二组（官key） | 0.15 | qwen3.8-27b |
+| 10 | `oapi.shop` | $1.2 / $4.8 | 国模/非GPT模型汇总 | 0.4 | Qwen/Qwen3.8-27B |
+| 11 | `nodeai.cc` | $1.5 / $6 | Qwen | 0.5 | Qwen3.8-27B |
+| 12 | `xclaude.cn` | $3 / $12 | 按量计费-claude | 1 | qwen3.8-27b |
+| 13 | `ccmaxshop.de5.net` | $9 / $36 | OpenAI-国模 | 3 | qwen3.8-27b |
+| 14 | `openai.sharkmagic.top` | $108 / $364.5 | tier_3 | 0.9 | [hm]u\|qwen3.8-27b |
 
 > 69 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。

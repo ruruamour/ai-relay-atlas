@@ -1,6 +1,6 @@
 # qwen3.8-flash
 
-> 592 站提供 · 正常价 426 站 · 名义中位价 **$0.2245**/1M 输入 · 实付中位价 **¥0.6069**/1M 输入（352 站公开充值价） · 推算，未对账
+> 593 站提供 · 正常价 427 站 · 名义中位价 **$0.225**/1M 输入 · 实付中位价 **¥0.6069**/1M 输入（352 站公开充值价） · 推算，未对账
 
 [← 返回索引](index.md)
 
@@ -111,13 +111,13 @@
 | 42 | `token.54421666.xyz` | $0.2 / $0.675 | Qwen | 0.25 | qwen3.8-flash |
 | 43 | `api.kcne.top` | $0.21 / $0.658 | 国模组 | 1.4 | qwen3.8-flash |
 | 44 | `okmcode.com` | $0.216 / $0.632 | 国模cc兼容 | 0.2 | qwen3.8-flash |
-| 45 | `new.zwaca.ggff.net` | $0.24 / $0.81 | deeseek | 0.3 | qwen3.8-flash |
-| 46 | `go.mkapi.top` | $0.25 / $0.75 | Qwen | 0.25 | qwen3.8-flash |
-| 47 | `api.relaycore.cn` | $0.312 / $1.053 | 国模-稳定 | 0.39 | qwen3.8-flash |
-| 48 | `goforai.top` | $0.32 / $1.08 | Kimi K3 | 0.4 | qwen3.8-flash |
-| 49 | `nmzz.wonderful.edu.kg` | $0.32 / $1.08 | 国模官key | 0.4 | qwen3.8-flash |
-| 50 | `oapi.shop` | $0.32 / $1.08 | 国模/非GPT模型汇总 | 0.4 | Qwen/Qwen3.8-Flash |
+| 45 | `dodocode.top` | $0.24 / $0.81 | DD029-国模官key（企业专用） (官转) | 0.3 | qwen3.8-flash |
+| 46 | `new.zwaca.ggff.net` | $0.24 / $0.81 | deeseek | 0.3 | qwen3.8-flash |
+| 47 | `go.mkapi.top` | $0.25 / $0.75 | Qwen | 0.25 | qwen3.8-flash |
+| 48 | `api.relaycore.cn` | $0.312 / $1.053 | 国模-稳定 | 0.39 | qwen3.8-flash |
+| 49 | `goforai.top` | $0.32 / $1.08 | Kimi K3 | 0.4 | qwen3.8-flash |
+| 50 | `nmzz.wonderful.edu.kg` | $0.32 / $1.08 | 国模官key | 0.4 | qwen3.8-flash |
 
-> 另有 24 站未列出。
+> 另有 25 站未列出。
 
 > 166 站只有福利/占位/异常价，未参与排名。完整数据见 `relay-models.csv`。
